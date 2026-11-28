@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "slug": "hn-michael-nielsen-took-down-his-book-on-neural",
+  "kind": "hn",
+  "title": "Michael Nielsen took down his book on neural nets",
+  "url": "https://neuralnetworksanddeeplearning.com/",
+  "source_url": "https://news.ycombinator.com/item?id=50670757",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Tutorial"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Michael Nielsen has replaced his free textbook Neural Networks and Deep Learning with a note saying he no longer wants to help train people for frontier AI work, which he calls reckless.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Nielsen wrote the book between 2011 and 2015, when he expected AGI to be decades off and its problems manageable.",
+        "He now argues the frontier labs have moved far faster than society can adapt and are knowingly risking catastrophe.",
+        "His core worry is not rogue AI but ASI rapidly unlocking cheap, destructive technologies that defences cannot keep pace with.",
+        "He rejects the labs' claim that it is safer they build it than someone else, citing Anthropic dropping its pledge to pause as one broken promise."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Most read the takedown as a protest rather than a real block, since copies of the book are everywhere.",
+          "url": "https://news.ycombinator.com/item?id=50671692"
+        },
+        {
+          "stance": "theme",
+          "text": "Mirrors appeared quickly: an archive.org snapshot, a cloned site and a rebuilt single-file PDF.",
+          "url": "https://news.ycombinator.com/item?id=50675865"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls it a misstep, arguing that teaching how these systems work helps people prepare; a reply likens that to learning how nuclear weapons are built.",
+          "url": "https://news.ycombinator.com/item?id=50672119"
+        },
+        {
+          "stance": "theme",
+          "text": "Some readers credit the book with sparking a career in machine learning.",
+          "url": "https://news.ycombinator.com/item?id=50675648"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Neural Networks and Deep Learning",
+      "url": "https://neuralnetworksanddeeplearning.com/"
+    },
+    {
+      "role": "discussion",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://news.ycombinator.com/item?id=50670757"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-michael-nielsen-took-down-his-book-on-neural-2026-11-28",
+      "edition_date": "2026-11-28"
+    }
+  ],
+  "created_at": "2026-11-28T16:51:20Z",
+  "updated_at": "2026-11-28T16:51:20Z",
+  "stats": {
+    "points": 622,
+    "comments": 450,
+    "submitted_by": "brandonb",
+    "posted_at": "2026-11-27T19:31:01Z"
+  },
+  "stats_as_of": "2026-11-28T16:49:16Z"
+}

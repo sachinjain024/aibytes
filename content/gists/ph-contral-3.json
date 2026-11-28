@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-contral-3",
+  "kind": "launch",
+  "title": "Contral",
+  "url": "https://www.producthunt.com/products/contral",
+  "source_url": "https://www.producthunt.com/products/contral",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Code Gen",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/launch-image-uploads/0b641793-5cc4-47f1-882e-410707c12ce9/d540f0b18265279afd0ae243aaf2a47794fb09ed769b70b292a6a25f769493cc.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Contral wraps existing coding agents such as Claude Code, Codex and Gemini CLI, checks each turn against the request, and explains every change so the developer understands the code being shipped.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Runs Claude Code, OpenAI Codex, Cursor, OpenCode, Gemini CLI or GitHub Copilot CLI on the user's own account, with inline command approval and per-file diffs.",
+        "After each turn it flags missing functions or files, broken files, placeholder code, or no change at all; smaller and free models get a targeted correction automatically.",
+        "A whole agent turn can be reverted in one click.",
+        "Teaching cards on every change, a Defense Mode to test understanding, Scrimba video explanations, and Learn mode in Java, Python, JS, TS and Go.",
+        "Ships as an extension for VS Code, Cursor, Windsurf and other editors, or as the standalone Contral IDE for macOS, Windows and Linux."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers who lean on AI agents but want to be able to explain what they ship, and learners picking up a language while they build."
+    },
+    {
+      "key": "pricing",
+      "text": "Free to start with 30 Agent mode messages a day; paid and lifetime plans remove the cap. The launch comment mentions 10% off the lifetime deal on AppSumo until December 1."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Contral on Product Hunt",
+      "url": "https://www.producthunt.com/products/contral"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-contral-3-2026-11-28",
+      "edition_date": "2026-11-28"
+    }
+  ],
+  "created_at": "2026-11-28T16:51:20Z",
+  "updated_at": "2026-11-28T16:51:20Z",
+  "stats": {
+    "upvotes": 185,
+    "comments": 37
+  },
+  "stats_as_of": "2026-11-28T16:49:16Z"
+}

@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-11-28",
+  "window": {
+    "after": "2026-11-27",
+    "before": "2026-11-29"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 14,
+  "poolCount": 61,
+  "stories": [
+    {
+      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "type": "story",
+      "points": 754,
+      "num_comments": 328,
+      "author": "baobabKoodaa",
+      "created_at": "2026-11-27T08:28:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50664325",
+      "front_page": false
+    },
+    {
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "type": "story",
+      "points": 724,
+      "num_comments": 291,
+      "author": "utiiiD",
+      "created_at": "2026-11-27T06:44:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50663595",
+      "front_page": false
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "type": "story",
+      "points": 622,
+      "num_comments": 450,
+      "author": "brandonb",
+      "created_at": "2026-11-27T19:31:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50670757",
+      "front_page": false
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "type": "story",
+      "points": 431,
+      "num_comments": 309,
+      "author": "DeepLogin",
+      "created_at": "2026-11-27T19:42:25Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50670855",
+      "front_page": false
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "type": "story",
+      "points": 429,
+      "num_comments": 145,
+      "author": "abedelez",
+      "created_at": "2026-11-28T10:37:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50676390",
+      "front_page": true
+    },
+    {
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "type": "story",
+      "points": 217,
+      "num_comments": 248,
+      "author": "mgirkins",
+      "created_at": "2026-11-27T17:45:31Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50669561",
+      "front_page": false
+    },
+    {
+      "title": "\"What's Claude's fursona?\" and other questions",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "type": "story",
+      "points": 206,
+      "num_comments": 199,
+      "author": "Mond_",
+      "created_at": "2026-11-27T04:56:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50662933",
+      "front_page": false
+    },
+    {
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "type": "story",
+      "points": 204,
+      "num_comments": 163,
+      "author": "Tiwariparth6165",
+      "created_at": "2026-11-28T01:32:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50673521",
+      "front_page": false
+    },
+    {
+      "title": "GPT 6.2 Astra solves a historical mystery",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "type": "story",
+      "points": 167,
+      "num_comments": 1,
+      "author": "bookofjoe",
+      "created_at": "2026-11-27T15:03:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50667744",
+      "front_page": false
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "type": "story",
+      "points": 124,
+      "num_comments": 40,
+      "author": "homarp",
+      "created_at": "2026-11-28T11:57:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50676752",
+      "front_page": true
+    }
+  ]
+}

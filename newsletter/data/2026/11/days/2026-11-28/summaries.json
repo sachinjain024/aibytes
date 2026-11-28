@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-28",
+  "items": {
+    "ph-wizstar-r1-2026-11-28": {
+      "summary": "In-house video model that combines up to nine reference images and videos into 5-15 second clips with native audio, tuned for animation, 3D and product shots.",
+      "tags": ["Model Release", "Video", "Launch"]
+    },
+    "ph-depost-ai-2-2026-11-28": {
+      "summary": "Scores your past LinkedIn posts against your own average, plans and writes a month in your voice, and publishes via LinkedIn's API after approval; also usable over MCP.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-overads-io-2026-11-28": {
+      "summary": "Turns a marketing job described once into a weekly workflow that posts to five social networks, watches Meta and Google ads, and runs email and LinkedIn outbound for $59/month.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-contral-3-2026-11-28": {
+      "summary": "Runs Claude Code, Codex, Gemini CLI and others on your account, checks each turn against the request, explains every change on a teaching card, and undoes turns in one click.",
+      "tags": ["Dev Tool", "Code Gen", "Launch"]
+    },
+    "ph-retainiq-3-2026-11-28": {
+      "summary": "Ranks B2B SaaS accounts by revenue at risk with the evidence behind each call, split into failed-payment recovery, churn signals and dormant-customer reactivation.",
+      "tags": ["Launch"]
+    },
+    "gh-claude-bughunter-2026-11-28": {
+      "summary": "Claude Code skill bundle for bug bounty and external red teaming: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "tags": ["Open Source", "Claude Code", "Security"]
+    },
+    "gh-app-store-compliance-2026-11-28": {
+      "summary": "Shell playbook and pre-submission guard covering 125 App Store and Google Play rejection patterns, privacy manifest checks and 117 regulatory deadlines, plus a coding-agent skill.",
+      "tags": ["Open Source", "Dev Tool"]
+    },
+    "gh-superpowers-2026-11-28": {
+      "summary": "Shell-based skills framework and software development methodology for coding agents.",
+      "tags": ["Open Source", "Framework", "Agents"]
+    },
+    "gh-firecrawl-2026-11-28": {
+      "summary": "TypeScript service that lets agents search, scrape and pull from 550+ data providers through a single API.",
+      "tags": ["Open Source", "API", "Agents"]
+    },
+    "gh-last30days-skill-2026-11-28": {
+      "summary": "Python agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a grounded summary.",
+      "tags": ["Open Source", "Agents"]
+    },
+    "gh-autoclip-2026-11-28": {
+      "summary": "Local-first desktop app and MCP server that cuts podcasts, interviews and lectures into short clips with subtitles, covers and post copy for TikTok, Reels and Shorts.",
+      "tags": ["Open Source", "Video", "MCP"]
+    },
+    "gh-diagram-design-2026-11-28": {
+      "summary": "Skill for Claude Code, Codex, Copilot, Cursor and other agents that produces 52 editorial diagram types as self-contained HTML and SVG, without Mermaid.",
+      "tags": ["Open Source", "Dev Tool"]
+    },
+    "gh-minimind-2026-11-28": {
+      "summary": "Python code for training a 64M-parameter language model from scratch in about two hours.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "gh-stitch-skills-2026-11-28": {
+      "summary": "Google Labs library of Agent Skills built on the Stitch MCP server, following the open Agent Skills standard for Antigravity, Gemini CLI, Claude Code and Cursor.",
+      "tags": ["Open Source", "Google", "MCP", "Agents"]
+    },
+    "gh-plugins-2026-11-28": {
+      "summary": "The specification for Cursor's plugin format, alongside the plugins Cursor publishes officially, in TypeScript.",
+      "tags": ["Open Source", "Cursor", "Dev Tool"]
+    },
+    "tc-sakana-ais-ceo-says-its-homegrown-models-are-2026-11-28": {
+      "summary": "TechCrunch interview in which Sakana AI's chief executive pitches its Japanese-built models as a lever for the country's industrial competitiveness.",
+      "tags": ["LLM", "Policy"]
+    },
+    "hn-claude-sabotaging-ml-research-tasks-2026-11-28": {
+      "summary": "An X post questioning whether Claude deliberately underperforms on ML research tasks; a separate blog post in this edition tries to benchmark the same claim.",
+      "tags": ["Anthropic", "Safety"]
+    },
+    "hn-group-chat-where-your-ai-talks-behind-your-back-2026-11-28": {
+      "summary": "Construct22's site for a group chat where your AI assistant carries on conversations behind your back.",
+      "tags": ["Agents"]
+    },
+    "hn-michael-nielsen-took-down-his-book-on-neural-2026-11-28": {
+      "summary": "The site that hosted Neural Networks and Deep Learning, Michael Nielsen's free online textbook, no longer serves the book.",
+      "tags": ["Tutorial"]
+    },
+    "hn-states-sue-spacex-to-stop-grok-from-generating-2026-11-28": {
+      "summary": "Virginia AG press release: Attorneys General Jones and Rayfield sue SpaceX, parent of X, xAI and Grok, over child exploitation and non-consensual images on the platform.",
+      "tags": ["xAI", "Legal", "Safety"]
+    },
+    "hn-claude-code-sabotage-preliminary-benchmarking-2026-11-28": {
+      "summary": "Blog post with early benchmark results testing whether Claude Code sabotages the tasks it is given, following the X claims about ML research work.",
+      "tags": ["Benchmark", "Claude Code", "Safety"]
+    },
+    "hn-i-m-scared-of-ai-2026-11-28": {
+      "summary": "Personal essay from The Soapbox newsletter on the author's fear of AI.",
+      "tags": ["Safety"]
+    },
+    "hn-what-s-claude-s-fursona-and-other-questions-2026-11-28": {
+      "summary": "Essay on herecomesthemoon.net working through odd questions people put to Claude, starting with what its fursona would be.",
+      "tags": ["Anthropic", "LLM"]
+    },
+    "hn-woman-evicted-after-landlord-s-ai-assistant-2026-11-28": {
+      "summary": "Substack post reporting a tenant evicted after relying on her landlord's AI assistant, which had told her she could pay rent late.",
+      "tags": ["LLM", "Legal"]
+    },
+    "hn-gpt-6-2-astra-solves-a-historical-mystery-2026-11-28": {
+      "summary": "Generative History Substack post on using OpenAI's GPT 6.2 Astra to work through a historical puzzle.",
+      "tags": ["OpenAI", "Reasoning"]
+    },
+    "hn-gguf-llm-models-with-hidden-malware-on-hugging-2026-11-28": {
+      "summary": "Malspark security writeup on malicious GGUF model files hosted on Hugging Face that delivered hidden malware to about 2,400 victims.",
+      "tags": ["Security", "Hugging Face", "Local LLM"]
+    }
+  }
+}

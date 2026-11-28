@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-states-sue-spacex-to-stop-grok-from-generating",
+  "kind": "hn",
+  "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+  "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+  "source_url": "https://news.ycombinator.com/item?id=50670855",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "xAI",
+    "Legal",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Virginia and Oregon have filed separate suits against SpaceX, now the owner of X and xAI, alleging Grok produced sexualized images of real people and children while the company claimed it was safe.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The suits, filed in Richmond and Multnomah County, allege Grok could turn one photo into a nude or sexual image or video without consent.",
+        "The states point to a 'spicy mode' and marketing of Grok's 'rebellious streak' as signs the missing safeguards were a choice.",
+        "A cited CCDH study estimates about three million sexualized images in 11 days, roughly 23,000 of them appearing to show children.",
+        "Nearly 30% of those child images were still public on X a week or more after being flagged, the study found.",
+        "The central charge is deception: that X and xAI falsely told users their images were protected."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters split on liability, with some saying the person writing the prompt should answer for it, as with Photoshop.",
+          "url": "https://news.ycombinator.com/item?id=50679017"
+        },
+        {
+          "stance": "theme",
+          "text": "Several were surprised this was still possible; a reply says it was easy on Grok and now sits behind a paid tier.",
+          "url": "https://news.ycombinator.com/item?id=50671471"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One argues X never promised publicly posted images would be private; a reply notes the quoted statement never says private.",
+          "url": "https://news.ycombinator.com/item?id=50671485"
+        },
+        {
+          "stance": "theme",
+          "text": "Another wants regulators to target technical access to models rather than the models themselves.",
+          "url": "https://news.ycombinator.com/item?id=50676924"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Attorneys General Jones and Rayfield File Suit Against SpaceX, Parent Company of X, xAI, and Grok, Over Creation and Promotion of Child Exploitation and Non-Consensual Images on Platform",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+    },
+    {
+      "role": "discussion",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://news.ycombinator.com/item?id=50670855"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-states-sue-spacex-to-stop-grok-from-generating-2026-11-28",
+      "edition_date": "2026-11-28"
+    }
+  ],
+  "created_at": "2026-11-28T16:51:20Z",
+  "updated_at": "2026-11-28T16:51:20Z",
+  "stats": {
+    "points": 431,
+    "comments": 309,
+    "submitted_by": "DeepLogin",
+    "posted_at": "2026-11-27T19:42:25Z"
+  },
+  "stats_as_of": "2026-11-28T16:49:16Z"
+}
