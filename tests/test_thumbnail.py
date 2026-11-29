@@ -1,4 +1,4 @@
-"""Tests for the generate-followup-thumbnail skill's prepare_hero.py.
+"""Tests for the proj-generate-newsletter-thumbnail skill's prepare_hero.py.
 
 Offline, on synthetic images: a cream canvas with a navy headline, a gray
 `aiBytes_` block in the top-right, and a white sparkle where Gemini puts its
@@ -19,7 +19,7 @@ except ImportError:  # pragma: no cover
     Image = None
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
-SCRIPT = REPO_ROOT / ".claude" / "skills" / "generate-followup-thumbnail" / "scripts" / "prepare_hero.py"
+SCRIPT = REPO_ROOT / ".claude" / "skills" / "proj-generate-newsletter-thumbnail" / "scripts" / "prepare_hero.py"
 
 CREAM = (250, 245, 235)
 NAVY = (26, 26, 46)
@@ -114,9 +114,50 @@ class TestPrepareHero(unittest.TestCase):
                 self.assertLessEqual(path.stat().st_size, 200 * 1024)
                 self.assertTrue((tmp / "previews" / f"issue-19-hero-{provider}-crop-3x2.png").is_file())
 
-    def test_cli_needs_a_source(self):
-        proc = subprocess.run([sys.executable, str(SCRIPT), "--issue-dir", "x/week-1-Issue-1"],
+    def run_cli(self, *args):
+        return subprocess.run([sys.executable, str(SCRIPT), "--issue-dir", "newsletter/issues/2026/week-49-Issue-20", *args],
                               capture_output=True, text=True)
+
+    def test_cli_finds_every_agent_in_the_cache(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = pathlib.Path(tmp)
+            cache = tmp / "cache"
+            cache.mkdir()
+            hero(sparkle=False).save(cache / "issue-20-hero-agy.png")
+            hero(size=(1920, 1080), attribution_right=0.85, sparkle=False).save(cache / "issue-20-hero-grok.png")
+            hero(sparkle=False).save(cache / "issue-19-hero-codex.png")  # another issue: ignored
+            proc = self.run_cli("--cache-dir", str(cache), "--output-root", str(tmp / "out"),
+                                "--previews", str(tmp / "previews"), "--move-attribution", "agy")
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            reports = {r["provider"]: r for r in json.loads(proc.stdout)}
+            self.assertEqual(set(reports), {"agy", "grok"})
+            self.assertGreater(reports["agy"]["attribution_moved_px"], 0)
+            self.assertTrue(all("watermark_box" not in r for r in reports.values()))
+            for name in ("agy", "grok"):
+                self.assertTrue((tmp / "out" / "thumbnails" / f"issue-20-hero-{name}.jpg").is_file())
+
+    def test_cli_named_image_and_watermark(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = pathlib.Path(tmp)
+            hero().save(tmp / "download.png")
+            proc = self.run_cli("--image", f"gemini-web={tmp / 'download.png'}", "--watermark", "gemini-web",
+                                "--output-root", str(tmp / "out"), "--previews", str(tmp / "previews"))
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            (report,) = json.loads(proc.stdout)
+            self.assertEqual(report["provider"], "gemini-web")
+            self.assertIn("watermark_box", report)
+
+    def test_cli_rejects_bad_names(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertNotEqual(self.run_cli("--image", "Bad Name=x.png").returncode, 0)
+            proc = self.run_cli("--cache-dir", tmp, "--image", f"agy={tmp}/x.png", "--watermark", "grok")
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn("no image named grok", proc.stderr)
+
+    def test_cli_needs_a_source(self):
+        with tempfile.TemporaryDirectory() as tmp:  # an empty cache
+            proc = subprocess.run([sys.executable, str(SCRIPT), "--issue-dir", "x/week-1-Issue-1", "--cache-dir", tmp],
+                                  capture_output=True, text=True)
         self.assertNotEqual(proc.returncode, 0)
 
 
