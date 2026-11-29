@@ -144,6 +144,15 @@ class TestConvert(unittest.TestCase):
                                                  "<li>Viral on X - 5 posts</li>"])
         self.assertLess(self.body.find("In this issue"), self.body.find("<h2>"))
 
+    def test_intro_bullet_list_stays_a_list(self):
+        page = issue_html(self.snap).replace(
+            "<p><b>Trust is the story</b>",
+            "<p><b>The catches:</b></p>\n      <ul>\n        <li>One <a href=\"https://a.example/\">catch</a>.</li>\n"
+            "        <li>Two.</li>\n      </ul>\n      <p><b>Trust is the story</b>", 1)
+        body = sx.convert(page)["body"]
+        self.assertIn('<p><b>The catches:</b></p>\n<ul><li>One <a href="https://a.example/">catch</a>.</li>'
+                      "<li>Two.</li></ul>\n<p><b>Trust is the story</b>", body)
+
     def test_story_of_the_week_leads_with_no_label_or_divider(self):
         # It leads AI News in the same one-paragraph shape as every other story.
         news = self.body.split("<h2>🌍 AI News</h2>\n", 1)[1]

@@ -50,7 +50,14 @@ def strip_tags(h):
 
 def _intro(s):
     intro = re.search(r'<div class="intro">(.*?)(?:<p class="toc-label">|</div>)', s, re.S).group(1)
-    return [f"<p>{clean(p)}</p>" for p in re.findall(r"<p[^>]*>(.*?)</p>", intro, re.S)]
+    out = []
+    for tag, body in re.findall(r"<(p|ul)[^>]*>(.*?)</\1>", intro, re.S):
+        if tag == "p":
+            out.append(f"<p>{clean(body)}</p>")
+        else:  # a bullet list in the intro (Issue 20's catches) stays a list
+            lis = "".join(f"<li>{clean(li)}</li>" for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S))
+            out.append(f"<ul>{lis}</ul>")
+    return out
 
 
 def _news(s):
