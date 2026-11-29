@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 46d3ddbb-7ad8-4e2b-944d-44f9b042ea76
 key: AIB-154m
 title: "Issue #20: 29 Nov 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-11-29
 created_at: 2026-11-27T11:17:21.774Z
-updated_at: 2026-11-28T11:54:22.834Z
+updated_at: 2026-11-29T03:34:42.867Z
 ---
 
 Weekly aiBytes_ Issue #20.
@@ -31,14 +31,14 @@ Checklist copied from Issue #19 (AIB-150f), plus the extension intro and the sub
 - [x] Publish the weekly gists to main <!-- longclaw:item=ck_c75a9303 -->
 - [x] Generate Weekly Content <!-- longclaw:item=ck_ca22a30e -->
 - [x] Introduce the aiBytes_ Chrome extension to readers <!-- longclaw:item=ck_c713b7b3 -->
-- [ ] Update the Content <!-- longclaw:item=ck_2e7b3558 -->
-- [ ] Finalize Title & Description <!-- longclaw:item=ck_8849da2e -->
-- [ ] Update Intro Content <!-- longclaw:item=ck_7bcaa60d -->
-- [ ] Generate Thumbnail <!-- longclaw:item=ck_e6101235 -->
-- [ ] Create the Substack draft <!-- longclaw:item=ck_cde571f8 -->
-- [ ] Send the newsletter <!-- longclaw:item=ck_f2e095f3 -->
-- [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_b86c3dc2 -->
-- [ ] Commit the issue output and open a PR against main <!-- longclaw:item=ck_eee8103b -->
+- [x] Update the Content <!-- longclaw:item=ck_2e7b3558 -->
+- [x] Finalize Title & Description <!-- longclaw:item=ck_8849da2e -->
+- [x] Update Intro Content <!-- longclaw:item=ck_7bcaa60d -->
+- [x] Generate Thumbnail <!-- longclaw:item=ck_e6101235 -->
+- [x] Create the Substack draft <!-- longclaw:item=ck_cde571f8 -->
+- [x] Send the newsletter <!-- longclaw:item=ck_f2e095f3 -->
+- [x] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_b86c3dc2 -->
+- [x] Commit the issue output and open a PR against main <!-- longclaw:item=ck_eee8103b -->
 
 ## Activity
 
@@ -173,4 +173,162 @@ changes:
 ### Claude Code updated this ticket
 
 Extension intro: option 2, the launch paragraph before the hook (decision record newsletter/artifacts/2026-Nov-28-Extension-launch-intro-taste.html). New extension version is live on the Chrome Web Store.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_2959da8b
+kind: update
+occurred_at: 2026-11-28T12:07:36.901Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_8849da2e.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Title: 🕵️ Agents work for their makers not you and Character.ai sells your chats. Description: Plus Claude artifacts as desktop apps, the Claude Ship launch and Obsidian's official agent skills. Issue committed to PR #77.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b7f723fc
+kind: update
+occurred_at: 2026-11-29T03:06:36.212Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7bcaa60d.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Intro: option A, Claude apps (off the rack vs. tailor), publisher's edit. Focus price corrected to $6.99/month (App Store), video length to 6 minutes. Decision record newsletter/artifacts/2026-Nov-29-Intro-Claude-apps-taste.html.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_abaa634a
+kind: update
+occurred_at: 2026-11-29T03:28:27.619Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_2e7b3558.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_efe64738
+kind: update
+occurred_at: 2026-11-29T03:28:29.085Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_e6101235.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_d215c544
+kind: update
+occurred_at: 2026-11-29T03:28:31.143Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_cde571f8.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Substack draft: https://newsletter.aibytes.io/publish/post/226986375 (saved, not published, no email). Hero: thumbnails/issue-20-hero-agy.jpg (Antigravity), copied to ~/Downloads.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_7538445a
+kind: update
+occurred_at: 2026-11-29T03:28:39.620Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_b86c3dc2.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_a8fcdea6
+kind: update
+occurred_at: 2026-11-29T03:34:32.883Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_f2e095f3.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_2598dcfb
+kind: update
+occurred_at: 2026-11-29T03:34:34.840Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_eee8103b.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_4aff8296
+kind: comment
+occurred_at: 2026-11-29T03:34:38.206Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Sent: https://newsletter.aibytes.io/p/claude-artifacts-as-desktop-apps
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_c67f4b82
+kind: update
+occurred_at: 2026-11-29T03:34:42.867Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_progress
+    to: done
+-->
+### You updated this ticket
 <!-- /longclaw:event -->
