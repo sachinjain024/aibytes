@@ -332,3 +332,17 @@ changes:
 -->
 ### You updated this ticket
 <!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_002f07b8
+kind: comment
+occurred_at: 2026-11-29T03:37:23.826Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+PR #77 squash-merged (16776c3); weekly page and gists live.
+<!-- /longclaw:event -->

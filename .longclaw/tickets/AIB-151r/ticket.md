@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: c5ca2eca-4954-4784-b79a-71e470d656e3
 key: AIB-151r
 title: "Newsletter: publish the weekly gists before the issue"
-status: in_review
+status: done
 priority: p1
 labels:
   - app
 created_at: 2026-11-22T05:09:03.834Z
-updated_at: 2026-11-22T05:13:58.079Z
+updated_at: 2026-11-29T03:36:03.421Z
 ---
 
 Publish a weekly issue's gists to aibytes.io before the newsletter goes out.
@@ -77,4 +77,19 @@ changes:
 ### Claude Code updated this ticket
 
 publish_gists.py + 14 tests; dry run on Issue 19 against fresh main reports nothing to publish (its gists are live). Suite: 728 run, 2 known test_gists errors also on main (fixed 2026-11-11 clock vs real content/gists).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_43f6bda9
+kind: update
+occurred_at: 2026-11-29T03:36:03.421Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_review
+    to: done
+-->
+### You updated this ticket
 <!-- /longclaw:event -->

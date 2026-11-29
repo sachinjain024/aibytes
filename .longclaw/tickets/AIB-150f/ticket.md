@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 79413ced-8a68-418c-bfa8-cc7870883ee4
 key: AIB-150f
 title: "Issue #19: 22 Nov 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-11-22
 created_at: 2026-11-21T15:28:59.993Z
-updated_at: 2026-11-22T04:59:53.481Z
+updated_at: 2026-11-29T03:36:23.041Z
 ---
 
 Weekly aiBytes_ Issue #19.
@@ -26,13 +26,13 @@ Checklist copied from Issue #18 (AIB-147t).
 - [x] Shortlist X posts for Viral on X <!-- longclaw:item=ck_28bbf68a -->
 - [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_c4b5db30 -->
 - [x] Generate Weekly Content <!-- longclaw:item=ck_f24b96ea -->
-- [ ] Update the Content <!-- longclaw:item=ck_0a07a8f0 -->
+- [x] Update the Content <!-- longclaw:item=ck_0a07a8f0 -->
 - [x] Finalize Title & Description <!-- longclaw:item=ck_c853d794 -->
-- [ ] Update Intro Content <!-- longclaw:item=ck_3ffa7761 -->
+- [x] Update Intro Content <!-- longclaw:item=ck_3ffa7761 -->
 - [x] Generate Thumbnail <!-- longclaw:item=ck_527c3c51 -->
 - [x] Create the Substack draft <!-- longclaw:item=ck_129544bd -->
 - [x] Send the newsletter <!-- longclaw:item=ck_84af64f0 -->
-- [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_9c5d1da5 -->
+- [x] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_9c5d1da5 -->
 - [x] Commit the issue output and open a PR against main <!-- longclaw:item=ck_25b0e26f -->
 
 ## Activity
@@ -178,4 +178,64 @@ changes:
 ### Claude Code updated this ticket
 
 Published on Substack 2026-11-22 04:58 UTC: https://newsletter.aibytes.io/p/anthropic-goes-public-metas-agent (post 226004086, audience everyone). Publisher picked the Grok hero (better background, closer to the brand guide); repo keeps both as thumbnails/issue-19-hero-{gemini,grok}.jpg.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_40362d6f
+kind: update
+occurred_at: 2026-11-29T03:36:14.615Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_0a07a8f0.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_1a115f20
+kind: update
+occurred_at: 2026-11-29T03:36:15.348Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_3ffa7761.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9dd91a6e
+kind: update
+occurred_at: 2026-11-29T03:36:16.337Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: checklist.ck_9c5d1da5.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b69bd4f0
+kind: update
+occurred_at: 2026-11-29T03:36:23.041Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_progress
+    to: done
+-->
+### You updated this ticket
 <!-- /longclaw:event -->
