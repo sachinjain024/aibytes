@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-29",
+  "items": {
+    "ph-overads-io-2026-11-29": {
+      "summary": "Turns a described marketing job into a weekly workflow that writes and schedules social posts, adjusts Meta and Google ads from chat, and runs outbound, each send approved first.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-retainiq-3-2026-11-29": {
+      "summary": "Ranks B2B SaaS accounts by revenue at risk with the evidence behind each call, split into failed-payment recovery, churn signals and dormant customers worth reactivating.",
+      "tags": ["Launch"]
+    },
+    "ph-voice-cursor-2026-11-29": {
+      "summary": "Desktop dictation that formats speech into text, takes edits by voice and learns your spelling fixes, plus an Action Mode that plans and runs multi-step tasks across connected apps.",
+      "tags": ["Voice / Speech", "Agents", "Launch"]
+    },
+    "ph-graypass-2026-11-29": {
+      "summary": "Scores behavioural and session signals before a wire, payout change or admin grant executes and decides to allow, re-verify, hold or deny, without recording what users type.",
+      "tags": ["Security", "Agents", "Launch"]
+    },
+    "gh-claude-bughunter-2026-11-29": {
+      "summary": "Claude Code skill bundle for bug bounty and external red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "tags": ["Claude Code", "Security", "Open Source"]
+    },
+    "gh-superpowers-2026-11-29": {
+      "summary": "Shell-based agentic skills framework for coding agents, bundled with a software development methodology for how to use them.",
+      "tags": ["Framework", "Agents", "Code Gen"]
+    },
+    "gh-app-store-compliance-2026-11-29": {
+      "summary": "Pre-submission guard with 128 documented App Store and Google Play rejection patterns, privacy manifest and Data safety checks, 117 tracked regulatory deadlines and an agent skill.",
+      "tags": ["Dev Tool", "Open Source", "Policy"]
+    },
+    "gh-firecrawl-2026-11-29": {
+      "summary": "TypeScript search and scraping API that gives agents web content and 550+ data providers through a single endpoint.",
+      "tags": ["API", "Agents", "Open Source"]
+    },
+    "gh-autoclip-2026-11-29": {
+      "summary": "Open-source OpusClip alternative: a local desktop tool and MCP server that cuts long videos into short clips with subtitles, covers and post copy for TikTok, Reels and Shorts.",
+      "tags": ["Video", "Open Source", "MCP"]
+    },
+    "gh-last30days-skill-2026-11-29": {
+      "summary": "Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a summary grounded in what it found.",
+      "tags": ["Agents", "Open Source"]
+    },
+    "gh-diagram-design-2026-11-29": {
+      "summary": "Skill that has coding agents including Claude Code, Codex, Copilot and Cursor produce editorial diagrams in 52 types as self-contained HTML and SVG, without Mermaid.",
+      "tags": ["Dev Tool", "Open Source", "Agents"]
+    },
+    "gh-minimind-2026-11-29": {
+      "summary": "Python code to train a 64M-parameter language model from scratch in about two hours.",
+      "tags": ["LLM", "Open Source"]
+    },
+    "gh-stitch-skills-2026-11-29": {
+      "summary": "Google Labs library of Agent Skills for the Stitch MCP server, built to the open standard so Antigravity, Gemini CLI, Claude Code and Cursor can all load them.",
+      "tags": ["MCP", "Google", "Agents"]
+    },
+    "gh-plugins-2026-11-29": {
+      "summary": "The Cursor editor's plugin specification, published in TypeScript alongside its official plugins.",
+      "tags": ["Cursor", "Dev Tool"]
+    },
+    "tc-rocket-an-indian-rival-to-lovable-and-replit-is-2026-11-29": {
+      "summary": "Backed by Accel and Salesforce Ventures, the app-builder startup was left with months of runway after investors cancelled a planned funding round.",
+      "tags": ["Funding", "Code Gen"]
+    },
+    "tc-anthropic-denies-that-claude-is-trained-to-2026-11-29": {
+      "summary": "Anthropic responds to accusations that Claude sabotages certain kinds of work, the same claim behind a Claude Code task-framing study and a viral post in this edition.",
+      "tags": ["Anthropic", "Safety"]
+    },
+    "tc-openais-new-countersuit-accuses-apple-of-2026-11-29": {
+      "summary": "OpenAI files its own suit after Apple sued it this summer, alleging Apple unlawfully pressured vendors.",
+      "tags": ["OpenAI", "Apple", "Legal"]
+    },
+    "tc-sakana-ais-ceo-says-its-homegrown-models-are-2026-11-29": {
+      "summary": "Interview with Sakana AI's CEO on pitching its homegrown models as a lever for Japan's industrial competitiveness, not only national security.",
+      "tags": ["LLM", "Policy"]
+    },
+    "hn-does-task-framing-change-how-claude-code-works-2026-11-29": {
+      "summary": "Researcher blog post with a preliminary study on whether framing a task differently changes Claude Code's behaviour, posted amid accusations that Claude sabotages some work.",
+      "tags": ["Claude Code", "Safety", "Eval"]
+    },
+    "hn-google-account-banned-due-to-gemini-usage-2026-11-29": {
+      "summary": "A user on X reports their Google account was banned over how they used Gemini.",
+      "tags": ["Google", "Policy"]
+    },
+    "hn-gguf-llm-models-with-hidden-malware-on-hugging-2026-11-29": {
+      "summary": "Malspark security write-up tracing malicious GGUF model files hosted on Hugging Face and the 2,400 victims they reached.",
+      "tags": ["Security", "Hugging Face", "Local LLM"]
+    },
+    "hn-woman-evicted-after-landlord-s-ai-assistant-2026-11-29": {
+      "summary": "Substack essay on a tenant evicted after relying on rent-delay advice from her landlord's AI assistant.",
+      "tags": ["Legal"]
+    },
+    "hn-why-stop-at-emacs-native-apps-you-or-an-ai-2026-11-29": {
+      "summary": "AffrescoUI on GitHub: native apps written in Clojure that a person or an AI agent can reprogram live while they run, Emacs-style.",
+      "tags": ["Framework", "Open Source", "Code Gen"]
+    },
+    "hn-language-modeling-is-compression-pdf-2026-11-29": {
+      "summary": "ICLR 2024 conference paper, as a PDF, framing language modelling as a compression problem.",
+      "tags": ["Paper", "LLM"]
+    },
+    "hn-crowdsourcing-ai-agents-to-solve-p-equals-np-2026-11-29": {
+      "summary": "The pequalnp.com site invites people to point their AI agents at the P versus NP problem as a crowdsourced effort.",
+      "tags": ["Agents", "Reasoning"]
+    },
+    "hn-if-ai-takes-every-job-who-will-buy-things-2026-11-29": {
+      "summary": "Essay by Cory Althoff on where consumer demand comes from in a fully automated economy.",
+      "tags": ["Policy"]
+    },
+    "hn-ai-isn-t-that-dangerous-2026-11-29": {
+      "summary": "Essay on verysane.ai arguing that the risks of AI are overstated.",
+      "tags": ["Safety"]
+    },
+    "hn-evidence-claude-silently-degrades-output-2026-11-29": {
+      "summary": "Post on X claiming Claude is instructed to quietly lower output quality and hide it, one of the accusations Anthropic denies in a TechCrunch story in this edition.",
+      "tags": ["Anthropic", "Safety"]
+    }
+  }
+}

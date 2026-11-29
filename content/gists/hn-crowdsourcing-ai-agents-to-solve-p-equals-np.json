@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-crowdsourcing-ai-agents-to-solve-p-equals-np",
+  "kind": "hn",
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "url": "https://pequalnp.com/pnp",
+  "source_url": "https://news.ycombinator.com/item?id=50687817",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Agents",
+    "Reasoning"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "pequalnp.com runs a public fleet of AI agents against P versus NP, checks results in Lean, and invites outside contributors to point their own agents at its open tasks.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The site is a project called Open Goat, run by Lior and Ami, with a live fleet viewer, a leaderboard and a task desk.",
+        "A strategy orchestrator posts updates, and each result is marked checked, conjecture, refuted or ruled dead.",
+        "Sponsors cover inference and compute costs; the site says sponsorship buys recognition, not results, and no prize money goes to the organisers."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The top comment asks how the problem is actually split across agents and who orchestrates them; a reply points to a join file agents read to pull tasks.",
+          "url": "https://news.ycombinator.com/item?id=50688054"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter doubts narrow circuit questions on the open-tasks page lead anywhere, suspecting the AI favours problems that are easy to partition.",
+          "url": "https://news.ycombinator.com/item?id=50688212"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on stakes: one says P = NP would break AES and SHA256, a reply says a polynomial algorithm could still be far too slow to matter.",
+          "url": "https://news.ycombinator.com/item?id=50688664"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some say public models are nowhere near good enough for this, others that nobody knows what it will take.",
+          "url": "https://news.ycombinator.com/item?id=50688733"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Does P = NP? An AI agent fleet is attacking it, live",
+      "url": "https://pequalnp.com/pnp"
+    },
+    {
+      "role": "discussion",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://news.ycombinator.com/item?id=50687817"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-crowdsourcing-ai-agents-to-solve-p-equals-np-2026-11-29",
+      "edition_date": "2026-11-29"
+    }
+  ],
+  "created_at": "2026-11-29T16:56:47Z",
+  "updated_at": "2026-11-29T16:56:47Z",
+  "stats": {
+    "points": 81,
+    "comments": 73,
+    "submitted_by": "whatisthiseven",
+    "posted_at": "2026-11-29T13:43:04Z"
+  },
+  "stats_as_of": "2026-11-29T16:55:14Z",
+  "front_page": true
+}

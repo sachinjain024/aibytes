@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-google-account-banned-due-to-gemini-usage",
+  "kind": "hn",
+  "title": "Google account banned due to Gemini usage",
+  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "source_url": "https://news.ycombinator.com/item?id=50687973",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Google",
+    "Policy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A viral X thread about a Google account ban blamed on Gemini use set off a Hacker News discussion about how much of a person's life sits behind one Google login with no real appeal.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A user posted that their Google account had been banned, and a widely viewed reply blamed Gemini usage.",
+        "The reply asks Google to limit the reach of Gemini-related bans, clarify its terms, and cut false positives.",
+        "A later update from the banned user says the cause was fraud signals from a long-idle account plus an activated gift trial, not Antigravity use."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters converge on the lack of a working appeals process, citing a past case where a ban stood despite a police report backing the user.",
+          "url": "https://news.ycombinator.com/item?id=50688107"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The banned user's own update says the ban was a fraud trigger unrelated to the AI products, though repliers say that does nothing for others hit the same way.",
+          "url": "https://news.ycombinator.com/item?id=50689149"
+        },
+        {
+          "stance": "theme",
+          "text": "Many describe moving important accounts to Proton or a private domain so one provider cannot cut off email and identity at once.",
+          "url": "https://news.ycombinator.com/item?id=50689608"
+        },
+        {
+          "stance": "theme",
+          "text": "Developers worry that passing user-submitted text to Gemini could get their own account banned, and suggest routing through a gateway such as OpenRouter.",
+          "url": "https://news.ycombinator.com/item?id=50688347"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Jon Klaric (@complex_maths) on X",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+    },
+    {
+      "role": "discussion",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://news.ycombinator.com/item?id=50687973"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-google-account-banned-due-to-gemini-usage-2026-11-29",
+      "edition_date": "2026-11-29"
+    }
+  ],
+  "created_at": "2026-11-29T16:56:47Z",
+  "updated_at": "2026-11-29T16:56:47Z",
+  "stats": {
+    "points": 385,
+    "comments": 231,
+    "submitted_by": "tarr11",
+    "posted_at": "2026-11-29T14:01:07Z"
+  },
+  "stats_as_of": "2026-11-29T16:55:14Z",
+  "front_page": true
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "ph-graypass",
+  "kind": "launch",
+  "title": "GrayPass",
+  "url": "https://www.producthunt.com/products/graypass",
+  "source_url": "https://www.producthunt.com/products/graypass",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Security",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/7bc4aff1-a260-46d3-ae60-5f0e8a828a40.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "GrayPass checks who is actually driving a signed-in session at the moment a sensitive action runs, and returns a signed allow, re-verify, hold or deny decision instead of a risk score.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "An SDK builds a per-user behavioural profile, called a Brainprint, from typing timing, pointer movement and scrolling, not from what is typed.",
+        "Before a wire, payout change, data export or admin grant, the app asks GrayPass about that specific action.",
+        "The launch comment says a decision comes back in under 100 ms and is signed so it cannot be reused for another action.",
+        "It aims to tell the logged-in person apart from an AI agent or someone else operating the same session.",
+        "It sits alongside existing login, passkeys and MFA, telling the app when to prompt rather than prompting everyone."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Security and fraud teams at fintechs and platforms where a single click can move money or change account access, according to the launch comment."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "GrayPass on Product Hunt",
+      "url": "https://www.producthunt.com/products/graypass"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-graypass-2026-11-29",
+      "edition_date": "2026-11-29"
+    }
+  ],
+  "created_at": "2026-11-29T16:56:47Z",
+  "updated_at": "2026-11-29T16:56:47Z",
+  "stats": {
+    "upvotes": 204,
+    "comments": 20
+  },
+  "stats_as_of": "2026-11-29T16:55:14Z"
+}

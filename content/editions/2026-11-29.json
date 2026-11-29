@@ -1,0 +1,774 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:55:14Z",
+  "counts": {
+    "launches": 4,
+    "repos": 10,
+    "news": 4,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-overads-io-2026-11-29",
+      "title": "overads.io",
+      "summary": "Turns a described marketing job into a weekly workflow that writes and schedules social posts, adjusts Meta and Google ads from chat, and runs outbound, each send approved first.",
+      "url": "https://www.producthunt.com/products/overads-io",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/overads-io",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/fa4191bb-8aeb-4e17-9d87-8078b35054b0.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 321,
+        "comments": 43
+      },
+      "published_at": "2026-11-28T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-overads-io"
+    },
+    {
+      "id": "ph-retainiq-3-2026-11-29",
+      "title": "RetainIQ",
+      "summary": "Ranks B2B SaaS accounts by revenue at risk with the evidence behind each call, split into failed-payment recovery, churn signals and dormant customers worth reactivating.",
+      "url": "https://www.producthunt.com/products/retainiq-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/retainiq-2",
+      "category": "launches",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/c228a406-cf5f-4835-a1de-195d4c757a93/d28b2a80b94b005de293de433b93fce638b52f2c2cd1e36d2755d25a0c42cfbd.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 314,
+        "comments": 42
+      },
+      "published_at": "2026-11-28T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-retainiq-3"
+    },
+    {
+      "id": "ph-voice-cursor-2026-11-29",
+      "title": "Voice Cursor",
+      "summary": "Desktop dictation that formats speech into text, takes edits by voice and learns your spelling fixes, plus an Action Mode that plans and runs multi-step tasks across connected apps.",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/voice-cursor",
+      "category": "launches",
+      "tags": [
+        "Voice / Speech",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 214,
+        "comments": 46
+      },
+      "published_at": "2026-11-29T08:01:00Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "ph-voice-cursor"
+    },
+    {
+      "id": "ph-graypass-2026-11-29",
+      "title": "GrayPass",
+      "summary": "Scores behavioural and session signals before a wire, payout change or admin grant executes and decides to allow, re-verify, hold or deny, without recording what users type.",
+      "url": "https://www.producthunt.com/products/graypass",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/graypass",
+      "category": "launches",
+      "tags": [
+        "Security",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/7bc4aff1-a260-46d3-ae60-5f0e8a828a40.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 204,
+        "comments": 20
+      },
+      "published_at": "2026-11-28T08:01:00Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "ph-graypass"
+    },
+    {
+      "id": "gh-claude-bughunter-2026-11-29",
+      "title": "elementalsouls/Claude-BugHunter",
+      "summary": "Claude Code skill bundle for bug bounty and external red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "github",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "repos",
+      "tags": [
+        "Claude Code",
+        "Security",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/elementalsouls.png?size=80"
+      },
+      "signals": {
+        "stars": 28167,
+        "stars_gained": 1219,
+        "forks": 2926
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-claude-bughunter"
+    },
+    {
+      "id": "gh-superpowers-2026-11-29",
+      "title": "obra/superpowers",
+      "summary": "Shell-based agentic skills framework for coding agents, bundled with a software development methodology for how to use them.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 329641,
+        "stars_gained": 825,
+        "forks": 29365
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-app-store-compliance-2026-11-29",
+      "title": "mjmirza/app-store-compliance",
+      "summary": "Pre-submission guard with 128 documented App Store and Google Play rejection patterns, privacy manifest and Data safety checks, 117 tracked regulatory deadlines and an agent skill.",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "github",
+      "source_url": "https://github.com/mjmirza/app-store-compliance",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Open Source",
+        "Policy"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mjmirza.png?size=80"
+      },
+      "signals": {
+        "stars": 9045,
+        "stars_gained": 717,
+        "forks": 742
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-app-store-compliance"
+    },
+    {
+      "id": "gh-firecrawl-2026-11-29",
+      "title": "firecrawl/firecrawl",
+      "summary": "TypeScript search and scraping API that gives agents web content and 550+ data providers through a single endpoint.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "category": "repos",
+      "tags": [
+        "API",
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/firecrawl.png?size=80"
+      },
+      "signals": {
+        "stars": 212744,
+        "stars_gained": 657,
+        "forks": 11294
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-firecrawl"
+    },
+    {
+      "id": "gh-autoclip-2026-11-29",
+      "title": "zhouxiaoka/autoclip",
+      "summary": "Open-source OpusClip alternative: a local desktop tool and MCP server that cuts long videos into short clips with subtitles, covers and post copy for TikTok, Reels and Shorts.",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "github",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "category": "repos",
+      "tags": [
+        "Video",
+        "Open Source",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/zhouxiaoka.png?size=80"
+      },
+      "signals": {
+        "stars": 18521,
+        "stars_gained": 559,
+        "forks": 2659
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 13,
+      "gist": "gh-autoclip"
+    },
+    {
+      "id": "gh-last30days-skill-2026-11-29",
+      "title": "mvanhorn/last30days-skill",
+      "summary": "Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a summary grounded in what it found.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "github",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mvanhorn.png?size=80"
+      },
+      "signals": {
+        "stars": 77281,
+        "stars_gained": 556,
+        "forks": 6939
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-last30days-skill"
+    },
+    {
+      "id": "gh-diagram-design-2026-11-29",
+      "title": "cathrynlavery/diagram-design",
+      "summary": "Skill that has coding agents including Claude Code, Codex, Copilot and Cursor produce editorial diagrams in 52 types as self-contained HTML and SVG, without Mermaid.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "github",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cathrynlavery.png?size=80"
+      },
+      "signals": {
+        "stars": 75319,
+        "stars_gained": 532,
+        "forks": 5160
+      },
+      "meta": {
+        "language": "HTML"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-diagram-design"
+    },
+    {
+      "id": "gh-minimind-2026-11-29",
+      "title": "jingyaogong/minimind",
+      "summary": "Python code to train a 64M-parameter language model from scratch in about two hours.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "github",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "category": "repos",
+      "tags": [
+        "LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jingyaogong.png?size=80"
+      },
+      "signals": {
+        "stars": 72881,
+        "stars_gained": 355,
+        "forks": 9605
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 21,
+      "gist": "gh-minimind"
+    },
+    {
+      "id": "gh-stitch-skills-2026-11-29",
+      "title": "google-labs-code/stitch-skills",
+      "summary": "Google Labs library of Agent Skills for the Stitch MCP server, built to the open standard so Antigravity, Gemini CLI, Claude Code and Cursor can all load them.",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "source": "github",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "category": "repos",
+      "tags": [
+        "MCP",
+        "Google",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-labs-code.png?size=80"
+      },
+      "signals": {
+        "stars": 14170,
+        "stars_gained": 329,
+        "forks": 1747
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-stitch-skills"
+    },
+    {
+      "id": "gh-plugins-2026-11-29",
+      "title": "cursor/plugins",
+      "summary": "The Cursor editor's plugin specification, published in TypeScript alongside its official plugins.",
+      "url": "https://github.com/cursor/plugins",
+      "source": "github",
+      "source_url": "https://github.com/cursor/plugins",
+      "category": "repos",
+      "tags": [
+        "Cursor",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cursor.png?size=80"
+      },
+      "signals": {
+        "stars": 20313,
+        "stars_gained": 177,
+        "forks": 2363
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 27,
+      "gist": "gh-plugins"
+    },
+    {
+      "id": "tc-rocket-an-indian-rival-to-lovable-and-replit-is-2026-11-29",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, the app-builder startup was left with months of runway after investors cancelled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-11-29T15:36:00Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-rocket-an-indian-rival-to-lovable-and-replit-is"
+    },
+    {
+      "id": "tc-anthropic-denies-that-claude-is-trained-to-2026-11-29",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic responds to accusations that Claude sabotages certain kinds of work, the same claim behind a Claude Code task-framing study and a viral post in this edition.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-11-28T20:45:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "tc-anthropic-denies-that-claude-is-trained-to"
+    },
+    {
+      "id": "tc-openais-new-countersuit-accuses-apple-of-2026-11-29",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "OpenAI files its own suit after Apple sued it this summer, alleging Apple unlawfully pressured vendors.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-11-28T17:46:47Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-openais-new-countersuit-accuses-apple-of"
+    },
+    {
+      "id": "tc-sakana-ais-ceo-says-its-homegrown-models-are-2026-11-29",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Interview with Sakana AI's CEO on pitching its homegrown models as a lever for Japan's industrial competitiveness, not only national security.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "category": "news",
+      "tags": [
+        "LLM",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+      },
+      "meta": {
+        "author": "Kate Park",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-11-28T14:00:00Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "tc-sakana-ais-ceo-says-its-homegrown-models-are"
+    },
+    {
+      "id": "hn-does-task-framing-change-how-claude-code-works-2026-11-29",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "Researcher blog post with a preliminary study on whether framing a task differently changes Claude Code's behaviour, posted amid accusations that Claude sabotages some work.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50676390",
+      "category": "hn",
+      "tags": [
+        "Claude Code",
+        "Safety",
+        "Eval"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 974,
+        "comments": 388
+      },
+      "meta": {
+        "author": "abedelez"
+      },
+      "published_at": "2026-11-28T10:37:40Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-claude-code-sabotage-preliminary-benchmarking"
+    },
+    {
+      "id": "hn-google-account-banned-due-to-gemini-usage-2026-11-29",
+      "title": "Google account banned due to Gemini usage",
+      "summary": "A user on X reports their Google account was banned over how they used Gemini.",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50687973",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 385,
+        "comments": 231
+      },
+      "meta": {
+        "author": "tarr11"
+      },
+      "published_at": "2026-11-29T14:01:07Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-google-account-banned-due-to-gemini-usage"
+    },
+    {
+      "id": "hn-gguf-llm-models-with-hidden-malware-on-hugging-2026-11-29",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "Malspark security write-up tracing malicious GGUF model files hosted on Hugging Face and the 2,400 victims they reached.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50676752",
+      "category": "hn",
+      "tags": [
+        "Security",
+        "Hugging Face",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 315,
+        "comments": 97
+      },
+      "meta": {
+        "author": "homarp"
+      },
+      "published_at": "2026-11-28T11:57:04Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "hn-gguf-llm-models-with-hidden-malware-on-hugging"
+    },
+    {
+      "id": "hn-woman-evicted-after-landlord-s-ai-assistant-2026-11-29",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "summary": "Substack essay on a tenant evicted after relying on rent-delay advice from her landlord's AI assistant.",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50673521",
+      "category": "hn",
+      "tags": [
+        "Legal"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 228,
+        "comments": 185
+      },
+      "meta": {
+        "author": "Tiwariparth6165"
+      },
+      "published_at": "2026-11-28T01:32:56Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-woman-evicted-after-landlord-s-ai-assistant"
+    },
+    {
+      "id": "hn-why-stop-at-emacs-native-apps-you-or-an-ai-2026-11-29",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "AffrescoUI on GitHub: native apps written in Clojure that a person or an AI agent can reprogram live while they run, Emacs-style.",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50677861",
+      "category": "hn",
+      "tags": [
+        "Framework",
+        "Open Source",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 136,
+        "comments": 95
+      },
+      "meta": {
+        "author": "RiccardoSottini"
+      },
+      "published_at": "2026-11-28T14:09:39Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "hn-why-stop-at-emacs-native-apps-you-or-an-ai"
+    },
+    {
+      "id": "hn-language-modeling-is-compression-pdf-2026-11-29",
+      "title": "Language Modeling Is Compression [pdf]",
+      "summary": "ICLR 2024 conference paper, as a PDF, framing language modelling as a compression problem.",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50681474",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 113,
+        "comments": 25
+      },
+      "meta": {
+        "author": "gmays"
+      },
+      "published_at": "2026-11-28T20:03:12Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "hn-language-modeling-is-compression-pdf"
+    },
+    {
+      "id": "hn-crowdsourcing-ai-agents-to-solve-p-equals-np-2026-11-29",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "summary": "The pequalnp.com site invites people to point their AI agents at the P versus NP problem as a crowdsourced effort.",
+      "url": "https://pequalnp.com/pnp",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50687817",
+      "category": "hn",
+      "tags": [
+        "Agents",
+        "Reasoning"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 81,
+        "comments": 73
+      },
+      "meta": {
+        "author": "whatisthiseven"
+      },
+      "published_at": "2026-11-29T13:43:04Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 20,
+      "gist": "hn-crowdsourcing-ai-agents-to-solve-p-equals-np"
+    },
+    {
+      "id": "hn-if-ai-takes-every-job-who-will-buy-things-2026-11-29",
+      "title": "If AI takes every job who will buy things?",
+      "summary": "Essay by Cory Althoff on where consumer demand comes from in a fully automated economy.",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50679023",
+      "category": "hn",
+      "tags": [
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 66,
+        "comments": 178
+      },
+      "meta": {
+        "author": "coryalthoff"
+      },
+      "published_at": "2026-11-28T16:09:11Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "hn-if-ai-takes-every-job-who-will-buy-things"
+    },
+    {
+      "id": "hn-ai-isn-t-that-dangerous-2026-11-29",
+      "title": "AI Isn't That Dangerous",
+      "summary": "Essay on verysane.ai arguing that the risks of AI are overstated.",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50678186",
+      "category": "hn",
+      "tags": [
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 59,
+        "comments": 76
+      },
+      "meta": {
+        "author": "pretext"
+      },
+      "published_at": "2026-11-28T14:42:41Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "hn-ai-isn-t-that-dangerous"
+    },
+    {
+      "id": "hn-evidence-claude-silently-degrades-output-2026-11-29",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "summary": "Post on X claiming Claude is instructed to quietly lower output quality and hide it, one of the accusations Anthropic denies in a TechCrunch story in this edition.",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50685907",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 53,
+        "comments": 20
+      },
+      "meta": {
+        "author": "MrBuddyCasino"
+      },
+      "published_at": "2026-11-29T08:00:29Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "hn-evidence-claude-silently-degrades-output"
+    }
+  ]
+}

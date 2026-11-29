@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-why-stop-at-emacs-native-apps-you-or-an-ai",
+  "kind": "hn",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "source_url": "https://news.ycombinator.com/item?id=50677861",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Framework",
+    "Open Source",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "AffrescoUI is a native C++ and OpenGL UI engine whose apps are written in a sandboxed Clojure dialect, so a user or an AI agent can change a running app without a rebuild or restart.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "An app is a set of named Lisp definitions for windows, views, state, commands and keys; the same document can also be written as JSON.",
+        "Every proposed change is checked against permission rules of deny, ask or allow, and reviewable proposals work like branches with a live preview.",
+        "Accepted changes become SHA-256 commits on main, any of which can be undone while keeping later edits.",
+        "Claude Code connects through an MCP server; the built-in assistant can also use GitHub Copilot or local models via Ollama, LM Studio or llama.cpp.",
+        "Thirteen example apps ship in the repo, and the build needs CMake 3.25 and a C++23 compiler."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Several see a return to Smalltalk-style live environments, which they have long thought suit AI well; the author says Smalltalk support has been suggested.",
+          "url": "https://news.ycombinator.com/item?id=50678234"
+        },
+        {
+          "stance": "disputed",
+          "text": "A Clojure fan worries the untyped, macro-heavy examples need a strong model to edit correctly; the author agrees a top-tier model is the minimum.",
+          "url": "https://news.ycombinator.com/item?id=50678467"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says self-modifying programs date back to 1980s BASIC; a reply notes BASIC needed a restart, while this keeps state.",
+          "url": "https://news.ycombinator.com/item?id=50680134"
+        },
+        {
+          "stance": "theme",
+          "text": "The thread fills with similar projects, including one where agents may only write declarative data over a closed vocabulary, never code.",
+          "url": "https://news.ycombinator.com/item?id=50683059"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - RiccardoSottini/AffrescoUI: Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI.",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI"
+    },
+    {
+      "role": "discussion",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://news.ycombinator.com/item?id=50677861"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-why-stop-at-emacs-native-apps-you-or-an-ai-2026-11-29",
+      "edition_date": "2026-11-29"
+    }
+  ],
+  "created_at": "2026-11-29T16:56:47Z",
+  "updated_at": "2026-11-29T16:56:47Z",
+  "stats": {
+    "points": 136,
+    "comments": 95,
+    "submitted_by": "RiccardoSottini",
+    "posted_at": "2026-11-28T14:09:39Z"
+  },
+  "stats_as_of": "2026-11-29T16:55:14Z"
+}
