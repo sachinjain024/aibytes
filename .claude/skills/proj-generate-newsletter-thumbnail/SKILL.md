@@ -1,35 +1,39 @@
 ---
-name: generate-followup-thumbnail
-description: Make the hero image for an aiBytes_ issue - write the Gemini and Grok CLI prompts from the brand guide, then take the two images the publisher generates, remove Gemini's watermark, move anything outside Substack's crop safe area, compress both to under 200KB, and save them in the issue's thumbnails/ folder for the publisher to pick one. Use whenever the user wants a thumbnail, hero, cover, header image, social preview or OG image for the newsletter, a Gemini or Grok image prompt for an issue, or to prepare, resize or fix a generated hero - triggers include "give me the Gemini prompt", "prompt for Grok", "make the thumbnail for issue N", "prepare the hero", or "/generate-followup-thumbnail".
+name: proj-generate-newsletter-thumbnail
+description: Make the hero image for an aiBytes_ issue - write one prompt from the brand guide that any image-capable agent (Grok CLI, Antigravity, the Gemini web UI...) runs from the repo root, then take every image they save in .cache/thumbnails/, move anything outside Substack's crop safe area, remove the Gemini web UI's watermark when there is one, compress each to under 200KB, and save them in the issue's thumbnails/ folder for the publisher to pick one. Use whenever the user wants a thumbnail, hero, cover, header image, social preview or OG image for the newsletter, an image prompt for an issue (Grok, Gemini, Antigravity, agy), or to prepare, resize or fix a generated hero - triggers include "give me the thumbnail prompt", "prompt for Grok", "prompt for agy", "make the thumbnail for issue N", "prepare the hero", or "/proj-generate-newsletter-thumbnail".
 ---
 
-# Generate Follow-up Thumbnail (aiBytes_)
+# Generate Newsletter Thumbnail (aiBytes_)
 
 Each Substack post carries one hero image: the post's cover on the archive and
 in readers' feeds, and the Open Graph preview whenever the issue is shared.
-From Issue 19 the publisher generates it in **two models, Gemini (web UI) and
-Grok CLI**, from prompts Claude writes. Claude then prepares both, and the
-publisher picks one to upload. Both prepared variants are kept in the repo.
+The publisher generates it in **one or more agents** (Grok CLI and Antigravity
+from Issue 20, the Gemini web UI on Issue 19) from **one prompt** Claude
+writes. Claude prepares every image they make, and the publisher picks one to
+upload. All prepared variants are kept in the repo.
 
 The 1200x630 HTML card this skill used to render (three backgrounds, Issues
 1-16) is retired.
 
 ## Workflow
 
-### 1. Write both prompts
+### 1. Write the prompt
 
-Fill the templates in `references/hero-prompts.md` for the issue and hand both
-to the publisher in chat, as two code blocks. The slots:
+Fill the one template in `references/hero-prompt.md` and hand it to the
+publisher in chat as one code block, with the command for each agent they use
+(`grok "$PROMPT"`, `agy -i "$PROMPT"`) from the repo root. The slots:
 
 - **Headline**: the subject line without its emoji, shortened to two balanced
   lines.
 - **Stops**: the story of the week and the title's other hooks, each a short
   label plus a scene drawn as objects.
-- **Issue number**: for Grok's output path.
+- **Issue number**: for the output path.
 
-The two prompts carry the same brand rules. The Grok one also tells Grok CLI to
-read `docs/image-guide/`, not this skill, and to save to
-`.cache/thumbnails/issue-{num}-hero-grok.png`.
+Leave `{AGENT}` in place: the prompt tells each agent to name itself (`grok`,
+`agy`, ...) and save `.cache/thumbnails/issue-{num}-hero-{agent}.png`, so one
+prompt gives one file per agent. It also tells the agent to read
+`docs/image-guide/`, never this skill, and restates the rules for a chat app
+that can't read files.
 
 The brand guide is `docs/image-guide/AI Bytes Image Generation Style Guide.pdf`:
 flat playful 2D vector, cream background with confetti dots and plus signs,
@@ -42,42 +46,47 @@ overrides of the guide:
 - **The attribution is exactly `aiBytes_`**, small and light gray at the top
   right. Never "AI Bytes Newsletter".
 
-**Name no real person** in either prompt. Gemini refuses any prompt that names
+**Name no real person** in the prompt. Gemini refuses any prompt that names
 a public figure ("I can't depict some public figures"), even with no person in
 the scene. Issue 18's first prompt named Jensen Huang and was refused; "The
 chipmaker loses its CEO" worked. Companies and agencies are fine.
 
-### 2. The publisher generates both
+### 2. The publisher generates
 
-Gemini's file lands in `~/Downloads` (about 2730x1536, 4-5MB, with a sparkle
-watermark in the bottom-right corner). Grok's lands in `.cache/thumbnails/` of
-the checkout the publisher ran it in, which may be the main checkout rather
-than a worktree. Ask for both paths.
+Each agent saves to `.cache/thumbnails/` of the checkout it ran in, which may
+be the main checkout rather than a worktree. A chat app (the Gemini web UI)
+downloads to `~/Downloads` instead, about 2730x1536 with a sparkle watermark in
+the bottom-right corner. Ask which agents they ran, and for the path of any
+download.
 
 ### 3. Prepare them
 
 ```bash
-python3 .claude/skills/generate-followup-thumbnail/scripts/prepare_hero.py \
+python3 .claude/skills/proj-generate-newsletter-thumbnail/scripts/prepare_hero.py \
   --issue-dir newsletter/issues/{yyyy}/week-NN-Issue-N \
-  --gemini "~/Downloads/<gemini file>.png" \
-  --grok <checkout>/.cache/thumbnails/issue-N-hero-grok.png \
-  --move-attribution gemini \
+  --cache-dir <checkout>/.cache/thumbnails \
   --previews {scratchpad}/hero-N
 ```
+
+With no `--image`, it takes every `issue-N-hero-<agent>.png` in the cache
+folder.
 
 | Flag | What it does |
 |---|---|
 | `--issue-dir` | required, the issue folder; the number comes from its `-Issue-N` suffix |
-| `--gemini`, `--grok` | the originals; either or both |
-| `--move-attribution` | providers whose `aiBytes_` should be moved inside the safe area if it sits outside |
+| `--cache-dir` | where the agents saved (default `.cache/thumbnails`) |
+| `--image NAME=PATH` | an original from elsewhere, e.g. `gemini-web=~/Downloads/x.png`; repeatable, and replaces the cache scan |
+| `--watermark NAME...` | fill the Gemini web UI's sparkle in these variants. Only the web UI adds it; check the bottom-right preview of any other Gemini image |
+| `--move-attribution NAME...` | move `aiBytes_` inside the safe area where it sits outside |
 | `--previews` | where the crop previews go (default: a new temp folder). Keep it outside the repo |
 | `--output-root` | write `thumbnails/` somewhere else, used by the tests |
+| `--gemini`, `--grok` | Issue 19's shorthands, for `--image gemini=PATH --watermark gemini` and `--image grok=PATH` |
 
 For each image it:
 
-1. Fills Gemini's sparkle by blending from the box's four edges (a flat fill
-   leaves a seam).
-2. Moves the attribution, when asked, so its right edge sits 13% in. It
+1. Fills the watermark when asked, blending from the box's four edges (a flat
+   fill leaves a seam).
+2. Moves the attribution when asked, so its right edge sits 13% in. It
    refuses a match too big to be the attribution, so it never smears the
    headline.
 3. Reports margin warnings:
@@ -86,8 +95,8 @@ For each image it:
 4. Resizes to 1456px wide with Lanczos and saves a progressive JPEG at quality
    85, stepping down until it is under 200KB.
 
-It writes `thumbnails/issue-{num}-hero-gemini.jpg` and `-grok.jpg`, and prints
-a JSON report.
+It writes `thumbnails/issue-{num}-hero-<agent>.jpg` per variant, and prints a
+JSON report.
 
 ### 4. Look, fix, report
 
@@ -97,6 +106,8 @@ catches the rest.
 
 - **Run `--move-attribution`** for any variant whose `aiBytes_` is cut in the
   3:2 crop. Gemini put it at the very edge on Issue 19.
+- **Run `--watermark`** for any variant with a sparkle in the bottom-right
+  corner.
 - **Treat a `cut:` warning on the headline or a label as a regenerate.** Moving
   a headline is not a fix.
 - **Check the spelling** of the headline, the labels and any number ("3h" came
@@ -110,7 +121,7 @@ regenerate, and which one you'd upload and why.
 
 When the publisher picks one, copy its JPG to `~/Downloads` for the upload.
 They upload it as the post cover or under Settings → Social preview. Tick the
-ticket's thumbnail item and note both files.
+ticket's thumbnail item and note the files.
 
 ## Rules
 
@@ -122,5 +133,5 @@ ticket's thumbnail item and note both files.
 - **Never commit the originals.** Git keeps every binary forever; Issue 17's
   4.4MB PNG is still the largest file in the repo. Only the two prepared JPGs go
   in, each under 200KB.
-- **Both variants ship in the repo**, as the record of what the cover could
+- **Every variant ships in the repo**, as the record of what the cover could
   have been, the way the card's three backgrounds used to.

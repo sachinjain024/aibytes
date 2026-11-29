@@ -31,7 +31,7 @@ inline, so the palette is duplicated inside
 duplication is intentional. Do not "fix" it by pointing the template at
 `packages/design-system` — it would break the email rendering. If a brand colour
 changes, update it there too. The hero image follows the separate brand guide in
-`docs/image-guide/` (see the generate-followup-thumbnail skill).
+`docs/image-guide/` (see the proj-generate-newsletter-thumbnail skill).
 
 ## Taste decisions
 

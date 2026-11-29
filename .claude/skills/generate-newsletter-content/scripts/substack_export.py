@@ -49,8 +49,15 @@ def strip_tags(h):
 
 
 def _intro(s):
-    intro = re.search(r'<div class="intro">(.*?)(?:<p class="toc-label">|</div>)', s, re.S).group(1)
-    return [f"<p>{clean(p)}</p>" for p in re.findall(r"<p[^>]*>(.*?)</p>", intro, re.S)]
+    intro = re.search(r'<div class="intro"[^>]*>(.*?)(?:<p class="toc-label">|</div>)', s, re.S).group(1)
+    out = []
+    for tag, body in re.findall(r"<(p|ul)[^>]*>(.*?)</\1>", intro, re.S):
+        if tag == "p":
+            out.append(f"<p>{clean(body)}</p>")
+        else:  # a bullet list in the intro (Issue 20's catches) stays a list
+            lis = "".join(f"<li>{clean(li)}</li>" for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S))
+            out.append(f"<ul>{lis}</ul>")
+    return out
 
 
 def _news(s):
@@ -59,14 +66,11 @@ def _news(s):
     items = re.findall(r'<p class="news-item">(.*?)</p>', news, re.S)
     out = ["<h2>🌍 AI News</h2>"]
     if items:
-        # The story of the week leads as an H3, with no label and no divider after it.
+        # The story of the week leads, as a paragraph like every other story:
+        # first place marks it out, with no label and no heading (Issue 20).
         lead_i = next((i for i, x in enumerate(items) if 'class="hot"' in x), 0)
-        m = re.match(r'\s*(\S+)\s*<b><a href="([^"]+)">(.*?)</a></b>\s*(.*)', items[lead_i], re.S)
-        emoji, url, title, rest = m.groups()
-        context = re.sub(r"^-\s*", "", clean(rest))
-        context = context[:1].upper() + context[1:]
-        out.append(f'<h3>{emoji} <a href="{url}">{title}</a></h3><p>{context}</p>')
-        out += [f"<p>{clean(x)}</p>" for i, x in enumerate(items) if i != lead_i]
+        order = [lead_i] + [i for i in range(len(items)) if i != lead_i]
+        out += [f"<p>{clean(items[i])}</p>" for i in order]
     q = re.search(r'<div class="quote">\s*<p>(.*?)</p>', news, re.S)
     if q:
         out.append(f'<div class="pullquote"><p>{clean(q.group(1))}</p></div>')
@@ -159,11 +163,14 @@ def convert(src):
     if foot:
         out.append(f"<p>{clean(foot.group(1))}</p>")
 
-    if toc:
-        lis = [f"<li>{TOC_NAMES.get(n, n)} - {d}</li>" for n, d in toc]
-    else:
-        lis = [f"<li>{k} - {v} {UNITS.get(k, 'items')}</li>" for k, v in counts.items()]
-    out[toc_at:toc_at] = ["<p><b>In this issue</b></p><ul>", *lis, "</ul>"]
+    # An intro marked data-toc="none" leaves the contents out on purpose (Issue 20);
+    # older issues with no contents block still get one built from the counts.
+    if 'data-toc="none"' not in s:
+        if toc:
+            lis = [f"<li>{TOC_NAMES.get(n, n)} - {d}</li>" for n, d in toc]
+        else:
+            lis = [f"<li>{k} - {v} {UNITS.get(k, 'items')}</li>" for k, v in counts.items()]
+        out[toc_at:toc_at] = ["<p><b>In this issue</b></p><ul>", *lis, "</ul>"]
     return {"title": title, "subtitle": subtitle, "num": num, "body": "\n".join(out), "counts": counts}
 
 

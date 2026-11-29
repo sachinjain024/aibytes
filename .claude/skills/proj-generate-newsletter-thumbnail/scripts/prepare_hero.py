@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Prepare the Gemini and Grok hero images for an aiBytes_ issue.
+"""Prepare an aiBytes_ issue's hero images, one per agent that made one.
 
-The publisher generates the hero in both models from the prompts in
-references/hero-prompts.md and hands back the two originals. This script
-turns each one into the file the repo keeps and Substack gets:
+The publisher runs the one prompt in references/hero-prompt.md in any agents
+they like (Grok CLI, Antigravity, Codex, Claude Code...). Each saves its
+original as .cache/thumbnails/issue-{num}-hero-{agent}.png. This script finds
+them there (or takes --image NAME=PATH) and turns each into the file the repo
+keeps and Substack gets:
 
-1. Gemini only: fills its sparkle watermark in the bottom-right corner by
-   blending from the box's four edges (a flat fill leaves a seam).
+1. With --watermark: fills the Gemini web UI's sparkle in the bottom-right
+   corner by blending from the box's four edges (a flat fill leaves a seam).
 2. With --move-attribution: finds the light-gray `aiBytes_` text in the
    top-right corner and, if it sits outside the safe area, moves it inward and
    fills the old spot.
@@ -18,13 +20,15 @@ turns each one into the file the repo keeps and Substack gets:
 5. Writes 3:2 and 1.91:1 crop previews and the two touched corners to
    --previews, outside the repo, for Claude to look at.
 
-    python3 .claude/skills/generate-followup-thumbnail/scripts/prepare_hero.py \\
-      --issue-dir newsletter/issues/2026/week-48-Issue-19 \\
-      --gemini "~/Downloads/Tech Newsletter Cover Illustration.png" \\
-      --grok .cache/thumbnails/issue-19-hero-grok.png \\
-      --move-attribution gemini
+    python3 .claude/skills/proj-generate-newsletter-thumbnail/scripts/prepare_hero.py \\
+      --issue-dir newsletter/issues/2026/week-49-Issue-20 --move-attribution agy
 
-Writes thumbnails/issue-{num}-hero-{gemini,grok}.jpg and prints a JSON report.
+    # a file from somewhere else, e.g. the Gemini web UI's download
+    python3 .claude/skills/proj-generate-newsletter-thumbnail/scripts/prepare_hero.py \\
+      --issue-dir newsletter/issues/2026/week-49-Issue-20 \\
+      --image "gemini=~/Downloads/Tech Newsletter Cover Illustration.png" --watermark gemini
+
+Writes thumbnails/issue-{num}-hero-{agent}.jpg and prints a JSON report.
 Needs Pillow. Never commit the originals.
 """
 
@@ -40,7 +44,9 @@ try:
 except ImportError:  # pragma: no cover - reported by main()
     Image = ImageChops = None
 
-PROVIDERS = ("gemini", "grok")
+NAME = re.compile(r"^[a-z0-9][a-z0-9-]{0,31}$")  # an agent name: grok, agy, codex, claude...
+EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
+CACHE_DIR = ".cache/thumbnails"
 WIDTH = 1456
 QUALITIES = (85, 80, 75, 70)
 MAX_BYTES = 200 * 1024
@@ -129,6 +135,10 @@ def find_attribution(im):
     box = (x_start + min(xs), min(ys), x_start + max(xs), max(ys))
     if box[2] - box[0] > w * 0.2 or box[3] - box[1] > h * 0.08:
         return None
+    # The attribution is light gray. Dark pixels in the box mean the match ran
+    # into the headline's anti-aliased edge (Issue 20), and moving it would smear it.
+    if _dark_share(im.convert("L"), (box[0], box[1], box[2] + 1, box[3] + 1)) > 0:
+        return None
     return box, bg
 
 
@@ -209,11 +219,10 @@ def crops(im):
             im.crop((0, (h - ch) // 2, w, (h + ch) // 2)))
 
 
-def prepare(provider, src, dest, previews, move=False):
+def prepare(provider, src, dest, previews, move=False, watermark=False):
     im = Image.open(src).convert("RGB")
     report = {"provider": provider, "source": str(src), "source_size": list(im.size)}
-    w, h = im.size
-    if provider == "gemini":
+    if watermark:
         report["watermark_box"] = list(remove_gemini_watermark(im))
     if move:
         report["attribution_moved_px"] = move_attribution(im)
@@ -233,13 +242,37 @@ def prepare(provider, src, dest, previews, move=False):
     return report
 
 
+def discover(cache_dir, num):
+    """{agent: path} for every issue-{num}-hero-{agent}.{png,jpg,...} in cache_dir."""
+    found = {}
+    pattern = re.compile(rf"^issue-{num}-hero-([a-z0-9][a-z0-9-]*)$")
+    for path in sorted(pathlib.Path(cache_dir).expanduser().glob(f"issue-{num}-hero-*")):
+        m = pattern.match(path.stem)
+        if m and path.suffix.lower() in EXTENSIONS and path.is_file():
+            found.setdefault(m.group(1), path)
+    return found
+
+
+def parse_image(value):
+    name, sep, path = value.partition("=")
+    if not sep or not NAME.match(name) or not path:
+        raise argparse.ArgumentTypeError(f"{value!r}: use NAME=PATH, NAME in lowercase letters, digits and hyphens")
+    return name, path
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--issue-dir", required=True, help="the issue folder, ending in -Issue-N")
-    parser.add_argument("--gemini", help="the Gemini original")
-    parser.add_argument("--grok", help="the Grok original")
-    parser.add_argument("--move-attribution", nargs="*", choices=PROVIDERS, default=[],
-                        help="move aiBytes_ inside the safe area for these providers")
+    parser.add_argument("--image", action="append", type=parse_image, default=[], metavar="NAME=PATH",
+                        help="an original made by agent NAME (repeatable); without any, every "
+                             "issue-N-hero-*.png in --cache-dir is used")
+    parser.add_argument("--gemini", help="shorthand for --image gemini=PATH --watermark gemini (the Gemini web UI)")
+    parser.add_argument("--grok", help="shorthand for --image grok=PATH")
+    parser.add_argument("--cache-dir", default=CACHE_DIR, help=f"where the agents saved their originals (default {CACHE_DIR})")
+    parser.add_argument("--watermark", nargs="*", default=[], metavar="NAME",
+                        help="fill the Gemini web UI's sparkle watermark in these variants")
+    parser.add_argument("--move-attribution", nargs="*", default=[], metavar="NAME",
+                        help="move aiBytes_ inside the safe area in these variants")
     parser.add_argument("--output-root", help="write thumbnails/ under this folder instead of --issue-dir")
     parser.add_argument("--previews", help="folder for crop previews (default: a new temp folder)")
     args = parser.parse_args(argv)
@@ -247,24 +280,38 @@ def main(argv=None):
     if Image is None:
         print("error: needs Pillow (python3 -m pip install Pillow)", file=sys.stderr)
         return 1
-    sources = {p: getattr(args, p) for p in PROVIDERS if getattr(args, p)}
-    if not sources:
-        parser.error("pass --gemini and/or --grok")
     try:
         num = issue_number(args.issue_dir)
     except ValueError as err:
         print(f"error: {err}", file=sys.stderr)
         return 1
+    sources = dict(args.image)
+    watermark = set(args.watermark)
+    if args.gemini:
+        sources["gemini"] = args.gemini
+        watermark.add("gemini")
+    if args.grok:
+        sources["grok"] = args.grok
+    if not sources:
+        sources = discover(args.cache_dir, num)
+        if not sources:
+            print(f"error: no issue-{num}-hero-*.png in {args.cache_dir}; pass --image NAME=PATH", file=sys.stderr)
+            return 1
+    unknown = (watermark | set(args.move_attribution)) - set(sources)
+    if unknown:
+        print(f"error: no image named {', '.join(sorted(unknown))}", file=sys.stderr)
+        return 1
     root = pathlib.Path(args.output_root or args.issue_dir)
     previews = pathlib.Path(args.previews) if args.previews else pathlib.Path(tempfile.mkdtemp(prefix=f"hero-{num}-"))
     reports = []
-    for provider, src in sources.items():
+    for name, src in sources.items():
         src = pathlib.Path(src).expanduser()
         if not src.is_file():
             print(f"error: {src}: no such file", file=sys.stderr)
             return 1
-        dest = root / "thumbnails" / f"issue-{num}-hero-{provider}.jpg"
-        reports.append(prepare(provider, src, dest, previews, move=provider in args.move_attribution))
+        dest = root / "thumbnails" / f"issue-{num}-hero-{name}.jpg"
+        reports.append(prepare(name, src, dest, previews, move=name in args.move_attribution,
+                               watermark=name in watermark))
     print(json.dumps(reports, indent=2))
     return 0
 

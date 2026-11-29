@@ -144,9 +144,28 @@ class TestConvert(unittest.TestCase):
                                                  "<li>Viral on X - 5 posts</li>"])
         self.assertLess(self.body.find("In this issue"), self.body.find("<h2>"))
 
+    def test_intro_marked_without_contents_gets_none(self):
+        page = issue_html(self.snap).replace('<div class="intro">', '<div class="intro" data-toc="none">', 1)
+        page = re.sub(r'<p class="toc-label">.*?</div>(\s*</div>)', r"\1", page, count=1, flags=re.S)
+        body = sx.convert(page)["body"]
+        self.assertNotIn("In this issue", body)
+        self.assertIn("<p><b>Trust is the story</b>", body)
+
+    def test_intro_bullet_list_stays_a_list(self):
+        page = issue_html(self.snap).replace(
+            "<p><b>Trust is the story</b>",
+            "<p><b>The catches:</b></p>\n      <ul>\n        <li>One <a href=\"https://a.example/\">catch</a>.</li>\n"
+            "        <li>Two.</li>\n      </ul>\n      <p><b>Trust is the story</b>", 1)
+        body = sx.convert(page)["body"]
+        self.assertIn('<p><b>The catches:</b></p>\n<ul><li>One <a href="https://a.example/">catch</a>.</li>'
+                      "<li>Two.</li></ul>\n<p><b>Trust is the story</b>", body)
+
     def test_story_of_the_week_leads_with_no_label_or_divider(self):
-        self.assertIn('<h3>🪤 <a href="https://lead.example/a">Backdoor in an editor extension</a></h3>'
-                      "<p>A compromised build opened a tunnel. (HackerNews)</p>", self.body)
+        # It leads AI News in the same one-paragraph shape as every other story.
+        news = self.body.split("<h2>🌍 AI News</h2>\n", 1)[1]
+        self.assertTrue(news.startswith('<p>🪤 <a href="https://lead.example/a"><b>Backdoor in an editor extension</b></a> '
+                                        "a compromised build opened a tunnel. (HackerNews)</p>"))
+        self.assertNotIn("<h3>🪤", self.body)
         self.assertNotIn("Story of the week", self.body)
         self.assertEqual(self.body.count("<hr>"), 1)
         self.assertLess(self.body.find("<hr>"), self.body.find("Made for builders"))
@@ -226,7 +245,7 @@ class TestConvertGistLinks(unittest.TestCase):
 
     def test_substack_news_and_products_keep_gist_and_source(self):
         gist = html.escape(x_render.gist_newsletter_url("hn-backdoor-in-an-editor-extension", 19), quote=True)
-        self.assertIn(f'<h3>🪤 <a href="{gist}">Backdoor in an editor extension</a></h3>', self.body)
+        self.assertIn(f'<p>🪤 <a href="{gist}"><b>Backdoor in an editor extension</b></a>', self.body)
         self.assertIn('(<a href="https://lead.example/a">HackerNews</a>)', self.body)
         self.assertIn(
             f'<li>🎬 <a href="{html.escape(x_render.gist_newsletter_url("ph-cut", 19), quote=True)}">'
