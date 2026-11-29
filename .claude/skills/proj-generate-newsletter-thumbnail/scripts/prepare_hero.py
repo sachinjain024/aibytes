@@ -135,6 +135,10 @@ def find_attribution(im):
     box = (x_start + min(xs), min(ys), x_start + max(xs), max(ys))
     if box[2] - box[0] > w * 0.2 or box[3] - box[1] > h * 0.08:
         return None
+    # The attribution is light gray. Dark pixels in the box mean the match ran
+    # into the headline's anti-aliased edge (Issue 20), and moving it would smear it.
+    if _dark_share(im.convert("L"), (box[0], box[1], box[2] + 1, box[3] + 1)) > 0:
+        return None
     return box, bg
 
 

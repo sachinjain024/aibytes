@@ -83,6 +83,17 @@ class TestPrepareHero(unittest.TestCase):
         ImageDraw.Draw(im).rectangle((2100, 60, 2700, 400), fill=NAVY)
         self.assertIsNone(self.ph.find_attribution(im))
 
+    def test_attribution_touching_the_headline_is_left_alone(self):
+        im = hero(attribution_right=0.97, sparkle=False)
+        w, h = im.size
+        # headline's soft gray edge right under the attribution, then the navy text
+        d = ImageDraw.Draw(im)
+        d.rectangle((int(w * 0.6), int(h * 0.095), int(w * 0.95), int(h * 0.10)), fill=GRAY)
+        d.rectangle((int(w * 0.6), int(h * 0.10), int(w * 0.95), int(h * 0.14)), fill=NAVY)
+        before = im.copy()
+        self.assertIn(self.ph.move_attribution(im), (None, 0))
+        self.assertEqual(list(im.getdata()), list(before.getdata()))
+
     def test_margin_warnings(self):
         self.assertEqual(self.ph.margin_warnings(hero(sparkle=False)), [])
         cut = self.ph.margin_warnings(hero(headline_left=0.02, sparkle=False))
