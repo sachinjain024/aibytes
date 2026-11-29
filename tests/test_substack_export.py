@@ -145,8 +145,11 @@ class TestConvert(unittest.TestCase):
         self.assertLess(self.body.find("In this issue"), self.body.find("<h2>"))
 
     def test_story_of_the_week_leads_with_no_label_or_divider(self):
-        self.assertIn('<h3>🪤 <a href="https://lead.example/a">Backdoor in an editor extension</a></h3>'
-                      "<p>A compromised build opened a tunnel. (HackerNews)</p>", self.body)
+        # It leads AI News in the same one-paragraph shape as every other story.
+        news = self.body.split("<h2>🌍 AI News</h2>\n", 1)[1]
+        self.assertTrue(news.startswith('<p>🪤 <a href="https://lead.example/a"><b>Backdoor in an editor extension</b></a> '
+                                        "a compromised build opened a tunnel. (HackerNews)</p>"))
+        self.assertNotIn("<h3>🪤", self.body)
         self.assertNotIn("Story of the week", self.body)
         self.assertEqual(self.body.count("<hr>"), 1)
         self.assertLess(self.body.find("<hr>"), self.body.find("Made for builders"))
@@ -226,7 +229,7 @@ class TestConvertGistLinks(unittest.TestCase):
 
     def test_substack_news_and_products_keep_gist_and_source(self):
         gist = html.escape(x_render.gist_newsletter_url("hn-backdoor-in-an-editor-extension", 19), quote=True)
-        self.assertIn(f'<h3>🪤 <a href="{gist}">Backdoor in an editor extension</a></h3>', self.body)
+        self.assertIn(f'<p>🪤 <a href="{gist}"><b>Backdoor in an editor extension</b></a>', self.body)
         self.assertIn('(<a href="https://lead.example/a">HackerNews</a>)', self.body)
         self.assertIn(
             f'<li>🎬 <a href="{html.escape(x_render.gist_newsletter_url("ph-cut", 19), quote=True)}">'

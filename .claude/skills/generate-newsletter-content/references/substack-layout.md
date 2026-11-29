@@ -58,13 +58,13 @@ body, sans headings, and orange links, blockquote bar and buttons.
 
 ### AI News
 
-- The **story of the week** comes first, as
-  `<h3>{emoji} <a href="{gist}">{headline}</a></h3>`, then
-  `<p>{context} (<a href="{article}">{Source}</a>)</p>`. There's no "Story of the week" label, and
-  **no divider** after it: it runs straight into the next story (picked
-  3 Nov 2026 on the Issue 16 backfill). Its H3 and first place mark it out.
+- The **story of the week** comes first, in the same one-paragraph shape as
+  every other story below. There's no "Story of the week" label, no heading and
+  no divider: first place marks it out. Until Issue 19 it led as an `<h3>`
+  headline with its context in a paragraph under it; the publisher asked on
+  Issue 20 (29 Nov 2026) for it to look like the other stories.
   The only `<hr>` in the body is the one before the sign-off.
-- Every other story is one paragraph:
+- Every story is one paragraph:
   `<p>{emoji} <a href="{gist}"><b>{headline}</b></a> {context} (<a href="{article}">{Source}</a>)</p>`.
   Issues 1–18 have no gist href, so `{url}` is still the article and `(Source)` is still a label.
 - The quote block becomes a pull quote at the end of the section:

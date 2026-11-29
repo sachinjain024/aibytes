@@ -59,14 +59,11 @@ def _news(s):
     items = re.findall(r'<p class="news-item">(.*?)</p>', news, re.S)
     out = ["<h2>🌍 AI News</h2>"]
     if items:
-        # The story of the week leads as an H3, with no label and no divider after it.
+        # The story of the week leads, as a paragraph like every other story:
+        # first place marks it out, with no label and no heading (Issue 20).
         lead_i = next((i for i, x in enumerate(items) if 'class="hot"' in x), 0)
-        m = re.match(r'\s*(\S+)\s*<b><a href="([^"]+)">(.*?)</a></b>\s*(.*)', items[lead_i], re.S)
-        emoji, url, title, rest = m.groups()
-        context = re.sub(r"^-\s*", "", clean(rest))
-        context = context[:1].upper() + context[1:]
-        out.append(f'<h3>{emoji} <a href="{url}">{title}</a></h3><p>{context}</p>')
-        out += [f"<p>{clean(x)}</p>" for i, x in enumerate(items) if i != lead_i]
+        order = [lead_i] + [i for i in range(len(items)) if i != lead_i]
+        out += [f"<p>{clean(items[i])}</p>" for i in order]
     q = re.search(r'<div class="quote">\s*<p>(.*?)</p>', news, re.S)
     if q:
         out.append(f'<div class="pullquote"><p>{clean(q.group(1))}</p></div>')
