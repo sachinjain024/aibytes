@@ -49,7 +49,7 @@ def strip_tags(h):
 
 
 def _intro(s):
-    intro = re.search(r'<div class="intro">(.*?)(?:<p class="toc-label">|</div>)', s, re.S).group(1)
+    intro = re.search(r'<div class="intro"[^>]*>(.*?)(?:<p class="toc-label">|</div>)', s, re.S).group(1)
     out = []
     for tag, body in re.findall(r"<(p|ul)[^>]*>(.*?)</\1>", intro, re.S):
         if tag == "p":
@@ -163,11 +163,14 @@ def convert(src):
     if foot:
         out.append(f"<p>{clean(foot.group(1))}</p>")
 
-    if toc:
-        lis = [f"<li>{TOC_NAMES.get(n, n)} - {d}</li>" for n, d in toc]
-    else:
-        lis = [f"<li>{k} - {v} {UNITS.get(k, 'items')}</li>" for k, v in counts.items()]
-    out[toc_at:toc_at] = ["<p><b>In this issue</b></p><ul>", *lis, "</ul>"]
+    # An intro marked data-toc="none" leaves the contents out on purpose (Issue 20);
+    # older issues with no contents block still get one built from the counts.
+    if 'data-toc="none"' not in s:
+        if toc:
+            lis = [f"<li>{TOC_NAMES.get(n, n)} - {d}</li>" for n, d in toc]
+        else:
+            lis = [f"<li>{k} - {v} {UNITS.get(k, 'items')}</li>" for k, v in counts.items()]
+        out[toc_at:toc_at] = ["<p><b>In this issue</b></p><ul>", *lis, "</ul>"]
     return {"title": title, "subtitle": subtitle, "num": num, "body": "\n".join(out), "counts": counts}
 
 

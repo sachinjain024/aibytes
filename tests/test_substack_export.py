@@ -144,6 +144,13 @@ class TestConvert(unittest.TestCase):
                                                  "<li>Viral on X - 5 posts</li>"])
         self.assertLess(self.body.find("In this issue"), self.body.find("<h2>"))
 
+    def test_intro_marked_without_contents_gets_none(self):
+        page = issue_html(self.snap).replace('<div class="intro">', '<div class="intro" data-toc="none">', 1)
+        page = re.sub(r'<p class="toc-label">.*?</div>(\s*</div>)', r"\1", page, count=1, flags=re.S)
+        body = sx.convert(page)["body"]
+        self.assertNotIn("In this issue", body)
+        self.assertIn("<p><b>Trust is the story</b>", body)
+
     def test_intro_bullet_list_stays_a_list(self):
         page = issue_html(self.snap).replace(
             "<p><b>Trust is the story</b>",
