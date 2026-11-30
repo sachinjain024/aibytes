@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-new-ai-driven-chemistry-discovery-points-the",
+  "kind": "news",
+  "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+  "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Google"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Google and Molecule.one paired Gemini 4 Argon with an automated lab and, in about a month, had the AI propose, plan and run experiments that produced a commercially relevant reaction.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Gemini worked with Molecule.one's Maria platform, a lab designed with AI models as its intended user.",
+        "The AI proposed a one-pot skeletal edit that removes a nitrogen atom to join two common building blocks with a carbon-carbon bond.",
+        "A first robotic batch of 384 experiments mostly failed because two ingredients clashed, which neither humans nor the AI had foreseen.",
+        "A revised batch worked 37 times in 96, and a final run succeeded in six of seven one-pot experiments.",
+        "Researchers reported hallucinations in how the AI read cited papers, and human chemists still adjusted its plans."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "It shows an agent loop closing the full experimental cycle on lab hardware, while also showing the kinds of errors that still need a human check."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-new-ai-driven-chemistry-discovery-points-the-2026-11-30",
+      "edition_date": "2026-11-30"
+    }
+  ],
+  "created_at": "2026-11-30T21:18:51Z",
+  "updated_at": "2026-11-30T21:18:51Z"
+}

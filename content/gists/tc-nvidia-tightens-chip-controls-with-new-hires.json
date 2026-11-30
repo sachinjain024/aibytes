@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-nvidia-tightens-chip-controls-with-new-hires",
+  "kind": "news",
+  "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+  "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Nvidia",
+    "Policy"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Nvidia is adding chief compliance and chief security officers and will require non-US neocloud customers to run its Fleet Intelligence monitoring software, aimed at chip smuggling and diversion.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Fleet Intelligence is open source GPU monitoring, launched in May, that can produce attestation data useful for verifying where GPUs are.",
+        "It sends nothing to Nvidia and cannot flag smuggled chips alone; the aim is data regulators such as the Bureau of Industry and Security can check.",
+        "Blackwell GPUs, barred from export to China, have been found at a Megaspeed-linked data center there.",
+        "The measures arrive days before Jensen Huang testifies to House committees and the Senate Banking Committee."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Required monitoring makes location attestation part of the software stack for non-US cloud providers running Nvidia hardware."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-nvidia-tightens-chip-controls-with-new-hires-2026-11-30",
+      "edition_date": "2026-11-30"
+    }
+  ],
+  "created_at": "2026-11-30T21:18:51Z",
+  "updated_at": "2026-11-30T21:18:51Z"
+}

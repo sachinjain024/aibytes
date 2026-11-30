@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-claude-and-i-found-a-dwarf-planet-candidate",
+  "kind": "hn",
+  "title": "Claude and I found a dwarf planet candidate",
+  "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+  "source_url": "https://news.ycombinator.com/item?id=50693649",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Joshua Wolk describes using Claude to find a likely dwarf planet in Rubin Observatory data, roughly 590 km wide, after a Claude model caught a bug in the orbit code.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The object showed up in 2025 Rubin images in a crowded strip of the Milky Way, but matched nothing in older surveys.",
+        "Once Fable 5.2 fixed the orbit code, testing 50 billion orbits found it in 13 archival images from 2013 to 2019.",
+        "One orbit fits 12 years of positions within 0.08 arcseconds; it ranges from 32 to 79 au and takes 410 years per orbit.",
+        "Size estimates run from 462 to 707 km, a borderline dwarf planet candidate; it is filed with the Minor Planet Center.",
+        "Rubin astronomer Mario Juric verified the find."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "The top comment credits the Rubin Observatory's public all-sky data more than Claude.",
+          "url": "https://news.ycombinator.com/item?id=50694039"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether LLMs suit orbit fitting itself or mostly help by catching code bugs, as happened here.",
+          "url": "https://news.ycombinator.com/item?id=50694319"
+        },
+        {
+          "stance": "agreed",
+          "text": "A former NASA orbit analyst expects many more such finds as new telescopes come online.",
+          "url": "https://news.ycombinator.com/item?id=50694346"
+        },
+        {
+          "stance": "theme",
+          "text": "Several stress that the finders were not astronomers, and that expert verification is what makes an AI-assisted discovery credible.",
+          "url": "https://news.ycombinator.com/item?id=50694366"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+      "role": "discussion",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://news.ycombinator.com/item?id=50693649"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-claude-and-i-found-a-dwarf-planet-candidate-2026-11-30",
+      "edition_date": "2026-11-30"
+    }
+  ],
+  "created_at": "2026-11-30T21:18:51Z",
+  "updated_at": "2026-11-30T21:18:51Z",
+  "stats": {
+    "points": 512,
+    "comments": 188,
+    "submitted_by": "nhatcher",
+    "posted_at": "2026-11-29T23:39:37Z"
+  },
+  "stats_as_of": "2026-11-30T21:16:10Z"
+}

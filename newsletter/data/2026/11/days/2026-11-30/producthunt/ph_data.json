@@ -1,0 +1,614 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-11-30",
+  "window": {
+    "postedAfter": "2026-11-29T00:00:00Z",
+    "postedBefore": "2026-12-01T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 49,
+  "posts": [
+    {
+      "id": "1331908",
+      "name": "Voice Cursor",
+      "tagline": "Speak to your computer. It handles the rest",
+      "description": "Voice Cursor is a voice interface for your computer. It turns speech into clean, formatted text, lets you edit by voice, fills in saved details, and learns from your spelling corrections. With Action Mode, say what you want done, and Voice Cursor will work out the steps, carry them out across your connected apps, and show you the result.",
+      "slug": "voice-cursor",
+      "votesCount": 348,
+      "commentsCount": 72,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-11-29T08:01:00Z",
+      "createdAt": "2026-11-29T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/6ad5e431-332a-4a66-8f73-376d1ca227c6.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=Gy5McLx4i6E"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/83b96ddc-3733-4a8e-882e-92765f1fe084.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7aa670bb-10a7-4095-84d9-afc26dcd1448.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a31966d2-8be0-4976-a6ee-90b242218758.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7e81b1ca-0cd3-405a-abf4-646e52ae8ab8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1d4a17e5-ad27-4a66-913d-d2bc412a8474.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4f1d8dda-9b54-49f1-9b34-8cb2b42f9ffa.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bc058040-40a4-46fb-a83a-e4164946667c.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/DN5R3NPUNGOB7Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/D7Z6LELPZ3AE42?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/CUQ23C247IIQFB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "App Store",
+          "url": "https://www.producthunt.com/r/WDV6JE4TYBV6IE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Play Store",
+          "url": "https://www.producthunt.com/r/Q4WVCWRY6D6ADS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Writing",
+            "slug": "writing"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "long chen",
+          "username": "long_chen3",
+          "headline": "Building voicecursor.ai",
+          "url": "https://www.producthunt.com/@long_chen3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "LongChen8asr"
+        },
+        {
+          "name": "Andrew Li",
+          "username": "iamandrewli",
+          "headline": "Building Voice Cursor",
+          "url": "https://www.producthunt.com/@iamandrewli?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "andrewchli"
+        },
+        {
+          "name": "Erin Liu",
+          "username": "erinl",
+          "headline": "builder and AI enthusiast ",
+          "url": "https://www.producthunt.com/@erinl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Zac Zuo",
+        "username": "zaczuo",
+        "headline": "Flowtica & AI Frontiers",
+        "url": "https://www.producthunt.com/@zaczuo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1331236",
+      "name": "Fere AI 2.0",
+      "tagline": "Pick an AI agent, fund it, and it trades for you 24/7",
+      "description": "Fere AI is an autonomous trading platform where AI agents invest for you and show their work at every step. Pick a ready made agent for US stocks, ETFs or major crypto. Each one explains its strategy in plain words and comes with its full backtested track record. Fund it with USDC and it trades 24/7. Standout features include automatic take profit and stop loss, a Coinbase secured wallet only you can withdraw from, and custom agents Fere builds, tests and runs from a strategy you describe.",
+      "slug": "fere-ai-2-0",
+      "votesCount": 251,
+      "commentsCount": 39,
+      "reviewsRating": 5.0,
+      "reviewsCount": 4,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/fere-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/ZRUDWYTDD7V4GK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-11-30T08:00:00Z",
+      "createdAt": "2026-11-30T08:00:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/efdedc3a-2a53-4efa-b15e-12f77e654899/414e13e2c687c3a6d84996bac0dab063e7535b4cc28fde7bfb0ccbc2a30779d6.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/36e37b47-517e-4e49-a898-0cc842923b98/7148efbf823fe08fbfea7d3756c369648d67851b8fc1a3660d2c9cdc54c23ba9.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/35ac2e1a-dc46-4a75-9238-593317679a57/a38f83e136adab3c9196dde0b26ae7af8cfe805a245d161e2f0e0b9986716a57.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/6c5a0e9b-f915-4521-9c64-2a29b797d6b5/ca1d5e226d7f01ea76da3f2dfaa48346e2bdf16dd503166ea55d096d0100e991.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/32ccad76-3219-4086-ba88-e0a35c622394/012519b3c1773d60347279a46d60b6afd615670f5c865ae1c5944a22fa0be0da.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/5bfc693e-5307-4122-a23d-da03403fe511/7841387ea883b5b9ad5b1842e12cbda66bfaa9e767aadb144faab6b7828e14bc.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e37c2b39-eb54-4497-b3d7-695690089539/7cb30694d42b0f1493fbb48408789902e45fc9af5daea70d646858abc8f5d2d1.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/05981dc2-b5d0-4231-b8c6-9e56c2b3a528/587d25f78420c4746a61bfa180920930f211136f5b66d790442a8615eb969255.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/56d67372-f45c-499d-849b-28f7ff7c0be6.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=gTFdhNpGPyE"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/77QCV5DBDFXYHN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/GOO2DCJS2WLVTZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/HYCVUPK437L2U4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/ZRUDWYTDD7V4GK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Fintech",
+            "slug": "fintech"
+          },
+          {
+            "name": "Investing",
+            "slug": "investing"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "san",
+          "username": "spaceparticle",
+          "headline": null,
+          "url": "https://www.producthunt.com/@spaceparticle?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "notevilcorp"
+        }
+      ],
+      "user": {
+        "name": "Kevin William David",
+        "username": "kevin",
+        "headline": "Top Hunter \ud83e\udd48",
+        "url": "https://www.producthunt.com/@kevin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1284051",
+      "name": "Nashra",
+      "tagline": "A Hub to productize your expertise",
+      "description": "Nashra is the Expert Hub, a new kind of home for experts. You publish what you know. Nashra puts it in front of the right people, remembers who read what, and your AI agent handles the follow-up from Claude or ChatGPT. It turns the passing attention of social media into real relationships and people who want to work with you. Free up to 500 subscribers. Your Hub is live in 30 minutes.",
+      "slug": "nashra-3",
+      "votesCount": 233,
+      "commentsCount": 26,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 15,
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/K6KZOHVVON64PV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-11-29T08:01:00Z",
+      "createdAt": "2026-11-29T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/e23c9303-0d76-40f7-a7d7-919c24481f71.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b8c658a6-229c-4611-b77c-c0fb8a489ace.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/328c1bf7-8852-45f6-b469-0ee56e19eda9.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2971c00d-a470-4818-bf15-e3e3d985561d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1dbce947-7707-4f58-9309-1bf9edc51704.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d8b06d15-9a70-4b4c-a24b-ff1edb85b2f0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/8a7231cb-dc6e-4ceb-8cf9-708144735363.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/SY3XINNF7R5UKQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/K6KZOHVVON64PV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Newsletters",
+            "slug": "newsletters"
+          },
+          {
+            "name": "Website Builder",
+            "slug": "website-builder"
+          },
+          {
+            "name": "Consulting",
+            "slug": "consulting"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Saleem Hadad",
+          "username": "saleem_hadad",
+          "headline": "Engineering",
+          "url": "https://www.producthunt.com/@saleem_hadad?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1327933",
+      "name": "Episode",
+      "tagline": "Import Claude or Figma pages and A/B test them live",
+      "description": "Episode is the AI web platform for marketers. Turn a URL, Figma file, Claude Design export or prompt into on-brand landing pages and matching ads, as live, editable pages, not screenshots. Edit visually instead of re-prompting, personalize for each audience and A/B/C test with real visitors to see what converts. A winner is called only at 95% confidence. Track sign-ups without tracking code, connect HubSpot, Salesforce, GA4 or Zapier, and host on your own domain. Free plan available.",
+      "slug": "episode-2",
+      "votesCount": 229,
+      "commentsCount": 33,
+      "reviewsRating": 5.0,
+      "reviewsCount": 1,
+      "dailyRank": 2,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/episode-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/GQMHQ5E2HRGRVA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-11-30T08:01:00Z",
+      "createdAt": "2026-11-30T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/f8278fcd-1cc1-4b48-b929-2412795f14b8.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/05bda283-6604-4ea5-8681-a83957896b76.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/X9ZR2VTPhWk?si=nDWU8QKf1-2QoxU0"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/44d3f077-fc6f-4fa2-97be-db48d2c17021.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/67cffe7a-4f76-45a9-ada3-b03ae5a429d8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f5a13556-aa07-4eb5-8d98-ad1cc49b6419.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b1fe6893-4b99-4fcc-acc7-6d6dfc96dbab.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/006b38de-540e-457e-8574-140aa67b507b.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2eea25b6-1d6c-4b67-9c9a-a7b9624d5462.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/W53GWFJUTS63UG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.producthunt.com/r/ZKNDMVWGFJJ2MJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/GQMHQ5E2HRGRVA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/NWZ2XEMLJY4VPK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/B52YJ4HAZQCZGQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "A/B Testing",
+            "slug": "a-b-testing"
+          },
+          {
+            "name": "Website Builder",
+            "slug": "website-builder"
+          },
+          {
+            "name": "Marketing automation",
+            "slug": "marketing-automation"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "John Etokhana",
+          "username": "etokhanaj",
+          "headline": "Builder of digital things",
+          "url": "https://www.producthunt.com/@etokhanaj?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Aleksandar Blazhev",
+        "username": "byalexai",
+        "headline": " Hunter & GTM Specialist & Launch Expert",
+        "url": "https://www.producthunt.com/@byalexai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1334936",
+      "name": "Skillland",
+      "tagline": "Agent skills, scored before you install them",
+      "description": "Skillland scores 4,462 of the most installed agent skills (SKILL.md) for Claude Code, Codex and Cursor. Each skill gets a grade, a report in four areas (specification, description, structure, security) and its full file. Paste your own SKILL.md into the free validator: 58 rules, each quoting the Agent Skills spec or vendor docs. Run the same checks in CI with the GitHub Action or the open-source npm CLI. Plus a description checker, context budget and security scan.",
+      "slug": "skillland",
+      "votesCount": 223,
+      "commentsCount": 28,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 18,
+      "url": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-11-29T08:00:00Z",
+      "createdAt": "2026-11-29T08:00:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/a96d8e9d-7da7-4af4-86c0-114903b87045/e7b63173e03bc4290740fd44ece4d5f3902b492b6d79f61a0b549c51c69ea01d.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/cf9d7d57-de8b-422a-9ae1-72d1923f4dda.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2ce450ab-03a0-4164-9167-1cfd7eba6cbc.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e775078e-3d68-4a7d-94fc-b28e9c066ccf.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/acd3be8e-23ca-40ff-8035-58bc62058653.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/877a21af-dd19-498f-964e-0423c231a90a.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/CBEULBA4DV2IDS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/6YZ73ZOY2NNLLX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Npm",
+          "url": "https://www.producthunt.com/r/4NONGWWALO7Y46?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/5PTKDDI4W7AGBO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/5WN5BH2MQE6SKX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Evgeniy",
+          "username": "elv1s42",
+          "headline": "Senior Test Automation Engineer",
+          "url": "https://www.producthunt.com/@elv1s42?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Evgeniy",
+        "username": "elv1s42",
+        "headline": "Senior Test Automation Engineer",
+        "url": "https://www.producthunt.com/@elv1s42?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

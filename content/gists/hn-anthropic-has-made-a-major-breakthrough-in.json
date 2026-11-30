@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "hn-anthropic-has-made-a-major-breakthrough-in",
+  "kind": "hn",
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "source_url": "https://news.ycombinator.com/item?id=50691466",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Andrew Curran claims Anthropic presented a lattice cryptanalysis result at a closed MIT workshop on November 17, pointing to a scrubbed panel title and a newly formed incident review group.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The workshop schedule listed a panel on understanding the Anthropic results, later renamed to a generic discussion slot.",
+        "A new 21-member Cryptography Incident Review Group counts all 14 of the workshop's named organisers and speakers as founders.",
+        "Curran reads it as an advance in lattice cryptanalysis that does not yet give a practical attack on deployed systems.",
+        "He closes by urging the crypto community to build Machine Money alongside future AI models."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "One commenter says the leaked title describes a quasi-polynomial quantum algorithm for module lattices, which would bear on ML-KEM and ML-DSA rather than RSA.",
+          "url": "https://news.ycombinator.com/item?id=50699806"
+        },
+        {
+          "stance": "agreed",
+          "text": "Many read the post as overblown and point to calmer sources, such as Vaikuntanathan's thread about stress-testing cryptography with Claude.",
+          "url": "https://news.ycombinator.com/item?id=50691812"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers are thrown by the turn to Machine Money, which one calls an unexpected sales pitch.",
+          "url": "https://news.ycombinator.com/item?id=50694695"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others expect an extension of Anthropic's July work on finding cryptographic weaknesses: useful, but not a broken internet.",
+          "url": "https://news.ycombinator.com/item?id=50691737"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A skeptic sees ten speculative leaps stacked together and warns against concluding anything from rumours.",
+          "url": "https://news.ycombinator.com/item?id=50695008"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Andrew Curran (@AndrewCurran_) on X",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+    },
+    {
+      "role": "discussion",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://news.ycombinator.com/item?id=50691466"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-anthropic-has-made-a-major-breakthrough-in-2026-11-30",
+      "edition_date": "2026-11-30"
+    }
+  ],
+  "created_at": "2026-11-30T21:18:51Z",
+  "updated_at": "2026-11-30T21:18:51Z",
+  "stats": {
+    "points": 629,
+    "comments": 572,
+    "submitted_by": "bifftastic",
+    "posted_at": "2026-11-29T19:54:02Z"
+  },
+  "stats_as_of": "2026-11-30T21:16:10Z"
+}

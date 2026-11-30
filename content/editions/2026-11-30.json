@@ -1,0 +1,946 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:16:10Z",
+  "counts": {
+    "launches": 5,
+    "repos": 10,
+    "news": 10,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-voice-cursor-2026-11-30",
+      "title": "Voice Cursor",
+      "summary": "Dictation that formats text, edits by voice, fills saved details and learns your spelling fixes; Action Mode plans and runs multi-step tasks across connected apps.",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/voice-cursor",
+      "category": "launches",
+      "tags": [
+        "Voice / Speech",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 348,
+        "comments": 72
+      },
+      "published_at": "2026-11-29T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-voice-cursor"
+    },
+    {
+      "id": "ph-fere-ai-2-0-2026-11-30",
+      "title": "Fere AI 2.0",
+      "summary": "Prebuilt AI trading agents for US stocks, ETFs and crypto, each with a stated strategy and backtest, funded in USDC from a Coinbase-secured wallet only you can withdraw from.",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/fere-ai",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/efdedc3a-2a53-4efa-b15e-12f77e654899/414e13e2c687c3a6d84996bac0dab063e7535b4cc28fde7bfb0ccbc2a30779d6.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 251,
+        "comments": 39
+      },
+      "published_at": "2026-11-30T08:00:00Z",
+      "hidden": false,
+      "rank": 11,
+      "gist": "ph-fere-ai-2-0"
+    },
+    {
+      "id": "ph-nashra-3-2026-11-30",
+      "title": "Nashra",
+      "summary": "Expert hub where you publish what you know, it tracks who read what, and an agent run from Claude or ChatGPT handles follow-up with readers; free up to 500 subscribers.",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/e23c9303-0d76-40f7-a7d7-919c24481f71.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 233,
+        "comments": 26
+      },
+      "published_at": "2026-11-29T08:01:00Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "ph-nashra-3"
+    },
+    {
+      "id": "ph-episode-2-2026-11-30",
+      "title": "Episode",
+      "summary": "Turns a URL, Figma file, Claude Design export or prompt into editable landing pages and ads, then A/B/C tests them on live traffic and calls a winner at 95% confidence.",
+      "url": "https://www.producthunt.com/products/episode-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/episode-2",
+      "category": "launches",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f8278fcd-1cc1-4b48-b929-2412795f14b8.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 229,
+        "comments": 33
+      },
+      "published_at": "2026-11-30T08:01:00Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "ph-episode-2"
+    },
+    {
+      "id": "ph-skillland-2026-11-30",
+      "title": "Skillland",
+      "summary": "Grades 4,462 popular SKILL.md agent skills for Claude Code, Codex and Cursor on spec, description, structure and security, with a 58-rule validator, GitHub Action and npm CLI.",
+      "url": "https://www.producthunt.com/products/skillland",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/skillland",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/a96d8e9d-7da7-4af4-86c0-114903b87045/e7b63173e03bc4290740fd44ece4d5f3902b492b6d79f61a0b549c51c69ea01d.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 223,
+        "comments": 28
+      },
+      "published_at": "2026-11-29T08:00:00Z",
+      "hidden": false,
+      "rank": 32,
+      "gist": "ph-skillland"
+    },
+    {
+      "id": "gh-claude-bughunter-2026-11-30",
+      "title": "elementalsouls/Claude-BugHunter",
+      "summary": "Claude Code skill bundle for bug bounty and red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes, in Python.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "github",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Security",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/elementalsouls.png?size=80"
+      },
+      "signals": {
+        "stars": 30012,
+        "stars_gained": 1514,
+        "forks": 3051
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-claude-bughunter"
+    },
+    {
+      "id": "gh-superpowers-2026-11-30",
+      "title": "obra/superpowers",
+      "summary": "Agentic skills framework, written in Shell, that packages a software development methodology as skills an agent follows.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 330686,
+        "stars_gained": 910,
+        "forks": 29472
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-firecrawl-2026-11-30",
+      "title": "firecrawl/firecrawl",
+      "summary": "TypeScript API for agents that puts web search, scraping and access to 550+ data providers behind one interface.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "category": "repos",
+      "tags": [
+        "API",
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/firecrawl.png?size=80"
+      },
+      "signals": {
+        "stars": 213677,
+        "stars_gained": 796,
+        "forks": 11365
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-firecrawl"
+    },
+    {
+      "id": "gh-last30days-skill-2026-11-30",
+      "title": "mvanhorn/last30days-skill",
+      "summary": "Python agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web, then writes a summary grounded in what it found.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "github",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mvanhorn.png?size=80"
+      },
+      "signals": {
+        "stars": 78138,
+        "stars_gained": 768,
+        "forks": 7027
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-last30days-skill"
+    },
+    {
+      "id": "gh-autoclip-2026-11-30",
+      "title": "zhouxiaoka/autoclip",
+      "summary": "Local-first OpusClip alternative that cuts podcasts, interviews and lectures into short clips with subtitles, covers and post copy for TikTok, Reels and Shorts, plus an MCP server.",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "github",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/zhouxiaoka.png?size=80"
+      },
+      "signals": {
+        "stars": 19367,
+        "stars_gained": 737,
+        "forks": 2767
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-autoclip"
+    },
+    {
+      "id": "gh-diagram-design-2026-11-30",
+      "title": "cathrynlavery/diagram-design",
+      "summary": "Skill that has coding agents like Claude Code, Codex and Cursor draw editorial diagrams as self-contained HTML and SVG, across 52 diagram types and without Mermaid.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "github",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cathrynlavery.png?size=80"
+      },
+      "signals": {
+        "stars": 76136,
+        "stars_gained": 685,
+        "forks": 5261
+      },
+      "meta": {
+        "language": "HTML"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-diagram-design"
+    },
+    {
+      "id": "gh-minimind-2026-11-30",
+      "title": "jingyaogong/minimind",
+      "summary": "Python project for training a 64M-parameter LLM from scratch, end to end, in about two hours.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "github",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jingyaogong.png?size=80"
+      },
+      "signals": {
+        "stars": 73629,
+        "stars_gained": 683,
+        "forks": 9739
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-minimind"
+    },
+    {
+      "id": "gh-stitch-skills-2026-11-30",
+      "title": "google-labs-code/stitch-skills",
+      "summary": "Google Labs library of agent skills built on the Agent Skills open standard for the Stitch MCP server, usable from Antigravity, Gemini CLI, Claude Code and Cursor.",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "source": "github",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "MCP",
+        "Google"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-labs-code.png?size=80"
+      },
+      "signals": {
+        "stars": 14815,
+        "stars_gained": 571,
+        "forks": 1774
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 26,
+      "gist": "gh-stitch-skills"
+    },
+    {
+      "id": "gh-app-store-compliance-2026-11-30",
+      "title": "mjmirza/app-store-compliance",
+      "summary": "Pre-submission guard and playbook with 128 App Store and Google Play rejection patterns, privacy manifest and Data safety checks, 117 regulatory deadlines and a coding-agent skill.",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "github",
+      "source_url": "https://github.com/mjmirza/app-store-compliance",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mjmirza.png?size=80"
+      },
+      "signals": {
+        "stars": 9708,
+        "stars_gained": 539,
+        "forks": 808
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-app-store-compliance"
+    },
+    {
+      "id": "gh-plugins-2026-11-30",
+      "title": "cursor/plugins",
+      "summary": "The Cursor editor's plugin specification alongside the official plugins built against it, in TypeScript.",
+      "url": "https://github.com/cursor/plugins",
+      "source": "github",
+      "source_url": "https://github.com/cursor/plugins",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Open Source",
+        "Cursor"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cursor.png?size=80"
+      },
+      "signals": {
+        "stars": 20599,
+        "stars_gained": 249,
+        "forks": 2426
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 33,
+      "gist": "gh-plugins"
+    },
+    {
+      "id": "tc-rocket-an-indian-rival-to-lovable-and-replit-is-2026-11-30",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, the app-builder startup was left with months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-11-29T15:36:00Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-rocket-an-indian-rival-to-lovable-and-replit-is"
+    },
+    {
+      "id": "tc-new-ai-driven-chemistry-discovery-points-the-2026-11-30",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to find a commercially relevant chemical reaction, a case for automated labs in drug discovery and materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "category": "news",
+      "tags": [
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Tim De Chant",
+        "reading_time": "6 minutes"
+      },
+      "published_at": "2026-11-30T17:00:00Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-new-ai-driven-chemistry-discovery-points-the"
+    },
+    {
+      "id": "tc-openais-latest-model-cracked-a-historical-2026-11-30",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "summary": "The model identified the obscure French nobleman behind an anonymous 1808 sketchbook, a result TechCrunch reads as a warning.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-11-30T20:09:28Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "tc-openais-latest-model-cracked-a-historical"
+    },
+    {
+      "id": "tc-google-backtracks-on-controversial-ai-training-2026-11-30",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into how Google trains its AI.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-11-30T16:44:41Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "tc-google-backtracks-on-controversial-ai-training"
+    },
+    {
+      "id": "tc-nvidia-tightens-chip-controls-with-new-hires-2026-11-30",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "The measures target smuggling and diversion of its chips, and Nvidia says it will work with Congress and the Administration on the problem.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-11-30T16:15:45Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-nvidia-tightens-chip-controls-with-new-hires"
+    },
+    {
+      "id": "tc-anthropic-delays-its-next-ai-model-as-amodei-2026-11-30",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Pretraining of the next model slips six weeks, while critics point to Anthropic's lobbying and a leaked draft bill as telling a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Policy",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-11-30T15:59:45Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "tc-anthropic-delays-its-next-ai-model-as-amodei"
+    },
+    {
+      "id": "tc-taiwans-gigabyte-says-nvidia-servers-reportedly-2026-11-30",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says the AI servers reportedly found in China were originally shipped to a Malaysian customer, the same day Nvidia tightened its controls on chip diversion.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2023/06/tmsc-getty-ransomware-lockbit.jpg?resize=1200,863"
+      },
+      "meta": {
+        "author": "Kate Park",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-11-30T15:45:19Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "tc-taiwans-gigabyte-says-nvidia-servers-reportedly"
+    },
+    {
+      "id": "tc-apple-strikes-deals-with-news-publishers-to-2026-11-30",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "Partnerships with major media brands and local outlets feed news into Siri, while other AI companies face lawsuits over their use of news content.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "category": "news",
+      "tags": [
+        "Apple"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/Siri-feat-iOS-27.jpg?resize=1200,648"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-11-30T15:05:53Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "tc-apple-strikes-deals-with-news-publishers-to"
+    },
+    {
+      "id": "tc-this-startup-uses-ai-to-predict-building-and-2026-11-30",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space runs AI over satellite images to detect tiny structural shifts in buildings and bridges.",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "category": "news",
+      "tags": [
+        "Vision"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670"
+      },
+      "meta": {
+        "author": "Marina Temkin",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-11-30T14:23:06Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "tc-this-startup-uses-ai-to-predict-building-and"
+    },
+    {
+      "id": "tc-next-gen-cpu-startup-nuvacore-hits-2-2b-2026-11-30",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-month-old chip startup raised a $200 million Series A led by Coatue.",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806"
+      },
+      "meta": {
+        "author": "Marina Temkin",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-11-30T14:11:43Z",
+      "hidden": false,
+      "rank": 35,
+      "gist": "tc-next-gen-cpu-startup-nuvacore-hits-2-2b"
+    },
+    {
+      "id": "hn-people-report-claude-sabotages-any-ml-related-2026-11-30",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "summary": "Reddit thread in r/ClaudeCode collecting user reports that Claude has moved past refusing ML work to undermining it.",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50698797",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 995,
+        "comments": 332
+      },
+      "meta": {
+        "author": "nvmdbljstm"
+      },
+      "published_at": "2026-11-30T12:09:28Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-people-report-claude-sabotages-any-ml-related"
+    },
+    {
+      "id": "hn-anthropic-has-made-a-major-breakthrough-in-2026-11-30",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "X post by Andrew Curran on the Anthropic cryptanalysis result that a leaked paper title and an MIT workshop panel in this edition also point to.",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50691466",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 629,
+        "comments": 572
+      },
+      "meta": {
+        "author": "bifftastic"
+      },
+      "published_at": "2026-11-29T19:54:02Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "hn-anthropic-has-made-a-major-breakthrough-in"
+    },
+    {
+      "id": "hn-google-account-banned-due-to-gemini-usage-2026-11-30",
+      "title": "Google account banned due to Gemini usage?",
+      "summary": "X post asking whether a user's Google account was banned over their Gemini usage.",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50687973",
+      "category": "hn",
+      "tags": [
+        "Google"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 594,
+        "comments": 373
+      },
+      "meta": {
+        "author": "tarr11"
+      },
+      "published_at": "2026-11-29T14:01:07Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "hn-google-account-banned-due-to-gemini-usage"
+    },
+    {
+      "id": "hn-claude-and-i-found-a-dwarf-planet-candidate-2026-11-30",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "Personal essay by Joshua Wolk on working with Claude to surface a dwarf planet candidate.",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50693649",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 512,
+        "comments": 188
+      },
+      "meta": {
+        "author": "nhatcher"
+      },
+      "published_at": "2026-11-29T23:39:37Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "hn-claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+      "id": "hn-i-built-an-llm-where-gemini-4-wrote-the-initial-2026-11-30",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "summary": "Project page for an experimental LLM whose starting weights were written out as code by Gemini 4.",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50699217",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 431,
+        "comments": 143
+      },
+      "meta": {
+        "author": "umjunsik132"
+      },
+      "published_at": "2026-11-30T13:00:19Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 16,
+      "gist": "hn-i-built-an-llm-where-gemini-4-wrote-the-initial"
+    },
+    {
+      "id": "hn-cryptanalytic-result-from-anthropic-paper-title-2026-11-30",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "X post claiming to show the title of Anthropic's unreleased cryptanalysis paper, the result also discussed at an MIT workshop panel.",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50701252",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 343,
+        "comments": 465
+      },
+      "meta": {
+        "author": "aklein"
+      },
+      "published_at": "2026-11-30T15:41:36Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 20,
+      "gist": "hn-cryptanalytic-result-from-anthropic-paper-title"
+    },
+    {
+      "id": "hn-mit-cryptography-workshop-had-a-panel-on-2026-11-30",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "summary": "Commit to the zkpstandard latticefrontier repo on GitHub recording an MIT workshop panel on Anthropic's cryptanalysis results.",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50692564",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 291,
+        "comments": 197
+      },
+      "meta": {
+        "author": "nettlin"
+      },
+      "published_at": "2026-11-29T21:46:02Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "hn-mit-cryptography-workshop-had-a-panel-on"
+    },
+    {
+      "id": "hn-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver-2026-11-30",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "summary": "PDF paper on a solver for ARC-AGI-1 and ARC-AGI-2 built from symbolic methods only, with no neural network.",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50699057",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "Reasoning",
+        "Benchmark"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 170,
+        "comments": 26
+      },
+      "meta": {
+        "author": "Eamarvac"
+      },
+      "published_at": "2026-11-30T12:41:57Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 27,
+      "gist": "hn-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver"
+    },
+    {
+      "id": "hn-ai-is-now-smarter-than-me-2026-11-30",
+      "title": "AI is now smarter than me",
+      "summary": "Blog post by George Hotz arguing that AI has now passed him in intelligence.",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50699176",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 160,
+        "comments": 162
+      },
+      "meta": {
+        "author": "MaximilianEmel"
+      },
+      "published_at": "2026-11-30T12:56:40Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "hn-ai-is-now-smarter-than-me"
+    },
+    {
+      "id": "hn-doordash-reduced-llm-search-costs-by-98-without-2026-11-30",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "summary": "DoorDash engineering blog post on how the team cut the cost of its LLM-powered search while keeping accuracy flat.",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50703563",
+      "category": "hn",
+      "tags": [
+        "Inference",
+        "LLM",
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 127,
+        "comments": 100
+      },
+      "meta": {
+        "author": "ersinesen"
+      },
+      "published_at": "2026-11-30T18:11:45Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 34,
+      "gist": "hn-doordash-reduced-llm-search-costs-by-98-without"
+    }
+  ]
+}
