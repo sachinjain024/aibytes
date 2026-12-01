@@ -5,7 +5,7 @@
   "counts": {
     "launches": 5,
     "repos": 10,
-    "news": 10,
+    "news": 11,
     "hn": 10
   },
   "items": [
@@ -31,7 +31,7 @@
       },
       "published_at": "2026-11-30T08:00:00Z",
       "hidden": false,
-      "rank": 4,
+      "rank": 5,
       "gist": "ph-fere-ai-2-0"
     },
     {
@@ -55,7 +55,7 @@
       },
       "published_at": "2026-11-30T08:01:00Z",
       "hidden": false,
-      "rank": 11,
+      "rank": 12,
       "gist": "ph-episode-2"
     },
     {
@@ -81,7 +81,7 @@
       },
       "published_at": "2026-11-30T08:01:00Z",
       "hidden": false,
-      "rank": 18,
+      "rank": 19,
       "gist": "ph-fastn-2"
     },
     {
@@ -106,7 +106,7 @@
       },
       "published_at": "2026-11-30T08:01:00Z",
       "hidden": false,
-      "rank": 25,
+      "rank": 26,
       "gist": "ph-aeosome-2"
     },
     {
@@ -132,7 +132,7 @@
       },
       "published_at": "2026-11-30T08:01:00Z",
       "hidden": false,
-      "rank": 32,
+      "rank": 33,
       "gist": "ph-mai-cyber-2-flash-2"
     },
     {
@@ -190,7 +190,7 @@
         "language": "Shell"
       },
       "hidden": false,
-      "rank": 5,
+      "rank": 6,
       "gist": "gh-superpowers"
     },
     {
@@ -219,7 +219,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 8,
+      "rank": 9,
       "gist": "gh-firecrawl"
     },
     {
@@ -247,7 +247,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 12,
+      "rank": 13,
       "gist": "gh-last30days-skill"
     },
     {
@@ -276,7 +276,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 15,
+      "rank": 16,
       "gist": "gh-autoclip"
     },
     {
@@ -304,7 +304,7 @@
         "language": "HTML"
       },
       "hidden": false,
-      "rank": 19,
+      "rank": 20,
       "gist": "gh-diagram-design"
     },
     {
@@ -332,7 +332,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 22,
+      "rank": 23,
       "gist": "gh-minimind"
     },
     {
@@ -362,7 +362,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 26,
+      "rank": 27,
       "gist": "gh-stitch-skills"
     },
     {
@@ -391,7 +391,7 @@
         "language": "Shell"
       },
       "hidden": false,
-      "rank": 29,
+      "rank": 30,
       "gist": "gh-app-store-compliance"
     },
     {
@@ -419,8 +419,28 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 33,
+      "rank": 34,
       "gist": "gh-plugins"
+    },
+    {
+      "id": "hn-cursor-becomes-grok-build-2026-12-01",
+      "title": "Cursor becomes Grok Build",
+      "summary": "SpaceX renames Cursor to Grok Build, rewrites its Agents Window for 3-10x speed, and asks teams to tag @Build from 7 December.",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50703885",
+      "category": "news",
+      "tags": [
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://aibytes.io/gist-images/hn-cursor-becomes-grok-build.jpg"
+      },
+      "published_at": "2026-11-30T18:34:46Z",
+      "hidden": false,
+      "gist": "hn-cursor-becomes-grok-build",
+      "rank": 3
     },
     {
       "id": "tc-new-ai-driven-chemistry-discovery-points-the-2026-12-01",
@@ -443,7 +463,7 @@
       },
       "published_at": "2026-11-30T17:00:00Z",
       "hidden": false,
-      "rank": 3,
+      "rank": 4,
       "gist": "tc-new-ai-driven-chemistry-discovery-points-the"
     },
     {
@@ -468,7 +488,7 @@
       },
       "published_at": "2026-11-30T13:47:50Z",
       "hidden": false,
-      "rank": 7,
+      "rank": 8,
       "gist": "tc-amazon-launches-ai-native-docs-sheets-and"
     },
     {
@@ -493,7 +513,7 @@
       },
       "published_at": "2026-12-01T08:30:00Z",
       "hidden": false,
-      "rank": 10,
+      "rank": 11,
       "gist": "tc-india-leads-sokets-27m-round-after-vcs-balked"
     },
     {
@@ -517,7 +537,7 @@
       },
       "published_at": "2026-12-01T08:00:00Z",
       "hidden": false,
-      "rank": 14,
+      "rank": 15,
       "gist": "tc-ai-rollup-startup-aries-global-lands-500m-in"
     },
     {
@@ -543,7 +563,7 @@
       },
       "published_at": "2026-11-30T21:17:40Z",
       "hidden": false,
-      "rank": 17,
+      "rank": 18,
       "gist": "tc-openai-echoes-anthropics-call-to-pace-ai-minus"
     },
     {
@@ -568,7 +588,7 @@
       },
       "published_at": "2026-11-30T20:09:28Z",
       "hidden": false,
-      "rank": 21,
+      "rank": 22,
       "gist": "tc-openais-latest-model-cracked-a-historical"
     },
     {
@@ -594,7 +614,7 @@
       },
       "published_at": "2026-11-30T16:44:41Z",
       "hidden": false,
-      "rank": 24,
+      "rank": 25,
       "gist": "tc-google-backtracks-on-controversial-ai-training"
     },
     {
@@ -619,7 +639,7 @@
       },
       "published_at": "2026-11-30T16:15:45Z",
       "hidden": false,
-      "rank": 28,
+      "rank": 29,
       "gist": "tc-nvidia-tightens-chip-controls-with-new-hires"
     },
     {
@@ -645,7 +665,7 @@
       },
       "published_at": "2026-11-30T15:59:45Z",
       "hidden": false,
-      "rank": 31,
+      "rank": 32,
       "gist": "tc-anthropic-delays-its-next-ai-model-as-amodei"
     },
     {
@@ -670,7 +690,7 @@
       },
       "published_at": "2026-11-30T15:45:19Z",
       "hidden": false,
-      "rank": 35,
+      "rank": 36,
       "gist": "tc-taiwans-gigabyte-says-nvidia-servers-reportedly"
     },
     {
@@ -725,7 +745,7 @@
       "published_at": "2026-11-30T22:55:32Z",
       "hidden": false,
       "front_page": true,
-      "rank": 6,
+      "rank": 7,
       "gist": "hn-initial-assessment-of-anthropic-s-findings-on"
     },
     {
@@ -752,7 +772,7 @@
       },
       "published_at": "2026-11-30T15:41:36Z",
       "hidden": false,
-      "rank": 9,
+      "rank": 10,
       "gist": "hn-cryptanalytic-result-from-anthropic-paper-title"
     },
     {
@@ -778,7 +798,7 @@
       },
       "published_at": "2026-11-30T13:00:19Z",
       "hidden": false,
-      "rank": 13,
+      "rank": 14,
       "gist": "hn-i-built-an-llm-where-gemini-4-wrote-the-initial"
     },
     {
@@ -805,7 +825,7 @@
       "published_at": "2026-11-30T19:48:01Z",
       "hidden": false,
       "front_page": true,
-      "rank": 16,
+      "rank": 17,
       "gist": "hn-crowdgpt-a-collaboratively-trained-ai"
     },
     {
@@ -831,7 +851,7 @@
       },
       "published_at": "2026-11-30T12:56:40Z",
       "hidden": false,
-      "rank": 20,
+      "rank": 21,
       "gist": "hn-ai-is-now-smarter-than-me"
     },
     {
@@ -860,7 +880,7 @@
       "published_at": "2026-11-30T18:49:06Z",
       "hidden": false,
       "front_page": true,
-      "rank": 23,
+      "rank": 24,
       "gist": "hn-people-must-remain-in-control-of-the-future"
     },
     {
@@ -889,7 +909,7 @@
       "published_at": "2026-11-30T18:11:45Z",
       "hidden": false,
       "front_page": true,
-      "rank": 27,
+      "rank": 28,
       "gist": "hn-doordash-reduced-llm-search-costs-by-98-without"
     },
     {
@@ -917,7 +937,7 @@
       },
       "published_at": "2026-11-30T12:41:57Z",
       "hidden": false,
-      "rank": 30,
+      "rank": 31,
       "gist": "hn-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver"
     },
     {
@@ -946,7 +966,7 @@
       "published_at": "2026-11-30T22:27:19Z",
       "hidden": false,
       "front_page": true,
-      "rank": 34,
+      "rank": 35,
       "gist": "hn-homomorphic-encrypted-llama-3-1-8b-at-1-7"
     }
   ]

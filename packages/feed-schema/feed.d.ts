@@ -356,6 +356,13 @@ export interface XPreview {
   media: "none" | "image" | "video" | "gif" | "link";
 }
 
+/** An image shown full width under the lede. Opt-in and set by hand (AIB-167e). */
+export interface GistFigure {
+  url: string;
+  /** 1 to 200 chars. */
+  alt: string;
+}
+
 /** One gist: `content/gists/<slug>.json`. */
 export interface Gist {
   schema_version: SchemaVersion;
@@ -383,6 +390,8 @@ export interface Gist {
   front_page?: true;
   /** x_post only, and required there. */
   preview?: XPreview;
+  /** Never on an x_post. Absent on almost every gist. */
+  figure?: GistFigure;
   /** 1 to 8. */
   links: GistLink[];
   /** At least one. The gist is shown while any of these items is visible. */

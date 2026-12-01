@@ -289,6 +289,23 @@ class TestKindAgreement(unittest.TestCase):
         self.assertTrue(any("front_page" in p for p in problems(hn_gist(front_page=False))))
         self.assertTrue(any("front_page" in p for p in problems(repo_gist(front_page=True))))
 
+    def test_a_figure_is_an_optional_url_and_alt(self):
+        # AIB-167e: an opt-in image under the lede, set by hand.
+        figure = {"url": "https://aibytes.io/gist-images/tinyeval.jpg", "alt": "The launch post on X"}
+        self.assertEqual(problems(hn_gist(figure=figure)), [])
+        self.assertEqual(problems(news_gist(figure=figure)), [])
+        for bad in ("not an object", {"url": "https://aibytes.io/x.jpg"}, {"alt": "No url"},
+                    {"url": "ftp://aibytes.io/x.jpg", "alt": "Bad scheme"},
+                    {"url": "https://aibytes.io/x.jpg", "alt": ""},
+                    {"url": "https://aibytes.io/x.jpg", "alt": "x" * (gc.FIGURE_ALT_MAX + 1)},
+                    {"url": "https://aibytes.io/x.jpg", "alt": "Caption", "caption": "unknown key"}):
+            with self.subTest(figure=bad):
+                self.assertTrue(any("figure" in p for p in problems(hn_gist(figure=bad))))
+
+    def test_an_x_post_has_no_figure(self):
+        figure = {"url": "https://aibytes.io/gist-images/post.jpg", "alt": "A post"}
+        self.assertTrue(any("figure" in p for p in problems(x_gist(figure=figure))))
+
 
 class TestSections(unittest.TestCase):
     def test_full_gists_need_key_points(self):
@@ -555,6 +572,8 @@ class TestSchemaAgrees(unittest.TestCase):
         self.assertEqual(props["tags"]["maxItems"], contract.MAX_TAGS)
         self.assertEqual(self.defs["httpUrl"]["pattern"], contract.URL_RE.pattern)
         self.assertEqual(self.defs["preview"]["properties"]["text"]["maxLength"], gc.PREVIEW_TEXT_MAX)
+        self.assertEqual(sorted(self.defs["figure"]["required"]), sorted(gc.FIGURE_REQUIRED))
+        self.assertEqual(self.defs["figure"]["properties"]["alt"]["maxLength"], gc.FIGURE_ALT_MAX)
         points = self.defs["section_key_points"]["properties"]["points"]
         self.assertEqual((points["minItems"], points["maxItems"], points["items"]["maxLength"]),
                          (gc.KEY_POINTS_MIN, gc.KEY_POINTS_MAX, gc.POINT_MAX))

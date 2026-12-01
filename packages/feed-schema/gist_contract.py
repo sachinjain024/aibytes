@@ -27,7 +27,7 @@ GIST_REQUIRED = ("schema_version", "slug", "kind", "title", "url", "source_url",
                  "image", "depth", "sections", "links", "appearances", "created_at",
                  "updated_at")
 GIST_OPTIONAL = ("source", "category", "lede", "stats", "stats_as_of", "front_page",
-                 "preview")
+                 "preview", "figure")
 
 KINDS = ("news", "hn", "repo", "launch", "x_post")
 DEPTHS = ("full", "brief", "preview")
@@ -92,6 +92,11 @@ X_MEDIA = ("none", "image", "video", "gif", "link")
 PREVIEW_TEXT_MAX = 4000
 PREVIEW_NAME_MAX = 100
 
+# An image shown full width on the gist, under the lede (AIB-167e). Opt-in and
+# set by hand: the run never writes one, and a repeat keeps it. Not on x_post.
+FIGURE_REQUIRED = ("url", "alt")
+FIGURE_ALT_MAX = 200
+
 APPEARANCE_KEYS = ("item_id", "edition_date", "issue_slug")
 
 # content/gists/index.json
@@ -142,6 +147,8 @@ def gist_problems(gist, *, tag_names=None):
     found += contract._tag_problems(gist.get("tags"), tag_names)
     found += contract._image_problems(gist.get("image"))
     found += _kind_problems(gist, kind, depth)
+    if "figure" in gist:
+        found += _figure_problems(gist["figure"])
 
     if "lede" in gist:
         lede = gist["lede"]
@@ -168,7 +175,7 @@ def gist_problems(gist, *, tag_names=None):
 def _kind_problems(gist, kind, depth):
     found = []
     if kind == "x_post":
-        for key in ("source", "category", "front_page"):
+        for key in ("source", "category", "front_page", "figure"):
             if key in gist:
                 found.append(f"{key} is not allowed on an x_post")
         if depth is not None and depth != "preview":
@@ -194,6 +201,17 @@ def _kind_problems(gist, kind, depth):
             found.append("front_page is for hn gists only")
     if "front_page" in gist and gist["front_page"] is not True:
         found.append("front_page must be true, or absent")
+    return found
+
+
+def _figure_problems(figure):
+    if not isinstance(figure, dict):
+        return ["figure must be an object"]
+    found = [f"figure: {line}" for line in contract._missing(figure, FIGURE_REQUIRED)]
+    found += [f"figure: unknown key: {key}" for key in figure if key not in FIGURE_REQUIRED]
+    if "url" in figure and not _is_url(figure["url"]):
+        found.append(f"figure: url {figure['url']!r} must be an http(s) URL")
+    found += [f"figure: {line}" for line in _text_problems(figure, "alt", FIGURE_ALT_MAX)]
     return found
 
 
