@@ -15,7 +15,7 @@ const jsonForScript = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
  * `html` with its <title> and description replaced and canonical + OG tags added,
  * and a robots tag, an og:image and a JSON-LD block if given.
  */
-export function withHead(html, { title, description, url, robots, image, jsonLd }) {
+export function withHead(html, { title, description, url, robots, image, imageAlt, largeImage, jsonLd }) {
   const tags = [
     ...(robots ? [`<meta name="robots" content="${escape(robots)}" />`] : []),
     `<link rel="canonical" href="${escape(url)}" />`,
@@ -25,7 +25,8 @@ export function withHead(html, { title, description, url, robots, image, jsonLd 
     `<meta property="og:description" content="${escape(description)}" />`,
     `<meta property="og:url" content="${escape(url)}" />`,
     ...(image ? [`<meta property="og:image" content="${escape(image)}" />`] : []),
-    `<meta name="twitter:card" content="summary" />`,
+    ...(image && imageAlt ? [`<meta property="og:image:alt" content="${escape(imageAlt)}" />`] : []),
+    `<meta name="twitter:card" content="${image && largeImage ? "summary_large_image" : "summary"}" />`,
     ...(jsonLd ? [`<script type="application/ld+json">${jsonForScript(jsonLd)}</script>`] : []),
   ].join("\n    ");
   return html
@@ -93,7 +94,14 @@ export function gistHead(gist) {
   const title = `${gist.title} · aiBytes_`;
   const description = cutAtWord(gist.lede ?? `${gist.preview?.author_name} on X: ${gist.preview?.text}`);
   const head = { title, description, url };
-  if (gist.image?.url) head.image = gist.image.url;
+  // The share preview: a figure first (AIB-167e), else the item's image. A figure
+  // or a thumbnail is a picture worth showing large; a logo or avatar stays the
+  // small square beside the text.
+  if (gist.figure?.url && gist.kind !== "x_post") {
+    Object.assign(head, { image: gist.figure.url, imageAlt: gist.figure.alt, largeImage: true });
+  } else if (gist.image?.url) {
+    Object.assign(head, { image: gist.image.url, largeImage: gist.image.type === "thumbnail" });
+  }
   if (gist.depth !== "full") return { ...head, robots: "noindex" };
   return {
     ...head,

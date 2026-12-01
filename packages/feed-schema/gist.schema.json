@@ -124,6 +124,9 @@
     "preview": {
       "$ref": "#/$defs/preview"
     },
+    "figure": {
+      "$ref": "#/$defs/figure"
+    },
     "links": {
       "type": "array",
       "minItems": 1,
@@ -530,6 +533,25 @@
             "gif",
             "link"
           ]
+        }
+      }
+    },
+    "figure": {
+      "type": "object",
+      "description": "An image shown full width under the lede. Opt-in, set by hand; never on an x_post (AIB-167e).",
+      "required": [
+        "url",
+        "alt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "$ref": "#/$defs/httpUrl"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
         }
       }
     },

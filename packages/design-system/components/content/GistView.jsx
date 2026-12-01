@@ -63,6 +63,28 @@ function Section({ section }) {
   }
 }
 
+// An opt-in image under the lede (AIB-167e): set by hand on the rare gist whose
+// picture carries the story, such as an announcement screenshot. Ledger keeps
+// images to small accents everywhere else; docs/decisions/product/AIB-167e-gist-figure.md.
+function Figure({ figure }) {
+  return (
+    <figure className="gist-figure">
+      <img src={figure.url} alt={figure.alt} loading="lazy" decoding="async" />
+    </figure>);
+}
+
+// Links whose role is "source": further reading behind the destination and the
+// discussion, listed by their own titles.
+function References({ links }) {
+  if (!links.length) return null;
+  return (
+    <section className="gist-sec gist-refs">
+      <h3>References</h3>
+      <ul>{links.map((link) => (
+        <li key={link.url}><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a></li>))}</ul>
+    </section>);
+}
+
 function XPost({ gist }) {
   const post = gist.preview;
   return (
@@ -79,6 +101,7 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
   const destination = gist.links.find((l) => l.role === "destination");
   const discussion = gist.links.find((l) => l.role === "discussion");
   const buttons = [destination, discussion].filter(Boolean);
+  const references = gist.links.filter((l) => l.role === "source");
   const hasImage = gist.kind !== "x_post";
   const sourceName = gist.source ? SOURCE_NAMES[gist.source] : "X";
   return (
@@ -98,6 +121,7 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
       </header>
 
       {gist.kind === "x_post" ? <XPost gist={gist} /> : <p className="gist-lede">{gist.lede}</p>}
+      {gist.figure && gist.kind !== "x_post" && <Figure figure={gist.figure} />}
       {gist.depth === "brief" && <p className="gist-briefnote">This is the short gist. The source could not be read when the edition was built.</p>}
       <Stats gist={gist} />
       {gist.sections.map((section) => <Section key={section.key} section={section} />)}
@@ -105,6 +129,7 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
       <div className="gist-cta" aria-label="Sources">
         {buttons.map((link, i) => <SourceButton key={link.url} link={link} primary={i === 0} />)}
       </div>
+      <References links={references} />
       <section className="gist-sec gist-seen">
         <h3>Appeared in</h3>
         <p>{gist.appearances.map((a, i) => {

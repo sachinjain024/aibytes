@@ -188,3 +188,21 @@ test('date and number helpers are pure and stable', () => {
   assert.deepEqual(statCells('news', { points: 3 }, AS_OF), []);
   assert.deepEqual(statCells('launch', { upvotes: 5 }, AS_OF), [['Upvotes', '5']]);
 });
+test('a figure draws full width under the lede and above the stats, and only when the gist has one (AIB-167e)', () => {
+  const figure = { url: 'https://aibytes.io/gist-images/fixture.jpg', alt: 'The announcement post' };
+  const html = render({ ...hn, figure });
+  const at = html.indexOf('class="gist-figure"');
+  assert.ok(at > html.indexOf('class="gist-lede"') && at < html.indexOf('class="gist-sec gist-stats"'));
+  assert.match(html, /<figure class="gist-figure"><img src="https:\/\/aibytes\.io\/gist-images\/fixture\.jpg" alt="The announcement post"/);
+  assert.doesNotMatch(render(hn), /gist-figure/);
+  assert.doesNotMatch(render({ ...xpost, figure }), /gist-figure/);
+});
+test('source links are listed by title under References, after the buttons; none means no heading', () => {
+  const extra = { role: 'source', title: 'The launch post on X', url: 'https://x.com/fixture/status/9' };
+  const html = render({ ...hn, links: [...hn.links, extra] });
+  const refs = html.indexOf('<h3>References</h3>');
+  assert.ok(refs > html.indexOf('class="gist-cta"') && refs < html.indexOf('<h3>Appeared in</h3>'));
+  assert.match(html, /<a href="https:\/\/x\.com\/fixture\/status\/9" target="_blank" rel="noopener noreferrer">The launch post on X<\/a>/);
+  assert.equal((html.match(/x\.com\/fixture\/status\/9/g) || []).length, 1, 'a source link is not also a button');
+  assert.doesNotMatch(render(hn), /References/);
+});

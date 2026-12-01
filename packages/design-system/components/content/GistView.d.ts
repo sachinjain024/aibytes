@@ -20,10 +20,12 @@ export interface Gist {
   stats_as_of?: string;
   front_page?: true;
   preview?: { author_name: string; author_handle: string; posted_on: string; text: string };
+  /** opt-in image under the lede, set by hand; never on an x_post */
+  figure?: { url: string; alt: string };
   links: Array<{ role: "destination" | "discussion" | "source"; title: string; url: string }>;
   appearances: Array<{ item_id: string; edition_date?: string; issue_slug?: string }>;
 }
-/** The one view the gist panel and the gist page both render: source and first-covered kicker, the item's image (or the source mark) before the title, a small Source button, the lede, a stats grid headed "STATS (As of 6 Nov 2026)", the sections for its kind, closing Source and discussion buttons, "Appeared in", then an actions slot. It takes the gist file and nothing else, and renders on a server with no window.
+/** The one view the gist panel and the gist page both render: source and first-covered kicker, the item's image (or the source mark) before the title, a small Source button, the lede, an optional full-width figure, a stats grid headed "STATS (As of 6 Nov 2026)", the sections for its kind, closing Source and discussion buttons, a References list of the source links, "Appeared in", then an actions slot. It takes the gist file and nothing else, and renders on a server with no window.
  * @startingPoint section="Components" subtitle="Gist view" viewport="520x760"
  */
 export interface GistViewProps {

@@ -151,3 +151,22 @@ test("nothing from a gist can break out of the head", () => {
   assert.doesNotMatch(block, /<\/script|<!--|<(?!\\)/);
   assert.equal(JSON.parse(block).headline, nasty.title);
 });
+
+test("a thumbnail is a large share card; a logo or avatar stays the small one", () => {
+  const thumb = withHead(SHELL, gistHead({ ...GIST, image: { type: "thumbnail", url: "https://techcrunch.com/a.jpg" } }));
+  assert.match(thumb, /<meta property="og:image" content="https:\/\/techcrunch\.com\/a\.jpg" \/>/);
+  assert.match(thumb, /<meta name="twitter:card" content="summary_large_image" \/>/);
+  for (const type of ["logo", "avatar"]) {
+    const small = withHead(SHELL, gistHead({ ...GIST, image: { type, url: "https://ph-files.imgix.net/a.png" } }));
+    assert.match(small, /<meta name="twitter:card" content="summary" \/>/, type);
+  }
+});
+
+test("a figure wins the share preview, with its alt text, as a large card (AIB-167e)", () => {
+  const figure = { url: "https://aibytes.io/gist-images/a.jpg", alt: "The announcement post" };
+  const html = withHead(SHELL, gistHead({ ...GIST, image: { type: "logo", url: "https://ph-files.imgix.net/a.png" }, figure }));
+  assert.match(html, /<meta property="og:image" content="https:\/\/aibytes\.io\/gist-images\/a\.jpg" \/>/);
+  assert.match(html, /<meta property="og:image:alt" content="The announcement post" \/>/);
+  assert.match(html, /<meta name="twitter:card" content="summary_large_image" \/>/);
+  assert.doesNotMatch(html, /ph-files/);
+});
