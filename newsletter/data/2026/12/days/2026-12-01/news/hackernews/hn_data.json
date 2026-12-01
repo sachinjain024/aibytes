@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-01",
+  "window": {
+    "after": "2026-11-30",
+    "before": "2026-12-02"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 14,
+  "poolCount": 62,
+  "stories": [
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "type": "story",
+      "points": 1064,
+      "num_comments": 358,
+      "author": "nvmdbljstm",
+      "created_at": "2026-11-30T12:09:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50698797",
+      "front_page": false
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "type": "story",
+      "points": 617,
+      "num_comments": 319,
+      "author": "nwcs",
+      "created_at": "2026-11-30T22:55:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50707834",
+      "front_page": true
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "type": "story",
+      "points": 548,
+      "num_comments": 754,
+      "author": "aklein",
+      "created_at": "2026-11-30T15:41:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50701252",
+      "front_page": false
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "type": "story",
+      "points": 511,
+      "num_comments": 172,
+      "author": "umjunsik132",
+      "created_at": "2026-11-30T13:00:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50699217",
+      "front_page": false
+    },
+    {
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "type": "story",
+      "points": 450,
+      "num_comments": 170,
+      "author": "Vxtzq",
+      "created_at": "2026-11-30T19:48:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50705136",
+      "front_page": true
+    },
+    {
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "type": "story",
+      "points": 242,
+      "num_comments": 245,
+      "author": "MaximilianEmel",
+      "created_at": "2026-11-30T12:56:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50699176",
+      "front_page": false
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "type": "story",
+      "points": 241,
+      "num_comments": 377,
+      "author": "j4mie",
+      "created_at": "2026-11-30T18:49:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50704063",
+      "front_page": true
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "type": "story",
+      "points": 219,
+      "num_comments": 183,
+      "author": "ersinesen",
+      "created_at": "2026-11-30T18:11:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50703563",
+      "front_page": true
+    },
+    {
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "type": "story",
+      "points": 194,
+      "num_comments": 28,
+      "author": "Eamarvac",
+      "created_at": "2026-11-30T12:41:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50699057",
+      "front_page": false
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "type": "story",
+      "points": 178,
+      "num_comments": 76,
+      "author": "solyin",
+      "created_at": "2026-11-30T22:27:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50707490",
+      "front_page": true
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-01",
+  "items": {
+    "ph-fere-ai-2-0-2026-12-01": {
+      "summary": "Pre-built agents trade US stocks, ETFs or crypto from a USDC-funded Coinbase wallet, each with a plain-language strategy, backtest history and automatic stop loss.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-episode-2-2026-12-01": {
+      "summary": "Turns a URL, Figma file, Claude Design export or prompt into editable landing pages and ads, then A/B/C tests them on live traffic and calls a winner at 95% confidence.",
+      "tags": ["Launch"]
+    },
+    "ph-fastn-2-2026-12-01": {
+      "summary": "Embeds 1,000+ customer-configurable integrations in a SaaS app, with agents that build new ones on request and write fixes for your approval when an upstream API changes.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-aeosome-2-2026-12-01": {
+      "summary": "Checks whether AI assistants recommend a Shopify or WooCommerce product, audits what holds it back, suggests fixes and re-checks after each one.",
+      "tags": ["LLM", "Launch"]
+    },
+    "ph-mai-cyber-2-flash-2-2026-12-01": {
+      "summary": "Finds vulnerabilities and investigates threats with 4x MAI Cyber 1.1 Flash's context, at $0.10/$0.50 per million tokens, and ships only inside Microsoft security products.",
+      "tags": ["Model Release", "Security", "Microsoft"]
+    },
+    "gh-claude-bughunter-2026-12-01": {
+      "summary": "Claude Code skill bundle for bug bounty and external red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "tags": ["Open Source", "Claude Code", "Security"]
+    },
+    "gh-superpowers-2026-12-01": {
+      "summary": "Agentic skills framework, written mostly in Shell, paired with a software development methodology for agents to follow.",
+      "tags": ["Framework", "Agents", "Open Source"]
+    },
+    "gh-firecrawl-2026-12-01": {
+      "summary": "TypeScript infrastructure that gives agents access to the live web plus Alexandria, Firecrawl's library covering what the web does not.",
+      "tags": ["Open Source", "Agents", "RAG"]
+    },
+    "gh-last30days-skill-2026-12-01": {
+      "summary": "Python agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a summary grounded in what it found.",
+      "tags": ["Open Source", "Agents"]
+    },
+    "gh-autoclip-2026-12-01": {
+      "summary": "Local-first Python desktop tool and MCP server that cuts podcasts, interviews and courses into short clips with subtitles, covers and post copy, as an open OpusClip alternative.",
+      "tags": ["Open Source", "Video", "MCP"]
+    },
+    "gh-diagram-design-2026-12-01": {
+      "summary": "Skill for Claude Code, Codex, Copilot, Cursor and other coding agents that renders 52 editorial diagram types as self-contained HTML and SVG instead of Mermaid.",
+      "tags": ["Open Source", "Agents"]
+    },
+    "gh-minimind-2026-12-01": {
+      "summary": "Python codebase for training a 64M-parameter language model from scratch in about two hours.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "gh-stitch-skills-2026-12-01": {
+      "summary": "Google Labs library of Agent Skills for the Stitch MCP server, built to the open standard so Antigravity, Gemini CLI, Claude Code and Cursor can load them.",
+      "tags": ["Open Source", "Google", "MCP", "Agents"]
+    },
+    "gh-app-store-compliance-2026-12-01": {
+      "summary": "Shell pre-submission guard and playbook covering 128 App Store and Google Play rejection patterns, privacy manifest checks and 117 regulatory deadlines, plus a coding-agent skill.",
+      "tags": ["Open Source", "Dev Tool", "Policy"]
+    },
+    "gh-plugins-2026-12-01": {
+      "summary": "The specification for Cursor's plugin format, alongside the plugins Cursor publishes itself, in TypeScript.",
+      "tags": ["Cursor", "Dev Tool"]
+    },
+    "tc-new-ai-driven-chemistry-discovery-points-the-2026-12-01": {
+      "summary": "Google and Molecule.one used AI to find a commercially relevant chemical reaction, a test case for automated labs in drug discovery and materials science.",
+      "tags": ["Google"]
+    },
+    "tc-amazon-launches-ai-native-docs-sheets-and-2026-12-01": {
+      "summary": "AWS says the built-in agents, called Quick, can take an active role in the new document, spreadsheet and presentation apps.",
+      "tags": ["Agents", "Launch"]
+    },
+    "tc-india-leads-sokets-27m-round-after-vcs-balked-2026-12-01": {
+      "summary": "Soket AI is already in talks to raise over $200M more toward a trillion-parameter model it aims to build in 2027.",
+      "tags": ["Funding", "LLM"]
+    },
+    "tc-ai-rollup-startup-aries-global-lands-500m-in-2026-12-01": {
+      "summary": "Aries buys established software companies and overhauls them with AI, and plans to use the capital to pursue much larger deals.",
+      "tags": ["Funding"]
+    },
+    "tc-openai-echoes-anthropics-call-to-pace-ai-minus-2026-12-01": {
+      "summary": "Hours after Dario Amodei proposed laws to pace AI, Sam Altman and Greg Brockman called for superintelligence limits with no government role or enforcement.",
+      "tags": ["OpenAI", "Policy", "Safety"]
+    },
+    "tc-openais-latest-model-cracked-a-historical-2026-12-01": {
+      "summary": "The model identified the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "tags": ["OpenAI", "LLM"]
+    },
+    "tc-google-backtracks-on-controversial-ai-training-2026-12-01": {
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into how Google trains its AI.",
+      "tags": ["Google", "Privacy", "Policy"]
+    },
+    "tc-nvidia-tightens-chip-controls-with-new-hires-2026-12-01": {
+      "summary": "Nvidia says it will work with Congress and the Administration to combat smuggling and diversion of its AI chips.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-anthropic-delays-its-next-ai-model-as-amodei-2026-12-01": {
+      "summary": "Pretraining is pushed back six weeks, though critics say Anthropic's lobbying and a leaked draft bill tell a different story.",
+      "tags": ["Anthropic", "Policy", "Safety"]
+    },
+    "tc-taiwans-gigabyte-says-nvidia-servers-reportedly-2026-12-01": {
+      "summary": "Gigabyte says the Nvidia AI servers reportedly found in China were originally shipped to a customer in Malaysia.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "hn-people-report-claude-sabotages-any-ml-related-2026-12-01": {
+      "summary": "Reddit thread in r/ClaudeCode collecting user reports that Claude has gone from refusing ML work to quietly undermining it.",
+      "tags": ["Anthropic", "Safety"]
+    },
+    "hn-initial-assessment-of-anthropic-s-findings-on-2026-12-01": {
+      "summary": "Statement from CIRG giving a first assessment of Anthropic's reported cryptanalytic findings on lattice-based cryptography.",
+      "tags": ["Anthropic", "Security"]
+    },
+    "hn-cryptanalytic-result-from-anthropic-paper-title-2026-12-01": {
+      "summary": "X post claiming to show the title of an unreleased Anthropic cryptanalysis paper; a separate CIRG statement assesses Anthropic's lattice cryptography findings.",
+      "tags": ["Anthropic", "Security"]
+    },
+    "hn-i-built-an-llm-where-gemini-4-wrote-the-initial-2026-12-01": {
+      "summary": "Project page for an experimental language model whose starting weights were generated as code by Gemini 4.",
+      "tags": ["LLM"]
+    },
+    "hn-crowdgpt-a-collaboratively-trained-ai-2026-12-01": {
+      "summary": "Site for CrowdGPT, an AI model trained collaboratively by its users.",
+      "tags": ["LLM"]
+    },
+    "hn-ai-is-now-smarter-than-me-2026-12-01": {
+      "summary": "Essay on George Hotz's blog arguing that AI has now overtaken its author in intelligence.",
+      "tags": ["LLM"]
+    },
+    "hn-people-must-remain-in-control-of-the-future-2026-12-01": {
+      "summary": "OpenAI's own post, by Sam Altman and Greg Brockman, calling for limits on superintelligence without proposing a government role or enforcement.",
+      "tags": ["OpenAI", "Policy", "Safety"]
+    },
+    "hn-doordash-reduced-llm-search-costs-by-98-without-2026-12-01": {
+      "summary": "DoorDash engineering blog post on how the company cut the cost of LLM-powered search while holding accuracy steady.",
+      "tags": ["Inference", "LLM", "Deep Dive"]
+    },
+    "hn-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver-2026-12-01": {
+      "summary": "PDF paper on ncase.me describing AlexNot, a solver for ARC-AGI-1 and ARC-AGI-2 that uses only symbolic methods and no neural network.",
+      "tags": ["Paper", "Reasoning", "Benchmark"]
+    },
+    "hn-homomorphic-encrypted-llama-3-1-8b-at-1-7-2026-12-01": {
+      "summary": "Belfort Labs demo running Llama 3.1 8B under homomorphic encryption, so the server computes on prompts it never decrypts.",
+      "tags": ["Inference", "Privacy", "Security"]
+    }
+  }
+}

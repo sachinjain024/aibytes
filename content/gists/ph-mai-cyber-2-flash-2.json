@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-mai-cyber-2-flash-2",
+  "kind": "launch",
+  "title": "MAI Cyber 2 Flash",
+  "url": "https://www.producthunt.com/products/mai-image-2-3",
+  "source_url": "https://www.producthunt.com/products/mai-image-2-3",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Security",
+    "Microsoft"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/1d3868a5-9fb1-44cb-979e-2d5d5922f7b2.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Microsoft AI's security model for finding vulnerabilities, suggesting fixes and investigating threats now reads 1M tokens at a time, but is only reachable inside Microsoft's security products.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The context window grows fourfold over MAI Cyber 1.1 Flash to 1M tokens, enough to analyse a large codebase in one pass.",
+        "Microsoft puts it at 92.3% on CyberGym-E2E, ahead of GPT-6 Astra's 91.5%, while costing less than 2% as much per task with half the reasoning budget.",
+        "WebExploitBench: 40.4%, versus 38.4% for GPT-5.6 Cyber given an equal reasoning budget.",
+        "No public API: it runs in Microsoft security products including Codename MDASH, and from mid-December replaces the MAI profile model for eligible customers.",
+        "All benchmark figures are Microsoft's own; a comparison with GPT-6 Cyber is promised in the coming weeks."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Security teams already on Microsoft's security products who want cheaper model help with vulnerability work and threat investigation. Solo developers and outside teams cannot use it."
+    },
+    {
+      "key": "pricing",
+      "text": "List price is $0.10 per million input tokens, $0.01 cached and $0.50 output. The launch comment sets that against GPT-6 Astra on Azure OpenAI at $10, $1 and $50."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "MAI Cyber 2 Flash on Product Hunt",
+      "url": "https://www.producthunt.com/products/mai-image-2-3"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-mai-cyber-2-flash-2-2026-12-01",
+      "edition_date": "2026-12-01"
+    }
+  ],
+  "created_at": "2026-12-01T09:32:27Z",
+  "updated_at": "2026-12-01T09:32:27Z",
+  "stats": {
+    "upvotes": 141,
+    "comments": 3
+  },
+  "stats_as_of": "2026-12-01T09:30:40Z"
+}

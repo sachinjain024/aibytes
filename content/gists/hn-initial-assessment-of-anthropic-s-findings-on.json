@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-initial-assessment-of-anthropic-s-findings-on",
+  "kind": "hn",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "url": "https://cirg.org/statements/1/",
+  "source_url": "https://news.ycombinator.com/item?id=50707834",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "The cryptographers of CIRG say Anthropic's quantum attack on structured lattices matters asymptotically, not in practice: it does not threaten ML-KEM or ML-DSA today, and the post-quantum transition should continue.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Anthropic's main result is a quantum, quasi-polynomial-time algorithm against some module-lattice problems, including versions of Ring- and Module-LWE.",
+        "Against ML-KEM and ML-DSA the attack costs far more than earlier known ones, beyond 2^1000 quantum operations even for the smallest parameter sets.",
+        "Its significance is scaling: as the ring degree grows, quantum security rises far slower than believed, though the standards scale by rank instead.",
+        "Anthropic found no better classical attacks and no quantum gains on unstructured lattices, which the group reads as support for those systems.",
+        "CIRG advises the highest security level each application allows, hybrids across different math, crypto agility, and standardising more diverse public-key schemes."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Most commenters find the result far milder than the rumours that preceded it; one reply asks whether it is scary at all.",
+          "url": "https://news.ycombinator.com/item?id=50708453"
+        },
+        {
+          "stance": "theme",
+          "text": "Harvest Now Decrypt Later recurs: traffic captured today could be read later if attacks improve, so the timeline still matters.",
+          "url": "https://news.ycombinator.com/item?id=50709120"
+        },
+        {
+          "stance": "theme",
+          "text": "Several work through what actually broke: no NIST security target, but an assumption about how quantum attacks scale on structured lattices.",
+          "url": "https://news.ycombinator.com/item?id=50711345"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on Anthropic's role: many suspect the hype was cultivated, while one argues the scare usefully pushed investment into defences.",
+          "url": "https://news.ycombinator.com/item?id=50712185"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "When one commenter says TLS lacks post-quantum options, a reply notes the standard modern ciphersuite is already an ML-KEM hybrid.",
+          "url": "https://news.ycombinator.com/item?id=50707921"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+      "url": "https://cirg.org/statements/1/"
+    },
+    {
+      "role": "discussion",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://news.ycombinator.com/item?id=50707834"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-initial-assessment-of-anthropic-s-findings-on-2026-12-01",
+      "edition_date": "2026-12-01"
+    }
+  ],
+  "created_at": "2026-12-01T09:32:27Z",
+  "updated_at": "2026-12-01T09:32:27Z",
+  "stats": {
+    "points": 617,
+    "comments": 319,
+    "submitted_by": "nwcs",
+    "posted_at": "2026-11-30T22:55:32Z"
+  },
+  "stats_as_of": "2026-12-01T09:30:40Z",
+  "front_page": true
+}

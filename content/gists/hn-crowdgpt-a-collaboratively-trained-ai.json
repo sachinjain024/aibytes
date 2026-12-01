@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-crowdgpt-a-collaboratively-trained-ai",
+  "kind": "hn",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "url": "https://www.crowdgpt.net/",
+  "source_url": "https://news.ycombinator.com/item?id=50705136",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "CrowdGPT trains one shared open model on volunteers' consumer GPUs: each client trains on a 10MB data slice and sends back only its weight update.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The client is a single readable Python file for Windows, Linux or macOS, supporting CUDA, ROCm, MPS, XPU and CPU.",
+        "The server checks each update's size, NaN values and norm bounds, cross-validates it with peers and bans repeat offenders.",
+        "Valid updates are averaged into the global model, and weights are pushed to Hugging Face every 4 hours.",
+        "Crowd-v1 is a 1B model; Crowd-v2 plans 2B dense plus 1B engram parameters.",
+        "Anyone can submit text to the public dataset; maintainers review it before it is used."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "The site's claim to be greener draws pushback, since data-center hardware is far more efficient, though a reply argues home energy mixes vary.",
+          "url": "https://news.ycombinator.com/item?id=50707156"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The strongest objection is memory: each node can only train what fits locally, so the approach stays limited to small models.",
+          "url": "https://news.ycombinator.com/item?id=50710440"
+        },
+        {
+          "stance": "theme",
+          "text": "Some call the idea inevitable and point to early research on model parallelism across consumer hardware as the missing piece.",
+          "url": "https://news.ycombinator.com/item?id=50710791"
+        },
+        {
+          "stance": "theme",
+          "text": "Others list open problems: bandwidth, tampering and poisoning, and who chooses the data and architecture.",
+          "url": "https://news.ycombinator.com/item?id=50712077"
+        },
+        {
+          "stance": "theme",
+          "text": "The name may not survive, with commenters recalling OpenAI forcing TeamGPT to rebrand.",
+          "url": "https://news.ycombinator.com/item?id=50707443"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "CrowdGPT",
+      "url": "https://www.crowdgpt.net/"
+    },
+    {
+      "role": "discussion",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://news.ycombinator.com/item?id=50705136"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-crowdgpt-a-collaboratively-trained-ai-2026-12-01",
+      "edition_date": "2026-12-01"
+    }
+  ],
+  "created_at": "2026-12-01T09:32:27Z",
+  "updated_at": "2026-12-01T09:32:27Z",
+  "stats": {
+    "points": 450,
+    "comments": 170,
+    "submitted_by": "Vxtzq",
+    "posted_at": "2026-11-30T19:48:01Z"
+  },
+  "stats_as_of": "2026-12-01T09:30:40Z",
+  "front_page": true
+}
