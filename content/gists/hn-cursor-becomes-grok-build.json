@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "slug": "hn-cursor-becomes-grok-build",
+  "kind": "hn",
+  "title": "Cursor becomes Grok Build",
+  "url": "https://grok.com/news/cursor-is-now-grok-build",
+  "source_url": "https://news.ycombinator.com/item?id=50703885",
+  "source": "hackernews",
+  "category": "news",
+  "tags": [
+    "Code Gen"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://aibytes.io/gist-images/hn-cursor-becomes-grok-build.jpg"
+  },
+  "depth": "full",
+  "lede": "SpaceX has folded Cursor into its Grok Build brand: the Cursor desktop app is now Grok Build, and the Grok Build terminal app runs Cursor's agent harness with Anthropic, Google and open models next to Grok.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Announced on 30 November, about three months after SpaceX closed its $60B purchase of Cursor; the product's X account is now @build.",
+        "The Agents Window was rebuilt off VS Code internals, with heavy work on separate threads. SpaceX claims 3x the responsiveness, and 3-10x the speed with less memory.",
+        "The IDE, agent sessions, third-party models and the Cursor logo stay. The new Agents Window is in open beta, with a wider rollout in the coming weeks.",
+        "The terminal app takes on Claude Code and Codex directly: /import-claude brings over their settings and MCP servers, and it can resume their sessions.",
+        "From 7 December every @Cursor mention in Slack, GitHub, Linear and Jira must become @Build. Command-line and API automations keep working."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Most of the thread mourns the name. \"Cursor was a much better name, RIP\" sets the tone, and one commenter says the rebrand makes the products easy to avoid.",
+          "url": "https://news.ycombinator.com/item?id=50704213"
+        },
+        {
+          "stance": "disputed",
+          "text": "A nine-month power user plans to leave, saying Grok trails Claude at coding and planning and that credits for other models run out. Another commenter agrees.",
+          "url": "https://news.ycombinator.com/item?id=50705313"
+        },
+        {
+          "stance": "theme",
+          "text": "Migration is the practical question: one commenter asks for guides to move off, and a reply says they went back to VS Code with the Claude Code extension.",
+          "url": "https://news.ycombinator.com/item?id=50706662"
+        },
+        {
+          "stance": "theme",
+          "text": "Some see an app caught mid-migration, with the IDE neglected and the new agent window still buggy, and would rather it shipped as a VS Code extension than a fork.",
+          "url": "https://news.ycombinator.com/item?id=50707297"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A gentler take: the rename closes a chapter, and Cursor will be remembered as one of the first tools to make LLMs useful for daily work beyond chat.",
+          "url": "https://news.ycombinator.com/item?id=50703925"
+        }
+      ]
+    }
+  ],
+  "figure": {
+    "url": "https://aibytes.io/gist-images/hn-cursor-becomes-grok-build.jpg",
+    "alt": "The @build post on X: \"Today, Cursor becomes Grok Build. We also rewrote it from scratch. It's 3-10x faster and uses less memory.\""
+  },
+  "links": [
+    {
+      "role": "destination",
+      "title": "Cursor is now Grok Build",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "role": "discussion",
+      "title": "Today, Cursor Becomes Grok Build",
+      "url": "https://news.ycombinator.com/item?id=50703885"
+    },
+    {
+      "role": "source",
+      "title": "Grok Build on X: Today, Cursor becomes Grok Build",
+      "url": "https://x.com/build/status/2127470300136964424"
+    },
+    {
+      "role": "source",
+      "title": "Cursor has been officially Grok-ified - Engadget",
+      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+    },
+    {
+      "role": "source",
+      "title": "Grok Build Instead of Cursor - Hacker News, second thread",
+      "url": "https://news.ycombinator.com/item?id=50703930"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-cursor-becomes-grok-build-2026-12-01",
+      "edition_date": "2026-12-01"
+    }
+  ],
+  "created_at": "2026-12-01T08:45:00Z",
+  "updated_at": "2026-12-01T08:45:00Z",
+  "stats": {
+    "points": 34,
+    "comments": 11
+  },
+  "stats_as_of": "2026-12-01T08:45:00Z"
+}
