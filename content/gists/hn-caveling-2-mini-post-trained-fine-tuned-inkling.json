@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-caveling-2-mini-post-trained-fine-tuned-inkling",
+  "kind": "hn",
+  "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+  "url": "https://caveman.so/news/introducing-caveling-2-mini",
+  "source_url": "https://news.ycombinator.com/item?id=50721160",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Fine-tuning"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Caveman post-trained Thinking Machines' Inkling-2-Mini into Caveling-2-Mini, which the team says matches the base model's accuracy while spending 43.1% fewer reasoning tokens at xhigh effort.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Only the 168 BF16 attention projection tensors were trained; the NVFP4/MXFP8 experts and 1,130 other tensors stay byte-identical.",
+        "Training paired on-policy self-distillation toward concise reasoning with preference pairs where both answers were verified correct and the shorter one won.",
+        "The team estimates 1.71x faster time to a finished answer at xhigh; the biggest loss was LiveCodeBench v6, 72.0% against 75.4%.",
+        "Weights are on Hugging Face under Apache 2.0 and serve on the same vLLM stack as Inkling-2-Mini."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether Inkling-2-Mini overthinks at all; one finds it terse and blames complaints on re-quantized versions.",
+          "url": "https://news.ycombinator.com/item?id=50721975"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Several ask why the post never compares against simply turning down the base model's effort setting.",
+          "url": "https://news.ycombinator.com/item?id=50724195"
+        },
+        {
+          "stance": "theme",
+          "text": "The claim of keeping 100.5% of base accuracy draws jokes about a model beating its own baseline.",
+          "url": "https://news.ycombinator.com/item?id=50722269"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter calls the training writeup thin and points to a more detailed Hugging Face fine-tune of the same model.",
+          "url": "https://news.ycombinator.com/item?id=50724715"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Introducing Caveling-2-Mini",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini"
+    },
+    {
+      "role": "discussion",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://news.ycombinator.com/item?id=50721160"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-caveling-2-mini-post-trained-fine-tuned-inkling-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "points": 108,
+    "comments": 14,
+    "submitted_by": "cobychapple",
+    "posted_at": "2026-12-01T21:20:01Z"
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z",
+  "front_page": true
+}

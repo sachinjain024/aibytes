@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-code-driven-ai-illustrations-are-more-useful",
+  "kind": "hn",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "source_url": "https://news.ycombinator.com/item?id=50724017",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Image Gen",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Simon Willison argues that having LLMs write code for images, as SVG, HTML or Blender scripts, beats dedicated image models for most practical work because the result stays editable.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "He prompted Gemini 4 Neon in AI Studio for a 1970s-style SVG poster on kākāpō recovery and refined it over a few turns.",
+        "Every element of a code-built image can be changed directly or in tools like Inkscape and Illustrator.",
+        "Bitmap models still glitch on detail, draw text inconsistently and give no layer control, though he notes Ideogram 4.0 now claims layout control.",
+        "He thinks Anthropic skipped a text-to-image model at little cost because Claude can produce design assets in code.",
+        "For photorealistic images, he says dedicated image models still make sense."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "A former Figma designer building on image models says code output is editable but often not good, and models need a visual target to aim at.",
+          "url": "https://news.ycombinator.com/item?id=50725452"
+        },
+        {
+          "stance": "disputed",
+          "text": "Willison's claim that skipping image models is not hurting Anthropic is challenged as unsupported.",
+          "url": "https://news.ycombinator.com/item?id=50725136"
+        },
+        {
+          "stance": "agreed",
+          "text": "Some see it as unsurprising: an editable source file beats a rendered export, just as it does when working with people.",
+          "url": "https://news.ycombinator.com/item?id=50724514"
+        },
+        {
+          "stance": "theme",
+          "text": "Others are tired of a recognizable Claude-made SVG style flooding YouTube and game projects.",
+          "url": "https://news.ycombinator.com/item?id=50725221"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "role": "discussion",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://news.ycombinator.com/item?id=50724017"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-code-driven-ai-illustrations-are-more-useful-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "points": 74,
+    "comments": 45,
+    "submitted_by": "gmays",
+    "posted_at": "2026-12-02T01:56:11Z"
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z",
+  "front_page": true
+}

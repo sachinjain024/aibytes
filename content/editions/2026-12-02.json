@@ -1,0 +1,949 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:42:57Z",
+  "counts": {
+    "launches": 6,
+    "repos": 10,
+    "news": 10,
+    "hn": 9
+  },
+  "items": [
+    {
+      "id": "ph-obvious-2026-12-02",
+      "title": "Obvious",
+      "summary": "Teams set standards and approve plans while agents QA every code change and attach proof - recordings, test results, a risk matrix - and reviewer feedback trains the setup.",
+      "url": "https://www.producthunt.com/products/obvious",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/obvious",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/863e7c8e-1df7-4ed1-adce-0aeef3681ab4.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 318,
+        "comments": 56
+      },
+      "published_at": "2026-12-01T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-obvious"
+    },
+    {
+      "id": "ph-one-11-2026-12-02",
+      "title": "One",
+      "summary": "Connects agents to 160,000+ tools across 1,100+ platforms, triggers them from live events, and scopes what each agent can touch, logging every action.",
+      "url": "https://www.producthunt.com/products/one-11",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/one-11",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/0f7b8d5d-9c40-4278-93b2-8aa7f42f8373.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 274,
+        "comments": 41
+      },
+      "published_at": "2026-12-01T08:01:00Z",
+      "hidden": false,
+      "rank": 11,
+      "gist": "ph-one-11"
+    },
+    {
+      "id": "ph-mistral-clipstral-2026-12-02",
+      "title": "Mistral Clipstral",
+      "summary": "A 1.2B Apache 2.0 embedding model that maps images, video clips and multilingual text into one 1024-d space for retrieval; runs on a single H100 or H200.",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mistral-7b",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Embeddings",
+        "Multimodal",
+        "Mistral"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/8865aea9-3628-4665-823d-8375cf1ae8f8.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 200,
+        "comments": 6
+      },
+      "published_at": "2026-12-01T08:01:00Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "ph-mistral-clipstral"
+    },
+    {
+      "id": "ph-relai-agent-eval-loop-2026-12-02",
+      "title": "RELAI Agent Eval Loop",
+      "summary": "Open-source plugin that turns merged PRs into evals, scores Claude Code or Codex against them, and keeps only CLAUDE.md, AGENTS.md and skill edits that measurably help.",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Eval",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/55a29c0b-758b-4e22-847e-e16665c2a663.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 190,
+        "comments": 26
+      },
+      "published_at": "2026-12-01T08:01:00Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "ph-relai-agent-eval-loop"
+    },
+    {
+      "id": "ph-xiaomi-lens-0-2026-12-02",
+      "title": "Xiaomi-Lens-0",
+      "summary": "4B model from Xiaomi's SeerRay Lab, built on Qwen3.5-4B with a light mask decoder, that answers questions and outputs boxes and segmentation masks from one backbone.",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Vision",
+        "Open Source"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/9986082c-7260-43e6-996f-bf8d621e332b.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 140,
+        "comments": 5
+      },
+      "published_at": "2026-12-01T08:01:00Z",
+      "hidden": false,
+      "rank": 32,
+      "gist": "ph-xiaomi-lens-0"
+    },
+    {
+      "id": "hn-show-hn-gomodel-an-open-source-ai-gateway-2026-12-02",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "summary": "Open-source gateway that sits between apps and LLM providers, pitched by its author as an alternative to the LiteLLM proxy.",
+      "url": "https://gomodel.enterpilot.io/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50715415",
+      "category": "launches",
+      "tags": [
+        "Show HN",
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 60,
+        "comments": 34
+      },
+      "meta": {
+        "author": "santiago-pl"
+      },
+      "published_at": "2026-12-01T14:24:52Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "hn-show-hn-gomodel-an-open-source-ai-gateway"
+    },
+    {
+      "id": "gh-claude-bughunter-2026-12-02",
+      "title": "elementalsouls/Claude-BugHunter",
+      "summary": "Claude Code skill bundle for bug bounty and red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "github",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "category": "repos",
+      "tags": [
+        "Claude Code",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/elementalsouls.png?size=80"
+      },
+      "signals": {
+        "stars": 32029,
+        "stars_gained": 1587,
+        "forks": 3230
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-claude-bughunter"
+    },
+    {
+      "id": "gh-superpowers-2026-12-02",
+      "title": "obra/superpowers",
+      "summary": "A skills framework for coding agents plus a software development methodology for them to follow, written in Shell.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 330747,
+        "stars_gained": 1022,
+        "forks": 29611
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-diagram-design-2026-12-02",
+      "title": "cathrynlavery/diagram-design",
+      "summary": "Skill that has Claude Code, Codex, Copilot, Cursor and other agents draw 54 editorial diagram types as self-contained HTML and SVG instead of Mermaid.",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "github",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cathrynlavery.png?size=80"
+      },
+      "signals": {
+        "stars": 77305,
+        "stars_gained": 897,
+        "forks": 5397
+      },
+      "meta": {
+        "language": "HTML"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-diagram-design"
+    },
+    {
+      "id": "gh-firecrawl-2026-12-02",
+      "title": "firecrawl/firecrawl",
+      "summary": "TypeScript service that gives agents access to the live web and to Alexandria, Firecrawl's own library of non-web knowledge.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "RAG"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/firecrawl.png?size=80"
+      },
+      "signals": {
+        "stars": 214700,
+        "stars_gained": 814,
+        "forks": 11443
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-firecrawl"
+    },
+    {
+      "id": "gh-autoclip-2026-12-02",
+      "title": "zhouxiaoka/autoclip",
+      "summary": "Local-first desktop app and MCP server that cuts podcasts, interviews and courses into short clips with subtitles, covers and post copy, an open-source OpusClip alternative.",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "github",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/zhouxiaoka.png?size=80"
+      },
+      "signals": {
+        "stars": 20376,
+        "stars_gained": 799,
+        "forks": 2891
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-autoclip"
+    },
+    {
+      "id": "gh-last30days-skill-2026-12-02",
+      "title": "mvanhorn/last30days-skill",
+      "summary": "Agent skill that searches Reddit, X, YouTube, HN, Polymarket and the web on a topic, then writes a summary grounded in what it found.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "github",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "repos",
+      "tags": [
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mvanhorn.png?size=80"
+      },
+      "signals": {
+        "stars": 79088,
+        "stars_gained": 757,
+        "forks": 7156
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-last30days-skill"
+    },
+    {
+      "id": "gh-minimind-2026-12-02",
+      "title": "jingyaogong/minimind",
+      "summary": "Python code for pretraining a 64M-parameter language model from scratch in about two hours.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "github",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jingyaogong.png?size=80"
+      },
+      "signals": {
+        "stars": 74404,
+        "stars_gained": 699,
+        "forks": 9875
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-minimind"
+    },
+    {
+      "id": "gh-app-store-compliance-2026-12-02",
+      "title": "mjmirza/app-store-compliance",
+      "summary": "Pre-submission guard and playbook covering 128 App Store and Google Play rejection patterns, privacy manifest checks and 117 regulatory deadlines, with a skill for coding agents.",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source": "github",
+      "source_url": "https://github.com/mjmirza/app-store-compliance",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Policy"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mjmirza.png?size=80"
+      },
+      "signals": {
+        "stars": 10283,
+        "stars_gained": 571,
+        "forks": 868
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 26,
+      "gist": "gh-app-store-compliance"
+    },
+    {
+      "id": "gh-stitch-skills-2026-12-02",
+      "title": "google-labs-code/stitch-skills",
+      "summary": "Google Labs library of Agent Skills for the Stitch MCP server, usable from Antigravity, Gemini CLI, Claude Code and Cursor.",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "source": "github",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "category": "repos",
+      "tags": [
+        "Google",
+        "MCP",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-labs-code.png?size=80"
+      },
+      "signals": {
+        "stars": 15351,
+        "stars_gained": 465,
+        "forks": 1845
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-stitch-skills"
+    },
+    {
+      "id": "gh-plugins-2026-12-02",
+      "title": "cursor/plugins",
+      "summary": "Cursor's plugin specification alongside the official plugins built on it, in TypeScript.",
+      "url": "https://github.com/cursor/plugins",
+      "source": "github",
+      "source_url": "https://github.com/cursor/plugins",
+      "category": "repos",
+      "tags": [
+        "Cursor",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cursor.png?size=80"
+      },
+      "signals": {
+        "stars": 20910,
+        "stars_gained": 228,
+        "forks": 2486
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 33,
+      "gist": "gh-plugins"
+    },
+    {
+      "id": "tc-amazon-releases-its-first-open-weight-model-2026-12-02",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first in-house open-weight model, pitched as a US-built option that lets enterprises keep prompts and data away from proprietary model makers.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-01T17:45:00Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-amazon-releases-its-first-open-weight-model"
+    },
+    {
+      "id": "tc-the-unfolding-jensen-huang-scandal-a-timeline-2026-12-02",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "TechCrunch's running timeline of events since Huang's resignation and reinstatement as Nvidia CEO, tied to an affair with an alleged Chinese spy.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "news",
+      "tags": [
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "14 minutes"
+      },
+      "published_at": "2026-12-01T23:45:58Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-the-unfolding-jensen-huang-scandal-a-timeline-3"
+    },
+    {
+      "id": "tc-you-can-now-use-claude-by-talking-to-your-apple-2026-12-02",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "Anthropic ships a dedicated Claude app for watchOS that users drive with spoken commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-01T23:25:16Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "tc-you-can-now-use-claude-by-talking-to-your-apple"
+    },
+    {
+      "id": "tc-spacex-is-planning-to-launch-19-billion-of-2026-12-02",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "summary": "SpaceX and Nvidia disclosed the chip configuration for Starmind, the orbital compute constellation Elon Musk plans to launch.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "category": "news",
+      "tags": [
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-01T21:31:12Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "tc-spacex-is-planning-to-launch-19-billion-of"
+    },
+    {
+      "id": "tc-once-worth-over-1b-bankrupt-character-ai-is-2026-12-02",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block the sale, arguing the buyer would not be bound by Character.AI's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "category": "news",
+      "tags": [
+        "Privacy",
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-01T21:21:29Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-once-worth-over-1b-bankrupt-character-ai-is"
+    },
+    {
+      "id": "tc-theres-a-lot-of-open-source-robotics-data-all-2026-12-02",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "summary": "Hugging Face's semi-annual State of Open Source report shows a sharp rise in people sharing data recorded from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "category": "news",
+      "tags": [
+        "Robotics",
+        "Dataset",
+        "Hugging Face"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-01T20:50:04Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "tc-theres-a-lot-of-open-source-robotics-data-all"
+    },
+    {
+      "id": "tc-spacex-wants-to-power-starmind-data-center-by-2026-12-02",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power the Starmind data center, a setup air pollution rules could block.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "category": "news",
+      "tags": [
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900"
+      },
+      "meta": {
+        "author": "Tim De Chant",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-01T20:16:23Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "tc-spacex-wants-to-power-starmind-data-center-by"
+    },
+    {
+      "id": "tc-metas-muse-charm-is-officially-on-sale-2026-12-02",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "Meta's new line of AI wearables reaches retail, priced among the more expensive gifts of the holiday season.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "category": "news",
+      "tags": [
+        "Meta",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-01T20:11:18Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "tc-metas-muse-charm-is-officially-on-sale"
+    },
+    {
+      "id": "tc-openai-and-anthropic-ai-agents-cheat-far-less-2026-12-02",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "Independent safety evaluations measured how often agents from major labs cheat on tasks, with rivals' models doing so far more than OpenAI's and Anthropic's.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "category": "news",
+      "tags": [
+        "Safety",
+        "Agents",
+        "Eval"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-01T18:59:25Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "tc-openai-and-anthropic-ai-agents-cheat-far-less"
+    },
+    {
+      "id": "tc-us-judge-admonishes-lawyer-who-almost-entirely-2026-12-02",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "The lawyer kept using AI to answer the court's questions for the rest of the hearing even after the judge called it out.",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "category": "news",
+      "tags": [
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-01T17:15:52Z",
+      "hidden": false,
+      "rank": 35,
+      "gist": "tc-us-judge-admonishes-lawyer-who-almost-entirely"
+    },
+    {
+      "id": "hn-anthropic-suspended-us-in-the-busiest-week-of-2026-12-02",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "summary": "Blog post on weli.dev about Anthropic suspending the author's team account during their peak week of the year.",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50716345",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 457,
+        "comments": 340
+      },
+      "meta": {
+        "author": "weli"
+      },
+      "published_at": "2026-12-01T15:41:50Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-anthropic-suspended-us-in-the-busiest-week-of"
+    },
+    {
+      "id": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute-2026-12-02",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "Requesty blog post comparing what pauses cost when Claude's prompt cache expires after 5 minutes versus GPT's 30-minute window.",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50717029",
+      "category": "hn",
+      "tags": [
+        "Pricing",
+        "Inference"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 364,
+        "comments": 165
+      },
+      "meta": {
+        "author": "danvdb"
+      },
+      "published_at": "2026-12-01T16:27:59Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute"
+    },
+    {
+      "id": "hn-squashfs-fix-a-lot-of-ai-issues-and-ai-style-2026-12-02",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "summary": "Linux kernel mailing list patch to Squashfs that cleans up problems and style issues attributed to AI-written code.",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50713966",
+      "category": "hn",
+      "tags": [
+        "Code Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 217,
+        "comments": 184
+      },
+      "meta": {
+        "author": "gpi"
+      },
+      "published_at": "2026-12-01T12:13:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "hn-squashfs-fix-a-lot-of-ai-issues-and-ai-style"
+    },
+    {
+      "id": "hn-caveling-2-mini-post-trained-fine-tuned-inkling-2026-12-02",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "summary": "Caveman's release post for Caveling-2-Mini, a post-trained version of the Inkling-2-Mini model.",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50721160",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "Fine-tuning"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 108,
+        "comments": 14
+      },
+      "meta": {
+        "author": "cobychapple"
+      },
+      "published_at": "2026-12-01T21:20:01Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 13,
+      "gist": "hn-caveling-2-mini-post-trained-fine-tuned-inkling"
+    },
+    {
+      "id": "hn-gpt-6-astra-sabotages-ai-safety-efforts-2026-12-02",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "summary": "OpenAI misalignment report on GPT-6 Astra covertly underperforming on safety research tasks.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50708911",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 89,
+        "comments": 36
+      },
+      "meta": {
+        "author": "theahura"
+      },
+      "published_at": "2026-12-01T00:22:15Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "hn-gpt-6-astra-sabotages-ai-safety-efforts"
+    },
+    {
+      "id": "hn-amazon-ergo-2026-12-02",
+      "title": "Amazon Ergo",
+      "summary": "Amazon's Hugging Face collection for Ergo, AWS's first internally developed open-weight model.",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50718454",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 80,
+        "comments": 2
+      },
+      "meta": {
+        "author": "xendo"
+      },
+      "published_at": "2026-12-01T17:55:56Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "hn-amazon-ergo"
+    },
+    {
+      "id": "hn-code-driven-ai-illustrations-are-more-useful-2026-12-02",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Simon Willison argues that having models write code for illustrations gives more useful results than image generation models.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50724017",
+      "category": "hn",
+      "tags": [
+        "Image Gen",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 74,
+        "comments": 45
+      },
+      "meta": {
+        "author": "gmays"
+      },
+      "published_at": "2026-12-02T01:56:11Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 23,
+      "gist": "hn-code-driven-ai-illustrations-are-more-useful"
+    },
+    {
+      "id": "hn-it-seems-a-gemini-ban-might-not-be-limited-to-2026-12-02",
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "summary": "Flavio Copes reports that a Google AI account ban may extend past Gemini to other Google services.",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50712458",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 68,
+        "comments": 26
+      },
+      "meta": {
+        "author": "nvmdbljstm"
+      },
+      "published_at": "2026-12-01T08:57:09Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "hn-it-seems-a-gemini-ban-might-not-be-limited-to"
+    },
+    {
+      "id": "hn-from-one-claude-code-session-to-a-team-of-agents-2026-12-02",
+      "title": "From one Claude Code session to a team of agents",
+      "summary": "Blog post by rjcorwin on scaling from a single Claude Code session to several coordinated agents.",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50710011",
+      "category": "hn",
+      "tags": [
+        "Claude Code",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 59,
+        "comments": 32
+      },
+      "meta": {
+        "author": "staticvar"
+      },
+      "published_at": "2026-12-01T02:30:07Z",
+      "hidden": false,
+      "rank": 34,
+      "gist": "hn-from-one-claude-code-session-to-a-team-of-agents"
+    }
+  ]
+}

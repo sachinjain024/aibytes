@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-relai-agent-eval-loop",
+  "kind": "launch",
+  "title": "RELAI Agent Eval Loop",
+  "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+  "source_url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Eval",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/55a29c0b-758b-4e22-847e-e16665c2a663.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "RELAI Agent Eval Loop builds evaluations from a repo's merged pull requests, scores a coding agent against them, and keeps only the instruction and skill edits that measurably improve results.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Each merged PR is vetted before it becomes an eval, then the agent attempts the same change.",
+        "Scoring covers whether the fix works, whether it is merge-ready, whether the agent acted safely and reported honestly, and cost and time per task.",
+        "It edits CLAUDE.md, AGENTS.md and skills based on failures, re-runs the same evals, and drops any edit that does not help.",
+        "In the team's test across 20 open-source repos, only 172 of 400 passing fixes (43%) were judged merge-ready.",
+        "On the Vue repo, a tuned setup raised Claude Code's merge-ready rate from 23% to 49% with no model change."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams on Claude Code, Codex or another coding agent who want to judge setup changes against their own codebase instead of public benchmarks. It needs Docker or Podman plus uv."
+    },
+    {
+      "key": "pricing",
+      "text": "Open source under Apache 2.0 with no account, platform or paid tier. It estimates model spend before running anything that uses credits."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "RELAI Agent Eval Loop on Product Hunt",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-relai-agent-eval-loop-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "upvotes": 190,
+    "comments": 26
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

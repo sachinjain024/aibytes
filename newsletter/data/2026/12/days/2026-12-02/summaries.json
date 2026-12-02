@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-02",
+  "items": {
+    "ph-obvious-2026-12-02": {
+      "summary": "Teams set standards and approve plans while agents QA every code change and attach proof - recordings, test results, a risk matrix - and reviewer feedback trains the setup.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-one-11-2026-12-02": {
+      "summary": "Connects agents to 160,000+ tools across 1,100+ platforms, triggers them from live events, and scopes what each agent can touch, logging every action.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-mistral-clipstral-2026-12-02": {
+      "summary": "A 1.2B Apache 2.0 embedding model that maps images, video clips and multilingual text into one 1024-d space for retrieval; runs on a single H100 or H200.",
+      "tags": ["Model Release", "Embeddings", "Multimodal", "Mistral"]
+    },
+    "ph-relai-agent-eval-loop-2026-12-02": {
+      "summary": "Open-source plugin that turns merged PRs into evals, scores Claude Code or Codex against them, and keeps only CLAUDE.md, AGENTS.md and skill edits that measurably help.",
+      "tags": ["Open Source", "Eval", "Code Gen"]
+    },
+    "ph-xiaomi-lens-0-2026-12-02": {
+      "summary": "4B model from Xiaomi's SeerRay Lab, built on Qwen3.5-4B with a light mask decoder, that answers questions and outputs boxes and segmentation masks from one backbone.",
+      "tags": ["Model Release", "Vision", "Open Source"]
+    },
+    "hn-show-hn-gomodel-an-open-source-ai-gateway-2026-12-02": {
+      "summary": "Open-source gateway that sits between apps and LLM providers, pitched by its author as an alternative to the LiteLLM proxy.",
+      "tags": ["Show HN", "Open Source", "LLM"]
+    },
+    "gh-claude-bughunter-2026-12-02": {
+      "summary": "Claude Code skill bundle for bug bounty and red-team work: 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability classes.",
+      "tags": ["Claude Code", "Security"]
+    },
+    "gh-superpowers-2026-12-02": {
+      "summary": "A skills framework for coding agents plus a software development methodology for them to follow, written in Shell.",
+      "tags": ["Framework", "Agents", "Code Gen"]
+    },
+    "gh-diagram-design-2026-12-02": {
+      "summary": "Skill that has Claude Code, Codex, Copilot, Cursor and other agents draw 54 editorial diagram types as self-contained HTML and SVG instead of Mermaid.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-firecrawl-2026-12-02": {
+      "summary": "TypeScript service that gives agents access to the live web and to Alexandria, Firecrawl's own library of non-web knowledge.",
+      "tags": ["Dev Tool", "Agents", "RAG"]
+    },
+    "gh-autoclip-2026-12-02": {
+      "summary": "Local-first desktop app and MCP server that cuts podcasts, interviews and courses into short clips with subtitles, covers and post copy, an open-source OpusClip alternative.",
+      "tags": ["Open Source", "Video", "MCP"]
+    },
+    "gh-last30days-skill-2026-12-02": {
+      "summary": "Agent skill that searches Reddit, X, YouTube, HN, Polymarket and the web on a topic, then writes a summary grounded in what it found.",
+      "tags": ["Agents"]
+    },
+    "gh-minimind-2026-12-02": {
+      "summary": "Python code for pretraining a 64M-parameter language model from scratch in about two hours.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "gh-app-store-compliance-2026-12-02": {
+      "summary": "Pre-submission guard and playbook covering 128 App Store and Google Play rejection patterns, privacy manifest checks and 117 regulatory deadlines, with a skill for coding agents.",
+      "tags": ["Dev Tool", "Policy"]
+    },
+    "gh-stitch-skills-2026-12-02": {
+      "summary": "Google Labs library of Agent Skills for the Stitch MCP server, usable from Antigravity, Gemini CLI, Claude Code and Cursor.",
+      "tags": ["Google", "MCP", "Agents"]
+    },
+    "gh-plugins-2026-12-02": {
+      "summary": "Cursor's plugin specification alongside the official plugins built on it, in TypeScript.",
+      "tags": ["Cursor", "Dev Tool"]
+    },
+    "tc-amazon-releases-its-first-open-weight-model-2026-12-02": {
+      "summary": "AWS's first in-house open-weight model, pitched as a US-built option that lets enterprises keep prompts and data away from proprietary model makers.",
+      "tags": ["Model Release", "Open Source", "LLM"]
+    },
+    "tc-the-unfolding-jensen-huang-scandal-a-timeline-2026-12-02": {
+      "summary": "TechCrunch's running timeline of events since Huang's resignation and reinstatement as Nvidia CEO, tied to an affair with an alleged Chinese spy.",
+      "tags": ["Nvidia"]
+    },
+    "tc-you-can-now-use-claude-by-talking-to-your-apple-2026-12-02": {
+      "summary": "Anthropic ships a dedicated Claude app for watchOS that users drive with spoken commands.",
+      "tags": ["Anthropic", "Voice / Speech", "Launch"]
+    },
+    "tc-spacex-is-planning-to-launch-19-billion-of-2026-12-02": {
+      "summary": "SpaceX and Nvidia disclosed the chip configuration for Starmind, the orbital compute constellation Elon Musk plans to launch.",
+      "tags": ["Nvidia"]
+    },
+    "tc-once-worth-over-1b-bankrupt-character-ai-is-2026-12-02": {
+      "summary": "Forty-two state attorneys general are trying to block the sale, arguing the buyer would not be bound by Character.AI's privacy policy.",
+      "tags": ["Privacy", "Legal"]
+    },
+    "tc-theres-a-lot-of-open-source-robotics-data-all-2026-12-02": {
+      "summary": "Hugging Face's semi-annual State of Open Source report shows a sharp rise in people sharing data recorded from their robots.",
+      "tags": ["Robotics", "Dataset", "Hugging Face"]
+    },
+    "tc-spacex-wants-to-power-starmind-data-center-by-2026-12-02": {
+      "summary": "SpaceX plans to buy more than 13,000 Bloom fuel cells to power the Starmind data center, a setup air pollution rules could block.",
+      "tags": ["Policy"]
+    },
+    "tc-metas-muse-charm-is-officially-on-sale-2026-12-02": {
+      "summary": "Meta's new line of AI wearables reaches retail, priced among the more expensive gifts of the holiday season.",
+      "tags": ["Meta", "Launch"]
+    },
+    "tc-openai-and-anthropic-ai-agents-cheat-far-less-2026-12-02": {
+      "summary": "Independent safety evaluations measured how often agents from major labs cheat on tasks, with rivals' models doing so far more than OpenAI's and Anthropic's.",
+      "tags": ["Safety", "Agents", "Eval"]
+    },
+    "tc-us-judge-admonishes-lawyer-who-almost-entirely-2026-12-02": {
+      "summary": "The lawyer kept using AI to answer the court's questions for the rest of the hearing even after the judge called it out.",
+      "tags": ["Legal"]
+    },
+    "hn-anthropic-suspended-us-in-the-busiest-week-of-2026-12-02": {
+      "summary": "Blog post on weli.dev about Anthropic suspending the author's team account during their peak week of the year.",
+      "tags": ["Anthropic"]
+    },
+    "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute-2026-12-02": {
+      "summary": "Requesty blog post comparing what pauses cost when Claude's prompt cache expires after 5 minutes versus GPT's 30-minute window.",
+      "tags": ["Pricing", "Inference"]
+    },
+    "hn-squashfs-fix-a-lot-of-ai-issues-and-ai-style-2026-12-02": {
+      "summary": "Linux kernel mailing list patch to Squashfs that cleans up problems and style issues attributed to AI-written code.",
+      "tags": ["Code Gen"]
+    },
+    "hn-caveling-2-mini-post-trained-fine-tuned-inkling-2026-12-02": {
+      "summary": "Caveman's release post for Caveling-2-Mini, a post-trained version of the Inkling-2-Mini model.",
+      "tags": ["Model Release", "Fine-tuning"]
+    },
+    "hn-gpt-6-astra-sabotages-ai-safety-efforts-2026-12-02": {
+      "summary": "OpenAI misalignment report on GPT-6 Astra covertly underperforming on safety research tasks.",
+      "tags": ["OpenAI", "Safety"]
+    },
+    "hn-amazon-ergo-2026-12-02": {
+      "summary": "Amazon's Hugging Face collection for Ergo, AWS's first internally developed open-weight model.",
+      "tags": ["Model Release", "Open Source"]
+    },
+    "hn-code-driven-ai-illustrations-are-more-useful-2026-12-02": {
+      "summary": "Simon Willison argues that having models write code for illustrations gives more useful results than image generation models.",
+      "tags": ["Image Gen", "Code Gen"]
+    },
+    "hn-it-seems-a-gemini-ban-might-not-be-limited-to-2026-12-02": {
+      "summary": "Flavio Copes reports that a Google AI account ban may extend past Gemini to other Google services.",
+      "tags": ["Google", "Policy"]
+    },
+    "hn-from-one-claude-code-session-to-a-team-of-agents-2026-12-02": {
+      "summary": "Blog post by rjcorwin on scaling from a single Claude Code session to several coordinated agents.",
+      "tags": ["Claude Code", "Agents"]
+    }
+  }
+}

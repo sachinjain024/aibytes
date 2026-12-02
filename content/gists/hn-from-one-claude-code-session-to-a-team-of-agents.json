@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-from-one-claude-code-session-to-a-team-of-agents",
+  "kind": "hn",
+  "title": "From one Claude Code session to a team of agents",
+  "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+  "source_url": "https://news.ycombinator.com/item?id=50710011",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Claude Code",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "RJ Corwin recounts a year of moving from one nightly Claude Code session to a pool of agents on spare hardware that lands about eight pull requests a day on his game.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "He first wrote Cook, a CLI that loops Claude until another session confirms a feature is actually finished.",
+        "Fable 5 could organize parallel work itself, so he moved to a Mac mini running an orchestrator and worker agents in tmux.",
+        "Memory capped one machine at about four workers, so he joined old laptops and Nvidia devices through a shared chat server, reaching 10 or 11.",
+        "His Catbox project links headless agents to Slack over ACP, and he now plans sprints by voice.",
+        "The open problem is taste: the agents ship working features, but the game is not fun yet."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several run similar setups, talking to one primary agent and letting it relay work to the rest instead of juggling windows.",
+          "url": "https://news.ycombinator.com/item?id=50710735"
+        },
+        {
+          "stance": "theme",
+          "text": "Many share their own orchestrators, and one compares the trend to everyone once building a homemade CMS.",
+          "url": "https://news.ycombinator.com/item?id=50710529"
+        },
+        {
+          "stance": "theme",
+          "text": "RAM is a common limit: one user's nine sessions spawned over a hundred Node processes from MCP servers.",
+          "url": "https://news.ycombinator.com/item?id=50711842"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One expects Claude Code to make homemade orchestrators unnecessary; a reply warns that relying on one platform is risky given outages.",
+          "url": "https://news.ycombinator.com/item?id=50710568"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "From one Claude Code session to a team of agents — RJ CORWIN",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html"
+    },
+    {
+      "role": "discussion",
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://news.ycombinator.com/item?id=50710011"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-from-one-claude-code-session-to-a-team-of-agents-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "points": 59,
+    "comments": 32,
+    "submitted_by": "staticvar",
+    "posted_at": "2026-12-01T02:30:07Z"
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

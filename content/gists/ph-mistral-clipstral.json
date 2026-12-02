@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "slug": "ph-mistral-clipstral",
+  "kind": "launch",
+  "title": "Mistral Clipstral",
+  "url": "https://www.producthunt.com/products/mistral-7b",
+  "source_url": "https://www.producthunt.com/products/mistral-7b",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Embeddings",
+    "Multimodal",
+    "Mistral"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/8865aea9-3628-4665-823d-8375cf1ae8f8.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Clipstral, also published as Mistral Multimodal Embed, puts images, video clips and multilingual text into a single 1024-dimensional vector space, so one query can search across all three.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "1.24B parameters split across a vision encoder, a video encoder and a text encoder.",
+        "Images keep their native resolution and aspect ratio, video is sampled at 16 frames per clip, and text has no fixed length limit.",
+        "Mistral reports leading image and long-context retrieval scores among models up to 4B parameters, tested on 37 benchmarks against 14 open-weight encoders. These are its own numbers.",
+        "Weights and inference code are on Hugging Face under Apache 2.0, with a technical report and a browser demo.",
+        "It fits on one H100 or H200, so it can run on-premise or in a private VPC; fine-tuning is offered through Mistral Forge."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers building search over mixed media, such as image libraries, video archives or multilingual content, who want an embedding model they host themselves."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Mistral Clipstral on Product Hunt",
+      "url": "https://www.producthunt.com/products/mistral-7b"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-mistral-clipstral-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "upvotes": 200,
+    "comments": 6
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

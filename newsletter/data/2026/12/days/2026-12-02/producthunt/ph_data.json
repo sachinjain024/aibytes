@@ -1,0 +1,737 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-02",
+  "window": {
+    "postedAfter": "2026-12-01T00:00:00Z",
+    "postedBefore": "2026-12-03T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 61,
+  "posts": [
+    {
+      "id": "1332215",
+      "name": "Obvious",
+      "tagline": "Build your dream software factory",
+      "description": "Obvious is rethinking software engineering from the ground up. Builders and teams set up their own software factories, set the standards, approve plans and shape prototypes together. Agents relentlessly QA every change. Every change to code comes with proof, from recordings and test results to a risk matrix, so you can review agent work with confidence. Every piece of feedback trains your factory in a self-improving loop.",
+      "slug": "obvious",
+      "votesCount": 318,
+      "commentsCount": 56,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/LUDF45ZWJFLHX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-01T08:01:00Z",
+      "createdAt": "2026-12-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/863e7c8e-1df7-4ed1-adce-0aeef3681ab4.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7a0a80cc-1d66-4d1f-8666-6b75bf7183d5.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/45801f2f-3276-4c28-83b9-a3d12c81a4d3.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/33bae3b4-8b87-4f0d-9181-426456db873e.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b5c5bbc6-3b42-438e-b65a-cd251b771d4c.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/dd750298-0bd5-47e7-9287-04b58047fbae.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bd7fe133-276a-419a-bf8b-994fec1c02f9.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/74a83920-4a9c-4ad8-b4f2-568f340d7b43.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7c4d1c31-43ea-4b37-922d-ec6089785159.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/475e93e3-9957-4f21-ab63-91e0d80a3c2f.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/f4f5b67c-c42b-428f-bd2b-0774e3d06146.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/EmKGAOzo5K8"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "App Store",
+          "url": "https://www.producthunt.com/r/UKMB4ABKV2LXR6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/LWYR6LY6TDYPFP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/EYZLO4FKKEPCWA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/LUDF45ZWJFLHX6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Neel Shivdasani",
+          "username": "neel_shivdasani",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@neel_shivdasani?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Daria Shifrina",
+          "username": "dashashifrina",
+          "headline": "Factories @ Obvious",
+          "url": "https://www.producthunt.com/@dashashifrina?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Selina Jing",
+          "username": "selina_jing",
+          "headline": "Growth @ Obvious",
+          "url": "https://www.producthunt.com/@selina_jing?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Andrew Procter",
+          "username": "andrewprocter",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@andrewprocter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "andrewprocter"
+        },
+        {
+          "name": "Becca Weiss",
+          "username": "itsgivingbec",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@itsgivingbec?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "beccccabot"
+        },
+        {
+          "name": "Alexander Poddubny",
+          "username": "alexander_poddubny",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@alexander_poddubny?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Aurora Pleguezuelo",
+          "username": "auareyou",
+          "headline": null,
+          "url": "https://www.producthunt.com/@auareyou?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "auareyou"
+        },
+        {
+          "name": "David Boskovic",
+          "username": "dboskovic",
+          "headline": "Founder/CEO @ Obvious",
+          "url": "https://www.producthunt.com/@dboskovic?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "dboskovic"
+        },
+        {
+          "name": "Eric Crane",
+          "username": "bigcountrycrane",
+          "headline": "Co-founder, COO @Obvious",
+          "url": "https://www.producthunt.com/@bigcountrycrane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "bigcountrycrane"
+        },
+        {
+          "name": "Lisa Altshul",
+          "username": "lisa_altshul",
+          "headline": "Growth @ Obvious",
+          "url": "https://www.producthunt.com/@lisa_altshul?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Matthew McCoy",
+          "username": "matthew_mccoy1",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@matthew_mccoy1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Saran Duncan",
+          "username": "saran_duncan",
+          "headline": "CX @ Obvious",
+          "url": "https://www.producthunt.com/@saran_duncan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Lion Hummer",
+          "username": "lionhummer",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@lionhummer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Jon Bell",
+          "username": "jon_bell",
+          "headline": "Cofounder/CPO @Obvious",
+          "url": "https://www.producthunt.com/@jon_bell?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "jonbell"
+        },
+        {
+          "name": "Aria M",
+          "username": "ariam",
+          "headline": "Building @ Obvious",
+          "url": "https://www.producthunt.com/@ariam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Kate Ramakaieva",
+        "username": "kate_ramakaieva",
+        "headline": "Product Huntress \ud83c\udfc6",
+        "url": "https://www.producthunt.com/@kate_ramakaieva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1328377",
+      "name": "One",
+      "tagline": "The trust layer for AI agents",
+      "description": "One gives AI agents a secure, reliable way to connect with your apps. Give your AI agents verified knowledge of 160,000+ tools across 1,100+ platforms, trigger them from live events, and control exactly what they can touch, with every action logged. Use One to automate internal work or to power agentic features in your own product.",
+      "slug": "one-11",
+      "votesCount": 274,
+      "commentsCount": 41,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/one-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/SAE7U722MVUH3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-01T08:01:00Z",
+      "createdAt": "2026-12-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/0f7b8d5d-9c40-4278-93b2-8aa7f42f8373.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/affe2682-7d86-43d4-a72e-1bd8ba14795c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f5d54f8c-3d4b-4f5f-8743-9d026d7011d9.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1833df0b-1e9d-4471-879c-e582e92cb05e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/dfdfe245-985c-42ad-ac49-5f38257b271f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/5431b0db-bd5e-4844-92d1-074e22fc8de2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ab3f3feb-520c-48dd-8e8f-3c99f91165cc.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/26181c3e-a17c-4fe5-bdb2-b209d3213b02.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bbcd65c6-b3f5-4918-a8f7-1d22f5e920d1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/ea70c26d-c402-4678-9514-b1359a0f9538.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/Rxu4wp4poU8"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/QBXOEWD4XWAIK2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/7NUWWSPGW3X4ZE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/SAE7U722MVUH3Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/7SZMM3PNCNCAKS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/BGD7TGBHEZJ4N2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/3X6RUXG4UMJZYE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Krish Parekh",
+          "username": "krish_parekh1",
+          "headline": "Founding Engineer",
+          "url": "https://www.producthunt.com/@krish_parekh1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Paul Krishnamurthy",
+        "username": "paulkr",
+        "headline": "Building One (withone.ai)",
+        "url": "https://www.producthunt.com/@paulkr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1337127",
+      "name": "Mistral Clipstral",
+      "tagline": "Mistral's 1.2B open model for multimodal retrieval",
+      "description": "Mistral Multimodal Embed, also called Clipstral, is a 1.2B open-weight model that maps images, video clips and multilingual text into one shared 1024-d space for retrieval. Per Mistral, it was tested on 37 benchmarks against 14 open-weight encoders and leads models up to 4B parameters on image and long-context retrieval. Apache 2.0 weights and code are on Hugging Face, and it runs on a single H100 or H200 GPU.",
+      "slug": "mistral-clipstral",
+      "votesCount": 200,
+      "commentsCount": 6,
+      "reviewsRating": 5.0,
+      "reviewsCount": 42,
+      "dailyRank": 3,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/V3UTSHPACD4KPY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-01T08:01:00Z",
+      "createdAt": "2026-12-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/8865aea9-3628-4665-823d-8375cf1ae8f8.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2d24b286-e1d0-421a-b3ed-11037337bb5c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/899f4728-6814-4227-b178-cbc8e3d6d529.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ec260f49-4404-41ba-819d-1a31ea4bbae4.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3517f111-0bd3-42e3-8ab5-00c08af05bd2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f36ac785-8ecd-42e0-9c05-f02e7bfa3250.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e1d8b2b4-c7e7-4d9c-854f-2c531de4dbff.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/65736e43-40f9-4e37-888d-ffb8af207182.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/57efae94-c3b3-4666-8e0e-cbf597374898.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/8f732c1a-b101-46c9-93f6-2203a10a87af.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0413b904-9e6e-40f2-9a1c-40b98af2729d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f31b7b42-f0df-4950-8fc5-7bb14b275a14.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/31f59e1d-efcc-4a29-aa88-d489104a5d0f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/26327678-ed9d-46d8-bd29-93671cd1d0f1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2f7a3c19-cfe7-4a6a-b63c-c97154c104cf.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ed9f30e5-8c39-41b9-9b4b-7fdb67834947.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0a56c854-745e-4cd6-8806-8410af69a020.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9697f39d-89fb-455c-ac06-5ae45f01896f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ba497eb1-d37d-48e4-86ff-0d4f53228807.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0bc67cc7-f411-46bc-b418-58891da90f1f.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/V3UTSHPACD4KPY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1324683",
+      "name": "RELAI Agent Eval Loop",
+      "tagline": "Make your coding agent measurably better at your codebase",
+      "description": "Public benchmarks can't tell you how your coding agent does on your codebase. RELAI Agent Eval Loop is an open-source plugin that turns your merged PRs into evals and checks each one before using it. It scores Claude Code, Codex or any coding agent like your reviewers would: does it work, is it merge-ready, can you trust it, what did it cost. Then it improves your CLAUDE.md, AGENTS.md and skills, keeping only what measurably helps. No account, no platform, just files in your repo.",
+      "slug": "relai-agent-eval-loop",
+      "votesCount": 190,
+      "commentsCount": 26,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 4,
+      "weeklyRank": 8,
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/EPNFJYVMZIKODC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-01T08:01:00Z",
+      "createdAt": "2026-12-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/55a29c0b-758b-4e22-847e-e16665c2a663.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/8a68cab2-6207-40fe-a290-ae366a90973c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/41a8dd6e-891c-4958-b751-711baf4524dd.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1dbc5c2c-bfb2-4167-8351-7d254f3275f0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/c2d728dc-ced2-4081-b78b-77a18fd4e8c0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/40ddee1b-c17f-4629-89d8-a747daf025f6.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/_Db5sr3N-PU"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/EPNFJYVMZIKODC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/VGUCQXY5PCRDLF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Laurent Py",
+          "username": "py_laurent",
+          "headline": "CEO and product builder",
+          "url": "https://www.producthunt.com/@py_laurent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "py_laurent"
+        }
+      ],
+      "user": {
+        "name": "Ben Lang",
+        "username": "benln",
+        "headline": "Cursor",
+        "url": "https://www.producthunt.com/@benln?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1337041",
+      "name": "Xiaomi-Lens-0",
+      "tagline": "A 4B open model that points to objects at pixel level",
+      "description": "Xiaomi-Lens-0 is a 4B multimodal model from Xiaomi's SeerRay Lab for pixel-level grounding and visual reasoning. Built on Qwen3.5-4B with a lightweight mask decoder, it answers questions and decodes masks from the same backbone, covering boxes, segmentation, multi-instance grounding and reasoning segmentation. Per Xiaomi, it leads RefCOCO-family tests and ReasonSeg. Weights, code, a demo and the LensBench benchmark are public.",
+      "slug": "xiaomi-lens-0",
+      "votesCount": 140,
+      "commentsCount": 5,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 5,
+      "weeklyRank": 10,
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/3SMAAKHQ4MP4D7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-01T08:01:00Z",
+      "createdAt": "2026-12-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/9986082c-7260-43e6-996f-bf8d621e332b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/75015e93-89cc-4577-9cea-d6f3e2160dcd.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a0384253-ceeb-4c79-9403-a6cd118b2662.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e0bc445b-761c-45e4-92ef-39e0eed2531a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b293b18b-2688-42f4-a7c1-6982de2c4e24.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/6970aaa2-9b90-4a74-87fe-c3a954fcb8cc.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b857a133-dbb3-449e-be40-94f8376de7f7.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/84efd28b-4234-4b60-b3d5-16aa0db75298.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/44b39beb-88fe-4fb2-b1cf-26a73dece0c9.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1931cbd2-831d-43c8-ba47-6921859184f3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/fb9e0131-8f5e-46d3-87cc-0a5de23eaab1.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/3SMAAKHQ4MP4D7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

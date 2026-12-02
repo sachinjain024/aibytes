@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-gomodel-an-open-source-ai-gateway",
+  "kind": "hn",
+  "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+  "url": "https://gomodel.enterpilot.io/",
+  "source_url": "https://news.ycombinator.com/item?id=50715415",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Show HN",
+    "Open Source",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "GoModel is an MIT-licensed AI gateway written in Go that puts one OpenAI- and Anthropic-compatible endpoint in front of 39 providers, handling routing, failover, caching, budgets and audit logs.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Ships as a single binary with an embedded admin dashboard; storage starts on SQLite and can move to PostgreSQL or MongoDB.",
+        "Workflows switch caching, guardrails, budgets and failover per provider, model or user path, and each workflow version is immutable.",
+        "Since the first Show HN in April, the author added an MCP proxy, guardrails, plugins, the Anthropic Messages API and a LiteLLM migration command.",
+        "The author's own benchmark against LiteLLM claims a 17x smaller image, 26x lower median latency overhead and 23x less memory.",
+        "A paid Pro edition adds prompt compression, OIDC single sign-on and intelligent routing."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters value a gateway mostly as a debugging tool: seeing the exact request an agent sent explains strange answers.",
+          "url": "https://news.ycombinator.com/item?id=50718752"
+        },
+        {
+          "stance": "agreed",
+          "text": "A follow-up says stale tool schemas and truncated context caused more agent bugs than model quality, and asks how to bypass the gateway when it is the problem; the author toggles it with shell scripts.",
+          "url": "https://news.ycombinator.com/item?id=50721864"
+        },
+        {
+          "stance": "theme",
+          "text": "Several ask how it compares with Bifrost and agentgateway; the author points to lower latency and memory and guardrails in the open-source build.",
+          "url": "https://news.ycombinator.com/item?id=50719205"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter notes LiteLLM is moving to Rust, which could erode the speed argument; the author says the Python version is still the complete one.",
+          "url": "https://news.ycombinator.com/item?id=50719713"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GoModel - AI Gateway in Go and MCP proxy",
+      "url": "https://gomodel.enterpilot.io/"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://news.ycombinator.com/item?id=50715415"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-gomodel-an-open-source-ai-gateway-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "points": 60,
+    "comments": 34,
+    "submitted_by": "santiago-pl",
+    "posted_at": "2026-12-01T14:24:52Z"
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

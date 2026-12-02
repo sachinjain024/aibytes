@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-amazon-releases-its-first-open-weight-model",
+  "kind": "news",
+  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Model Release",
+    "Open Source",
+    "LLM"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600"
+  },
+  "depth": "full",
+  "lede": "Amazon released Ergo, its first in-house open-weight model, a 1.1 trillion-parameter system built for long-running agent tasks and pitched at enterprises that want to keep prompts and data private.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Ergo can run on a company's own infrastructure or through SGLang and vLLM, though it is tuned for Amazon's own chips and may be harder to host elsewhere at first.",
+        "Served on Bedrock with Trainium3 it produces over 400 output tokens per second; a turbo mode reaches about 2,200.",
+        "It is geared toward coding out of the box, and enterprises can train it for other long-horizon work.",
+        "AWS positions it as a faster or cheaper option than Claude and GPT on Bedrock, and its own engineers pick between them by task.",
+        "The model came out of about six months of joint work between Amazon's chip and model teams."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Teams running coding agents get a large open-weight model they can host themselves, keeping prompts away from model vendors, but the best speed numbers depend on AWS hardware."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-amazon-releases-its-first-open-weight-model-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z"
+}

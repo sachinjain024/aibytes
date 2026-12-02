@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-02",
+  "window": {
+    "after": "2026-12-01",
+    "before": "2026-12-03"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 10,
+  "poolCount": 52,
+  "stories": [
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "type": "story",
+      "points": 457,
+      "num_comments": 340,
+      "author": "weli",
+      "created_at": "2026-12-01T15:41:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50716345",
+      "front_page": false
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "type": "story",
+      "points": 364,
+      "num_comments": 165,
+      "author": "danvdb",
+      "created_at": "2026-12-01T16:27:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "front_page": true
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "type": "story",
+      "points": 217,
+      "num_comments": 184,
+      "author": "gpi",
+      "created_at": "2026-12-01T12:13:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50713966",
+      "front_page": false
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "type": "story",
+      "points": 108,
+      "num_comments": 14,
+      "author": "cobychapple",
+      "created_at": "2026-12-01T21:20:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50721160",
+      "front_page": true
+    },
+    {
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "type": "story",
+      "points": 89,
+      "num_comments": 36,
+      "author": "theahura",
+      "created_at": "2026-12-01T00:22:15Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50708911",
+      "front_page": false
+    },
+    {
+      "title": "Amazon Ergo",
+      "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+      "type": "story",
+      "points": 80,
+      "num_comments": 2,
+      "author": "xendo",
+      "created_at": "2026-12-01T17:55:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50718454",
+      "front_page": false
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "type": "story",
+      "points": 74,
+      "num_comments": 45,
+      "author": "gmays",
+      "created_at": "2026-12-02T01:56:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "front_page": true
+    },
+    {
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "type": "story",
+      "points": 68,
+      "num_comments": 26,
+      "author": "nvmdbljstm",
+      "created_at": "2026-12-01T08:57:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50712458",
+      "front_page": false
+    },
+    {
+      "title": "Show HN: GoModel \u2013 an open-source AI gateway \u2013 LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "type": "show_hn",
+      "points": 60,
+      "num_comments": 34,
+      "author": "santiago-pl",
+      "created_at": "2026-12-01T14:24:52Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50715415",
+      "front_page": false
+    },
+    {
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "type": "story",
+      "points": 59,
+      "num_comments": 32,
+      "author": "staticvar",
+      "created_at": "2026-12-01T02:30:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50710011",
+      "front_page": false
+    }
+  ]
+}

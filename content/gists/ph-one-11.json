@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-one-11",
+  "kind": "launch",
+  "title": "One",
+  "url": "https://www.producthunt.com/products/one-11",
+  "source_url": "https://www.producthunt.com/products/one-11",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/0f7b8d5d-9c40-4278-93b2-8aa7f42f8373.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "One sits between AI agents and the apps they use, holding each connection once and limiting every agent to the apps and actions it has been granted, with a log of each call.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Apps are connected once in a One account; agents such as Claude Code or Codex reach them through One's MCP server or CLI.",
+        "The launch comment says it covers 160,000+ tools across 1,100+ platforms, each tested before an agent may run it.",
+        "Permissions are per agent, per app and per action: a write from an agent with read-only Stripe access is refused with a 403 before Stripe sees it.",
+        "Live triggers start an agent on events like a paid Stripe invoice or a merged GitHub pull request.",
+        "Every call is logged, blocked ones included, and admins manage a single company-wide rule set."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams adopting agent workflows that need central access control, and builders who embed One's Connect so their users link apps without the product ever holding a credential."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says One is free to start, and adding Connect to your own product is free. No paid tiers are described."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "One on Product Hunt",
+      "url": "https://www.producthunt.com/products/one-11"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-one-11-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "upvotes": 274,
+    "comments": 41
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

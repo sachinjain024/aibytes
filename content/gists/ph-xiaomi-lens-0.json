@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "ph-xiaomi-lens-0",
+  "kind": "launch",
+  "title": "Xiaomi-Lens-0",
+  "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+  "source_url": "https://www.producthunt.com/products/xiaomi-lens-0",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Vision",
+    "Open Source"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/9986082c-7260-43e6-996f-bf8d621e332b.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Xiaomi-Lens-0 is a 4B vision-language model that takes a description of something in an image and returns a bounding box or pixel mask for it, from the same model that answers questions.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Built on Qwen3.5-4B plus a lightweight mask decoder that reads one feature grid from the vision encoder, with no separate segmentation encoder.",
+        "Handles phrase grounding, marking every instance of a category, and reasoning segmentation, where an indirect request gets a short reasoning trace before the masks.",
+        "Mask tokens can appear in the final answer or inside the reasoning, and each one decodes into a mask.",
+        "Training ran in two stages: decoder pretraining with the backbone frozen, then joint supervised fine-tuning. Full fine-tuning and LoRA both work on the release.",
+        "Xiaomi reports leading RefCOCO-family and ReasonSeg results; weights, code, a demo and the LensBench dataset are public."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers of robotics, image editing or vision-language products that must locate exact objects in a picture and would rather run and tune a small open model."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Xiaomi-Lens-0 on Product Hunt",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-xiaomi-lens-0-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "upvotes": 140,
+    "comments": 5
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z"
+}

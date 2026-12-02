@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute",
+  "kind": "hn",
+  "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "source_url": "https://news.ycombinator.com/item?id=50717029",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Pricing",
+    "Inference"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Requesty measured 30 days of coding-agent traffic and found rebuilding expired prompt caches took 23.1% of Claude bills against 9.3% on GPT, driven by Claude's 5-minute default cache lifetime.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Breaks of 5 to 30 minutes cost Claude users 15.2% of the bill and GPT users 0.8%, since GPT's cache survives about 30 minutes.",
+        "Sonnet 5.5 and GPT-6.1 Sol share list prices, yet a short break costs about $0.28 on Sonnet versus under a cent on GPT, a 34x gap.",
+        "Enabling Claude's 1-hour cache from the first turn costs more for most sessions, and switching mid-session rewrites the whole prompt.",
+        "Their best fix: after 4.5 idle minutes, resend the last request with max_tokens at 0, capped by session depth, for about 8 to 9% net savings."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters find a 5-minute API default odd, since builds and test runs often outlast it while subscription plans get an hour.",
+          "url": "https://news.ycombinator.com/item?id=50719224"
+        },
+        {
+          "stance": "theme",
+          "text": "Several note Claude Code subscriptions default to a 1-hour cache for the main agent and 5 minutes for subagents, so the cost mainly hits API users.",
+          "url": "https://news.ycombinator.com/item?id=50719487"
+        },
+        {
+          "stance": "theme",
+          "text": "One recalls an old OS trick, printing to the console to keep interactive priority, as a precedent for keep-alive pings.",
+          "url": "https://news.ycombinator.com/item?id=50719425"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others doubt keep-alive pings will last, expecting providers to close the loophole once it spreads.",
+          "url": "https://news.ycombinator.com/item?id=50719137"
+        },
+        {
+          "stance": "theme",
+          "text": "Asked why vendors do not hand clients the KV cache to store, a reply says it can run to hundreds of gigabytes.",
+          "url": "https://news.ycombinator.com/item?id=50722547"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "role": "discussion",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://news.ycombinator.com/item?id=50717029"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute-2026-12-02",
+      "edition_date": "2026-12-02"
+    }
+  ],
+  "created_at": "2026-12-02T05:46:07Z",
+  "updated_at": "2026-12-02T05:46:07Z",
+  "stats": {
+    "points": 364,
+    "comments": 165,
+    "submitted_by": "danvdb",
+    "posted_at": "2026-12-01T16:27:59Z"
+  },
+  "stats_as_of": "2026-12-02T05:42:57Z",
+  "front_page": true
+}
