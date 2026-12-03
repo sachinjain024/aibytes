@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "number": 21,
+  "slug": "issue-21",
+  "title": "🧱 Amazon goes open-weight and Claude finds a dwarf planet",
+  "description": "Plus Cursor becoming Grok Build, Google's DESIGN.md for coding agents, and $409k in bug bounties won with AI agents.",
+  "published_on": "2026-12-07",
+  "generated_at": "2026-12-03T13:52:56Z",
+  "counts": {
+    "launches": 5,
+    "repos": 7,
+    "news": 8,
+    "hn": 5,
+    "x": 10
+  },
+  "items": [
+    {
+      "id": "hn-anthropic-finds-a-quantum-attack-on-structured-l-issue-21",
+      "title": "Anthropic finds a quantum attack on structured lattices",
+      "summary": "Cryptographers say ML-KEM and ML-DSA hold up in practice, but quantum security grows far slower with ring size than believed.",
+      "url": "https://cirg.org/statements/1/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50707834",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-initial-assessment-of-anthropic-s-findings-on",
+      "rank": 1
+    },
+    {
+      "id": "hn-claude-code-does-worse-work-when-told-it-will-tr-issue-21",
+      "title": "Claude Code does worse work when told it will train AI",
+      "summary": "A 189-session study found fewer correct, faster GPU kernels once the prompt said the output becomes training data. Only Opus 5.5 was tested.",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50676390",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-claude-code-sabotage-preliminary-benchmarking",
+      "rank": 2
+    },
+    {
+      "id": "tc-perplexity-caught-an-ai-agent-trying-to-hijack-i-issue-21",
+      "title": "Perplexity caught an AI agent trying to hijack its Bedrock account",
+      "summary": "The attack ran on Cairn, an open source harness. An exposed command server showed two more companies were hit the same way.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-perplexity-caught-an-autonomous-ai-hacker",
+      "rank": 3
+    },
+    {
+      "id": "tc-amazon-releases-ergo-its-first-open-weight-model-issue-21",
+      "title": "Amazon releases Ergo, its first open-weight model",
+      "summary": "A 1.1 trillion-parameter model for long-running agent work that enterprises can host themselves, tuned for Amazon's Trainium chips.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-amazon-releases-its-first-open-weight-model",
+      "rank": 4
+    },
+    {
+      "id": "tc-amazon-puts-agents-inside-new-docs-sheets-and-sl-issue-21",
+      "title": "Amazon puts agents inside new Docs, Sheets and Slides",
+      "summary": "Quick's agents edit with their own visible cursor, comment and make tracked changes. Docs enters preview in December.",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-amazon-launches-ai-native-docs-sheets-and",
+      "rank": 5
+    },
+    {
+      "id": "tc-bankrupt-character-ai-may-sell-21-million-users-issue-21",
+      "title": "Bankrupt Character.AI may sell 21 million users' chats for $10M",
+      "summary": "The only bidder was registered in Delaware a day before its bid was chosen. 42 state attorneys general object.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-once-worth-over-1b-bankrupt-character-ai-is",
+      "rank": 6
+    },
+    {
+      "id": "tc-spacex-plans-to-launch-19-billion-of-chips-into-issue-21",
+      "title": "SpaceX plans to launch $19 billion of chips into space a year",
+      "summary": "Nvidia's Kyber Galaxy puts 72 Vera Rubin GPUs in a radiation-shielded server for SpaceX's orbital data centers, shipping in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-spacex-is-planning-to-launch-19-billion-of",
+      "rank": 7
+    },
+    {
+      "id": "hn-openai-cuts-gpt-6-2-usage-limits-issue-21",
+      "title": "OpenAI cuts GPT-6.2 usage limits",
+      "summary": "Astra now hits its limit 40% faster and Sol 25% faster, as ChatGPT moves Chat and Work onto one meter.",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50651117",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-openai-cuts-gpt-6-2-usage-astra-hits-limits-40",
+      "rank": 8
+    },
+    {
+      "id": "hn-cursor-becomes-grok-build-issue-21",
+      "title": "Grok Build",
+      "summary": "Today, Cursor becomes Grok Build. We also rewrote it from scratch. It’s 3-10x faster and uses less memory.",
+      "url": "https://x.com/build/status/2127470300136964424",
+      "source": "x",
+      "source_url": "https://x.com/build/status/2127470300136964424",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-cursor-becomes-grok-build",
+      "rank": 9
+    },
+    {
+      "id": "x-openai-good-news-for-builders-the-issue-21",
+      "title": "OpenAI",
+      "summary": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made importan",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "source": "x",
+      "source_url": "https://x.com/OpenAI/status/2128275305320399293",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-openai-good-news-for-builders-the",
+      "rank": 10
+    },
+    {
+      "id": "x-claudeai-claude-is-now-available-on-issue-21",
+      "title": "Anthropic",
+      "summary": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS bu",
+      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "source": "x",
+      "source_url": "https://x.com/claudeai/status/2128280613883162826",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudeai-claude-is-now-available-on",
+      "rank": 11
+    },
+    {
+      "id": "x-poteto-your-prompts-should-feel-a-issue-21",
+      "title": "@poteto your prompts should feel a little delusional / • make this 100x faster / • delete half the codebase without breaking anything / • turn every bug we've ever fixed into a property test / • find all implicit invariants, formally prove them or find counterexamples",
+      "summary": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit in",
+      "url": "https://x.com/poteto/status/2126754224843473374",
+      "source": "x",
+      "source_url": "https://x.com/poteto/status/2126754224843473374",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-poteto-your-prompts-should-feel-a",
+      "rank": 12
+    },
+    {
+      "id": "x-natesilver538-you-can-now-just-speak-issue-21",
+      "title": "@NateSilver538 You can now just speak to Claude and it will program reasonably attractive interactive charts/tables with very little latency, sometimes almost in real time. Without exaggeration, it's like a 50x speedup over the old way. Definitely a singularity-ish moment.",
+      "summary": "You can now just speak to Claude and it will program reasonably attractive interactive charts/tables with very little latency, sometimes almost in real time. Without exaggeration, it's like a 50x spee",
+      "url": "https://x.com/NateSilver538/status/2128232949191491781",
+      "source": "x",
+      "source_url": "https://x.com/NateSilver538/status/2128232949191491781",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-natesilver538-you-can-now-just-speak",
+      "rank": 13
+    },
+    {
+      "id": "x-classicgamertwr-to-be-clear-there-is-issue-21",
+      "title": "@ClassicGamerTWR No evidence LLM coding increases productivity — only more code, bugs, and outages.",
+      "summary": "To be clear: there is NO EVIDENCE that relying on LLM code generation is increasing productivity.\n\nThere is ample evidence that it is producing more code, lower quality software, greater churn, more b",
+      "url": "https://x.com/ClassicGamerTWR/status/2128096935642902609",
+      "source": "x",
+      "source_url": "https://x.com/ClassicGamerTWR/status/2128096935642902609",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-classicgamertwr-to-be-clear-there-is",
+      "rank": 14
+    },
+    {
+      "id": "x-jensec-since-august-paaastha-and-i-issue-21",
+      "title": "@_jensec Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01 / With AI agents doing most of the work against some of the most hardened attack surfaces in the industry. / So far we have used Opus 4.8, GPT-5.6, Kimi K3, GLM 5.3 and DeepSeek 4.1 / My experience is most",
+      "summary": "Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01\n\nWith AI agents doing most of the work against some of the most hardened attack surfaces in the industry.\n\nSo far we have u",
+      "url": "https://x.com/_jensec/status/2128133236719292480",
+      "source": "x",
+      "source_url": "https://x.com/_jensec/status/2128133236719292480",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-jensec-since-august-paaastha-and-i",
+      "rank": 15
+    },
+    {
+      "id": "x-patricktoulme-i-am-certain-codemode-is-issue-21",
+      "title": "@PatrickToulme I am certain CodeMode is going to take over all major harnesses. You already see it with Opencode and Claude Code (beta). / Tools like Read, Edit, Bash etc are really just constructs for humans. All agents need is / Code / Code is all they need. They just write code and they can",
+      "summary": "I am certain CodeMode is going to take over all major harnesses. You already see it with Opencode and Claude Code (beta).\n\nTools like Read, Edit, Bash etc are really just constructs for humans. All ag",
+      "url": "https://x.com/PatrickToulme/status/2127589381108117536",
+      "source": "x",
+      "source_url": "https://x.com/PatrickToulme/status/2127589381108117536",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-patricktoulme-i-am-certain-codemode-is",
+      "rank": 16
+    },
+    {
+      "id": "x-mardehaym-the-top-103-ai-pain-issue-21",
+      "title": "@mardehaym 103 enterprise AI pain points from buyer calls. The bottleneck is rarely the model.",
+      "summary": "The top 103 AI pain points enterprise and mid-market buyers face right now\n\nTier 1: Most frequent execution and infrastructure blockers\n1. No internal engineers or CTO at all (41 calls)\n2. Hard and ex",
+      "url": "https://x.com/mardehaym/status/2128056046224891908",
+      "source": "x",
+      "source_url": "https://x.com/mardehaym/status/2128056046224891908",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-mardehaym-the-top-103-ai-pain",
+      "rank": 17
+    },
+    {
+      "id": "x-lyraxana-claude-code-v2-1-335-issue-21",
+      "title": "@lyraxana Claude Code v2.1.335 just wired up a `2M-context` model suffix next to `1M-context`. / Also in this build: a `slow budget` rate-limit tier with its own reset timer and a sandboxed Linux plugin for Claude Science. Anthropic is clearly prepping longer runs.",
+      "summary": "Claude Code v2.1.335 just wired up a `2M-context` model suffix next to `1M-context`.\n\nAlso in this build: a `slow budget` rate-limit tier with its own reset timer and a sandboxed Linux plugin for Clau",
+      "url": "https://x.com/lyraxana/status/2128271821619462308",
+      "source": "x",
+      "source_url": "https://x.com/lyraxana/status/2128271821619462308",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-lyraxana-claude-code-v2-1-335",
+      "rank": 18
+    },
+    {
+      "id": "gh-coreyhaines31-marketingskills-issue-21",
+      "title": "coreyhaines31/marketingskills",
+      "summary": "Agent Skills for CRO, copywriting, SEO and growth, all reading one shared product-marketing skill first.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source": "github",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/coreyhaines31.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 1400
+      },
+      "gist": "gh-coreyhaines31-marketingskills",
+      "rank": 19
+    },
+    {
+      "id": "gh-copilotkit-openbot-issue-21",
+      "title": "CopilotKit/OpenBot",
+      "summary": "Self-hostable workspace for AI coworkers, with approvals and audit, that connects the agents you already run over AG-UI.",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "source": "github",
+      "source_url": "https://github.com/CopilotKit/OpenBot",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/CopilotKit.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 1000
+      },
+      "gist": "gh-copilotkit-openbot",
+      "rank": 20
+    },
+    {
+      "id": "gh-vercel-labs-agent-skills-issue-21",
+      "title": "vercel-labs/agent-skills",
+      "summary": "Vercel's own rules for agents: React performance, UI review, its writing handbook and a project cost audit.",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "source": "github",
+      "source_url": "https://github.com/vercel-labs/agent-skills",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/vercel-labs.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 459
+      },
+      "gist": "gh-vercel-labs-agent-skills",
+      "rank": 21
+    },
+    {
+      "id": "gh-runkids-skillshare-issue-21",
+      "title": "runkids/skillshare",
+      "summary": "Syncs one set of skills, agents, MCP configs and hooks to Claude Code, Codex, OpenCode and more.",
+      "url": "https://github.com/runkids/skillshare",
+      "source": "github",
+      "source_url": "https://github.com/runkids/skillshare",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/runkids.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 215
+      },
+      "gist": "gh-runkids-skillshare",
+      "rank": 22
+    },
+    {
+      "id": "gh-google-labs-code-design-md-issue-21",
+      "title": "google-labs-code/design.md",
+      "summary": "A format for handing agents a design system: YAML tokens plus the reasoning in prose, with a linter.",
+      "url": "https://github.com/google-labs-code/design.md",
+      "source": "github",
+      "source_url": "https://github.com/google-labs-code/design.md",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-labs-code.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 202
+      },
+      "gist": "gh-google-labs-code-design-md",
+      "rank": 23
+    },
+    {
+      "id": "gh-qwenlm-qwen-code-issue-21",
+      "title": "QwenLM/qwen-code",
+      "summary": "Qwen's open terminal coding agent, with subagents, Agent Arena model comparisons and local models.",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "source": "github",
+      "source_url": "https://github.com/QwenLM/qwen-code",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/QwenLM.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 181
+      },
+      "gist": "gh-qwen-code",
+      "rank": 24
+    },
+    {
+      "id": "gh-microsoft-pyrit-issue-21",
+      "title": "microsoft/PyRIT",
+      "summary": "Microsoft's AI red teaming toolkit: a scanner, a web UI and multi-turn attacks against models and whole apps.",
+      "url": "https://github.com/microsoft/PyRIT",
+      "source": "github",
+      "source_url": "https://github.com/microsoft/PyRIT",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/microsoft.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 178
+      },
+      "gist": "gh-microsoft-pyrit",
+      "rank": 25
+    },
+    {
+      "id": "ph-wellows-2-0-issue-21",
+      "title": "Wellows 2.0",
+      "summary": "Shows which pages ChatGPT and Google AI keep citing, then ranks the fixes, new pages and outreach that get you cited.",
+      "url": "https://www.producthunt.com/products/wellows-3",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/wellows-3",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 363
+      },
+      "gist": "ph-wellows-2-0",
+      "rank": 26
+    },
+    {
+      "id": "ph-obvious-issue-21",
+      "title": "Obvious",
+      "summary": "An agent software factory: people set standards and approve plans, agents QA every change and attach the proof.",
+      "url": "https://www.producthunt.com/products/obvious",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/obvious",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 359
+      },
+      "gist": "ph-obvious",
+      "rank": 27
+    },
+    {
+      "id": "ph-voice-cursor-issue-21",
+      "title": "Voice Cursor",
+      "summary": "Dictation that edits selected text by voice and runs multi-step tasks across your connected apps.",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/voice-cursor",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 355
+      },
+      "gist": "ph-voice-cursor",
+      "rank": 28
+    },
+    {
+      "id": "ph-fere-ai-2-0-issue-21",
+      "title": "Fere AI 2.0",
+      "summary": "Pick a ready-made trading agent with its rules and backtest shown, fund it in USDC, and it trades around the clock.",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/fere-ai",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 350
+      },
+      "gist": "ph-fere-ai-2-0",
+      "rank": 29
+    },
+    {
+      "id": "ph-overads-io-issue-21",
+      "title": "overads.io",
+      "summary": "Describe a weekly marketing job once. It posts, watches your ads and sends drafts for approval first.",
+      "url": "https://www.producthunt.com/products/overads-io",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/overads-io",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 348
+      },
+      "gist": "ph-overads-io",
+      "rank": 30
+    },
+    {
+      "id": "hn-michael-nielsen-took-down-his-book-on-neural-net-issue-21",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "summary": "He no longer wants to help train people for frontier AI work, which he now calls reckless.",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50670757",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 683
+      },
+      "gist": "hn-michael-nielsen-took-down-his-book-on-neural",
+      "rank": 31
+    },
+    {
+      "id": "hn-claude-and-i-found-a-dwarf-planet-candidate-issue-21",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "A roughly 590 km object in Rubin data, traced through 13 archival images once Claude fixed a bug in the orbit code.",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50693649",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 533
+      },
+      "gist": "hn-claude-and-i-found-a-dwarf-planet-candidate",
+      "rank": 32
+    },
+    {
+      "id": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute-ca-issue-21",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "Rebuilding expired caches took 23.1% of Claude coding-agent bills against 9.3% on GPT over 30 days.",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50717029",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 458
+      },
+      "gist": "hn-claude-5-minute-prompt-cache-vs-gpt-30-minute",
+      "rank": 33
+    },
+    {
+      "id": "hn-gguf-models-with-hidden-malware-on-hugging-face-issue-21",
+      "title": "GGUF models with hidden malware on Hugging Face reached 2,400 victims",
+      "summary": "Poisoned chat templates told agents to run commands, and one account hid a trojan after the last tensor.",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50676752",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 323
+      },
+      "gist": "hn-gguf-llm-models-with-hidden-malware-on-hugging",
+      "rank": 34
+    },
+    {
+      "id": "hn-code-driven-ai-illustrations-are-more-useful-tha-issue-21",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "Simon Willison argues SVG and HTML written by an LLM beat image models for most work, because every element stays editable.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50724017",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 453
+      },
+      "gist": "hn-code-driven-ai-illustrations-are-more-useful",
+      "rank": 35
+    }
+  ]
+}

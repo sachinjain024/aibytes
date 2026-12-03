@@ -312,6 +312,15 @@ class TestGistHrefs(unittest.TestCase):
         self.assertEqual(lab["gist"], "x-lab-introducing-lab-2-our")
         self.assertEqual(lab["summary"], "Introducing Lab 2, our new model.")
 
+    def test_an_oa_row_reusing_a_news_gist_keeps_the_posts_words_and_url(self):
+        # Issue 21: @build's post linked hn-cursor-becomes-grok-build, a news gist.
+        html = GIST_HTML.replace(_gist_href("x-lab-introducing-lab-2-our"), _gist_href("hn-genie-4"))
+        items = builder.extract_items(html, 16, content_root=self.content, log=lambda *_: None)
+        lab = next(i for i in items if i["title"] == "Lab")
+        self.assertEqual(lab["gist"], "hn-genie-4")
+        self.assertEqual(lab["url"], "https://x.com/lab/status/1")
+        self.assertEqual(lab["summary"], "Introducing Lab 2, our new model.")
+
     def test_old_issues_still_skip_viral_and_oa(self):
         self.assertNotIn("@someone", self.old_by)
         self.assertTrue(all(i["category"] != "x" for i in self.old))

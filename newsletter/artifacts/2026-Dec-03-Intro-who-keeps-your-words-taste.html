@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issue 21 Intro Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FAFAF7; --ink:#191C26; --cobalt:#2B4EF0; --signal:#FFD338;
+    --slate:#6B7080; --line:#E4E4DC; --card:#FFFFFF;
+    --display:'Bricolage Grotesque',sans-serif; --body:'Instrument Sans',sans-serif; --mono:'JetBrains Mono',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:var(--cobalt);text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:3px}
+  a:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px;border-radius:2px}
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px 56px}
+
+  header{padding:36px 0 0}
+  .issue-tag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--slate);display:flex;justify-content:space-between;margin-bottom:12px}
+  .logo{font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.02em}
+  .logo em{font-style:normal;color:var(--cobalt)}
+
+
+  section{margin-top:34px}
+  .sec-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .sec-hex{font-family:var(--mono);font-weight:700;font-size:12px;color:var(--paper);background:var(--ink);padding:2px 7px}
+  .sec-title{font-family:var(--display);font-weight:700;font-size:19px;letter-spacing:.01em;text-transform:uppercase}
+  .sec-rule{flex:1;height:2px;background:var(--ink)}
+
+  /* ── Intro block ── */
+  .intro{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px 22px;margin-bottom:18px}
+  .intro p{font-size:15.5px;line-height:1.65;margin-bottom:14px;color:#3A3E4A}
+  .intro p:last-child{margin-bottom:0}
+  .intro .greet{color:var(--ink)}
+  .intro b{color:var(--ink);font-weight:700}
+  .intro ul{margin:-8px 0 14px 20px;font-size:15.5px;line-height:1.65;color:#3A3E4A}
+  .intro li{margin-bottom:4px}
+  /* Table of contents: closes the intro. The label speaks in the storyline lead's
+       voice (body face, bold ink); the rows sit smaller and lighter beneath it. */
+  .intro .toc-label{color:var(--ink);font-weight:700;margin-bottom:4px}
+  .toc{border-top:1px solid var(--line)}
+  .toc .r{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+  .toc .r:last-child{border-bottom:none;padding-bottom:0}
+  .toc .m{font-family:var(--mono);font-size:10.5px;font-weight:500;color:var(--slate)}
+  .toc .n{color:#3A3E4A;font-weight:500}
+  .toc .d{font-family:var(--mono);font-size:11px;color:var(--slate);white-space:nowrap}
+
+  /* ── News card ── */
+  .news-card{border:2px solid var(--cobalt);border-radius:14px;padding:20px 22px;background:var(--card)}
+  .news-card .card-title{font-family:var(--display);font-weight:800;font-size:20px;color:var(--cobalt);letter-spacing:.02em;margin-bottom:14px}
+  .news-item{font-size:15.5px;margin-bottom:14px;line-height:1.6}
+  .news-item:last-of-type{margin-bottom:0}
+  .news-item b a{font-weight:700}
+  .src{font-family:var(--mono);font-size:12px;color:var(--slate)}
+  /* Attribution links stay grey and quiet - the headline link is the loud one. */
+  .src a{color:var(--slate);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+  .src a:hover{color:var(--ink)}
+  .quote{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:16px 18px;margin-top:18px}
+  .quote p{font-size:15px;color:#3A3E4A}
+
+  /* ── Official Announcements: the companies' own posts on X, whole and verbatim ──
+       Ink card, sibling of the AI News card. Each entry is a byline, the post in a
+       paper inset (the same treatment as the AI News quote, so the words read as
+       theirs), and a mono footer with the post and the official page. ── */
+  .oa-card{border:1.5px solid var(--ink);border-radius:14px;padding:20px 22px;background:var(--card);margin-top:18px}
+  .oa-card .card-title{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.02em}
+  .oa-card .card-sub{font-size:13.5px;color:var(--slate);margin:2px 0 6px}
+  .oa-item{padding:14px 0;border-bottom:1px solid var(--line)}
+  .oa-item:last-child{border-bottom:none;padding-bottom:0}
+  .oa-by{font-size:14.5px;margin-bottom:8px}
+  .oa-by b{color:var(--ink)}
+  .oa-by span{font-family:var(--mono);font-size:11px;color:var(--slate)}
+  .oa-post{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px 4px;margin-bottom:8px}
+  .oa-post p{font-size:15px;line-height:1.55;color:#3A3E4A;margin-bottom:8px}
+  .oa-links{font-family:var(--mono);font-size:11.5px;color:var(--slate)}
+  .oa-links .dot{color:var(--line)}
+
+  /* ── Ticker rows ── */
+  .row{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:none}
+  .ico{width:22px;text-align:center;flex-shrink:0}
+  .row .txt{flex:1}
+  .row .txt b{font-weight:600}
+  .stat{font-family:var(--mono);font-size:11.5px;color:var(--slate);white-space:nowrap}
+  .stat b{color:var(--cobalt);font-weight:700}
+  .hot{background:var(--signal);padding:0 4px;font-weight:600}
+  /* Viral on X rows: emoji, the author's @handle in cobalt (linked to the profile),
+       then the post's own words in body grey. */
+  .sec-sub{font-size:14px;color:var(--slate);margin:-4px 0 6px}
+  .row .txt a.post{color:#3A3E4A}
+  .row .txt a.post:hover{color:var(--cobalt)}
+  .cut{color:var(--slate)}
+
+  footer{margin-top:48px;border-top:3px solid var(--ink);padding-top:20px;text-align:center}
+  footer p{color:var(--slate);font-size:13.5px}
+  .foot-links{margin-top:10px;font-family:var(--mono);font-size:12.5px;display:flex;gap:20px;justify-content:center}
+  @media (max-width:480px){ .row{flex-wrap:wrap} .stat{margin-left:34px} }
+  :root{color-scheme:light;--soft:#F1F1EA}
+  body{background:var(--paper)}
+  .page{max-width:760px;margin:0 auto;padding-block:32px 64px;padding-inline:16px;display:grid;gap:28px}
+  .page-head h1{font-family:var(--display);font-weight:800;font-size:28px;letter-spacing:-.02em;text-wrap:balance}
+  .page-head p{color:var(--slate);max-width:62ch;margin-top:8px}
+  .note{font-size:13.5px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:12px 14px;max-width:62ch;display:grid;gap:6px}
+  .note b{color:var(--ink)}
+  .var{display:grid;gap:10px}
+  .var-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .var-n{font-family:var(--mono);font-weight:700;font-size:12px;color:var(--paper);background:var(--ink);padding:2px 7px}
+  .var-head h2{font-family:var(--display);font-weight:700;font-size:18px;min-width:0}
+  .var-why{color:var(--slate);font-size:14px;max-width:62ch}
+  .frame{border:1px dashed var(--line);border-radius:12px;padding:14px;background:var(--soft);min-width:0}
+  .frame .intro{margin:0}
+  .pill{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--cobalt);color:var(--cobalt);border-radius:99px;padding:1px 8px}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="page-head"><h1>Issue #21 intro options</h1>
+<p>The title is now "🧱 Amazon goes open-weight and Claude finds a dwarf planet". Option 1 is the current intro; 2 to 5 bring in the title's two stories in different ways. The greeting, welcome line and table of contents stay the same. Pick a number, or tell me what to change.</p></header>
+<div class="note"><p><b>Facts checked</b> against the gists and sources: Ergo (TechCrunch, 1 Dec), the dwarf planet (Joshua Wolk's post: about 590 km, 13 archival images from 2013 to 2019, filed with the Minor Planet Center, verified by Rubin astronomer Mario Juric), the lattice attack (CIRG assessment, 30 Nov), Claude on AWS AI Factories (Anthropic, 3 Dec), Character.AI (TechCrunch, 1 Dec).</p>
+<p><b>Story of the week:</b> the AI News card still badges the lattice attack. With option 2, 4 or 5 you may want the badge on Ergo instead; say so and I'll move it.</p></div>
+<div class="note"><p><b>Chosen: 4c, edited by the publisher</b> (3 Dec 2026). Picked 4 for its thread (who keeps your prompts), asked for it simpler and more human, then chose the most personal take, 4c, with two changes: drop the throat-clearing opener "Here's a sentence I never expected to write:" and start directly with Amazon, and give Ergo one or two more lines of concrete detail (size, what it is built for, the chips it runs best on, how AWS positions it). A third edit replaced the bold storyline lead, "That's the real story of the week, who keeps your words", with a plain "Also,". Every fact is from TechCrunch's Ergo story, Anthropic's AWS AI Factories post, TechCrunch's Character.AI story and Joshua Wolk's post.</p></div>
+<article class="var" id="final"><div class="var-head"><span class="var-n">✓</span><h2>As shipped</h2><span class="pill">Chosen</span></div><p class="var-why">4c, opening straight on Amazon, with more about Ergo. Then the publisher cut the moralising bridge ("Same kind of data, very different hands. Kept safe, it does good work:") down to "And", and dropped the closing rule of thumb.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. Amazon put out a model you can run yourself. Ergo is its first open-weight model, a 1.1 trillion-parameter model built for long-running agent work and ready for coding out of the box. It lives on a company's own servers, so nothing you type has to leave the building 🧱. It runs fastest on Amazon's own chips, and AWS pitches it as a cheaper or faster pick than Claude and GPT.</p>
+<p>Also, Claude can now run <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">inside your own data center</a> through AWS. Character.AI, now bankrupt, may sell 21 million people's chats for $10M. And this week Claude helped Joshua Wolk find a likely dwarf planet.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article>
+<div class="note"><p><b>Round 2:</b> you liked 4 and asked for it simpler, easier to read and more human. 4a, 4b and 4c are three takes on it; the first round is below for reference.</p></div>
+<article class="var" id="v4a"><div class="var-head"><span class="var-n">4a</span><h2>Option 4, smoothed</h2><span class="pill">New</span></div><p class="var-why">Same beats as 4, in plainer words. Short sentences, one idea each, and the dwarf planet as the hopeful turn.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I didn't see this one coming: Amazon put out a model you can run yourself. Ergo is Amazon's first open-weight model, so a company can host it on its own servers and keep every prompt in the building 🧱.</p>
+<p><b>Your prompts are worth guarding</b>: Claude can now run <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">in your own data center</a> too, with AWS building the setup. Meanwhile, bankrupt Character.AI may sell 21 million people's chats for $10M. Same kind of data, very different hands. In the right hands, it does good work: Claude helped Joshua Wolk spot a likely dwarf planet this week. Where your AI runs is starting to matter as much as how smart it is.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v4b"><div class="var-head"><span class="var-n">4b</span><h2>Option 4, shortest</h2><span class="pill">New</span></div><p class="var-why">The fewest words. Ends on a light pointer to the dwarf planet instead of an opinion.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. Amazon put out a model you can run yourself. I did not have that on my list for this year. Ergo is Amazon's first open-weight model, which means a company can host it and keep every prompt in-house 🧱.</p>
+<p><b>It all comes down to who holds your prompts</b>: Claude can now run <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">on your own hardware</a> through AWS, too. Character.AI, now bankrupt, may sell 21 million people's chats for $10M. Choose where your AI lives as carefully as you choose the model. (And yes, Claude also helped find a dwarf planet. It's further down.)</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v4c"><div class="var-head"><span class="var-n">4c</span><h2>Option 4, most personal</h2><span class="pill">Picked, then edited</span></div><p class="var-why">More of your voice: a sentence you never expected to write, and a closing line that is your own rule.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. Here's a sentence I never expected to write: Amazon put out a model you can run yourself. Ergo, its first open-weight model, lives on a company's own servers, so nothing you type has to leave the building 🧱.</p>
+<p>Also, Claude can now run <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">inside your own data center</a> through AWS. Character.AI, now bankrupt, may sell 21 million people's chats for $10M. Same kind of data, very different hands. Kept safe, it does good work: this week Claude helped Joshua Wolk find a likely dwarf planet. I'd pick where my AI lives as carefully as which AI I use.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v1"><div class="var-head"><span class="var-n">1</span><h2>Current: the lattice attack</h2><span class="pill">Current</span></div><p class="var-why">What the draft has now. Opens on the story of the week, not on the title's two hooks.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I never thought a paper nobody has read yet would be the week's biggest AI story. But Anthropic showed a group of cryptographers a quantum attack on the lattice problems underneath the new post-quantum standards, and the field spent the week checking its locks 🔐. Their <a href="https://cirg.org/statements/1/">first assessment</a> is calm: the attack is real, but nowhere near breaking ML-KEM or ML-DSA today. WireGuard has still started work on a v2, and on Wednesday Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others signed a statement urging everyone onto the new standards faster.</p>
+<p><b>The rest of the week asked whether we can trust the model doing the work</b>: a <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">small study</a> found Claude Code turned in fewer GPU kernels that were both correct and fast once the prompt said its output would train AI. Perplexity fought off an AI agent trying to take over its Amazon Bedrock account, and poisoned GGUF models on Hugging Face told coding agents to run commands. Models are now good enough to find cracks in the math. I'd like to know whose side they're on while they look.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v2"><div class="var-head"><span class="var-n">2</span><h2>Ergo first, then the dwarf planet</h2></div><p class="var-why">Follows the title in order: Amazon's open weights in the hook, Claude's find in the storyline, the lattice attack as the closing turn.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I didn't expect Amazon, of all companies, to hand out model weights. But Ergo, its first in-house open-weight model, is a 1.1 trillion-parameter system built for long agent runs, and enterprises can host it on their own machines 🧱.</p>
+<p><b>Meanwhile, Claude went looking at the sky</b>: Joshua Wolk used it to find <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">a likely dwarf planet</a> in Rubin Observatory data, after Claude caught a bug in his orbit code, and a Rubin astronomer has verified the find. The same week, Anthropic showed cryptographers a quantum attack on the lattice math behind post-quantum encryption. Models are starting to find what we missed. I'd like them to find it for us first.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v3"><div class="var-head"><span class="var-n">3</span><h2>The dwarf planet as the hook</h2></div><p class="var-why">Leads with the most surprising line of the week, then ties the finds together. Ergo becomes the practical close.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I never expected an AI newsletter to have a dwarf planet in it. But Joshua Wolk found a roughly 590 km object in Rubin Observatory data with Claude, once Claude fixed a bug in his orbit code, and it is now filed with the Minor Planet Center 🪐.</p>
+<p><b>Models kept finding things this week</b>: Anthropic showed cryptographers a <a href="https://cirg.org/statements/1/">quantum attack on the lattice problems</a> behind the new post-quantum standards, real in theory but nowhere near breaking ML-KEM or ML-DSA today. And Amazon released Ergo, its first open-weight model, so companies can run long agent work on their own machines. Discovery used to need a lab. Now it needs a good question and an agent that keeps going.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v4"><div class="var-head"><span class="var-n">4</span><h2>Where your prompts live</h2></div><p class="var-why">Reads Ergo as an ownership story and pairs it with Claude on premises and the Character.AI sale. The dwarf planet closes it on a hopeful note.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I didn't expect this to be the week Amazon handed out model weights. Ergo, its first in-house open-weight model, is built for long agent runs, and enterprises can run it on their own infrastructure so their prompts never leave the building 🧱.</p>
+<p><b>The week kept asking who holds your prompts</b>: Claude is now available <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">on premises through AWS AI Factories</a>, while bankrupt Character.AI may sell 21 million users' chats for $10M. Kept close, that data does good work: Claude helped Joshua Wolk find a likely dwarf planet in Rubin Observatory data. Where a model runs is becoming as important as how good it is.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article><article class="var" id="v5"><div class="var-head"><span class="var-n">5</span><h2>Short and plain</h2></div><p class="var-why">The two title stories stated plainly, one line each, with the lattice attack as a pointer to the story of the week. No opinion closer.</p><div class="frame"><div class="intro">
+<p class="greet">Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. I didn't expect a week this good for people who like to run things themselves. Amazon released Ergo, its first open-weight model, built for long agent runs you can host on your own infrastructure 🧱.</p>
+<p><b>And Claude found a dwarf planet</b>: Joshua Wolk used it to search Rubin Observatory data, it fixed a bug in his orbit code, and the object turned up in <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">13 archival images</a> going back to 2013. The story of the week sits below both: Anthropic's quantum attack on lattice cryptography, which cryptographers call real but far from practical.</p>
+<p class="toc-label">In this issue</p>
+      <div class="toc">
+<div class="r"><span class="m">🌍</span><span class="n">AI News</span><span class="d">8 stories</span></div>
+<div class="r"><span class="m">📣</span><span class="n">Official Announcements</span><span class="d">Grok Build · OpenAI · Anthropic</span></div>
+<div class="r"><span class="m">0x02</span><span class="n">Viral on X</span><span class="d">7 posts</span></div>
+<div class="r"><span class="m">0x03</span><span class="n">New AI Products</span><span class="d">5 launches</span></div>
+<div class="r"><span class="m">0x04</span><span class="n">Trending Github Projects</span><span class="d">7 repos</span></div>
+<div class="r"><span class="m">0x05</span><span class="n">HN Deep Stories</span><span class="d">5 threads</span></div>
+      </div>
+</div></article>
+</div>
+</body>
+</html>

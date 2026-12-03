@@ -1,0 +1,88 @@
+{
+  "source": "github-trending",
+  "section": "trending-repos",
+  "fetched_at": "2026-12-03",
+  "query_params": {
+    "since": "weekly",
+    "languages": [
+      "all",
+      "python",
+      "typescript",
+      "jupyter-notebook",
+      "rust",
+      "go",
+      "javascript"
+    ],
+    "count": 7,
+    "topic": "ai",
+    "ranking": "period_stars,total_stars",
+    "picked_by": "publisher, from a 40-repo pool; repos in Issues #16-#20 excluded"
+  },
+  "totalCount": 7,
+  "poolCount": 40,
+  "repos": [
+    {
+      "name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "language": "JavaScript",
+      "stars": 64067,
+      "forks": 9412,
+      "period_stars": 1419
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 14560,
+      "forks": 1846,
+      "period_stars": 1041
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "Vercel's official collection of agent skills",
+      "language": "JavaScript",
+      "stars": 35377,
+      "forks": 3089,
+      "period_stars": 459
+    },
+    {
+      "name": "runkids/skillshare",
+      "url": "https://github.com/runkids/skillshare",
+      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "language": "Go",
+      "stars": 3552,
+      "forks": 311,
+      "period_stars": 215
+    },
+    {
+      "name": "google-labs-code/design.md",
+      "url": "https://github.com/google-labs-code/design.md",
+      "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+      "language": "TypeScript",
+      "stars": 29333,
+      "forks": 2372,
+      "period_stars": 202
+    },
+    {
+      "name": "QwenLM/qwen-code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "description": "An open-source AI coding agent that lives in your terminal.",
+      "language": "TypeScript",
+      "stars": 31102,
+      "forks": 3599,
+      "period_stars": 181
+    },
+    {
+      "name": "microsoft/PyRIT",
+      "url": "https://github.com/microsoft/PyRIT",
+      "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
+      "language": "Python",
+      "stars": 5250,
+      "forks": 1171,
+      "period_stars": 178
+    }
+  ]
+}

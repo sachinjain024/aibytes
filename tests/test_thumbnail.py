@@ -172,5 +172,25 @@ class TestPrepareHero(unittest.TestCase):
         self.assertNotEqual(proc.returncode, 0)
 
 
+class TestSkillDoc(unittest.TestCase):
+    """An image-capable agent running the skill must generate, not stop at the prompt (Issue 21)."""
+
+    SKILL = SCRIPT.parents[1] / "SKILL.md"
+
+    def setUp(self):
+        self.text = self.SKILL.read_text(encoding="utf-8")
+
+    def test_description_tells_image_agents_to_generate(self):
+        front = self.text.split("---")[1]
+        self.assertIn("generates the image in the same pass", front)
+
+    def test_image_agent_branch_comes_before_the_workflow(self):
+        branch = self.text.index("## Can you generate images?")
+        self.assertLess(branch, self.text.index("## Workflow"))
+        section = self.text[branch:self.text.index("## Workflow")]
+        self.assertIn("run it yourself", section)
+        self.assertIn(".cache/thumbnails/issue-{num}-hero-{agent}.png", section)
+
+
 if __name__ == "__main__":
     unittest.main()

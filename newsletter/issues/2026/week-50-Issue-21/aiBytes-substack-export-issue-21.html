@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Substack Export - aiBytes_ #21</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:#EFEFEA;color:#191C26;font-family:'Instrument Sans',Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:#6B7080;font-size:14px;margin:0 0 28px}
+  .sub code{background:#E4E4DC;padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .sec-block{background:#FFFFFF;border:1px solid #E4E4DC;border-radius:12px;margin-bottom:22px;overflow:hidden}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#191C26;padding:10px 16px}
+  .bar .name{color:#FAFAF7;font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px;letter-spacing:.1em}
+  .copy-btn{background:#FFD338;border:none;border-radius:6px;padding:6px 14px;font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px;font-weight:700;color:#191C26;cursor:pointer;white-space:nowrap}
+  .copy-btn:hover{background:#FFC800}
+  .copy-btn.done{background:#7BE0A2}
+  .btn-group{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .code{display:none}
+  .meta{padding:16px 22px}
+  .meta .label{font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:.1em;color:#6B7080;margin-bottom:2px}
+  .meta .title{font-size:17px;font-weight:700;margin-bottom:12px}
+  .meta .desc{font-size:14.5px;color:#3A3E4A}
+  .steps{margin:0;padding:14px 22px 16px 40px;font-size:14px;line-height:1.6;color:#3A3E4A}
+  .steps b{color:#191C26}
+  /* The preview approximates the publication theme (substack-layout.md): cream
+     page, Spectral body, every link in the #FF6719 accent. */
+  .preview{padding:24px 26px;background:#FFF7ED;font-family:'Spectral',Georgia,serif;font-size:17px;line-height:1.6;color:#363737;overflow-wrap:anywhere}
+  .preview h2{font-family:Helvetica,Arial,sans-serif;font-size:24px;margin:32px 0 10px;color:#1a1a1a}
+  .preview h3{font-family:Helvetica,Arial,sans-serif;font-size:19px;margin:22px 0 8px;color:#1a1a1a}
+  .preview p{margin:0 0 14px}
+  .preview a{color:#FF6719}
+  .preview blockquote{margin:0 0 10px;padding:0 0 0 18px;border-left:3px solid #FF6719}
+  .preview ol,.preview ul{margin:0 0 14px;padding-left:26px}
+  .preview li{margin:0 0 8px}
+  .preview .pullquote{margin:22px 0;padding:14px 0;border-top:1px solid #E6D8C6;border-bottom:1px solid #E6D8C6;font-size:20px;font-style:italic;text-align:center}
+  .preview .pullquote p{margin:0}
+  .preview hr{border:none;border-top:1px solid #E6D8C6;margin:28px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Substack Export - aiBytes_ Issue #21</h1>
+  <p class="sub">The issue rebuilt from Substack's own blocks. Copy the title and subtitle into their fields, then click <b>⧉ Copy body</b> and paste into the empty post body with <code>⌘V</code>. The preview is close to the publication theme, not exact.</p>
+
+  <!-- Title (= email subject) and subtitle (= preview text) are typed into
+       Substack's own fields as plain text; data-copy holds the selector of the
+       element whose text each button copies. -->
+  <div class="sec-block">
+    <div class="bar"><span class="name">TITLE &amp; SUBTITLE</span><span class="btn-group"><button class="copy-btn" type="button" data-copy=".title">⧉ Copy title</button><button class="copy-btn" type="button" data-copy=".desc">⧉ Copy subtitle</button></span></div>
+    <div class="meta">
+      <div class="label">TITLE - USED AS EMAIL SUBJECT</div>
+      <div class="title">🧱 Amazon goes open-weight and Claude finds a dwarf planet</div>
+      <div class="label">SUBTITLE - PREVIEW TEXT</div>
+      <div class="desc">Plus Cursor becoming Grok Build, Google&#x27;s DESIGN.md for coding agents, and $409k in bug bounties won with AI agents.</div>
+    </div>
+  </div>
+
+  <div class="sec-block">
+    <div class="bar"><span class="name">IN THE EDITOR, AFTER THE PASTE</span></div>
+    <ol class="steps">
+      <li>Add the subscribe button under the sign-off: <b>Button → Subscribe w/ caption</b>. Buttons don't survive a paste.</li>
+      <li>Set the social image: <b>Continue → Social preview → Edit</b>, and upload the thumbnail picked from <code>thumbnails/</code>.</li>
+      <li>Check the tag counts in the editor against this page: AI News 8, Viral on X 7, Trending GitHub projects 7, New AI products 5, HN deep stories 5.</li>
+      <li>Send a test email to yourself before scheduling the Monday send.</li>
+    </ol>
+  </div>
+
+  <!-- The body as rich HTML. The textarea holds it raw (not entity-escaped:
+       x_items.py verify --substack reads this page) and must not contain the
+       literal string "</textarea>"; the preview renders from it. -->
+  <div class="sec-block">
+    <div class="bar"><span class="name">BODY</span><span class="btn-group"><button class="copy-btn" type="button" data-rich>⧉ Copy body</button><button class="copy-btn" type="button">⧉ Copy HTML source</button></span></div>
+    <textarea class="code" spellcheck="false"><p>Hello, AI enthusiasts 👋</p>
+<p>Welcome back to your weekly dose of aiBytes_. Amazon put out a model you can run yourself. Ergo is its first open-weight model, a 1.1 trillion-parameter model built for long-running agent work and ready for coding out of the box. It lives on a company's own servers, so nothing you type has to leave the building 🧱. It runs fastest on Amazon's own chips, and AWS pitches it as a cheaper or faster pick than Claude and GPT.</p>
+<p>Also, Claude can now run <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">inside your own data center</a> through AWS. Character.AI, now bankrupt, may sell 21 million people's chats for $10M. And this week Claude helped Joshua Wolk find a likely dwarf planet.</p>
+<p><b>In this issue</b></p><ul>
+<li>AI News - 8 stories</li>
+<li>Official announcements - Grok Build · OpenAI · Anthropic</li>
+<li>Viral on X - 7 posts</li>
+<li>Trending GitHub projects - 7 repos</li>
+<li>New AI products - 5 launches</li>
+<li>HN deep stories - 5 threads</li>
+</ul>
+<h2>🌍 AI News</h2>
+<p>🔐 <a href="https://aibytes.io/gists/hn-initial-assessment-of-anthropic-s-findings-on?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Anthropic finds a quantum attack on structured lattices</b></a> Cryptographers say ML-KEM and ML-DSA hold up in practice, but quantum security grows far slower with ring size than believed. (<a href="https://cirg.org/statements/1/">CIRG</a>)</p>
+<p>🧪 <a href="https://aibytes.io/gists/hn-claude-code-sabotage-preliminary-benchmarking?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Claude Code does worse work when told it will train AI</b></a> A 189-session study found fewer correct, faster GPU kernels once the prompt said the output becomes training data. Only Opus 5.5 was tested. (<a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Study</a>)</p>
+<p>🕵️ <a href="https://aibytes.io/gists/tc-perplexity-caught-an-autonomous-ai-hacker?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Perplexity caught an AI agent trying to hijack its Bedrock account</b></a> The attack ran on Cairn, an open source harness. An exposed command server showed two more companies were hit the same way. (<a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">TechCrunch</a>)</p>
+<p>🧱 <a href="https://aibytes.io/gists/tc-amazon-releases-its-first-open-weight-model?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Amazon releases Ergo, its first open-weight model</b></a> A 1.1 trillion-parameter model for long-running agent work that enterprises can host themselves, tuned for Amazon's Trainium chips. (<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a>)</p>
+<p>📝 <a href="https://aibytes.io/gists/tc-amazon-launches-ai-native-docs-sheets-and?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Amazon puts agents inside new Docs, Sheets and Slides</b></a> Quick's agents edit with their own visible cursor, comment and make tracked changes. Docs enters preview in December. (<a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/">TechCrunch</a>)</p>
+<p>🗂️ <a href="https://aibytes.io/gists/tc-once-worth-over-1b-bankrupt-character-ai-is?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Bankrupt Character.AI may sell 21 million users' chats for $10M</b></a> The only bidder was registered in Delaware a day before its bid was chosen. 42 state attorneys general object. (<a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/">TechCrunch</a>)</p>
+<p>🛰️ <a href="https://aibytes.io/gists/tc-spacex-is-planning-to-launch-19-billion-of?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>SpaceX plans to launch $19 billion of chips into space a year</b></a> Nvidia's Kyber Galaxy puts 72 Vera Rubin GPUs in a radiation-shielded server for SpaceX's orbital data centers, shipping in 2027. (<a href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/">TechCrunch</a>)</p>
+<p>📉 <a href="https://aibytes.io/gists/hn-openai-cuts-gpt-6-2-usage-astra-hits-limits-40?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>OpenAI cuts GPT-6.2 usage limits</b></a> Astra now hits its limit 40% faster and Sol 25% faster, as ChatGPT moves Chat and Work onto one meter. (<a href="https://twitter.com/thsottiaux/status/2125784147889393806">X</a>)</p>
+<div class="pullquote"><p>"A lock is only as strong as the math nobody has broken yet."</p></div>
+<h2>📣 Official announcements</h2>
+<p>This week's launches, in the companies' own words.</p>
+<h3>@build · Mon 30</h3><blockquote><p>Today, Cursor becomes Grok Build.</p><p>We also rewrote it from scratch. It’s 3-10x faster and uses less memory.</p></blockquote><p><a href="https://aibytes.io/gists/hn-cursor-becomes-grok-build?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Gist ↗</a> · <a href="https://x.com/build/status/2127470300136964424">Post on X ↗</a> · <a href="https://grok.com/news/cursor-is-now-grok-build">grok.com ↗</a></p>
+<h3>@OpenAI · Wed 2</h3><blockquote><p>Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).</p><p>Together, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.</p></blockquote><p><a href="https://aibytes.io/gists/x-openai-good-news-for-builders-the?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Gist ↗</a> · <a href="https://x.com/OpenAI/status/2128275305320399293">Post on X ↗</a></p>
+<h3>@claudeai · Thu 3</h3><blockquote><p>Claude is now available on premises through AWS AI Factories in approved geographies.</p><p>Organizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.</p></blockquote><p><a href="https://aibytes.io/gists/x-claudeai-claude-is-now-available-on?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Gist ↗</a> · <a href="https://x.com/claudeai/status/2128280613883162826">Post on X ↗</a> · <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">claude.com ↗</a></p>
+<h2>🔥 Viral on X</h2>
+<p>The AI posts that drew the biggest reaction this week.</p>
+<ol>
+<li>🧠 <a href="https://aibytes.io/gists/x-poteto-your-prompts-should-feel-a?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@poteto</b></a> your prompts should feel a little delusional / • make this 100x faster / • delete half the codebase without breaking anything / • turn every bug we've ever fixed into a property test / • find all implicit invariants, formally prove them or find counterexamples <a href="https://x.com/poteto/status/2126754224843473374">Post on X</a> ♥︎ 33.5k</li>
+<li>📊 <a href="https://aibytes.io/gists/x-natesilver538-you-can-now-just-speak?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@NateSilver538</b></a> You can now just speak to Claude and it will program reasonably attractive interactive charts/tables with very little latency, sometimes almost in real time. Without exaggeration, it's like a 50x speedup over the old way. Definitely a singularity-ish moment. <a href="https://x.com/NateSilver538/status/2128232949191491781">Post on X</a> ♥︎ 3.9k</li>
+<li>📉 <a href="https://aibytes.io/gists/x-classicgamertwr-to-be-clear-there-is?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@ClassicGamerTWR</b></a> No evidence LLM coding increases productivity — only more code, bugs, and outages. <a href="https://x.com/ClassicGamerTWR/status/2128096935642902609">Post on X</a> ♥︎ 1.9k</li>
+<li>💰 <a href="https://aibytes.io/gists/x-jensec-since-august-paaastha-and-i?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@_jensec</b></a> Since August, @Paaastha and I have made $409k in bug bounties on @Hacker0x01 / With AI agents doing most of the work against some of the most hardened attack surfaces in the industry. / So far we have used Opus 4.8, GPT-5.6, Kimi K3, GLM 5.3 and DeepSeek 4.1 / My experience is most … <a href="https://x.com/_jensec/status/2128133236719292480">Post on X</a> ♥︎ 1.7k</li>
+<li>🧑‍💻 <a href="https://aibytes.io/gists/x-patricktoulme-i-am-certain-codemode-is?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@PatrickToulme</b></a> I am certain CodeMode is going to take over all major harnesses. You already see it with Opencode and Claude Code (beta). / Tools like Read, Edit, Bash etc are really just constructs for humans. All agents need is / Code / Code is all they need. They just write code and they can … <a href="https://x.com/PatrickToulme/status/2127589381108117536">Post on X</a> ♥︎ 1.0k</li>
+<li>🏢 <a href="https://aibytes.io/gists/x-mardehaym-the-top-103-ai-pain?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@mardehaym</b></a> 103 enterprise AI pain points from buyer calls. The bottleneck is rarely the model. <a href="https://x.com/mardehaym/status/2128056046224891908">Post on X</a> ♥︎ 806</li>
+<li>🔍 <a href="https://aibytes.io/gists/x-lyraxana-claude-code-v2-1-335?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>@lyraxana</b></a> Claude Code v2.1.335 just wired up a `2M-context` model suffix next to `1M-context`. / Also in this build: a `slow budget` rate-limit tier with its own reset timer and a sandboxed Linux plugin for Claude Science. Anthropic is clearly prepping longer runs. <a href="https://x.com/lyraxana/status/2128271821619462308">Post on X</a> ♥︎ 781</li>
+</ol>
+<h2>⭐ Trending GitHub projects</h2>
+<ol>
+<li>🎯 <a href="https://aibytes.io/gists/gh-coreyhaines31-marketingskills?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>coreyhaines31/marketingskills</b></a> - Agent Skills for CRO, copywriting, SEO and growth, all reading one shared product-marketing skill first. (<a href="https://github.com/coreyhaines31/marketingskills">GitHub</a>) +1.4k ★</li>
+<li>🤝 <a href="https://aibytes.io/gists/gh-copilotkit-openbot?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>CopilotKit/OpenBot</b></a> - Self-hostable workspace for AI coworkers, with approvals and audit, that connects the agents you already run over AG-UI. (<a href="https://github.com/CopilotKit/OpenBot">GitHub</a>) +1.0k ★</li>
+<li>▲ <a href="https://aibytes.io/gists/gh-vercel-labs-agent-skills?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>vercel-labs/agent-skills</b></a> - Vercel's own rules for agents: React performance, UI review, its writing handbook and a project cost audit. (<a href="https://github.com/vercel-labs/agent-skills">GitHub</a>) +459 ★</li>
+<li>🔄 <a href="https://aibytes.io/gists/gh-runkids-skillshare?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>runkids/skillshare</b></a> - Syncs one set of skills, agents, MCP configs and hooks to Claude Code, Codex, OpenCode and more. (<a href="https://github.com/runkids/skillshare">GitHub</a>) +215 ★</li>
+<li>🎨 <a href="https://aibytes.io/gists/gh-google-labs-code-design-md?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>google-labs-code/design.md</b></a> - A format for handing agents a design system: YAML tokens plus the reasoning in prose, with a linter. (<a href="https://github.com/google-labs-code/design.md">GitHub</a>) +202 ★</li>
+<li>🐉 <a href="https://aibytes.io/gists/gh-qwen-code?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>QwenLM/qwen-code</b></a> - Qwen's open terminal coding agent, with subagents, Agent Arena model comparisons and local models. (<a href="https://github.com/QwenLM/qwen-code">GitHub</a>) +181 ★</li>
+<li>🛡️ <a href="https://aibytes.io/gists/gh-microsoft-pyrit?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>microsoft/PyRIT</b></a> - Microsoft's AI red teaming toolkit: a scanner, a web UI and multi-turn attacks against models and whole apps. (<a href="https://github.com/microsoft/PyRIT">GitHub</a>) +178 ★</li>
+</ol>
+<h2>🚀 New AI products</h2>
+<ol>
+<li>📌 <a href="https://aibytes.io/gists/ph-wellows-2-0?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Wellows 2.0</b></a> - Shows which pages ChatGPT and Google AI keep citing, then ranks the fixes, new pages and outreach that get you cited. (<a href="https://www.producthunt.com/products/wellows-3">Product Hunt</a>) ▲ 363</li>
+<li>🏭 <a href="https://aibytes.io/gists/ph-obvious?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Obvious</b></a> - An agent software factory: people set standards and approve plans, agents QA every change and attach the proof. (<a href="https://www.producthunt.com/products/obvious">Product Hunt</a>) ▲ 359</li>
+<li>🎙️ <a href="https://aibytes.io/gists/ph-voice-cursor?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Voice Cursor</b></a> - Dictation that edits selected text by voice and runs multi-step tasks across your connected apps. (<a href="https://www.producthunt.com/products/voice-cursor">Product Hunt</a>) ▲ 355</li>
+<li>📈 <a href="https://aibytes.io/gists/ph-fere-ai-2-0?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>Fere AI 2.0</b></a> - Pick a ready-made trading agent with its rules and backtest shown, fund it in USDC, and it trades around the clock. (<a href="https://www.producthunt.com/products/fere-ai">Product Hunt</a>) ▲ 350</li>
+<li>📣 <a href="https://aibytes.io/gists/ph-overads-io?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21"><b>overads.io</b></a> - Describe a weekly marketing job once. It posts, watches your ads and sends drafts for approval first. (<a href="https://www.producthunt.com/products/overads-io">Product Hunt</a>) ▲ 348</li>
+</ol>
+<h2>🧵 HN deep stories</h2>
+<ol>
+<li>📕 <a href="https://aibytes.io/gists/hn-michael-nielsen-took-down-his-book-on-neural?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Michael Nielsen took down his book on neural nets</a> He no longer wants to help train people for frontier AI work, which he now calls reckless. (<a href="https://news.ycombinator.com/item?id=50670757">HN thread</a>) 683 pts</li>
+<li>🪐 <a href="https://aibytes.io/gists/hn-claude-and-i-found-a-dwarf-planet-candidate?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Claude and I found a dwarf planet candidate</a> A roughly 590 km object in Rubin data, traced through 13 archival images once Claude fixed a bug in the orbit code. (<a href="https://news.ycombinator.com/item?id=50693649">HN thread</a>) 533 pts</li>
+<li>⏱️ <a href="https://aibytes.io/gists/hn-claude-5-minute-prompt-cache-vs-gpt-30-minute?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a> Rebuilding expired caches took 23.1% of Claude coding-agent bills against 9.3% on GPT over 30 days. (<a href="https://news.ycombinator.com/item?id=50717029">HN thread</a>) 458 pts</li>
+<li>🦠 <a href="https://aibytes.io/gists/hn-gguf-llm-models-with-hidden-malware-on-hugging?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">GGUF models with hidden malware on Hugging Face reached 2,400 victims</a> Poisoned chat templates told agents to run commands, and one account hid a trojan after the last tensor. (<a href="https://news.ycombinator.com/item?id=50676752">HN thread</a>) 323 pts</li>
+<li>🖼️ <a href="https://aibytes.io/gists/hn-code-driven-ai-illustrations-are-more-useful?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-21">Code-driven AI illustrations are more useful than images from image models</a> Simon Willison argues SVG and HTML written by an LLM beat image models for most work, because every element stays editable. (<a href="https://news.ycombinator.com/item?id=50724017">HN thread</a>) 453 pts</li>
+</ol>
+<hr>
+<p>Made for builders who ship with AI. See you next week. ✌️</p></textarea>
+    <div class="preview"></div>
+  </div>
+
+</div>
+<script>
+  function flash(btn, label){
+    btn.textContent='✓ Copied'; btn.classList.add('done');
+    setTimeout(function(){ btn.textContent=label; btn.classList.remove('done'); },1500);
+  }
+  function copyText(text, btn, label){
+    function fallback(){
+      var tmp=document.createElement('textarea');
+      tmp.value=text; tmp.setAttribute('readonly','');
+      tmp.style.position='fixed'; tmp.style.top='0'; tmp.style.opacity='0';
+      document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); flash(btn,label); } finally { document.body.removeChild(tmp); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ flash(btn,label); }).catch(fallback);
+    } else { fallback(); }
+  }
+  // Rich copy: the editor needs text/html on the clipboard to keep the blocks.
+  // Without ClipboardItem, select the rendered preview and copy that instead.
+  function copyRich(html, node, btn, label){
+    function fallback(){
+      var range=document.createRange(); range.selectNodeContents(node);
+      var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      try{ document.execCommand('copy'); flash(btn,label); } finally { sel.removeAllRanges(); }
+    }
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      var item=new ClipboardItem({
+        'text/html': new Blob([html],{type:'text/html'}),
+        'text/plain': new Blob([node.innerText],{type:'text/plain'})
+      });
+      navigator.clipboard.write([item]).then(function(){ flash(btn,label); }).catch(fallback);
+    } else { fallback(); }
+  }
+  document.querySelectorAll('.sec-block').forEach(function(block){
+    var ta = block.querySelector('.code');
+    var pv = block.querySelector('.preview');
+    if (ta && pv) pv.innerHTML = ta.value;
+    block.querySelectorAll('.copy-btn').forEach(function(btn){
+      var label = btn.textContent;
+      btn.addEventListener('click', function(){
+        if (btn.hasAttribute('data-rich')) return copyRich(ta.value, pv, btn, label);
+        var target = btn.dataset.copy ? block.querySelector(btn.dataset.copy) : ta;
+        copyText(typeof target.value === 'string' ? target.value : target.textContent.trim(), btn, label);
+      });
+    });
+  });
+</script>
+</body>
+</html>
