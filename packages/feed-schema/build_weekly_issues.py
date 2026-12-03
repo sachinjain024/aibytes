@@ -344,16 +344,21 @@ def oa_items(html: str, issue_num: int, content_root=None, log=print) -> list[di
         title = strip_tags(by.group(1))
         gist = load_gist(content_root, slug)
         post_url = htmlmod.unescape(post.group(1)) if post else None
+        body = re.search(r'<div class="oa-post">(.*?)</div>', blob, re.S)
+        # Paragraphs and line breaks become spaces, so words do not run together.
+        words = strip_tags(re.sub(r"</p>\s*<p>|<br\s*/?>", " ", body.group(1))) if body else title
         if gist:
             url, _ = urls_from_gist(gist)
-            preview = (gist.get("preview") or {}).get("text") or ""
+            # A post can reuse a news gist that cites it (Issue 21): that gist
+            # has no preview, so the row keeps the post's own words and URL.
+            if gist.get("kind") != "x_post" and post_url:
+                url = post_url
+            preview = (gist.get("preview") or {}).get("text") or words
             items.append(_x_item(issue_num, slug, title, preview, url, gist=slug))
             continue
         log(f"warning: gist {slug} is missing; keeping the row from trailing source links")
         if not post_url:
             raise BuildError(f"gist {slug!r} is missing and the row has no other href")
-        words = strip_tags(re.search(r'<div class="oa-post">(.*?)</div>', blob, re.S).group(1)
-                           if re.search(r'<div class="oa-post">', blob) else title)
         items.append(_x_item(issue_num, slug, title, words, post_url))
     return items
 
@@ -379,6 +384,8 @@ def viral_items(section_html: str, issue_num: int, content_root=None, log=print)
         gist = load_gist(content_root, slug)
         if gist:
             url, _ = urls_from_gist(gist)
+            if gist.get("kind") != "x_post" and post_url:
+                url = post_url
             preview = (gist.get("preview") or {}).get("text") or strip_tags(words)
             items.append(_x_item(issue_num, slug, title, preview, url, gist=slug))
             continue
