@@ -177,6 +177,7 @@ def _gist_urls(args, snapshot):
                    if isinstance(e, dict) and e.get("source_key") and e.get("slug")}
     except ValueError as exc:
         raise ValueError(f"{path} is not valid JSON") from exc
+    linked = None
     urls = {}
     shortlisted = set()
     for bucket in ("insight", "announcement"):
@@ -189,6 +190,11 @@ def _gist_urls(args, snapshot):
         except ValueError:
             continue
         gist_slug = entries.get(key)
+        if not gist_slug:
+            # The post may be a source of a gist made for the same story.
+            if linked is None:
+                linked = gist_contract.linked_sources(path.parent)
+            gist_slug = linked.get(key)
         if gist_slug:
             urls[post["url"]] = x_render.gist_newsletter_url(gist_slug, slug)
     return urls

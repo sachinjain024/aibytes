@@ -50,6 +50,11 @@ repeat is never fetched and never shown to Claude. `build` appends the
 appearance, refreshes stats, may set `front_page`, and bumps `updated_at`.
 A slug never changes once it is in the index.
 
+A weekly X post whose URL another gist lists as a `source` link reuses that
+gist instead of getting a preview of its own (`gist_contract.linked_sources`,
+Issue 21: @build's Cursor post and `hn-cursor-becomes-grok-build`). The X
+renderer resolves the post's Gist link the same way.
+
 Weekly appearances use `issue_slug` and may land before the issue JSON
 exists; `_items_agree` allows that gap for that issue only.
 

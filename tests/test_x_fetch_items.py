@@ -698,6 +698,26 @@ class TestScript(unittest.TestCase):
         self.assertIn('class="src">(<a href="https://x.com/alice/status/3">X</a>)</span>', proc.stdout)
         self.assertNotIn("x-bob-", proc.stdout)
 
+    def test_render_issue_slug_uses_a_gist_that_lists_the_post_as_a_source(self):
+        # Issue 21: the @build post was already a source of hn-cursor-becomes-grok-build.
+        self.run_script("save", "--input", "-", stdin=json.dumps(paste()))
+        insight = [f"https://x.com/{h}/status/{s}" for h, s in (("alice", 3), ("bob", 4), ("carol", 5), ("dave", 6), ("erin", 7))]
+        self.run_script("shortlist", "--insight", *insight, "--announcement", "https://x.com/lab/status/1", "https://x.com/otherlab/status/2")
+        content = self.root / "content"
+        (content / "gists").mkdir(parents=True)
+        (content / "gists" / "index.json").write_text(json.dumps({"gists": [
+            {"slug": "hn-lab-ships-a-thing", "source_key": "news.ycombinator.com/item?id=1",
+             "path": "gists/hn-lab-ships-a-thing.json", "created_at": "2026-11-16T12:00:00Z"}]}))
+        (content / "gists" / "hn-lab-ships-a-thing.json").write_text(json.dumps({
+            "slug": "hn-lab-ships-a-thing", "created_at": "2026-11-16T12:00:00Z",
+            "links": [{"role": "discussion", "url": "https://news.ycombinator.com/item?id=1"},
+                      {"role": "source", "url": "https://x.com/lab/status/1"}]}))
+        proc = self.run_script("render", "--section", "announcements", "--issue-slug", "issue-21",
+                               "--content-root", str(content))
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("gists/hn-lab-ships-a-thing?utm_source=newsletter", proc.stdout)
+        self.assertEqual(proc.stdout.count("aibytes.io/gists/"), 1)
+
     def test_render_issue_slug_without_an_index_is_fatal(self):
         self.run_script("save", "--input", "-", stdin=json.dumps(paste()))
         insight = [f"https://x.com/{h}/status/{s}" for h, s in (("alice", 3), ("bob", 4), ("carol", 5), ("dave", 6), ("erin", 7))]

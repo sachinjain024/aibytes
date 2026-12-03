@@ -661,6 +661,35 @@ def source_key(url):
     return host + path + ("?" + query if query else "")
 
 
+def linked_sources(gists_dir):
+    """{source_key: slug} for every `source`-role link a published gist lists.
+
+    An X post is often the launch a news gist already covers (Issue 21: the
+    @build post behind hn-cursor-becomes-grok-build). Its own key is not in
+    the index, so the weekly draft and the X renderer look here before
+    making a second gist for the same story. The oldest gist wins a tie.
+    """
+    found = {}
+    gists = []
+    for path in sorted(pathlib.Path(gists_dir).glob("*.json")):
+        if path.name == "index.json":
+            continue
+        gist = json.loads(path.read_text())
+        if isinstance(gist, dict) and gist.get("slug"):
+            gists.append(gist)
+    gists.sort(key=lambda gist: (str(gist.get("created_at") or ""), gist["slug"]))
+    for gist in gists:
+        for link in gist.get("links") or []:
+            if not isinstance(link, dict) or link.get("role") != "source":
+                continue
+            try:
+                key = source_key(link.get("url"))
+            except ValueError:
+                continue
+            found.setdefault(key, gist["slug"])
+    return found
+
+
 def _is_tracking(name):
     name = name.lower()
     return name.startswith("utm_") or name in TRACKING_PARAMS
