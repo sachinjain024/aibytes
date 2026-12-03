@@ -1,0 +1,350 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-03",
+  "window": {
+    "after": "2026-11-26",
+    "before": "2026-12-04"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 30,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 73,
+  "poolCount": 408,
+  "stories": [
+    {
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "type": "story",
+      "points": 1179,
+      "num_comments": 557,
+      "author": "jlelse",
+      "created_at": "2026-11-26T21:47:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50660180",
+      "front_page": false
+    },
+    {
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "type": "story",
+      "points": 1112,
+      "num_comments": 374,
+      "author": "nvmdbljstm",
+      "created_at": "2026-11-30T12:09:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50698797",
+      "front_page": false
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "type": "story",
+      "points": 998,
+      "num_comments": 399,
+      "author": "abedelez",
+      "created_at": "2026-11-28T10:37:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50676390",
+      "front_page": false
+    },
+    {
+      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "type": "story",
+      "points": 831,
+      "num_comments": 346,
+      "author": "baobabKoodaa",
+      "created_at": "2026-11-27T08:28:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50664325",
+      "front_page": false
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "type": "story",
+      "points": 809,
+      "num_comments": 438,
+      "author": "nwcs",
+      "created_at": "2026-11-30T22:55:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50707834",
+      "front_page": false
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "type": "story",
+      "points": 808,
+      "num_comments": 178,
+      "author": "cpach",
+      "created_at": "2026-12-02T21:26:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "front_page": true
+    },
+    {
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "type": "story",
+      "points": 747,
+      "num_comments": 298,
+      "author": "utiiiD",
+      "created_at": "2026-11-27T06:44:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50663595",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "type": "story",
+      "points": 739,
+      "num_comments": 477,
+      "author": "jekude",
+      "created_at": "2026-12-02T20:28:54Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50735572",
+      "front_page": true
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "type": "story",
+      "points": 683,
+      "num_comments": 552,
+      "author": "brandonb",
+      "created_at": "2026-11-27T19:31:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50670757",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "type": "story",
+      "points": 648,
+      "num_comments": 639,
+      "author": "bifftastic",
+      "created_at": "2026-11-29T19:54:02Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50691466",
+      "front_page": false
+    },
+    {
+      "title": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "type": "story",
+      "points": 597,
+      "num_comments": 373,
+      "author": "tarr11",
+      "created_at": "2026-11-29T14:01:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50687973",
+      "front_page": false
+    },
+    {
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "type": "story",
+      "points": 596,
+      "num_comments": 241,
+      "author": "Vxtzq",
+      "created_at": "2026-11-30T19:48:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50705136",
+      "front_page": false
+    },
+    {
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "type": "story",
+      "points": 574,
+      "num_comments": 113,
+      "author": "estebandalelr",
+      "created_at": "2026-12-02T08:41:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50726701",
+      "front_page": false
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "type": "story",
+      "points": 559,
+      "num_comments": 774,
+      "author": "aklein",
+      "created_at": "2026-11-30T15:41:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50701252",
+      "front_page": false
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "type": "story",
+      "points": 533,
+      "num_comments": 185,
+      "author": "umjunsik132",
+      "created_at": "2026-11-30T13:00:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50699217",
+      "front_page": false
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "type": "story",
+      "points": 533,
+      "num_comments": 199,
+      "author": "nhatcher",
+      "created_at": "2026-11-29T23:39:37Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50693649",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "type": "story",
+      "points": 516,
+      "num_comments": 280,
+      "author": "Herrera",
+      "created_at": "2026-11-26T03:36:58Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50651117",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "type": "story",
+      "points": 505,
+      "num_comments": 371,
+      "author": "weli",
+      "created_at": "2026-12-01T15:41:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50716345",
+      "front_page": false
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "type": "story",
+      "points": 482,
+      "num_comments": 695,
+      "author": "speckx",
+      "created_at": "2026-12-02T14:34:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "front_page": false
+    },
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "type": "story",
+      "points": 466,
+      "num_comments": 369,
+      "author": "DeepLogin",
+      "created_at": "2026-11-27T19:42:25Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50670855",
+      "front_page": false
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "type": "story",
+      "points": 458,
+      "num_comments": 203,
+      "author": "danvdb",
+      "created_at": "2026-12-01T16:27:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "front_page": false
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "type": "story",
+      "points": 453,
+      "num_comments": 197,
+      "author": "gmays",
+      "created_at": "2026-12-02T01:56:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "front_page": false
+    },
+    {
+      "title": "AMD-specific fork of llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "type": "story",
+      "points": 450,
+      "num_comments": 110,
+      "author": "julianlam",
+      "created_at": "2026-11-26T17:11:29Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50657265",
+      "front_page": false
+    },
+    {
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "type": "story",
+      "points": 429,
+      "num_comments": 340,
+      "author": "ritzaco",
+      "created_at": "2026-11-26T09:44:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50653477",
+      "front_page": false
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "type": "story",
+      "points": 384,
+      "num_comments": 286,
+      "author": "adtovkat",
+      "created_at": "2026-12-02T11:52:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI may be in cost control mode",
+      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+      "type": "story",
+      "points": 360,
+      "num_comments": 359,
+      "author": "seizethecheese",
+      "created_at": "2026-11-26T07:33:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50652527",
+      "front_page": false
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "type": "story",
+      "points": 344,
+      "num_comments": 299,
+      "author": "thomasm6m6",
+      "created_at": "2026-12-03T03:58:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50740554",
+      "front_page": true
+    },
+    {
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "type": "story",
+      "points": 326,
+      "num_comments": 201,
+      "author": "spoofyroot",
+      "created_at": "2026-11-26T17:16:41Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50657307",
+      "front_page": false
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "type": "story",
+      "points": 323,
+      "num_comments": 99,
+      "author": "homarp",
+      "created_at": "2026-11-28T11:57:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50676752",
+      "front_page": false
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "type": "story",
+      "points": 311,
+      "num_comments": 495,
+      "author": "j4mie",
+      "created_at": "2026-11-30T18:49:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50704063",
+      "front_page": false
+    }
+  ]
+}
