@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 1dd7cc03-57cf-4ee8-984f-b4f77653c66c
 key: AIB-169y
 title: "Issue #21: 06 Dec 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-12-06
 created_at: 2026-12-03T06:16:06.884Z
-updated_at: 2026-12-03T13:53:11.718Z
+updated_at: 2026-12-03T13:54:03.933Z
 ---
 
 Weekly aiBytes_ Issue #21.
@@ -29,14 +29,14 @@ Checklist copied from Issue #20 (AIB-154m), without the one-off Chrome extension
 - [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_3630233b -->
 - [x] Publish the weekly gists to main <!-- longclaw:item=ck_b9b2ae5f -->
 - [x] Generate Weekly Content <!-- longclaw:item=ck_8f4ccaf9 -->
-- [ ] Update the Content <!-- longclaw:item=ck_de908b42 -->
+- [x] Update the Content <!-- longclaw:item=ck_de908b42 -->
 - [x] Finalize Title & Description <!-- longclaw:item=ck_ce850641 -->
 - [x] Update Intro Content <!-- longclaw:item=ck_73344f93 -->
 - [x] Generate Thumbnail <!-- longclaw:item=ck_5a54ca14 -->
 - [x] Create the Substack draft <!-- longclaw:item=ck_1ced1411 -->
 - [x] Send the newsletter <!-- longclaw:item=ck_457fa189 -->
-- [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_c2664151 -->
-- [ ] Commit the issue output and open a PR against main <!-- longclaw:item=ck_36035e69 -->
+- [x] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_c2664151 -->
+- [x] Commit the issue output and open a PR against main <!-- longclaw:item=ck_36035e69 -->
 
 ## Activity
 
@@ -227,4 +227,31 @@ changes:
 ### Claude Code updated this ticket
 
 Sent: https://newsletter.aibytes.io/p/amazon-goes-open-weight-and-claude. At send time aibytes.io/weekly/issue-21 and 6 of 7 repo gists were still 404; the issue PR takes them live.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_7fa4f46b
+kind: update
+occurred_at: 2026-12-03T13:54:03.933Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_de908b42.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_c2664151.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_36035e69.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Content updates landed (intro trimmed, GitHub moved above Products). Learning backlog: AIB-170f, empty since no rows were tagged L/E. PR #87 (https://github.com/sachinjain024/aibytes/pull/87) squash-merged to main; Pages deploys the issue page and the repo gists.
 <!-- /longclaw:event -->
