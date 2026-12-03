@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-google-labs-code-design-md",
+  "kind": "repo",
+  "title": "google-labs-code/design.md",
+  "url": "https://github.com/google-labs-code/design.md",
+  "source_url": "https://github.com/google-labs-code/design.md",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/google-labs-code.png?size=80"
+  },
+  "depth": "full",
+  "lede": "DESIGN.md is a Google Labs format for handing a design system to a coding agent: exact tokens in YAML front matter and the reasoning behind them in markdown prose.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Tokens cover colors, typography, corner radius and spacing, so the agent uses exact values rather than guessing.",
+        "The prose explains why each value exists and where to use it, such as which color is reserved for actions.",
+        "A CLI lints the file, catches broken token references, checks WCAG contrast and reports findings as JSON an agent can act on.",
+        "A diff command compares two versions of a design file."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx @google/design.md lint DESIGN.md"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Users ask how to describe light and dark modes or several themes in one file.",
+          "url": "https://github.com/google-labs-code/design.md/issues/13"
+        },
+        {
+          "text": "Requests for motion tokens and component variants would widen the spec beyond static styling.",
+          "url": "https://github.com/google-labs-code/design.md/issues/47"
+        },
+        {
+          "text": "Some find that facts get written twice, once in the front matter and again in the prose.",
+          "url": "https://github.com/google-labs-code/design.md/issues/16"
+        },
+        {
+          "text": "Whether a project should hold one DESIGN.md or several is still unsettled.",
+          "url": "https://github.com/google-labs-code/design.md/issues/63"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "google-labs-code/design.md",
+      "url": "https://github.com/google-labs-code/design.md"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-google-labs-code-design-md-issue-21",
+      "issue_slug": "issue-21"
+    }
+  ],
+  "created_at": "2026-12-03T10:33:18Z",
+  "updated_at": "2026-12-03T10:33:18Z",
+  "stats": {
+    "stars": 29356,
+    "forks": 2375,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "created_on": "2026-04-10",
+    "contributors": 26,
+    "last_release": {
+      "tag": "0.4.0",
+      "published_on": "2026-07-27"
+    },
+    "open_issues": 28,
+    "stars_gained": 202
+  },
+  "stats_as_of": "2026-12-03T10:33:18Z"
+}

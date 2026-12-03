@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "slug": "gh-microsoft-pyrit",
+  "kind": "repo",
+  "title": "microsoft/PyRIT",
+  "url": "https://github.com/microsoft/PyRIT",
+  "source_url": "https://github.com/microsoft/PyRIT",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/microsoft.png?size=80"
+  },
+  "depth": "full",
+  "lede": "PyRIT is the Microsoft AI Red Team's open toolkit for probing generative AI systems for security and safety failures, with automated scans, adaptive multi-turn attacks and a browser UI.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Three ways in: a command-line scanner for repeatable assessments, the CoPyRIT web GUI, and a Python framework for custom workflows.",
+        "Targets include OpenAI, Anthropic, Azure, Gemini, Bedrock, Hugging Face, Ollama, OpenRouter and GitHub Copilot, plus more through LiteLLM.",
+        "Whole applications can be tested over HTTP, WebSockets or Playwright browser automation, not just raw model APIs.",
+        "Its design and field experience are written up in a paper on democratizing AI red teaming.",
+        "Built by the Microsoft AI Red Team with outside contributors; anyone can join through Discord and help-wanted issues."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "microsoft/PyRIT",
+      "url": "https://github.com/microsoft/PyRIT"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-microsoft-pyrit-issue-21",
+      "issue_slug": "issue-21"
+    }
+  ],
+  "created_at": "2026-12-03T10:33:18Z",
+  "updated_at": "2026-12-03T10:33:18Z",
+  "stats": {
+    "stars": 5253,
+    "forks": 1172,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2023-12-12",
+    "contributors": 309,
+    "last_release": {
+      "tag": "v1.2.1",
+      "published_on": "2026-11-18"
+    },
+    "open_issues": 102,
+    "stars_gained": 178
+  },
+  "stats_as_of": "2026-12-03T10:33:18Z"
+}

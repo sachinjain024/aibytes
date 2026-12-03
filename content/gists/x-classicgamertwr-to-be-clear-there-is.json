@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "slug": "x-classicgamertwr-to-be-clear-there-is",
+  "kind": "x_post",
+  "title": "Jerason Banes / Architect of Convirgance: To be clear: there is NO EVIDENCE that relying on LLM code generation is increasing productivity.",
+  "url": "https://x.com/ClassicGamerTWR/status/2128096935642902609",
+  "source_url": "https://x.com/ClassicGamerTWR/status/2128096935642902609",
+  "tags": [],
+  "image": {
+    "type": "none"
+  },
+  "depth": "preview",
+  "sections": [],
+  "preview": {
+    "bucket": "insight",
+    "author_name": "Jerason Banes / Architect of Convirgance",
+    "author_handle": "@ClassicGamerTWR",
+    "posted_on": "2026-12-02",
+    "text": "To be clear: there is NO EVIDENCE that relying on LLM code generation is increasing productivity.\n\nThere is ample evidence that it is producing more code, lower quality software, greater churn, more bugs, increased production outages, and a larger number of security incidents.\n\nImportantly, no one is claiming that LLMs can’t produce a lot of code in a short period of time. That isn’t the issue.\n\nThe issue is that the code represents the fundamental structure of the software being built. And a prompt is NOT a logical abstraction like a higher level language is. It’s a “best guess” backfill by a code generator that’s just mashing up what it’s seen before.\n\nProgrammers need to either slow the process to understand and fix the mistakes in the guesses (at which point the lack of acceleration becomes obvious), or they need to divorce themselves from the code entirely. In which case the system races toward the “Big Ball of Mud” collapse at an alarming pace.\n\nMy own prediction is this: Companies who buy into the narrative of “AI coding” in the next 3 to 5 years will experience severe structural weakness and become vulnerable to sharper competitors. \n\nSmaller competitors who wish to overthrow larger companies will have an opportunity to ignore the expensive software moat that has traditionally kept the big guys in power. \n\nWe could see a complete overturn of industry leaders not seen since the decimation of the Fortune 500 in 1995.\n\nAnd I am here for it. \n\nI fully intend to seek out smaller companies and exploit each and every large company that makes this mistake. 😈",
+    "media": "none"
+  },
+  "links": [
+    {
+      "role": "discussion",
+      "title": "The post on X",
+      "url": "https://x.com/ClassicGamerTWR/status/2128096935642902609"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "x-classicgamertwr-to-be-clear-there-is-issue-21",
+      "issue_slug": "issue-21"
+    }
+  ],
+  "created_at": "2026-12-03T10:33:18Z",
+  "updated_at": "2026-12-03T10:33:18Z",
+  "stats": {
+    "likes": 1950,
+    "reposts": 169,
+    "replies": 318,
+    "views": 203511
+  },
+  "stats_as_of": "2026-12-03T10:33:18Z"
+}
