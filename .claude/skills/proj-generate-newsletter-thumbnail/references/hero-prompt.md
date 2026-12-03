@@ -3,7 +3,9 @@
 One prompt for every agent. The publisher runs it from the repo root in any
 coding agent with an image tool (Grok CLI and Antigravity so far), or pastes
 it into a chat app. Fill the slots, then hand it over
-once, with the command for each agent they plan to use. Issue 19 shipped from
+once, with the command for each agent they plan to use. An agent with
+an image tool that is running this skill itself skips the hand-over and runs
+the filled prompt directly (see "Can you generate images?" in `SKILL.md`). Issue 19 shipped from
 the two-prompt version this replaced (`week-48-Issue-19/thumbnails/`).
 
 ## Slots

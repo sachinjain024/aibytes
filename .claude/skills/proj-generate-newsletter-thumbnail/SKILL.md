@@ -1,6 +1,6 @@
 ---
 name: proj-generate-newsletter-thumbnail
-description: Make the hero image for an aiBytes_ issue - write one prompt from the brand guide that any image-capable agent (Grok CLI, Antigravity, the Gemini web UI...) runs from the repo root, then take every image they save in .cache/thumbnails/, move anything outside Substack's crop safe area, remove the Gemini web UI's watermark when there is one, compress each to under 200KB, and save them in the issue's thumbnails/ folder for the publisher to pick one. Use whenever the user wants a thumbnail, hero, cover, header image, social preview or OG image for the newsletter, an image prompt for an issue (Grok, Gemini, Antigravity, agy), or to prepare, resize or fix a generated hero - triggers include "give me the thumbnail prompt", "prompt for Grok", "prompt for agy", "make the thumbnail for issue N", "prepare the hero", or "/proj-generate-newsletter-thumbnail".
+description: Make the hero image for an aiBytes_ issue - write one prompt from the brand guide that any image-capable agent (Grok CLI, Antigravity, the Gemini web UI...) runs from the repo root, then take every image they save in .cache/thumbnails/, move anything outside Substack's crop safe area, remove the Gemini web UI's watermark when there is one, compress each to under 200KB, and save them in the issue's thumbnails/ folder for the publisher to pick one. An agent that has an image tool itself (Antigravity, Grok CLI, Gemini CLI, Codex) runs the prompt and generates the image in the same pass instead of handing the prompt over. Use whenever the user wants a thumbnail, hero, cover, header image, social preview or OG image for the newsletter, an image prompt for an issue (Grok, Gemini, Antigravity, agy), or to prepare, resize or fix a generated hero - triggers include "give me the thumbnail prompt", "prompt for Grok", "prompt for agy", "make the thumbnail for issue N", "generate the thumbnail", "prepare the hero", or "/proj-generate-newsletter-thumbnail".
 ---
 
 # Generate Newsletter Thumbnail (aiBytes_)
@@ -15,11 +15,34 @@ upload. All prepared variants are kept in the repo.
 The 1200x630 HTML card this skill used to render (three backgrounds, Issues
 1-16) is retired.
 
+## Can you generate images?
+
+Decide this first: it sets where step 1 ends.
+
+- **Yes** (Antigravity, Grok CLI, Gemini CLI, Codex, any agent with an image
+  generation tool): the publisher invoked this skill to get the image, not a
+  prompt. Fill the prompt in step 1, then **run it yourself** in the same turn:
+  pick your agent name as the prompt says, generate the image, and save it as
+  `.cache/thumbnails/issue-{num}-hero-{agent}.png` under the repo root. Copy
+  it there if your image tool writes to its own scratch or artifacts folder
+  first (Antigravity left Issue 21's in `~/.gemini/antigravity-cli/brain/`).
+  Do not stop to hand the
+  prompt over or ask for permission to generate. The prompt's line "do not read
+  anything under `.claude/skills/`" is meant for an agent that only receives the
+  prompt; you have already read this skill, so ignore it. Then go on to step 3
+  if you can run Python; otherwise report the saved path and stop.
+  Issue 21's Antigravity run stopped after the prompt because this section was
+  missing.
+- **No** (Claude Code has no image tool): hand the prompt to the publisher as in
+  step 1, wait for step 2, then prepare what they made. Never draw the hero in
+  code (SVG, HTML, matplotlib) instead.
+
 ## Workflow
 
 ### 1. Write the prompt
 
-Fill the one template in `references/hero-prompt.md` and hand it to the
+Fill the one template in `references/hero-prompt.md`. If you can generate
+images, run it now (see above). Otherwise hand it to the
 publisher in chat as one code block, with the command for each agent they use
 (`grok "$PROMPT"`, `agy -i "$PROMPT"`) from the repo root. The slots:
 
