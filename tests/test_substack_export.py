@@ -78,8 +78,8 @@ GIST_HN = (
 )
 TOC = "\n".join(f'<div class="r"><span class="m">{m}</span><span class="n">{n}</span><span class="d">{d}</span></div>'
                 for m, n, d in (("🌍", "AI News", "2 stories"), ("📣", "Official Announcements", "Lab · Otherlab"),
-                                ("0x02", "Viral on X", "5 posts"), ("0x03", "New AI Products", "1 launch"),
-                                ("0x04", "Trending Github Projects", "1 repo"), ("0x05", "HN Deep Stories", "1 thread")))
+                                ("0x02", "Viral on X", "5 posts"), ("0x03", "Trending Github Projects", "1 repo"),
+                                ("0x04", "New AI Products", "1 launch"), ("0x05", "HN Deep Stories", "1 thread")))
 
 
 def gist_urls_for(snap, issue=19):
@@ -133,11 +133,11 @@ class TestConvert(unittest.TestCase):
     def test_section_order_and_names(self):
         heads = re.findall(r"<h2>(.*?)</h2>", self.body)
         self.assertEqual(heads, ["🌍 AI News", "📣 Official announcements", "🔥 Viral on X",
-                                 "🚀 New AI products", "⭐ Trending GitHub projects", "🧵 HN deep stories"])
+                                 "⭐ Trending GitHub projects", "🚀 New AI products", "🧵 HN deep stories"])
         self.assertNotIn("0x0", self.body)
 
     def test_table_of_contents_follows_the_intro(self):
-        self.assertTrue(self.body.startswith("<p>Hello, builders 👋</p>"))
+        self.assertTrue(self.body.startswith("<p>Hello, AI enthusiasts 👋</p>"))
         toc = re.search(r"<p><b>In this issue</b></p><ul>\n(.*?)\n</ul>", self.body, re.S).group(1)
         self.assertEqual(toc.splitlines()[:3], ["<li>AI News - 2 stories</li>",
                                                  "<li>Official announcements - Lab · Otherlab</li>",
@@ -313,7 +313,7 @@ class TestScript(unittest.TestCase):
             issue.write_text(issue_html(shortlisted_snapshot()), encoding="utf-8")
             run = subprocess.run([sys.executable, str(SCRIPT), "--issue", str(issue), "--body-only"],
                                  capture_output=True, text=True, check=True)
-            self.assertTrue(run.stdout.startswith("<p>Hello, builders 👋</p>"))
+            self.assertTrue(run.stdout.startswith("<p>Hello, AI enthusiasts 👋</p>"))
             self.assertEqual([p.name for p in pathlib.Path(tmp).iterdir()], ["aiBytes-issue-17.html"])
 
 

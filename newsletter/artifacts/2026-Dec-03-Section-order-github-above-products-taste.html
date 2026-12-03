@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GitHub above Products</title>
+<style>
+  body{font:16px/1.55 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;color:#191C26;background:#FAFAF7}
+  h1{font-size:22px} code{background:#ECECE4;padding:1px 4px;border-radius:3px}
+  table{border-collapse:collapse;margin:12px 0} td,th{border:1px solid #E4E4DC;padding:6px 10px;text-align:left}
+</style>
+</head>
+<body>
+<h1>Section order: Trending GitHub Projects above New AI Products</h1>
+<p><b>Decided:</b> 3 Dec 2026, on Issue #21 (AIB-169y), by the publisher. A direct call, no variations round.</p>
+
+<table>
+  <tr><th></th><th>Issues 1-20</th><th>From Issue #21</th></tr>
+  <tr><td><code>0x02</code></td><td>Viral on X</td><td>Viral on X</td></tr>
+  <tr><td><code>0x03</code></td><td>New AI Products</td><td><b>Trending Github Projects</b></td></tr>
+  <tr><td><code>0x04</code></td><td>Trending Github Projects</td><td><b>New AI Products</b></td></tr>
+  <tr><td><code>0x05</code></td><td>HN Deep Stories</td><td>HN Deep Stories</td></tr>
+</table>
+
+<p>The AI News and Official Announcements cards stay unnumbered at the top. Numbers still run over the sections present, so with no X shortlist GitHub is <code>0x02</code>.</p>
+
+<p><b>Where it landed:</b></p>
+<ul>
+  <li>Issue #21's HTML (sections and table of contents) and its regenerated Substack export.</li>
+  <li><code>generate-newsletter-content</code>: <code>assets/template.html</code>, <code>SKILL.md</code> (section order and source list), <code>references/substack-layout.md</code>.</li>
+  <li><code>tests/test_substack_export.py</code> fixture and order assertion.</li>
+</ul>
+<p>Earlier issues are not reordered.</p>
+</body>
+</html>

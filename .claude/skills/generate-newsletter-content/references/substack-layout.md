@@ -45,14 +45,14 @@ body, sans headings, and orange links, blockquote bar and buttons.
 
 ## Body, in order
 
-1. `Hello, builders 👋`, then the welcome and hook paragraph, then the `<b>`-led
+1. `Hello, AI enthusiasts 👋`, then the welcome and hook paragraph, then the `<b>`-led
    storyline, as in step 3.
 2. `<p><b>In this issue</b></p>` and a `<ul>` with one item per section
    present: `{Section name} - {count}` (`AI News - 5 stories`). No emoji and no
    `0x..` markers.
 3. One `<h2>` per section, in the order from step 3, written `{emoji} {Name}`
    in sentence case: `🌍 AI News`, `📣 Official announcements`,
-   `🔥 Viral on X`, `🚀 New AI products`, `⭐ Trending GitHub projects`,
+   `🔥 Viral on X`, `⭐ Trending GitHub projects`, `🚀 New AI products`,
    `🧵 HN deep stories`. Sections aren't numbered. Where a section has a fixed
    subtitle, put it in a `<p>` right after the `<h2>`.
 
@@ -80,7 +80,7 @@ Leave out the domain link when there's no `link_url`.
 
 ### Ranked sections
 
-Viral on X, New AI products, Trending GitHub projects and HN deep stories are
+Viral on X, Trending GitHub projects, New AI products and HN deep stories are
 each an `<ol>`, so the list number shows the rank. The stat goes **last** on
 the row, as plain text:
 
@@ -89,8 +89,8 @@ the row, as plain text:
   read in body ink rather than a run of orange (picked 3 Nov 2026 on the
   Issue 16 backfill). Issues 1–18 have no gist: the handle still points at
   the post, and there is no trailing Post on X.
-- New AI products: `{emoji} <a href="{gist}"><b>{name}</b></a> - {description} (<a href="{launch}">Product Hunt</a>) ▲ {votes}`
 - Trending GitHub projects: `{emoji} <a href="{gist}"><b>{owner/repo}</b></a> - {description} (<a href="{repo}">GitHub</a>) +{stars} ★`
+- New AI products: `{emoji} <a href="{gist}"><b>{name}</b></a> - {description} (<a href="{launch}">Product Hunt</a>) ▲ {votes}`
 - HN deep stories: `{emoji} <a href="{gist}">{title}</a> (<a href="{thread}">HN thread</a>) {points} pts`.
   The title is **linked to the gist and not bold** (unbolded on the publisher's
   call, Issue 17; the "not linked" rule does not apply once a gist exists).
