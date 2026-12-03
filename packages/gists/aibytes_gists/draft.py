@@ -260,6 +260,7 @@ def _draft_issue(issue, content_root, data_root, cache_root, ph_token, budget, c
     issue, issue_number = parse_issue(issue)
     items, items_path = load_items(cache_root, issue)
     index = load_index(content_root)
+    linked = gist_contract.linked_sources(resolve(content_root) / "gists")
     taken = {entry["slug"] for entry in index.values()}
     ph_by_page = ph_posts_under(data_root)
     if ph_token is None and any(item.get("source") == "producthunt" for item in items):
@@ -271,7 +272,7 @@ def _draft_issue(issue, content_root, data_root, cache_root, ph_token, budget, c
     for item in items:
         if item.get("kind") == "x_post":
             _classify_x(item, issue, issue_number, index, taken, seen_keys,
-                        new, repeats, skipped, log)
+                        new, repeats, skipped, log, linked=linked)
             continue
         _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
                        ph_by_page, ph_token, budget, clock, start, log, weekly=True)
@@ -301,13 +302,16 @@ def _save_threads(items, items_path):
         items_path.write_text(json.dumps(document, indent=2, ensure_ascii=False) + "\n")
 
 
-def _classify_x(item, issue, issue_number, index, taken, seen_keys, new, repeats, skipped, log):
+def _classify_x(item, issue, issue_number, index, taken, seen_keys, new, repeats, skipped, log,
+                linked=None):
     post, url, key, reason = _x_fields(item)
     if reason:
         skipped.append({"item_id": item.get("id") or "x_post", "reason": reason})
         return
-    if key in index:
-        slug = index[key]["slug"]
+    # A post another gist already lists as its source reuses that gist.
+    reused = index[key]["slug"] if key in index else (linked or {}).get(key)
+    if reused:
+        slug = reused
         item_id = f"{slug}-issue-{issue_number}"
         item["id"] = item_id
         repeats.append({"item_id": item_id, "slug": slug, "kind": "x_post", "post": post})

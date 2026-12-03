@@ -701,6 +701,22 @@ class TestWeeklyDraft(unittest.TestCase):
         self.assertTrue(any(name == "hn" for name, _ in fetchers.calls))
         self.assertEqual(json.loads((tree.cache / ISSUE / "draft.json").read_text()), result)
 
+    def test_an_x_post_another_gist_lists_as_its_source_reuses_that_gist(self):
+        # Issue 21: @build's post was a source of hn-cursor-becomes-grok-build,
+        # and the weekly run made a second, preview gist for it.
+        tree = WeeklyTree(self, [x_row()])
+        index = json.loads((tree.content / "gists" / "index.json").read_text())
+        entry = next(e for e in index["gists"] if not e["slug"].startswith("x-"))
+        path = tree.content / "gists" / f"{entry['slug']}.json"
+        gist = json.loads(path.read_text())
+        gist["links"].append({"role": "source", "title": "The post on X", "url": X_POST["url"]})
+        path.write_text(json.dumps(gist))
+        with Fetchers():
+            result = tree.draft()
+        self.assertEqual(result["new"], [])
+        self.assertEqual([r["slug"] for r in result["repeats"]], [entry["slug"]])
+        self.assertEqual(result["repeats"][0]["item_id"], f"{entry['slug']}-issue-19")
+
     def test_an_ai_news_row_credited_to_hn_gets_its_thread_when_hn_has_one(self):
         row = dict(weekly_hn("hn-weekly-fixture-article-issue-19", "An article HN discussed",
                              "https://news.example/article"),
