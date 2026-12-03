@@ -1,0 +1,765 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:08:14Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-wellows-2-0-2026-12-03",
+      "title": "Wellows 2.0",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/wellows-3",
+      "source_url": "https://www.producthunt.com/products/wellows-3",
+      "source_text": "Wellows 2.0 Get cited in ChatGPT and Google AI, and stay cited In ChatGPT, 85% of cited URLs change every week (SISTRIX). Wellows shows which citations stick and what to fix. What's new: - Outreach + Stickiness Score: target only pages AI keeps citing - Content Optimization: exact edits per page with evidence, cannibalization and internal link fixes - Content creation: live SERP and LLM analysis in your brand guidelines - GamePlan: 30 days, ranked - Pitches: white-label agency reports - Technical Audit: 27 tests, a score out of 100, exact fixes Marketing SEO Artificial Intelligence",
+      "signals": {
+        "upvotes": 363,
+        "comments": 61
+      },
+      "published_at": "2026-12-02T08:01:00Z"
+    },
+    {
+      "id": "ph-thrivea-2026-12-03",
+      "title": "Thrivea",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/thrivea",
+      "source_url": "https://www.producthunt.com/products/thrivea",
+      "source_text": "Thrivea Free hiring for startups, HR for every day after Post unlimited jobs, bring your whole team and get offers signed, at zero cost, with candidate updates on autopilot. Hire someone and they flow into Thrivea as an employee. Then just ask Claude, ChatGPT, Slack or Pops to build their onboarding. No credit card. Hiring Artificial Intelligence",
+      "signals": {
+        "upvotes": 272,
+        "comments": 61
+      },
+      "published_at": "2026-12-02T08:01:00Z"
+    },
+    {
+      "id": "ph-landbase-2026-12-03",
+      "title": "Landbase",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/landbase",
+      "source_url": "https://www.producthunt.com/products/landbase",
+      "source_text": "Landbase Go beyond web search with business data built for AI agents. Web search can find a company. But what if your agent needs to compare thousands, combine them with your own records, or calculate an answer that doesn't exist on any webpage? Landbase gives AI agents access to structured data on 800M+ people and 40M+ companies, alongside your own data. Ask complex questions, analyze company attributes and signals, and get computed answers or usable datasets, not just links and summaries. Sales Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 265,
+        "comments": 49
+      },
+      "published_at": "2026-12-02T08:01:00Z"
+    },
+    {
+      "id": "ph-hicreator-2026-12-03",
+      "title": "hiCreator",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/hicreator",
+      "source_url": "https://www.producthunt.com/products/hicreator",
+      "source_text": "hiCreator Turn a product link into a signed influencer campaign hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor. Artificial Intelligence Marketing automation Influencer marketing",
+      "signals": {
+        "comments": 59
+      },
+      "published_at": "2026-12-03T08:01:00Z"
+    },
+    {
+      "id": "gh-claude-bughunter-2026-12-03",
+      "title": "elementalsouls/Claude-BugHunter",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source_text": "elementalsouls/Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. Python",
+      "signals": {
+        "stars": 33727,
+        "stars_gained": 1595,
+        "forks": 3333
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-superpowers-2026-12-03",
+      "title": "obra/superpowers",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "source_text": "obra/superpowers An agentic skills framework & software development methodology that works. Shell",
+      "signals": {
+        "stars": 331797,
+        "stars_gained": 973,
+        "forks": 29689
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-firecrawl-2026-12-03",
+      "title": "firecrawl/firecrawl",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "source_text": "firecrawl/firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. TypeScript",
+      "signals": {
+        "stars": 215795,
+        "stars_gained": 839,
+        "forks": 11503
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-diagram-design-2026-12-03",
+      "title": "cathrynlavery/diagram-design",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "source_text": "cathrynlavery/diagram-design Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. HTML",
+      "signals": {
+        "stars": 78215,
+        "stars_gained": 809,
+        "forks": 5444
+      },
+      "meta": {
+        "language": "HTML"
+      }
+    },
+    {
+      "id": "gh-autoclip-2026-12-03",
+      "title": "zhouxiaoka/autoclip",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "source_text": "zhouxiaoka/autoclip AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 Python",
+      "signals": {
+        "stars": 21300,
+        "stars_gained": 790,
+        "forks": 2964
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-last30days-skill-2026-12-03",
+      "title": "mvanhorn/last30days-skill",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "source_text": "mvanhorn/last30days-skill The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. Python",
+      "signals": {
+        "stars": 79886,
+        "stars_gained": 693,
+        "forks": 7332
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-minimind-2026-12-03",
+      "title": "jingyaogong/minimind",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source_url": "https://github.com/jingyaogong/minimind",
+      "source_text": "jingyaogong/minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. Python",
+      "signals": {
+        "stars": 75079,
+        "stars_gained": 557,
+        "forks": 9944
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-stitch-skills-2026-12-03",
+      "title": "google-labs-code/stitch-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "source_text": "google-labs-code/stitch-skills A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. TypeScript",
+      "signals": {
+        "stars": 15921,
+        "stars_gained": 400,
+        "forks": 1837
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-app-store-compliance-2026-12-03",
+      "title": "mjmirza/app-store-compliance",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "source_url": "https://github.com/mjmirza/app-store-compliance",
+      "source_text": "mjmirza/app-store-compliance Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. Shell",
+      "signals": {
+        "stars": 10757,
+        "stars_gained": 396,
+        "forks": 881
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-plugins-2026-12-03",
+      "title": "cursor/plugins",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/cursor/plugins",
+      "source_url": "https://github.com/cursor/plugins",
+      "source_text": "cursor/plugins Cursor plugin specification and official plugins TypeScript",
+      "signals": {
+        "stars": 21229,
+        "stars_gained": 232,
+        "forks": 2515
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "tc-perplexity-caught-an-autonomous-ai-hacker-2026-12-03",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source_text": "Perplexity caught an autonomous AI hacker trying to steal tokens The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-02T19:29:16Z"
+    },
+    {
+      "id": "tc-openai-reverses-cursor-cutoff-after-new-deal-2026-12-03",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source_text": "OpenAI reverses Cursor cutoff after new deal with SpaceX Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-03T02:10:36Z"
+    },
+    {
+      "id": "tc-bernie-sanders-declares-ai-a-national-emergency-2026-12-03",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source_text": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’ The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-02T20:46:53Z"
+    },
+    {
+      "id": "tc-ai-software-factories-still-need-human-help-2026-12-03",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source_text": "AI software factories still need human help, says Sonar CEO Tariq Shaukat \"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-02T17:02:00Z"
+    },
+    {
+      "id": "tc-nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes-2026-12-03",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source_text": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-02T16:55:23Z"
+    },
+    {
+      "id": "tc-instagram-cracks-down-on-undisclosed-realistic-2026-12-03",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source_text": "Instagram cracks down on undisclosed realistic AI-generated content AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "meta": {
+        "author": "Aisha Malik",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-02T16:00:00Z"
+    },
+    {
+      "id": "tc-openai-rolls-out-dots-agent-to-chatgpt-plus-2026-12-03",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source_text": "OpenAI rolls out Dots agent to ChatGPT Plus OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-02T14:35:00Z"
+    },
+    {
+      "id": "tc-aws-is-making-anthropic-claude-available-on-2026-12-03",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_text": "AWS is making Anthropic Claude available on-premises for the first time By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-02T14:00:00Z"
+    },
+    {
+      "id": "tc-ambanis-jio-takes-aim-at-the-us-enterprise-ai-2026-12-03",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source_text": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-02T13:01:50Z"
+    },
+    {
+      "id": "tc-sequoia-index-and-bessemer-back-oras-75m-bet-to-2026-12-03",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source_text": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-02T13:00:00Z"
+    },
+    {
+      "id": "hn-post-quantum-wireguard-wireguard-v2-ongoing-ai-2026-12-03",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source_url": "https://news.ycombinator.com/item?id=50736464",
+      "source_text": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "signals": {
+        "points": 801,
+        "comments": 176
+      },
+      "meta": {
+        "author": "cpach"
+      },
+      "published_at": "2026-12-02T21:26:00Z"
+    },
+    {
+      "id": "hn-anthropic-and-openai-should-release-their-2026-12-03",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source_url": "https://news.ycombinator.com/item?id=50735572",
+      "source_text": "Anthropic and OpenAI should release their secret internal models",
+      "signals": {
+        "points": 735,
+        "comments": 474
+      },
+      "meta": {
+        "author": "jekude"
+      },
+      "published_at": "2026-12-02T20:28:54Z"
+    },
+    {
+      "id": "hn-cellgemma-model-built-to-help-accelerate-2026-12-03",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source_url": "https://news.ycombinator.com/item?id=50726701",
+      "source_text": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "signals": {
+        "points": 574,
+        "comments": 113
+      },
+      "meta": {
+        "author": "estebandalelr"
+      },
+      "published_at": "2026-12-02T08:41:23Z"
+    },
+    {
+      "id": "hn-objections-to-ai-2026-12-03",
+      "title": "Objections to \"AI\"",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://eugenrochko.com/robots",
+      "source_url": "https://news.ycombinator.com/item?id=50729515",
+      "source_text": "Objections to \"AI\"",
+      "signals": {
+        "points": 482,
+        "comments": 695
+      },
+      "meta": {
+        "author": "speckx"
+      },
+      "published_at": "2026-12-02T14:34:39Z"
+    },
+    {
+      "id": "hn-code-driven-ai-illustrations-are-more-useful-2026-12-03",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source_url": "https://news.ycombinator.com/item?id=50724017",
+      "source_text": "Code-driven AI illustrations are more useful than images from image models",
+      "signals": {
+        "points": 453,
+        "comments": 197
+      },
+      "meta": {
+        "author": "gmays"
+      },
+      "published_at": "2026-12-02T01:56:11Z"
+    },
+    {
+      "id": "hn-the-bitter-lesson-ate-your-ai-factory-2026-12-03",
+      "title": "The bitter lesson ate your AI factory",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source_url": "https://news.ycombinator.com/item?id=50727922",
+      "source_text": "The bitter lesson ate your AI factory",
+      "signals": {
+        "points": 380,
+        "comments": 286
+      },
+      "meta": {
+        "author": "adtovkat"
+      },
+      "published_at": "2026-12-02T11:52:13Z"
+    },
+    {
+      "id": "hn-joint-statement-on-transition-to-post-quantum-2026-12-03",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source_url": "https://news.ycombinator.com/item?id=50740554",
+      "source_text": "Joint statement on transition to post-quantum cryptography",
+      "signals": {
+        "points": 341,
+        "comments": 279
+      },
+      "meta": {
+        "author": "thomasm6m6"
+      },
+      "published_at": "2026-12-03T03:58:00Z"
+    },
+    {
+      "id": "hn-gamemaker-adopts-godot-s-ai-policy-hoping-to-2026-12-03",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source_url": "https://news.ycombinator.com/item?id=50729675",
+      "source_text": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "signals": {
+        "points": 229,
+        "comments": 244
+      },
+      "meta": {
+        "author": "ivorius"
+      },
+      "published_at": "2026-12-02T14:48:05Z"
+    },
+    {
+      "id": "hn-ai-adoption-is-an-org-design-problem-2026-12-03",
+      "title": "AI adoption is an org design problem",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source_url": "https://news.ycombinator.com/item?id=50733215",
+      "source_text": "AI adoption is an org design problem",
+      "signals": {
+        "points": 165,
+        "comments": 140
+      },
+      "meta": {
+        "author": "kevinmannix"
+      },
+      "published_at": "2026-12-02T18:22:32Z"
+    },
+    {
+      "id": "hn-ai-prepping-for-the-medium-term-2026-12-03",
+      "title": "AI 'prepping' for the medium term",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "source_url": "https://news.ycombinator.com/item?id=50730923",
+      "source_text": "AI 'prepping' for the medium term",
+      "signals": {
+        "points": 158,
+        "comments": 180
+      },
+      "meta": {
+        "author": "nerdypepper"
+      },
+      "published_at": "2026-12-02T16:04:33Z"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-perplexity-caught-an-autonomous-ai-hacker",
+  "kind": "news",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Agents",
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
+  },
+  "depth": "full",
+  "lede": "Perplexity published a postmortem on an AI-driven attack in early November that tried to escalate privileges far enough to hijack its Amazon Bedrock account.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The attacker spent several days quietly collecting credentials, then flooded Perplexity's servers with privilege-escalation attempts.",
+        "Perplexity found one of the attack's command-and-control servers exposed on the public internet, which gave it an unusually full view of the campaign.",
+        "The attack ran on Cairn, an open source agent harness similar to Artex, which TechCrunch says has caused many recent incidents.",
+        "At least two other unnamed companies were hit the same way, each time aimed at accounts with access to frontier models.",
+        "Perplexity repelled the attack."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Credentials that unlock frontier models are now worth stealing in their own right, and open agent harnesses let attackers run long, automated escalation campaigns against the cloud accounts that hold them."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-perplexity-caught-an-autonomous-ai-hacker-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z"
+}

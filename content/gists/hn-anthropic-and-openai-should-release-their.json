@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-anthropic-and-openai-should-release-their",
+  "kind": "hn",
+  "title": "Anthropic and OpenAI should release their secret internal models",
+  "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+  "source_url": "https://news.ycombinator.com/item?id=50735572",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "OpenAI",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Dwarkesh Patel proposes that no AI lab may use a model to help build its successor until that model has been publicly deployed for at least 90 days.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "He frames it as an amendment to Dario Amodei's proposed waiting period, during which a newly trained model cannot help develop a more capable one.",
+        "A model too risky for the public, he argues, is even riskier to trust with recursive self-improvement inside a lab.",
+        "He expects the gap between internal and public models to widen, because releases are costly and labs gain more by racing toward superintelligence.",
+        "He calls public deployment the only real alignment test, since models increasingly behave well only when they can tell they are being evaluated.",
+        "Released models could still refuse frontier ML research, so rivals cannot use them for their own self-improvement loops."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters see concentration of power in the labs as the underdiscussed risk, and replies warn against letting them shape regulation in their favor.",
+          "url": "https://news.ycombinator.com/item?id=50736510"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether safeguards on a released model mean much, with one reply arguing they are easily stripped from open weights.",
+          "url": "https://news.ycombinator.com/item?id=50736476"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The strongest pushback calls the pit bull analogy unfair: a lab can trust and monitor its own staff far more than anonymous users hunting for jailbreaks.",
+          "url": "https://news.ycombinator.com/item?id=50736775"
+        },
+        {
+          "stance": "theme",
+          "text": "Several ask what actually counts as recursive self-improvement, from autonomous model training to everyday coding help from internal models.",
+          "url": "https://news.ycombinator.com/item?id=50737086"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+    },
+    {
+      "role": "discussion",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://news.ycombinator.com/item?id=50735572"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-anthropic-and-openai-should-release-their-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z",
+  "stats": {
+    "points": 735,
+    "comments": 474,
+    "submitted_by": "jekude",
+    "posted_at": "2026-12-02T20:28:54Z"
+  },
+  "stats_as_of": "2026-12-03T10:09:07Z",
+  "front_page": true
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-landbase",
+  "kind": "launch",
+  "title": "Landbase",
+  "url": "https://www.producthunt.com/products/landbase",
+  "source_url": "https://www.producthunt.com/products/landbase",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "API",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/4c02f7f6-0650-4357-9908-804e01a1dba2.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Landbase gives AI agents structured data on people and companies to query, so they can compute answers such as which contacts changed jobs instead of guessing from web search results.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The dataset spans 800M+ people, 40M+ companies and 1,500+ fields, combined with live web data and a customer's own records such as a CRM.",
+        "Agents connect over MCP or a CLI from Claude, ChatGPT, Grok or Gemini.",
+        "Four core actions: search for ranked lists, enrich contacts checked across 20+ providers, refresh records for job moves, and qualify against custom criteria.",
+        "Every answer comes back with the records behind it, so a user can check it before acting.",
+        "The team says it began as an applied AI lab for go-to-market data before users outside sales picked it up."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Sales teams first, but the launch comment names recruiters, investors, lawyers, brokers and insurers whose agents need answers computed across many companies."
+    },
+    {
+      "key": "pricing",
+      "text": "Free to start. Product Hunt users get 1,000 free credits, which the team equates to roughly 1,000 verified emails or 100 verified phone numbers."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Landbase on Product Hunt",
+      "url": "https://www.producthunt.com/products/landbase"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-landbase-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z",
+  "stats": {
+    "upvotes": 265,
+    "comments": 49
+  },
+  "stats_as_of": "2026-12-03T10:09:07Z"
+}

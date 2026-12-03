@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-the-bitter-lesson-ate-your-ai-factory",
+  "kind": "hn",
+  "title": "The bitter lesson ate your AI factory",
+  "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+  "source_url": "https://news.ycombinator.com/item?id=50727922",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Agents",
+    "Code Gen",
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Stanislav Zmiev argues that every AI coding workflow, from prompt engineering to software factories, is soon made obsolete by the next frontier model, in line with the bitter lesson.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "He says harnesses, specs, plan modes and reviewer loops layered on a model end up beaten by simply using a larger, smarter one.",
+        "He cites benchmarks: Dan Luu found plain agents beat popular testing skills on a Zstd task, and Kun Chen found asking agents for TDD made them worse.",
+        "A timeline maps which release made each workflow unnecessary, from o1 retiring chain-of-thought prompting to Opus 5.5 removing the reviewer step.",
+        "He notes the gap between a workflow's arrival and its obsolescence keeps shrinking, while teams keep using them long after.",
+        "The claim covers frontier models only; he grants that small local models such as 27B Qwen still benefit from these workflows."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters hold that context and a well-framed ask still matter, rejecting the idea that specs are obsolete for domain-specific work.",
+          "url": "https://news.ycombinator.com/item?id=50729048"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on reviewer agents: some say reviewers still catch real issues with Opus, while a reply finds Fable needs far less review.",
+          "url": "https://news.ycombinator.com/item?id=50728482"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others challenge the bitter lesson itself, noting modern chess engines would beat Deep Blue on 1997 hardware thanks to better algorithms.",
+          "url": "https://news.ycombinator.com/item?id=50729010"
+        },
+        {
+          "stance": "theme",
+          "text": "A recurring point is that in-house tooling for models gets ripped out within months, and that context management is the lasting problem.",
+          "url": "https://news.ycombinator.com/item?id=50728550"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev's blog",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+    },
+    {
+      "role": "discussion",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://news.ycombinator.com/item?id=50727922"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-the-bitter-lesson-ate-your-ai-factory-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z",
+  "stats": {
+    "points": 380,
+    "comments": 286,
+    "submitted_by": "adtovkat",
+    "posted_at": "2026-12-02T11:52:13Z"
+  },
+  "stats_as_of": "2026-12-03T10:09:07Z"
+}

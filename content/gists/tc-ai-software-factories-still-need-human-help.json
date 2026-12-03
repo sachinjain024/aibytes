@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-ai-software-factories-still-need-human-help",
+  "kind": "news",
+  "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+  "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Code Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801"
+  },
+  "depth": "full",
+  "lede": "Sonar CEO Tariq Shaukat argues that coding agents make code cheap but confidence in it scarce, so humans still have to supply context and design how output is verified.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Shaukat says agent demos run in clean environments; verifying a whole million-line codebase is far harder than checking a small piece of code.",
+        "Running Claude Code on one codebase three times found 40, then 11, then 18 issues, and adding a judging agent only compounds that variance.",
+        "His fix is to encode expertise in the harness: tell the agent exactly what to look for and what good and bad results look like.",
+        "Sonar pitches 'dim factories': full automation for low-stakes code, human review where regulation demands it, and spot checks in between.",
+        "Humans define what to build, what done means and the verification plan; he expects them to write almost none of the code."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "For teams running agent pipelines, the argument favors task-specific verification built into the harness over stacking more reviewer agents, which burns tokens without removing the variance."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-ai-software-factories-still-need-human-help-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z"
+}

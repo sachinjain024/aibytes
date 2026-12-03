@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-03",
+  "window": {
+    "after": "2026-12-02",
+    "before": "2026-12-04"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 16,
+  "poolCount": 58,
+  "stories": [
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "type": "story",
+      "points": 801,
+      "num_comments": 176,
+      "author": "cpach",
+      "created_at": "2026-12-02T21:26:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "type": "story",
+      "points": 735,
+      "num_comments": 474,
+      "author": "jekude",
+      "created_at": "2026-12-02T20:28:54Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50735572",
+      "front_page": true
+    },
+    {
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "type": "story",
+      "points": 574,
+      "num_comments": 113,
+      "author": "estebandalelr",
+      "created_at": "2026-12-02T08:41:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50726701",
+      "front_page": false
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "type": "story",
+      "points": 482,
+      "num_comments": 695,
+      "author": "speckx",
+      "created_at": "2026-12-02T14:34:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "front_page": false
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "type": "story",
+      "points": 453,
+      "num_comments": 197,
+      "author": "gmays",
+      "created_at": "2026-12-02T01:56:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "front_page": false
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "type": "story",
+      "points": 380,
+      "num_comments": 286,
+      "author": "adtovkat",
+      "created_at": "2026-12-02T11:52:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "front_page": false
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "type": "story",
+      "points": 341,
+      "num_comments": 279,
+      "author": "thomasm6m6",
+      "created_at": "2026-12-03T03:58:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50740554",
+      "front_page": true
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "type": "story",
+      "points": 229,
+      "num_comments": 244,
+      "author": "ivorius",
+      "created_at": "2026-12-02T14:48:05Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50729675",
+      "front_page": false
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "type": "story",
+      "points": 165,
+      "num_comments": 140,
+      "author": "kevinmannix",
+      "created_at": "2026-12-02T18:22:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50733215",
+      "front_page": true
+    },
+    {
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "type": "story",
+      "points": 158,
+      "num_comments": 180,
+      "author": "nerdypepper",
+      "created_at": "2026-12-02T16:04:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50730923",
+      "front_page": false
+    }
+  ]
+}

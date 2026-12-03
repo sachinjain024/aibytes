@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "slug": "hn-objections-to-ai",
+  "kind": "hn",
+  "title": "Objections to \"AI\"",
+  "url": "https://eugenrochko.com/robots",
+  "source_url": "https://news.ycombinator.com/item?id=50729515",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Mastodon founder Eugen Rochko lists his objections to large language models, sorted into ethical, individual and societal harms, in a document he intends to keep updating.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Ethically, he says models are trained on work taken without consent, spend energy on unreliable output, and shift economic and political power to a few billionaires.",
+        "He argues generated media pollutes the information supply and misleads people about what real things look like.",
+        "For individuals, he points to isolation from cutting out collaborators, skills that atrophy with disuse, and jobs that become easy to replace.",
+        "Societally, he expects models to flatten culture into an averaged sameness and erode critical thinking in generations with no pre-LLM reference point."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Several commenters say the list repeats complaints heard since ChatGPT launched, and wonder why it reached the front page.",
+          "url": "https://news.ycombinator.com/item?id=50730795"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on truth: one sees chatbots treated as oracles that override experts, while a reply says the pre-LLM web was hardly reliable either.",
+          "url": "https://news.ycombinator.com/item?id=50729913"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The isolation argument draws pushback: a commenter asks whether spreadsheets also isolated the rooms of clerks they replaced.",
+          "url": "https://news.ycombinator.com/item?id=50731783"
+        },
+        {
+          "stance": "agreed",
+          "text": "Many note most points would apply to almost any technology, and one argues regulation, not abstaining from AI, is the real remedy.",
+          "url": "https://news.ycombinator.com/item?id=50730947"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Objections to \"AI\" - Eugen Rochko",
+      "url": "https://eugenrochko.com/robots"
+    },
+    {
+      "role": "discussion",
+      "title": "Objections to \"AI\"",
+      "url": "https://news.ycombinator.com/item?id=50729515"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-objections-to-ai-2026-12-03",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "created_at": "2026-12-03T10:12:36Z",
+  "updated_at": "2026-12-03T10:12:36Z",
+  "stats": {
+    "points": 482,
+    "comments": 695,
+    "submitted_by": "speckx",
+    "posted_at": "2026-12-02T14:34:39Z"
+  },
+  "stats_as_of": "2026-12-03T10:09:07Z"
+}
