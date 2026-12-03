@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-coreyhaines31-marketingskills",
+  "kind": "repo",
+  "title": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "source_url": "https://github.com/coreyhaines31/marketingskills",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/coreyhaines31.png?size=80"
+  },
+  "depth": "full",
+  "lede": "marketingskills is an MIT-licensed library of Agent Skills for marketing work - conversion, copy, SEO, analytics and growth - for Claude Code, Codex, Cursor and other agents that read the format.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Skills are markdown files the agent picks up when it sees a marketing task, with frameworks for CRO, copywriting, SEO, paid and retention work.",
+        "A product-marketing skill is read first by every other skill, so they all start from the same product, audience and positioning.",
+        "Written by Corey Haines for technical marketers and founders working in a coding agent.",
+        "Disclosed partner integrations, such as conversion tracking and AI search visibility tools, are listed beside neutral options and fund the library."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add coreyhaines31/marketingskills"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "An evaluation framework with expert-calibrated judges for copy, creative and tool calls is being built.",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/479"
+        },
+        {
+          "text": "A live benchmark comparing models such as Opus, Sonnet, GPT and Kimi on marketing tasks would run on top of it.",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/480"
+        },
+        {
+          "text": "Trigger evals still miss some judgement questions, so a skill does not always load when it should.",
+          "url": "https://github.com/coreyhaines31/marketingskills/issues/954"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-coreyhaines31-marketingskills-issue-21",
+      "issue_slug": "issue-21"
+    }
+  ],
+  "created_at": "2026-12-03T10:33:18Z",
+  "updated_at": "2026-12-03T10:33:18Z",
+  "stats": {
+    "stars": 64097,
+    "forks": 9431,
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_on": "2026-01-15",
+    "contributors": 95,
+    "last_release": {
+      "tag": "v2.14.30",
+      "published_on": "2026-12-01"
+    },
+    "open_issues": 55,
+    "stars_gained": 1419
+  },
+  "stats_as_of": "2026-12-03T10:33:18Z"
+}

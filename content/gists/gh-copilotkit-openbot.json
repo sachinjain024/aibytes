@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "gh-copilotkit-openbot",
+  "kind": "repo",
+  "title": "CopilotKit/OpenBot",
+  "url": "https://github.com/CopilotKit/OpenBot",
+  "source_url": "https://github.com/CopilotKit/OpenBot",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/CopilotKit.png?size=80"
+  },
+  "depth": "full",
+  "lede": "OpenBot is a self-hostable workspace for AI coworkers from CopilotKit, the team behind AG-UI: bots that browse, use tools and wait for your approval, on the models and agents a team already runs.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Works with OpenAI, Claude, Gemini or any OpenAI-compatible endpoint, hosted or on your own servers.",
+        "Existing agents join over AG-UI, which has integrations for the Claude Agent SDK, Google ADK, LangChain, Mastra, CrewAI and others.",
+        "One workspace across Mac, Windows, web, iOS, Android, Slack and Teams, with a notarized desktop app that needs no terminal.",
+        "Company sign-in, roles, tool permissions, approvals and audit are enforced at the backend API.",
+        "The template is MIT-licensed; the memory and governance layer, CopilotKit Intelligence, is licensed separately."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "git clone https://github.com/CopilotKit/OpenBot.git"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-copilotkit-openbot-issue-21",
+      "issue_slug": "issue-21"
+    }
+  ],
+  "created_at": "2026-12-03T10:33:18Z",
+  "updated_at": "2026-12-03T10:33:18Z",
+  "stats": {
+    "stars": 14579,
+    "forks": 1848,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-08-17",
+    "contributors": 65,
+    "last_release": {
+      "tag": "v1.2.9",
+      "published_on": "2026-12-03"
+    },
+    "open_issues": 177,
+    "stars_gained": 1041
+  },
+  "stats_as_of": "2026-12-03T10:33:18Z"
+}
