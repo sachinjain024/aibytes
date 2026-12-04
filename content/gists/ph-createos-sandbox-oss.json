@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-createos-sandbox-oss",
+  "kind": "launch",
+  "title": "CreateOS Sandbox OSS",
+  "url": "https://www.producthunt.com/products/createos",
+  "source_url": "https://www.producthunt.com/products/createos",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Dev Tool",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/345f1965-d20f-4336-85b3-6f0c902ab1d8.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "CreateOS has open-sourced its agent sandbox under Apache-2.0: the control plane, scheduler and host service that boot each workload as its own Firecracker micro-VM with a separate kernel.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The repo holds the control plane and scheduler, the host service, the in-sandbox agent and the image build tools, written in Go.",
+        "The team says the same code has already run more than 1.1 million sandboxes on its hosted service.",
+        "Sandboxes are isolated unless attached to a shared private network, which runs over WireGuard between hosts with eBPF deciding who may connect.",
+        "Egress is open by default; after the first rule only allowed traffic leaves, enforced on the host where sandboxed code cannot alter it.",
+        "A paused sandbox keeps its state and memory while vCPU billing stops; building from source needs a Linux host with KVM."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams that need to run untrusted, agent-generated code and want to audit or self-host the isolation layer rather than take a vendor's word for it."
+    },
+    {
+      "key": "pricing",
+      "text": "The hosted service starts with 500 free credits and charges no egress fees; the server code is Apache-2.0 and the eBPF programs are GPL-2.0."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "CreateOS Sandbox OSS on Product Hunt",
+      "url": "https://www.producthunt.com/products/createos"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-createos-sandbox-oss-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "upvotes": 302,
+    "comments": 64
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z"
+}

@@ -1,0 +1,833 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-04",
+  "window": {
+    "postedAfter": "2026-12-03T00:00:00Z",
+    "postedBefore": "2026-12-05T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 67,
+  "posts": [
+    {
+      "id": "1327365",
+      "name": "hiCreator",
+      "tagline": "Turn a product link into a signed influencer campaign",
+      "description": "hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor.",
+      "slug": "hicreator",
+      "votesCount": 508,
+      "commentsCount": 376,
+      "reviewsRating": 5.0,
+      "reviewsCount": 2,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-03T08:01:00Z",
+      "createdAt": "2026-12-03T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a9e830af-bfe0-4128-af3f-a57ca8849157.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/23e11b3c-6e68-4f0f-adf2-28f303047ad4.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/6b3e53fa-08d7-47bd-8052-b167252f553a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/86e666eb-a9f8-4136-9e14-4788adedaf49.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/02a6453f-25a1-42fb-8b48-95eb1012cdf3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/eaec755a-e2f2-45c5-a84e-fb46e4052af3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/69212459-ecff-468c-aca7-5dd48e5d7c1a.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/_DtjXdLBPXo"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/5VJMMO7IMHHSHZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/FHFSWDXZV7XNBF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Marketing automation",
+            "slug": "marketing-automation"
+          },
+          {
+            "name": "Influencer marketing",
+            "slug": "influencer-marketing"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "BEICHUAN YU",
+          "username": "colin_yu_123",
+          "headline": "hiCreator Founder & CEO",
+          "url": "https://www.producthunt.com/@colin_yu_123?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "colin_yu61"
+        },
+        {
+          "name": "Alexia Li",
+          "username": "alexia_li",
+          "headline": "Head Of Growth @hiCreator",
+          "url": "https://www.producthunt.com/@alexia_li?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "alliiexia"
+        },
+        {
+          "name": "Chenyue Zhang",
+          "username": "ibitekukie",
+          "headline": "MKT",
+          "url": "https://www.producthunt.com/@ibitekukie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Rachel",
+          "username": "rachel_zhao7",
+          "headline": "Growth @hiCreator",
+          "url": "https://www.producthunt.com/@rachel_zhao7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "RachelZhao0117"
+        },
+        {
+          "name": "Tina Yao",
+          "username": "libin_yao",
+          "headline": "",
+          "url": "https://www.producthunt.com/@libin_yao?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Maria Anosova \ud83d\udd25 ",
+          "username": "maria_anosova",
+          "headline": "AI no-code platform",
+          "url": "https://www.producthunt.com/@maria_anosova?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": ""
+        }
+      ],
+      "user": {
+        "name": "Kate Ramakaieva",
+        "username": "kate_ramakaieva",
+        "headline": "Product Huntress \ud83c\udfc6",
+        "url": "https://www.producthunt.com/@kate_ramakaieva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1332042",
+      "name": "Rook for Agent Assurance",
+      "tagline": "Test your AI agents across workflows, tools and actions",
+      "description": "Agent Assurance is for teams whose AI agents take real actions, like creating tickets or updating records. It reads your agent's code or spec, writes the scenarios, including attacks mapped to OWASP and MITRE ATLAS, and runs your real agent against them. Each result is checked against the records and files the agent touched, and anything it couldn't verify stays out of the pass rate. Setup takes one command: `npm install -g @testmuai/rook@latest` Free for 7 days with 10,000 credits.",
+      "slug": "rook-for-agent-assurance",
+      "votesCount": 418,
+      "commentsCount": 41,
+      "reviewsRating": 4.73,
+      "reviewsCount": 11,
+      "dailyRank": 2,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-03T08:01:00Z",
+      "createdAt": "2026-12-03T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/838aab01-81b3-406b-89b5-3658aa5ac1a6.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/Sm2CWm9NnAU"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7716f73e-9885-4730-b449-ad4d7bc3e383.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f0706889-dd9c-4857-932a-ed16c9bbb322.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/81ba6f3d-325f-4ba8-86ae-3fdffd35f307.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/8ba58e87-5d5b-4f3c-a342-822fdc25b5d5.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7d3039d5-1aaf-4997-953b-3ff4216b916e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/655eb63c-16c4-4656-97fa-fbe338f7f7bf.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/TAL7IE774RHFWN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/OL444VEAQCWTT2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Npm",
+          "url": "https://www.producthunt.com/r/ZHHHHLF6MFO5MT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Npm",
+          "url": "https://www.producthunt.com/r/O7PXAJG2WTNI4F?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/H7W2FMGNWSRB6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/XPDGBKS4RDUCLW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/XVJLYEV7VRNYC7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "SaaS",
+            "slug": "saas"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Jay Singh",
+          "username": "jay_0687",
+          "headline": "Entrepreneur & Growth Strategy",
+          "url": "https://www.producthunt.com/@jay_0687?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "Jay_0687"
+        }
+      ],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1338772",
+      "name": "CreateOS Sandbox OSS",
+      "tagline": "Open-source sandboxes for AI agents. Fast and secure.",
+      "description": "CreateOS Sandbox runs each workload in a Firecracker micro-VM with its own kernel. Connect sandboxes over a private network, pause to stop vCPU billing with state preserved, and pay no egress fees. 500 free credits to start.",
+      "slug": "createos-sandbox-oss",
+      "votesCount": 302,
+      "commentsCount": 64,
+      "reviewsRating": 5.0,
+      "reviewsCount": 4,
+      "dailyRank": 3,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/ZJZP5ZD6IC6XPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-03T08:01:00Z",
+      "createdAt": "2026-12-03T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/345f1965-d20f-4336-85b3-6f0c902ab1d8.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/56a4a723-6d3c-451b-a7c3-5c73d51ef31a.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/BgFcWbwSR5o"
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/ec1155d1-7b48-430b-a328-5840984a7084.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=UAgClG6VXrU"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b5254b0b-4173-49bd-9f28-eeb7c33c7f75.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3fe5c8bf-b3cf-4812-9730-ba143cbb6422.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4fb705e1-81d6-4af4-8b7d-ac7f1535a77d.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/ZJZP5ZD6IC6XPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/LLXV5KK6TPJRTE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/WWUBNWFD2PQTKI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Shane O'Connor",
+          "username": "gtmnerd",
+          "headline": "GTM Advisor for AI and dev tools. ",
+          "url": "https://www.producthunt.com/@gtmnerd?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "fmerian",
+        "username": "fmerian",
+        "headline": "hunting devtools - kilo.ai, mastra.ai",
+        "url": "https://www.producthunt.com/@fmerian?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1324853",
+      "name": "Wiro AI",
+      "tagline": "AI agents with their own computer do the work you outsource",
+      "description": "Wiro gives every AI agent its own computer in the cloud. Agents install real software, browse the web and do the work you would hand to an agency: ads, review replies, videos, newsletters, product listings. Give them Scheduled Tasks and they keep going 24/7 while your laptop is off. Open the agent's screen from the chat to watch it work or take control. Underneath: 1,000+ image, video, voice and LLM models, also open to developers through one API and an MCP server.",
+      "slug": "wiro-ai",
+      "votesCount": 277,
+      "commentsCount": 30,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 4,
+      "weeklyRank": 11,
+      "url": "https://www.producthunt.com/products/wiro-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/TU6LQOPQPKV526?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-03T08:01:00Z",
+      "createdAt": "2026-12-03T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/585b4330-d270-4269-83ce-4324c5312a29/7482dcc78a0960fb348c21848ea153a98718ac1fd6e963dede251fdd4fe57c3f.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/fee40238-22e4-4eaf-b544-93e426b3278d/01cd03a606aa63ea2e331dcb72f666f2c3dce1d30f4a6318cf5ce8bab0846dc0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/910a69eb-0441-4201-8b7f-3927b4c171d3/b64bb803fa3e7cb49c16f19c324feb691ff1d6f613e618f27c6c5adf1ca3f025.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/bf5ecdc1-956a-4857-856f-f799eeb74ab1/22d8fb8b9cc9c9008af2c6bca36e02e906075ba2bf3a1ea412a577c8b1d3a5b2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/90de6f45-b67b-4b0c-bcc6-8d452f602b6a/13d0e5eee2d92b936e3cbffe3b94ae0e892d42b8c6bce8272774a65f3a1db36d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/f18692c1-8548-4d99-b4ef-1e3f223055b5/60e3dc52efb8e52eac04ef888ab1abd5dcba430d994f7fbe1aac55f6855e1592.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/622699ae-a15e-4e2b-9851-e08b3efcbba7/5bbb0edb9fc40d9ff9bcb616de26b60667fe67989a49c3488636f0c5367fdd61.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/5e477e67-8633-426e-aa02-36fad2602d8a/a8efcbe41eb53f0253cf4c2da716e9cd67ae56125e474dbd9534f777e6bdc19c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/324b2bd2-d35f-4175-86e2-9338470626b6/1f01a90a795b20a0bdc28b85ed6b846bdcb277d109a47b6cf6c72a34821118f0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/815503ce-94df-4b71-b4e0-e5423fff51c5/2ef5af78f9752b243d70b88fef4d0f928ddb0971f17ddbe228597edd88290736.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b0ccb1fa-5234-4e72-b0f8-2194a3fc510a/571e001f05b1703626bf613a2ee634a3972b0c2f4dabbf39ff6118019446f773.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3a005b7a-9039-4302-a3bf-3280f7477109/b7d0eacad8fdcf9df74e018adf363e98fd76c76ca9840ea466b902b8396e701d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/454b18ae-8ccf-47ea-822c-fcc5050ef900/cd61a2cd858624929da8bd19da66f7bd5c37f481b3a121b328a7bd9d0447ab20.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/cbf34577-7f3c-4f7e-ad54-21d5cbbba117/7bbaf121c31c6c696272e161093f3b9db10adeb6dea280440fffe635872f41ee.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3f5696d9-20b5-4ddf-b236-7df54d30e812/ee5d41a2ffb82696b617bea511450e8655426ada4cc31810a26e330816408fb7.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/393e293b-a8d7-40d0-a334-365e6b5474b9.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=n-rbLAK2cfc"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/KMTVKR3AJ2VF22?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/WFTCZAMTEZICZ3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/TU6LQOPQPKV526?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/YAZBFHVTULOKTW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/PXA2AV4CWOJJHG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/55P7ULZW2POCOX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/YEOSFKF7K77QIB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/5RTNYJTL6AFKV2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "API",
+            "slug": "api-1"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "CG",
+          "username": "cgwiro",
+          "headline": "software engineer",
+          "url": "https://www.producthunt.com/@cgwiro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Emin Budak",
+        "username": "emin_budak",
+        "headline": "Founder @ Wiro AI",
+        "url": "https://www.producthunt.com/@emin_budak?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1333200",
+      "name": "finerd split",
+      "tagline": "An AI agent for splitting expenses in your group chat",
+      "description": "Add finerd split to your existing WhatsApp, Telegram or iMessage group. Just type \u201cI paid $300 for Airbnb\u201d and the AI agent records the expense and calculates who owes whom. Get paid back without chasing anyone. No Splitwise, Tricount, or extra apps for friends. Free, in any currency.",
+      "slug": "finerd-split-2",
+      "votesCount": 265,
+      "commentsCount": 38,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 13,
+      "url": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-04T08:01:00Z",
+      "createdAt": "2026-12-04T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/0299ccd7-0964-4471-8a02-74020c579fd0.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4f591a23-ea68-45fe-9179-47d19e8ca7dc.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bdaa5110-a0fb-46ca-8543-794dbc8a7b12.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/baf6bc1b-8ea9-4d4d-8a82-cef7738eea8b.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a524344a-1f0b-4fed-a066-5e37b28f554e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ba680a25-d7a5-4764-bcdd-3124556710ae.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/344ecdbc-c807-4fb0-bc31-1f8a93940c6b.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=O4aq7qeLPsc"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/DMAT7WFZN3SVSM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/AVL6FK2LR3U2YU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Personal Finance",
+            "slug": "personal-finance"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Oleksii Tkachenko",
+          "username": "oleksii_tkachenko1",
+          "headline": "marketer",
+          "url": "https://www.producthunt.com/@oleksii_tkachenko1?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Jonno Riekwel",
+        "username": "jonnotie",
+        "headline": "Founder, PH Hunter, UI/UX Designer & Dev",
+        "url": "https://www.producthunt.com/@jonnotie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

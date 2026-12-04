@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-qwen4-35b-a3b",
+  "kind": "hn",
+  "title": "Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "source_url": "https://news.ycombinator.com/item?id=50755448",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Qwen released Qwen4-35B-A3B under Apache 2.0, a mixture-of-experts model with 3B active parameters, a native 1M-token context and a hybrid linear and sparse attention design built for local inference.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "35B total parameters with 3B active, plus a 20B n-gram embedding that the card says adds quality without extra compute or accelerator memory.",
+        "Layers mix Gated DeltaNet linear attention with Qwen Sparse Attention, cutting cache size for long sequences.",
+        "Takes image and video input, and reasoning effort can be set to xhigh, high, low or off.",
+        "Qwen claims stronger long-horizon agent work, visual coding, and fewer tokens per completed task.",
+        "Runs on SGLang, vLLM and TokenSpeed, with llama.cpp, ollama, unsloth and mlx-vlm support for local use."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Early testers report fast local throughput on a single workstation GPU and decent coding, putting it in reach of small teams.",
+          "url": "https://news.ycombinator.com/item?id=50757580"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on how it compares with Qwen3.8-Flash-Next: some find it weaker at following complex instructions, others prefer its prose and speed.",
+          "url": "https://news.ycombinator.com/item?id=50762355"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A reply to the Artificial Analysis scores says it sits well off the best intelligence-per-cost curve.",
+          "url": "https://news.ycombinator.com/item?id=50755735"
+        },
+        {
+          "stance": "theme",
+          "text": "The Apache 2.0 licence and laptop-friendly size are seen as why Qwen stays the default base for fine-tuning.",
+          "url": "https://news.ycombinator.com/item?id=50756427"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "role": "discussion",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://news.ycombinator.com/item?id=50755448"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-qwen4-35b-a3b-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "points": 892,
+    "comments": 218,
+    "submitted_by": "Philpax",
+    "posted_at": "2026-12-04T02:12:12Z"
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z",
+  "front_page": true
+}

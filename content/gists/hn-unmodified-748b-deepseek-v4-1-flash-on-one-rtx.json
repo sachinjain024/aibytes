@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-unmodified-748b-deepseek-v4-1-flash-on-one-rtx",
+  "kind": "hn",
+  "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+  "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+  "source_url": "https://news.ycombinator.com/item?id=50751970",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Local LLM",
+    "Inference"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Axel Labs served the full 748B DeepSeek-V4.1-Flash at its release precision from one 24 GB RTX 4090 and one EPYC socket, relying on about 468 GiB of host RAM to hold most of the weights.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A long SVG generation averaged 78.76 tokens per second during decode, with the first token after 4.5 seconds.",
+        "A batch of 18 shorter prompts averaged 42.81 tokens per second, which the post includes to show workload matters.",
+        "On a 128K-token log it retrieved three planted values exactly, but the first token took nearly 197 seconds.",
+        "The weights are the original FP8 and MXFP4 release, about 510 GB, not a quantized copy.",
+        "Next, the team plans to test cheaper DDR4 machines to see how much must stay in fast memory."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters note the real cost is the RAM: a 12-channel DDR5 server pushes the build well past $20,000.",
+          "url": "https://news.ycombinator.com/item?id=50752344"
+        },
+        {
+          "stance": "theme",
+          "text": "Others compare home rigs of mixed consumer GPUs and large RAM, getting far lower decode speeds.",
+          "url": "https://news.ycombinator.com/item?id=50752557"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter wants NVMe offloading pushed instead, calling a 500 GB RAM host an unlikely setup.",
+          "url": "https://news.ycombinator.com/item?id=50753354"
+        },
+        {
+          "stance": "disputed",
+          "text": "A reply reads the post as an ad that highlights the single GPU while glossing over the host's cost.",
+          "url": "https://news.ycombinator.com/item?id=50757429"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "role": "discussion",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://news.ycombinator.com/item?id=50751970"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "points": 379,
+    "comments": 96,
+    "submitted_by": "bobbitybobob",
+    "posted_at": "2026-12-03T20:30:54Z"
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z",
+  "front_page": true
+}

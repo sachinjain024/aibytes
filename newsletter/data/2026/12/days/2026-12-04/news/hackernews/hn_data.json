@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-04",
+  "window": {
+    "after": "2026-12-03",
+    "before": "2026-12-05"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 19,
+  "poolCount": 74,
+  "stories": [
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "type": "story",
+      "points": 892,
+      "num_comments": 218,
+      "author": "Philpax",
+      "created_at": "2026-12-04T02:12:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50755448",
+      "front_page": true
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "type": "story",
+      "points": 780,
+      "num_comments": 404,
+      "author": "James_Stryker_D",
+      "created_at": "2026-12-04T00:55:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "front_page": true
+    },
+    {
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "type": "story",
+      "points": 543,
+      "num_comments": 444,
+      "author": "tastyface",
+      "created_at": "2026-12-03T08:18:38Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50742477",
+      "front_page": false
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "type": "story",
+      "points": 469,
+      "num_comments": 434,
+      "author": "thomasm6m6",
+      "created_at": "2026-12-03T03:58:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50740554",
+      "front_page": false
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "type": "story",
+      "points": 379,
+      "num_comments": 96,
+      "author": "bobbitybobob",
+      "created_at": "2026-12-03T20:30:54Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50751970",
+      "front_page": true
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "type": "story",
+      "points": 347,
+      "num_comments": 168,
+      "author": "sheep1165",
+      "created_at": "2026-12-04T13:35:38Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50760520",
+      "front_page": true
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "type": "story",
+      "points": 328,
+      "num_comments": 302,
+      "author": "ryan_j_naughton",
+      "created_at": "2026-12-04T04:14:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50756365",
+      "front_page": false
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "type": "story",
+      "points": 322,
+      "num_comments": 266,
+      "author": "theanonymousone",
+      "created_at": "2026-12-04T07:24:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "front_page": true
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "type": "story",
+      "points": 254,
+      "num_comments": 235,
+      "author": "outcome",
+      "created_at": "2026-12-03T20:58:47Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "front_page": false
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "type": "story",
+      "points": 233,
+      "num_comments": 126,
+      "author": "pioborgelt",
+      "created_at": "2026-12-03T13:20:42Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50745210",
+      "front_page": false
+    }
+  ]
+}

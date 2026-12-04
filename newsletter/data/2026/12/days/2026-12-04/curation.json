@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:53:39Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-hicreator-2026-12-04",
+      "title": "hiCreator",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/hicreator",
+      "source_url": "https://www.producthunt.com/products/hicreator",
+      "source_text": "hiCreator Turn a product link into a signed influencer campaign hiCreator is an AI agent that runs influencer campaigns for founders, brand teams and agencies. Unlike creator databases that leave you filtering lists and chasing replies, it takes a product link, finds creators whose content and audience fit across Instagram, TikTok, YouTube and X, then reaches out, follows up and negotiates within your budget. Contracts and payouts run in one place, with no payout fees. Use it on the web, Chrome extension, or as a Skill in Claude Code, Codex and Cursor. Artificial Intelligence Marketing automation Influencer marketing",
+      "signals": {
+        "upvotes": 508,
+        "comments": 376
+      },
+      "published_at": "2026-12-03T08:01:00Z"
+    },
+    {
+      "id": "ph-rook-for-agent-assurance-2026-12-04",
+      "title": "Rook for Agent Assurance",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/lambdatest",
+      "source_url": "https://www.producthunt.com/products/lambdatest",
+      "source_text": "Rook for Agent Assurance Test your AI agents across workflows, tools and actions Agent Assurance is for teams whose AI agents take real actions, like creating tickets or updating records. It reads your agent's code or spec, writes the scenarios, including attacks mapped to OWASP and MITRE ATLAS, and runs your real agent against them. Each result is checked against the records and files the agent touched, and anything it couldn't verify stays out of the pass rate. Setup takes one command: `npm install -g @testmuai/rook@latest` Free for 7 days with 10,000 credits. SaaS Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 418,
+        "comments": 41
+      },
+      "published_at": "2026-12-03T08:01:00Z"
+    },
+    {
+      "id": "ph-createos-sandbox-oss-2026-12-04",
+      "title": "CreateOS Sandbox OSS",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/createos",
+      "source_url": "https://www.producthunt.com/products/createos",
+      "source_text": "CreateOS Sandbox OSS Open-source sandboxes for AI agents. Fast and secure. CreateOS Sandbox runs each workload in a Firecracker micro-VM with its own kernel. Connect sandboxes over a private network, pause to stop vCPU billing with state preserved, and pay no egress fees. 500 free credits to start. Open Source Developer Tools GitHub",
+      "signals": {
+        "upvotes": 302,
+        "comments": 64
+      },
+      "published_at": "2026-12-03T08:01:00Z"
+    },
+    {
+      "id": "ph-wiro-ai-2026-12-04",
+      "title": "Wiro AI",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/wiro-ai",
+      "source_url": "https://www.producthunt.com/products/wiro-ai",
+      "source_text": "Wiro AI AI agents with their own computer do the work you outsource Wiro gives every AI agent its own computer in the cloud. Agents install real software, browse the web and do the work you would hand to an agency: ads, review replies, videos, newsletters, product listings. Give them Scheduled Tasks and they keep going 24/7 while your laptop is off. Open the agent's screen from the chat to watch it work or take control. Underneath: 1,000+ image, video, voice and LLM models, also open to developers through one API and an MCP server. Productivity API Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 277,
+        "comments": 30
+      },
+      "published_at": "2026-12-03T08:01:00Z"
+    },
+    {
+      "id": "ph-finerd-split-2-2026-12-04",
+      "title": "finerd split",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "source_url": "https://www.producthunt.com/products/finerd-split",
+      "source_text": "finerd split An AI agent for splitting expenses in your group chat Add finerd split to your existing WhatsApp, Telegram or iMessage group. Just type “I paid $300 for Airbnb” and the AI agent records the expense and calculates who owes whom. Get paid back without chasing anyone. No Splitwise, Tricount, or extra apps for friends. Free, in any currency. Productivity Personal Finance",
+      "signals": {
+        "upvotes": 265,
+        "comments": 38
+      },
+      "published_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "id": "gh-skills-2026-12-04",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 339255,
+        "stars_gained": 743,
+        "forks": 28633
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-plugins-2026-12-04",
+      "title": "cursor/plugins",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/cursor/plugins",
+      "source_url": "https://github.com/cursor/plugins",
+      "source_text": "cursor/plugins Cursor plugin specification and official plugins TypeScript",
+      "signals": {
+        "stars": 21579,
+        "stars_gained": 279,
+        "forks": 2590
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-tradingagents-2026-12-04",
+      "title": "TauricResearch/TradingAgents",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "source_url": "https://github.com/TauricResearch/TradingAgents",
+      "source_text": "TauricResearch/TradingAgents TradingAgents: Towards Agentic Finance Research TypeScript",
+      "signals": {
+        "stars": 124901,
+        "stars_gained": 212,
+        "forks": 23865
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-04",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_text": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents TypeScript",
+      "signals": {
+        "stars": 60514,
+        "stars_gained": 156,
+        "forks": 4864
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-infisical-2026-12-04",
+      "title": "Infisical/infisical",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Infisical/infisical",
+      "source_url": "https://github.com/Infisical/infisical",
+      "source_text": "Infisical/infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. TypeScript",
+      "signals": {
+        "stars": 31207,
+        "stars_gained": 102,
+        "forks": 2530
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "tc-the-biggest-obstacle-to-runaway-ai-is-paying-2026-12-04",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source_text": "The biggest obstacle to runaway AI is paying for compute A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-04T13:00:00Z"
+    },
+    {
+      "id": "tc-nvidia-ceo-jensen-huangs-credibility-takes-a-2026-12-04",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source_text": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-04T00:35:52Z"
+    },
+    {
+      "id": "tc-jensen-huang-lied-to-congress-and-should-be-2026-12-04",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source_text": "Jensen Huang lied to Congress and should be prosecuted, Warren says The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-04T00:14:12Z"
+    },
+    {
+      "id": "tc-vibe-coding-startups-look-to-advertising-for-2026-12-04",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source_text": "Vibe-coding startups look to advertising for growth, but spam risks loom Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-03T22:22:38Z"
+    },
+    {
+      "id": "tc-the-most-important-indicator-in-ai-hasnt-turned-2026-12-04",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source_text": "The most important indicator in AI hasn’t turned red yet Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-03T19:59:55Z"
+    },
+    {
+      "id": "tc-nvidia-ceo-jensen-huang-blamed-supply-chain-2026-12-04",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source_text": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-03T19:52:11Z"
+    },
+    {
+      "id": "tc-the-board-did-not-ask-me-to-leave-jensen-huang-2026-12-04",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source_text": "‘The board did not ask me to leave,’ Jensen Huang says Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-03T17:36:34Z"
+    },
+    {
+      "id": "tc-huang-explains-why-nvidia-banned-megaspeed-in-2026-12-04",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source_text": "Huang explains why Nvidia banned Megaspeed in June 2025 Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-03T16:40:08Z"
+    },
+    {
+      "id": "tc-aikido-quadruples-its-valuation-to-4b-becoming-2026-12-04",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source_text": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-03T16:27:49Z"
+    },
+    {
+      "id": "tc-warren-tears-into-nvidias-huang-over-china-chip-2026-12-04",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source_text": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-03T15:48:02Z"
+    },
+    {
+      "id": "hn-qwen4-35b-a3b-2026-12-04",
+      "title": "Qwen4-35B-A3B",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_url": "https://news.ycombinator.com/item?id=50755448",
+      "source_text": "Qwen4-35B-A3B",
+      "signals": {
+        "points": 892,
+        "comments": 218
+      },
+      "meta": {
+        "author": "Philpax"
+      },
+      "published_at": "2026-12-04T02:12:12Z"
+    },
+    {
+      "id": "hn-i-quit-big-tech-to-build-with-ai-2026-12-04",
+      "title": "I quit big tech to build with AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source_url": "https://news.ycombinator.com/item?id=50754860",
+      "source_text": "I quit big tech to build with AI",
+      "signals": {
+        "points": 780,
+        "comments": 404
+      },
+      "meta": {
+        "author": "James_Stryker_D"
+      },
+      "published_at": "2026-12-04T00:55:48Z"
+    },
+    {
+      "id": "hn-a-fictional-and-simplified-account-of-an-ai-2026-12-04",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://ai-killchain.airwars.org",
+      "source_url": "https://news.ycombinator.com/item?id=50742477",
+      "source_text": "A fictional, and simplified, account of an AI-enabled attack",
+      "signals": {
+        "points": 543,
+        "comments": 444
+      },
+      "meta": {
+        "author": "tastyface"
+      },
+      "published_at": "2026-12-03T08:18:38Z"
+    },
+    {
+      "id": "hn-joint-statement-on-transition-to-post-quantum-2026-12-04",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source_url": "https://news.ycombinator.com/item?id=50740554",
+      "source_text": "Joint statement on transition to post-quantum cryptography",
+      "signals": {
+        "points": 469,
+        "comments": 434
+      },
+      "meta": {
+        "author": "thomasm6m6"
+      },
+      "published_at": "2026-12-03T03:58:00Z"
+    },
+    {
+      "id": "hn-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-2026-12-04",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source_url": "https://news.ycombinator.com/item?id=50751970",
+      "source_text": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "signals": {
+        "points": 379,
+        "comments": 96
+      },
+      "meta": {
+        "author": "bobbitybobob"
+      },
+      "published_at": "2026-12-03T20:30:54Z"
+    },
+    {
+      "id": "hn-google-sent-me-to-collections-gcp-s-20-min-ai-2026-12-04",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source_url": "https://news.ycombinator.com/item?id=50760520",
+      "source_text": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "signals": {
+        "points": 347,
+        "comments": 168
+      },
+      "meta": {
+        "author": "sheep1165"
+      },
+      "published_at": "2026-12-04T13:35:38Z"
+    },
+    {
+      "id": "hn-openai-is-struggling-to-raise-capital-air-has-2026-12-04",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "source_url": "https://news.ycombinator.com/item?id=50756365",
+      "source_text": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "signals": {
+        "points": 328,
+        "comments": 302
+      },
+      "meta": {
+        "author": "ryan_j_naughton"
+      },
+      "published_at": "2026-12-04T04:14:12Z"
+    },
+    {
+      "id": "hn-intellectual-debt-after-generative-ai-2026-12-04",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source_url": "https://news.ycombinator.com/item?id=50757517",
+      "source_text": "Intellectual Debt After Generative AI",
+      "signals": {
+        "points": 322,
+        "comments": 266
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-04T07:24:44Z"
+    },
+    {
+      "id": "hn-redmond-wa-police-secretly-implemented-ai-mass-2026-12-04",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "source_url": "https://news.ycombinator.com/item?id=50752383",
+      "source_text": "Redmond WA Police secretly implemented AI mass surveillance",
+      "signals": {
+        "points": 254,
+        "comments": 235
+      },
+      "meta": {
+        "author": "outcome"
+      },
+      "published_at": "2026-12-03T20:58:47Z"
+    },
+    {
+      "id": "hn-transferring-human-thoughts-into-qwen-2026-12-04",
+      "title": "Transferring Human Thoughts into Qwen",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "source_url": "https://news.ycombinator.com/item?id=50745210",
+      "source_text": "Transferring Human Thoughts into Qwen",
+      "signals": {
+        "points": 233,
+        "comments": 126
+      },
+      "meta": {
+        "author": "pioborgelt"
+      },
+      "published_at": "2026-12-03T13:20:42Z"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-skills",
+  "kind": "repo",
+  "title": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "source_url": "https://github.com/mattpocock/skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Code Gen",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/mattpocock.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Matt Pocock's skills repo packages the agent skills he uses daily into small, composable pieces aimed at fixing common coding-agent failures: misalignment, verbosity, broken code and decaying design.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Installs as a plugin for Claude Code, Codex and GitHub Copilot, through Gemini CLI, or as editable files via skills.sh for other agents.",
+        "/grill-me and /grill-with-docs make the agent interview you before work starts; the docs variant also maintains a GLOSSARY.md and ADRs.",
+        "/tdd drives a red-green-refactor loop and /diagnosing-bugs runs a phase-gated debugging process.",
+        "/improve-codebase-architecture surveys a codebase for places to deepen modules and reports candidates rather than rewriting.",
+        "Skills split into user-invoked orchestrators and model-invoked disciplines the agent can reach for on its own."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "claude plugin install mattpocock-skills@claude-plugins-official"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The grilling skills draw the most issues: answers not traceable into specs and tickets, a glossary that churns mid-session, and odd question numbering.",
+          "url": "https://github.com/mattpocock/skills/issues/341"
+        },
+        {
+          "text": "Installs and updates are a recurring pain, with the Claude Code plugin reported stuck on an old version.",
+          "url": "https://github.com/mattpocock/skills/issues/1164"
+        },
+        {
+          "text": "Users want clearer documentation of how the skills chain together into one workflow.",
+          "url": "https://github.com/mattpocock/skills/issues/23"
+        },
+        {
+          "text": "Parallel branches collide when domain-modeling numbers ADRs, producing duplicates.",
+          "url": "https://github.com/mattpocock/skills/issues/799"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-skills-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "stars": 339255,
+    "forks": 28633,
+    "language": "Shell",
+    "license": "MIT",
+    "created_on": "2026-02-03",
+    "contributors": 10,
+    "last_release": {
+      "tag": "v1.3.2",
+      "published_on": "2026-10-29"
+    },
+    "open_issues": 215,
+    "stars_gained": 743
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z"
+}

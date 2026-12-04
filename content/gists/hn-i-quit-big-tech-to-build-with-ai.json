@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-i-quit-big-tech-to-build-with-ai",
+  "kind": "hn",
+  "title": "I quit big tech to build with AI",
+  "url": "https://drawsolve.com/blog/building-with-ai",
+  "source_url": "https://news.ycombinator.com/item?id=50754860",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A hardware product engineer with 23 years' experience describes five months building DrawSolve, a 300,000-line engineering solver, alone with coding agents, and argues both AI doomers and boosters have it wrong.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agents took over the routine plumbing and left only hard architectural decisions, which the author found more exhausting than any work in years.",
+        "Without strict documented constraints, agents duplicated functions and drifted, so he built systems to enforce decisions across 1,000+ sessions.",
+        "Newer models made much of his 89-step pipeline redundant in his second week live; he cut it to 15 steps and about 100,000 fewer lines.",
+        "In DrawSolve, models turn a sketch into symbolic equations and a deterministic solver does the math.",
+        "He argues companies doing new things will beat those using AI only to do the same work for less."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many readers recognise the shift from mostly routine work to a constant stream of tough trade-offs.",
+          "url": "https://news.ycombinator.com/item?id=50756211"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters stress that agents make rewrites so cheap that projects lose a fixed direction and scope.",
+          "url": "https://news.ycombinator.com/item?id=50756593"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reply argues the obsoleted scaffolding was not wasted, since it likely gave the newer models the context they needed.",
+          "url": "https://news.ycombinator.com/item?id=50755815"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some push back that plenty of software jobs are simple glue work that is genuinely at risk.",
+          "url": "https://news.ycombinator.com/item?id=50755454"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "5 Months Building With AI — Both the Doomers & Hype Crowd Are Wrong — DrawSolve",
+      "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "role": "discussion",
+      "title": "I quit big tech to build with AI",
+      "url": "https://news.ycombinator.com/item?id=50754860"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-i-quit-big-tech-to-build-with-ai-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "points": 780,
+    "comments": 404,
+    "submitted_by": "James_Stryker_D",
+    "posted_at": "2026-12-04T00:55:48Z"
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z",
+  "front_page": true
+}

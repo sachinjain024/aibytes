@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-transferring-human-thoughts-into-qwen",
+  "kind": "hn",
+  "title": "Transferring Human Thoughts into Qwen",
+  "url": "https://ruxytrace.com/research/thought-transfer/",
+  "source_url": "https://news.ycombinator.com/item?id=50745210",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "RuxyTrace trained a small adapter that feeds implanted-electrode recordings of silent speech into layer 18 of an unchanged Qwen2.5-7B, which then wrote out 21 of 100 sentences word for word.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The data comes from a public 2025 Cell study of paralyzed volunteers silently saying sentences from a 50-word vocabulary.",
+        "The adapter, under 1% of Qwen's size, turns each recording into 40 vectors; swapped recordings produced zero exact matches.",
+        "Matching a recording to its meaning reached 62 of 100 only with chain of thought, and fell to chance without it.",
+        "The same depth effect appeared without brain data across three models, which the team frames as a test of when models must verbalise to reason.",
+        "It needs implants, about 1,000 recordings per person and a willing speaker; a passphrase lock blocked every private recording."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "Critics say this mostly swaps a modern encoder and Qwen into the method the cited Cell paper already used.",
+          "url": "https://news.ycombinator.com/item?id=50747200"
+        },
+        {
+          "stance": "theme",
+          "text": "Several point out it decodes inner speech, not abstract thought, which the author confirms in replies.",
+          "url": "https://news.ycombinator.com/item?id=50753483"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters debate whether the novelty is the adapter itself or what Qwen does downstream with chain of thought.",
+          "url": "https://news.ycombinator.com/item?id=50745874"
+        },
+        {
+          "stance": "theme",
+          "text": "One asks whether the public dataset could have been in Qwen's training data.",
+          "url": "https://news.ycombinator.com/item?id=50747558"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Transferring human thoughts into Qwen — RuxyTrace",
+      "url": "https://ruxytrace.com/research/thought-transfer/"
+    },
+    {
+      "role": "discussion",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://news.ycombinator.com/item?id=50745210"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-transferring-human-thoughts-into-qwen-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "points": 233,
+    "comments": 126,
+    "submitted_by": "pioborgelt",
+    "posted_at": "2026-12-03T13:20:42Z"
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z"
+}

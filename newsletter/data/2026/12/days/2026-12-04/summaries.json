@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "items": {
+    "ph-hicreator-2026-12-04": {
+      "summary": "Agent that takes a product link, finds fitting creators on Instagram, TikTok, YouTube and X, then handles outreach, follow-ups, negotiation, contracts and payouts.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-rook-for-agent-assurance-2026-12-04": {
+      "summary": "Reads an agent's code or spec, writes scenarios including OWASP and MITRE ATLAS attacks, runs the real agent, and checks results against the records and files it touched.",
+      "tags": ["Dev Tool", "Agents", "Eval", "Launch"]
+    },
+    "ph-createos-sandbox-oss-2026-12-04": {
+      "summary": "Open-source agent sandboxes that run each workload in its own Firecracker micro-VM, with private networking and a pause that stops vCPU billing while keeping state.",
+      "tags": ["Open Source", "Agents", "Dev Tool", "Launch"]
+    },
+    "ph-wiro-ai-2026-12-04": {
+      "summary": "Gives each agent a cloud computer to install software, browse and run scheduled tasks, with a live screen you can take over; 1,000+ models are also exposed via API and MCP.",
+      "tags": ["Agents", "API", "Launch"]
+    },
+    "ph-finerd-split-2-2026-12-04": {
+      "summary": "Agent you add to a WhatsApp, Telegram or iMessage group that logs expenses typed in plain language and works out who owes whom, in any currency.",
+      "tags": ["Agents", "Launch"]
+    },
+    "gh-skills-2026-12-04": {
+      "summary": "Matt Pocock's personal collection of agent skills, published straight from his .agents directory and aimed at working engineers, written mostly in shell.",
+      "tags": ["Agents", "Code Gen", "Open Source"]
+    },
+    "gh-plugins-2026-12-04": {
+      "summary": "Cursor's plugin specification alongside the official plugins built against it, in TypeScript.",
+      "tags": ["Cursor", "Dev Tool", "Open Source"]
+    },
+    "gh-tradingagents-2026-12-04": {
+      "summary": "TauricResearch's TypeScript project for agentic finance research, applying LLM agents to trading analysis.",
+      "tags": ["Agents", "Framework", "Open Source"]
+    },
+    "gh-chrome-devtools-mcp-2026-12-04": {
+      "summary": "MCP server from the Chrome DevTools team that gives coding agents access to a live Chrome browser through DevTools, written in TypeScript.",
+      "tags": ["MCP", "Dev Tool", "Agents"]
+    },
+    "gh-infisical-2026-12-04": {
+      "summary": "Open-source TypeScript platform that manages secrets, certificates and access control, including credentials used by AI agents.",
+      "tags": ["Security", "Open Source", "Agents"]
+    },
+    "tc-the-biggest-obstacle-to-runaway-ai-is-paying-2026-12-04": {
+      "summary": "TechCrunch argues that agents spreading on their own would hit a mundane limit: they need to find and pay for the compute that keeps them running.",
+      "tags": ["Agents", "Safety"]
+    },
+    "tc-nvidia-ceo-jensen-huangs-credibility-takes-a-2026-12-04": {
+      "summary": "Senators from both parties pressed Huang on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-jensen-huang-lied-to-congress-and-should-be-2026-12-04": {
+      "summary": "Elizabeth Warren, the Senate Banking Committee's top Democrat, said she will discuss referring Huang to the Justice Department for possible criminal prosecution.",
+      "tags": ["Nvidia", "Legal", "Policy"]
+    },
+    "tc-vibe-coding-startups-look-to-advertising-for-2026-12-04": {
+      "summary": "Google-backed Emergent and Replit are building Google Ads into their AI coding platforms so the apps users build can attract customers.",
+      "tags": ["Code Gen", "Google"]
+    },
+    "tc-the-most-important-indicator-in-ai-hasnt-turned-2026-12-04": {
+      "summary": "GPU rental prices, a closely watched gauge of compute demand, are holding steady as the market weighs the state of Nvidia.",
+      "tags": ["Nvidia", "Pricing"]
+    },
+    "tc-nvidia-ceo-jensen-huang-blamed-supply-chain-2026-12-04": {
+      "summary": "Testifying before the Senate, Huang said Nvidia cannot reliably track its chips once customers resell them.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-the-board-did-not-ask-me-to-leave-jensen-huang-2026-12-04": {
+      "summary": "Huang testified that he resigned from Nvidia because his affair with a senior employee broke the company's code of conduct.",
+      "tags": ["Nvidia"]
+    },
+    "tc-huang-explains-why-nvidia-banned-megaspeed-in-2026-12-04": {
+      "summary": "Huang told lawmakers Nvidia cut off the Malaysian data center operator after it resisted inspections of its equipment over China smuggling concerns.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-aikido-quadruples-its-valuation-to-4b-becoming-2026-12-04": {
+      "summary": "The security startup's revenue grew 400% in 10 months to roughly $100 million.",
+      "tags": ["Funding", "Security"]
+    },
+    "tc-warren-tears-into-nvidias-huang-over-china-chip-2026-12-04": {
+      "summary": "Sen. Elizabeth Warren framed Nvidia's China chip sales, alleged deception and Trump administration ties as a national security and political corruption scandal.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "hn-qwen4-35b-a3b-2026-12-04": {
+      "summary": "Hugging Face model card for Qwen4-35B-A3B, a mixture-of-experts model whose name marks 35B total and 3B active parameters.",
+      "tags": ["Model Release", "LLM"]
+    },
+    "hn-i-quit-big-tech-to-build-with-ai-2026-12-04": {
+      "summary": "Personal essay on the Drawsolve blog from a developer who left a big tech job to build products with AI.",
+      "tags": ["LLM"]
+    },
+    "hn-a-fictional-and-simplified-account-of-an-ai-2026-12-04": {
+      "summary": "Airwars site that walks through an invented, simplified military kill chain to show where AI enters the process of carrying out an attack.",
+      "tags": ["Policy", "Deep Dive"]
+    },
+    "hn-joint-statement-on-transition-to-post-quantum-2026-12-04": {
+      "summary": "Statement published on OpenAI's site, issued jointly with other signatories, on moving to post-quantum cryptography.",
+      "tags": ["OpenAI", "Security"]
+    },
+    "hn-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-2026-12-04": {
+      "summary": "Axel Labs research post on running the full, unmodified 748B DeepSeek-v4.1-Flash model on a single consumer RTX 4090 GPU.",
+      "tags": ["Local LLM", "Inference"]
+    },
+    "hn-google-sent-me-to-collections-gcp-s-20-min-ai-2026-12-04": {
+      "summary": "Reddit post from a Google Cloud user whose Vertex AI budget alert fired 10 hours late, leaving a $76K bill that Google sent to collections.",
+      "tags": ["Google", "Pricing"]
+    },
+    "hn-openai-is-struggling-to-raise-capital-air-has-2026-12-04": {
+      "summary": "Futurism report on OpenAI's financial trouble and its difficulty raising new capital, framed as air leaving the AI bubble.",
+      "tags": ["OpenAI", "Funding"]
+    },
+    "hn-intellectual-debt-after-generative-ai-2026-12-04": {
+      "summary": "Noema Magazine essay on the intellectual debt that builds up when people rely on generative AI answers they do not understand.",
+      "tags": ["Deep Dive", "LLM"]
+    },
+    "hn-redmond-wa-police-secretly-implemented-ai-mass-2026-12-04": {
+      "summary": "Eastside Watch report that police in Redmond, Washington adopted an AI mass surveillance system without public disclosure.",
+      "tags": ["Privacy", "Policy"]
+    },
+    "hn-transferring-human-thoughts-into-qwen-2026-12-04": {
+      "summary": "Research post on ruxytrace.com describing an experiment in transferring human thoughts into a Qwen model.",
+      "tags": ["LLM"]
+    }
+  }
+}

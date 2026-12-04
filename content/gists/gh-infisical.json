@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-infisical",
+  "kind": "repo",
+  "title": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "source_url": "https://github.com/Infisical/infisical",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Security",
+    "Open Source",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Infisical.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Infisical is an open-source security platform covering secrets, certificates, keys and privileged access, and now an Agent Vault that lets AI agents call APIs without ever holding the real credential.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agent Vault routes agent requests through a proxy that injects the credential at the network edge, so a prompt-injected agent has nothing to leak.",
+        "Agent access is grouped into bundles of allowed services, granted as time-bound sessions, and logged to the user's own S3 bucket.",
+        "Secrets management includes syncing, versioning, rotation, dynamic secrets, a Kubernetes operator and decoy honey tokens.",
+        "Also ships certificate lifecycle management, a KMS with KMIP support, PAM with session recording, and a CLI scanner for leaked secrets.",
+        "MIT licensed except the ee directories, which need a paid licence; it can be self-hosted."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "git clone https://github.com/Infisical/infisical && cd \"$(basename $_ .git)\" && cp .env.example .env && docker compose -f docker-compose.prod.yml up"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-infisical-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "stars": 31210,
+    "forks": 2530,
+    "language": "TypeScript",
+    "license": "Other",
+    "created_on": "2022-08-05",
+    "contributors": 297,
+    "last_release": {
+      "tag": "v0.167.22",
+      "published_on": "2026-12-04"
+    },
+    "open_issues": 281,
+    "stars_gained": 102
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z"
+}

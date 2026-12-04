@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-rook-for-agent-assurance",
+  "kind": "launch",
+  "title": "Rook for Agent Assurance",
+  "url": "https://www.producthunt.com/products/lambdatest",
+  "source_url": "https://www.producthunt.com/products/lambdatest",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Eval",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Rook tests AI agents that take real actions by running them against generated scenarios and then inspecting the files, records and tool calls they actually changed, instead of trusting the agent's own report.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Reads an agent's code or spec and writes the test cases itself, edge cases included.",
+        "Every run adds attacks such as prompt injection, jailbreaks and data leaks, mapped to OWASP and MITRE ATLAS.",
+        "Results are checked against the real side effects; anything it cannot confirm is marked Unable to Verify and left out of the pass rate.",
+        "Runs from the terminal, shows evidence in a browser and can gate releases in CI; a skill package lets Claude Code, Codex CLI and Gemini CLI call it.",
+        "A team comment describes a refund agent where checking only the final ledger passed both a broken and a fixed build; the tool-call trace told them apart."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams shipping agents that edit code, update CRM records or push changes to live systems, and the QA and platform teams who sign off before launch."
+    },
+    {
+      "key": "pricing",
+      "text": "A 7-day free trial with 10,000 credits, started from the Rook web app after installing the CLI. Paid pricing is not given."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Rook for Agent Assurance on Product Hunt",
+      "url": "https://www.producthunt.com/products/lambdatest"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-rook-for-agent-assurance-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z",
+  "stats": {
+    "upvotes": 418,
+    "comments": 41
+  },
+  "stats_as_of": "2026-12-04T16:54:39Z"
+}

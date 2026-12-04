@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-nvidia-ceo-jensen-huang-blamed-supply-chain",
+  "kind": "news",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Nvidia",
+    "Policy"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+  },
+  "depth": "full",
+  "lede": "Jensen Huang told the Senate that Nvidia sells to computer makers who resell to data centers and clouds, and that chips leak out of that long chain in ways Nvidia alone cannot track.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Huang maintained he did not believe Megaspeed, which reportedly bought $4.6 billion in Nvidia chips, was diverting them to China.",
+        "Sen. Elizabeth Warren pointed to his October claim that Nvidia had counted every deployed GPU while diversion was already front-page news.",
+        "The New York Times reported Blackwell chips in 28 servers tied to Alice Huang and her family.",
+        "Nvidia will now require all non-U.S. neocloud customers to run Fleet Intelligence, its open-source GPU monitoring software launched in May.",
+        "Huang said stopping smuggling needs industry and government working together."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Mandatory Fleet monitoring means overseas GPU clouds will run Nvidia tracking software on deployed hardware, a new compliance layer for anyone renting compute outside the U.S."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-nvidia-ceo-jensen-huang-blamed-supply-chain-2026-12-04",
+      "edition_date": "2026-12-04"
+    }
+  ],
+  "created_at": "2026-12-04T16:57:08Z",
+  "updated_at": "2026-12-04T16:57:08Z"
+}
