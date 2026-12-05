@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-05",
+  "window": {
+    "after": "2026-12-04",
+    "before": "2026-12-06"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 21,
+  "poolCount": 72,
+  "stories": [
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "type": "story",
+      "points": 1002,
+      "num_comments": 246,
+      "author": "Philpax",
+      "created_at": "2026-12-04T02:12:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50755448",
+      "front_page": false
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "type": "story",
+      "points": 965,
+      "num_comments": 648,
+      "author": "cbeuw",
+      "created_at": "2026-12-04T16:00:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50762585",
+      "front_page": false
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "type": "story",
+      "points": 857,
+      "num_comments": 474,
+      "author": "James_Stryker_D",
+      "created_at": "2026-12-04T00:55:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "front_page": false
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "type": "story",
+      "points": 754,
+      "num_comments": 383,
+      "author": "maplet",
+      "created_at": "2026-12-05T00:32:42Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50768834",
+      "front_page": true
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "type": "story",
+      "points": 649,
+      "num_comments": 438,
+      "author": "theanonymousone",
+      "created_at": "2026-12-04T07:24:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "front_page": true
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "type": "story",
+      "points": 609,
+      "num_comments": 343,
+      "author": "sheep1165",
+      "created_at": "2026-12-04T13:35:38Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50760520",
+      "front_page": false
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "type": "story",
+      "points": 392,
+      "num_comments": 229,
+      "author": "speckx",
+      "created_at": "2026-12-04T18:03:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50764475",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "type": "story",
+      "points": 365,
+      "num_comments": 339,
+      "author": "ryan_j_naughton",
+      "created_at": "2026-12-04T04:14:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50756365",
+      "front_page": false
+    },
+    {
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "type": "story",
+      "points": 266,
+      "num_comments": 150,
+      "author": "jcolot",
+      "created_at": "2026-12-04T13:52:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50760716",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "type": "story",
+      "points": 240,
+      "num_comments": 149,
+      "author": "xhevahir",
+      "created_at": "2026-12-05T01:56:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50769342",
+      "front_page": true
+    }
+  ]
+}

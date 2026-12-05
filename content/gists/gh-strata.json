@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-strata",
+  "kind": "repo",
+  "title": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "source_url": "https://github.com/Niko1221/Strata",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Local LLM",
+    "Inference",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Niko1221.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Strata is a C++ inference engine with a desktop app and a terminal client that runs large quantized models locally on Nvidia, AMD, Intel and Apple hardware, with no account required.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Curated packs for Qwen4-35B-A3B, Qwen3.8-Flash-Next, Tencent Hy4-Flash and Inkling 2 Mini are sized to specific GPU memory or system RAM.",
+        "The Qwen4 packs target 12, 24 or 32 GiB cards but start on a 6 GiB card or a 16 GiB Mac.",
+        "On first start the desktop app downloads the engine build for your graphics card; the terminal client runs with strata launch.",
+        "OpenAI- and Anthropic-compatible APIs connect Claude Code, Codex CLI, OpenCode and other agents; strata connect prints setup steps."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Contributors debate splitting the desktop app and the engine into separate repositories.",
+          "url": "https://github.com/Niko1221/Strata/issues/3330"
+        },
+        {
+          "text": "Performance tuning is an open thread, from Turing-card defaults to prompt-kernel speed at long contexts.",
+          "url": "https://github.com/Niko1221/Strata/issues/6074"
+        },
+        {
+          "text": "Hardware-specific failures remain, including corrupted output on Intel Arc Pro B70 and machine restarts on an RX 7900 XTX.",
+          "url": "https://github.com/Niko1221/Strata/issues/5160"
+        },
+        {
+          "text": "Users report a speed regression on the RTX 3090 with engine 0.1.54 and 0.1.55.",
+          "url": "https://github.com/Niko1221/Strata/issues/4841"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-strata-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "stars": 51729,
+    "forks": 5949,
+    "language": "C++",
+    "license": "MIT",
+    "created_on": "2026-09-24",
+    "contributors": 437,
+    "last_release": {
+      "tag": "v0.2.28",
+      "published_on": "2026-12-05"
+    },
+    "open_issues": 1191,
+    "stars_gained": 787
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-did-ai-rediscover-a-cryptographic-attack-nsa",
+  "kind": "hn",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "url": "https://an.dywa.ng/ecc.html",
+  "source_url": "https://news.ycombinator.com/item?id=50762585",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "Reasoning"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Andy Wang argues that the NSA's new advisory on elliptic-curve weaknesses describes an attack the agency has likely known since 2015, made public now because LLMs can rediscover it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The NSA advisory flags discoveries affecting ECC, separate from a recent attack on lattice-based PQC; the author notes RSA is unaffected.",
+        "CNSA 1.0 in 2015 dropped P-256 and required P-384 while letting RSA and classic DH pass at lower strength, which the author reads as a curve-specific worry.",
+        "The same year, the NSA told vendors not to spend on moving to ECC and to wait for post-quantum algorithms.",
+        "The author links NSA resistance to ECC plus PQC hybrids to knowing ECC was already weak.",
+        "If right, 256-bit curves such as Curve25519, long the default in browsers, WireGuard and Signal, may have allowed targeted decryption."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls the post a non-cryptographer's speculation built on a single LinkedIn post; a reply notes that post is by ECC expert Alfred Menezes, though still speculative.",
+          "url": "https://news.ycombinator.com/item?id=50763523"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters dig into Menezes's idea of a cube-root attack that would put 256-bit curves within reach of rich states while leaving 384-bit curves safe.",
+          "url": "https://news.ycombinator.com/item?id=50763208"
+        },
+        {
+          "stance": "disputed",
+          "text": "Others read CNSA's history benignly: the NSA simply standardised on its old TOP SECRET tier, so dropping P-256 need not signal a known break.",
+          "url": "https://news.ycombinator.com/item?id=50763365"
+        },
+        {
+          "stance": "theme",
+          "text": "A recurring question is why the NSA pushed solo PQC rather than RSA hybrids if it believed ECC was worthless.",
+          "url": "https://news.ycombinator.com/item?id=50763173"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "role": "discussion",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://news.ycombinator.com/item?id=50762585"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-did-ai-rediscover-a-cryptographic-attack-nsa-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "points": 965,
+    "comments": 648,
+    "submitted_by": "cbeuw",
+    "posted_at": "2026-12-04T16:00:11Z"
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

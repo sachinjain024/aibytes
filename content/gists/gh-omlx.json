@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-omlx",
+  "kind": "repo",
+  "title": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "source_url": "https://github.com/jundot/omlx",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Inference",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/jundot.png?size=80"
+  },
+  "depth": "full",
+  "lede": "oMLX is an LLM server for Apple Silicon, run from a native macOS menu bar app, that keeps KV cache in a RAM tier and an SSD tier so long contexts stay reusable between requests.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "When RAM fills, cache blocks move to SSD as safetensors and are restored on a matching prefix, even after a restart.",
+        "One server batches requests continuously and hosts LLMs, VLMs, OCR, embedding and reranker models, with LRU eviction, pinning and per-model TTL.",
+        "Serves OpenAI and Anthropic endpoints; for Claude Code it reports the model's real context window so auto-compaction works.",
+        "An admin dashboard handles Hugging Face downloads, benchmarks, chat and one-click setup for Codex, OpenCode, Copilot and others.",
+        "Source builds can experimentally split one model across several Macs; requires macOS 15 and an M-series chip."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Long-context inference on macOS 27 is reported to be ten times slower than on macOS 26.6.",
+          "url": "https://github.com/jundot/omlx/issues/1835"
+        },
+        {
+          "text": "Memory limits misbehave: the 0.7.0 dynamic ceiling kills workloads and prefill throttling skews timings.",
+          "url": "https://github.com/jundot/omlx/issues/4213"
+        },
+        {
+          "text": "Multi-token prediction changes have cut generation speed on MoE models.",
+          "url": "https://github.com/jundot/omlx/issues/2150"
+        },
+        {
+          "text": "The self-updater is reported to corrupt the app bundle on each release.",
+          "url": "https://github.com/jundot/omlx/issues/2522"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-omlx-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "stars": 24382,
+    "forks": 2312,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2026-02-13",
+    "contributors": 410,
+    "last_release": {
+      "tag": "v0.8.5",
+      "published_on": "2026-12-04"
+    },
+    "open_issues": 262,
+    "stars_gained": 75
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

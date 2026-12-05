@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-llama-cpp",
+  "kind": "repo",
+  "title": "ggml-org/llama.cpp",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "source_url": "https://github.com/ggml-org/llama.cpp",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Local LLM",
+    "Inference",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/ggml-org.png?size=80"
+  },
+  "depth": "full",
+  "lede": "llama.cpp is the ggml project's C/C++ engine for running LLMs and multimodal models with minimal setup, locally or in the cloud, across a wide range of hardware.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Built on the ggml library; installs through a one-line script, Docker, prebuilt release binaries or a source build.",
+        "llama cli pulls a model straight from Hugging Face and runs it, and llama serve exposes an OpenAI-compatible API.",
+        "A built-in chat app, Llama Chat, runs against llama serve, and the CLI handles vision-language sessions.",
+        "Documentation covers multi-GPU use, Android builds, text-to-speech models and GBNF grammars for constrained output.",
+        "Anyone can open PRs; regular contributors are invited to become collaborators."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -LsSf https://llama.app/install.sh | sh"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-llama-cpp-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "stars": 137501,
+    "forks": 26606,
+    "language": "C++",
+    "license": "MIT",
+    "created_on": "2023-03-10",
+    "contributors": 2368,
+    "last_release": {
+      "tag": "v1.1.1",
+      "published_on": "2026-12-04"
+    },
+    "open_issues": 749,
+    "stars_gained": 169
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

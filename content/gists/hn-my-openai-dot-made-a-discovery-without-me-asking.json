@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-my-openai-dot-made-a-discovery-without-me-asking",
+  "kind": "hn",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "url": "https://echo.ls/dots-cwc/",
+  "source_url": "https://news.ycombinator.com/item?id=50768834",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "OpenAI",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A researcher's OpenAI Dot, set up to watch for news on problems they follow, found unprompted a 633-word constant-weight code for A(32,12,15), three above the best value in Brouwer's table.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The Dot started from Drake Stapleton's 630-word code, published two days earlier, reached 632, then 633 by swapping three words out and four in.",
+        "It checked all 200,028 pairs for weight and minimum distance, and the author verified the result independently.",
+        "The search took under a minute of CPU in the Dot's hosted JavaScript runtime, with no GPU.",
+        "The Dot itself calls 633 a new lower bound, not a proof of optimality.",
+        "The author cannot rule out that months-old prompts nudged it, but never asked it to improve the bound."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Much of the thread is users sharing similar proactive wins, such as a Dot flagging a cancelled train two hours before the operator did.",
+          "url": "https://news.ycombinator.com/item?id=50771735"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter asks why people are comfortable giving these agents their calendar, location and email; a reply blames the companies rather than the models.",
+          "url": "https://news.ycombinator.com/item?id=50770616"
+        },
+        {
+          "stance": "theme",
+          "text": "Some find the help useful but unsettling: one Dot inferred a user's smart-home setup from their blog post.",
+          "url": "https://news.ycombinator.com/item?id=50775283"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter notes the thread barely discusses the coding-theory result itself, which they call impressive.",
+          "url": "https://news.ycombinator.com/item?id=50771173"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/"
+    },
+    {
+      "role": "discussion",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://news.ycombinator.com/item?id=50768834"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-my-openai-dot-made-a-discovery-without-me-asking-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "points": 754,
+    "comments": 383,
+    "submitted_by": "maplet",
+    "posted_at": "2026-12-05T00:32:42Z"
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z",
+  "front_page": true
+}

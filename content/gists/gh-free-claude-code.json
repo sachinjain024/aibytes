@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gh-free-claude-code",
+  "kind": "repo",
+  "title": "Alishahryar1/free-claude-code",
+  "url": "https://github.com/Alishahryar1/free-claude-code",
+  "source_url": "https://github.com/Alishahryar1/free-claude-code",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Claude Code",
+    "Code Gen",
+    "Dev Tool"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Alishahryar1.png?size=80"
+  },
+  "depth": "full",
+  "lede": "free-claude-code (FCC) is a local proxy that routes Claude Code, Codex, OpenCode and nine other agent harnesses to models from 61 providers, many of them with free tiers.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Exposes Anthropic Messages, OpenAI Chat Completions, OpenAI Responses and Gemini APIs, keeping streaming, tool use and interleaved thinking.",
+        "Each Claude Code tier (Fable, Opus, Sonnet, Haiku) can map to a different model, with an ordered fallback list and per-model reasoning effort.",
+        "Retries, rate limits, concurrency caps and multi-key fallback keep sessions running through provider outages.",
+        "Runs from the terminal, desktop apps, VS Code and JetBrains, Discord or Telegram with voice notes, or a browser UI.",
+        "Independent of Anthropic; free-tier limits are set by each provider and can change."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Claude Code returning fully corrupted responses across every Claude model is the most-discussed bug.",
+          "url": "https://github.com/Alishahryar1/free-claude-code/issues/2354"
+        },
+        {
+          "text": "Many reports describe generic provider request failures, including with NVIDIA NIM.",
+          "url": "https://github.com/Alishahryar1/free-claude-code/issues/342"
+        },
+        {
+          "text": "Users see empty or malformed responses and 500 errors even when proxy logs show success.",
+          "url": "https://github.com/Alishahryar1/free-claude-code/issues/449"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-free-claude-code-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "stars": 77042,
+    "forks": 12004,
+    "language": "Python",
+    "license": "Other",
+    "created_on": "2026-01-28",
+    "contributors": 57,
+    "last_release": {
+      "tag": "v6.19.71",
+      "published_on": "2026-12-03"
+    },
+    "open_issues": 351,
+    "stars_gained": 388
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

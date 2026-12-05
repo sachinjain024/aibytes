@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "items": {
+    "ph-soduwork-2026-12-05": {
+      "summary": "MIT-licensed workspace where AI agents take tasks with a goal and acceptance criteria, plan and execute, then stop at human checkpoints for sign-off against evidence.",
+      "tags": ["Agents", "Open Source", "Launch"]
+    },
+    "ph-finerd-split-2-2026-12-05": {
+      "summary": "Agent you add to a WhatsApp, Telegram or iMessage group that logs expenses from plain messages and works out who owes whom, in any currency.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-otari-by-mozilla-ai-2026-12-05": {
+      "summary": "Mozilla AI's open-source gateway puts agents behind one API for open-weight and frontier models, with per-agent tool permissions, guardrails, fallbacks and prompt-free logging.",
+      "tags": ["Open Source", "Agents", "MCP", "Launch"]
+    },
+    "ph-pictory-2-2026-12-05": {
+      "summary": "Video agent that turns a brief into script, scenes, footage, narration and music, usable from Claude or ChatGPT, with a cost to approve before rendering.",
+      "tags": ["Video", "Agents", "Launch"]
+    },
+    "ph-clipjack-2026-12-05": {
+      "summary": "Finds postable moments in a GTA VI stream or recording and cuts them into vertical, captioned clips for TikTok, Shorts and Reels.",
+      "tags": ["Video", "Launch"]
+    },
+    "gh-awesome-design-md-2026-12-05": {
+      "summary": "Curated DESIGN.md files describing popular brands' design systems, meant to be dropped into a project so coding agents generate matching UI.",
+      "tags": ["Code Gen", "Agents"]
+    },
+    "gh-skills-2026-12-05": {
+      "summary": "Matt Pocock's personal agent skills for engineering work, published straight from his own .agents directory.",
+      "tags": ["Agents", "Dev Tool"]
+    },
+    "gh-strata-2026-12-05": {
+      "summary": "C++ inference engine with one-click installs for Windows, Linux and Mac that runs large models on Intel, AMD, Nvidia and Apple hardware.",
+      "tags": ["Local LLM", "Inference", "Open Source"]
+    },
+    "gh-infisical-2026-12-05": {
+      "summary": "Open-source TypeScript platform for managing secrets, certificates and access, now extended to govern AI agents too.",
+      "tags": ["Security", "Open Source", "Agents"]
+    },
+    "gh-free-claude-code-2026-12-05": {
+      "summary": "Python project for running Claude Code, Codex, OpenCode and other agent harnesses on free tokens from the terminal, IDE, phone or browser, with voice support.",
+      "tags": ["Claude Code", "Code Gen", "Dev Tool"]
+    },
+    "gh-chrome-devtools-mcp-2026-12-05": {
+      "summary": "MCP server from the Chrome DevTools team that lets coding agents use DevTools to inspect and debug a live Chrome browser.",
+      "tags": ["MCP", "Dev Tool", "Agents"]
+    },
+    "gh-plugins-2026-12-05": {
+      "summary": "The Cursor editor's plugin specification, published alongside the official plugins built on it, in TypeScript.",
+      "tags": ["Cursor", "Dev Tool"]
+    },
+    "gh-unsloth-2026-12-05": {
+      "summary": "Local UI for running and training LLMs and diffusion models, with GGUF and MLX support and models such as Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "tags": ["Fine-tuning", "Local LLM", "Open Source"]
+    },
+    "gh-llama-cpp-2026-12-05": {
+      "summary": "The ggml project's LLM inference engine, written in C and C++ for running models on local hardware.",
+      "tags": ["Local LLM", "Inference", "Open Source"]
+    },
+    "gh-omlx-2026-12-05": {
+      "summary": "Python LLM inference server for Apple Silicon with continuous batching and SSD caching, controlled from the macOS menu bar.",
+      "tags": ["Inference", "Local LLM"]
+    },
+    "tc-openai-is-restricting-its-independent-2026-12-05": {
+      "summary": "OpenAI's pilot for hosting outside evaluators inside its lab is already drawing complaints from Apollo Research about limits on their access.",
+      "tags": ["OpenAI", "Safety", "Eval"]
+    },
+    "tc-jensen-huang-does-not-recall-2026-12-05": {
+      "summary": "In closed-door congressional testimony the Nvidia CEO said \"I do not recall\" 138 times and \"I don't know\" 122 times.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-in-new-sec-filing-nvidia-faults-its-own-bosses-2026-12-05": {
+      "summary": "Explaining why its quarterly report is late, Nvidia's filing points to a problem with the \"tone at the top\" while the probe into its CEO continues.",
+      "tags": ["Nvidia", "Legal"]
+    },
+    "tc-openais-annualized-revenue-reportedly-hovers-at-2026-12-05": {
+      "summary": "Revenue was reportedly flat for the quarter; OpenAI cites a billing issue with its two new frontier models, and ad revenue may be improving.",
+      "tags": ["OpenAI"]
+    },
+    "tc-tsmc-adds-100b-to-arizona-factory-because-2026-12-05": {
+      "summary": "TSMC is putting another $100 billion into its new Arizona fab as chip demand keeps outrunning supply.",
+      "tags": ["Funding"]
+    },
+    "tc-jensen-huangs-testimony-has-made-nvidias-mess-a-2026-12-05": {
+      "summary": "Huang went to Capitol Hill to shut down a chip-smuggling story about Nvidia, and his testimony drew more scrutiny instead.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-the-biggest-obstacle-to-runaway-ai-is-paying-2026-12-05": {
+      "summary": "Argues a mundane limit keeps AI agents from spreading unchecked: they must find and pay for the computing power they need to keep running.",
+      "tags": ["Agents", "Safety"]
+    },
+    "hn-qwen4-35b-a3b-2026-12-05": {
+      "summary": "Hugging Face model card for Qwen's 35B-parameter mixture-of-experts model with about 3B parameters active per token.",
+      "tags": ["Model Release", "LLM", "Open Source"]
+    },
+    "hn-did-ai-rediscover-a-cryptographic-attack-nsa-2026-12-05": {
+      "summary": "Blog post examining whether an attack on elliptic-curve cryptography found with AI matches one the NSA has known about since 2015.",
+      "tags": ["Security", "Reasoning"]
+    },
+    "hn-i-quit-big-tech-to-build-with-ai-2026-12-05": {
+      "summary": "Personal essay on the Drawsolve blog from an engineer who left a big tech job to build products with AI tools.",
+      "tags": ["Code Gen"]
+    },
+    "hn-my-openai-dot-made-a-discovery-without-me-asking-2026-12-05": {
+      "summary": "Blog post on echo.ls describing an OpenAI Dot surfacing a finding on its own, without being prompted for it.",
+      "tags": ["OpenAI", "Agents"]
+    },
+    "hn-intellectual-debt-after-generative-ai-2026-12-05": {
+      "summary": "Noema Magazine essay on the intellectual debt that builds up when people rely on generative AI answers they do not understand.",
+      "tags": ["LLM", "Deep Dive"]
+    },
+    "hn-google-sent-me-to-collections-gcp-s-20-min-ai-2026-12-05": {
+      "summary": "Reddit r/googlecloud post: a Vertex AI alert meant to fire within 20 minutes arrived 10 hours late, leaving a $76K bill that went to collections.",
+      "tags": ["Google", "Pricing"]
+    },
+    "hn-claude-still-falls-for-old-jailbreak-exploits-2026-12-05": {
+      "summary": "IEEE Spectrum report on Claude remaining vulnerable to long-known jailbreak techniques, framed around Anthropic's IPO.",
+      "tags": ["Anthropic", "Safety"]
+    },
+    "hn-openai-is-struggling-to-raise-capital-air-has-2026-12-05": {
+      "summary": "Futurism report on OpenAI's financial trouble; TechCrunch separately reports its annualized revenue flat near $50B for the quarter.",
+      "tags": ["OpenAI", "Funding"]
+    },
+    "hn-fears-over-openai-missing-revenue-targets-2026-12-05": {
+      "summary": "Guardian report on a tech stock sell-off; TechCrunch puts OpenAI's annualized revenue at about $50B, reportedly stagnant for the quarter.",
+      "tags": ["OpenAI"]
+    },
+    "hn-openai-smooth-four-dimensional-poincare-2026-12-05": {
+      "summary": "Preprint in OpenAI's math GitHub repo reporting exotic four-spheres detected via Khovanov homology, which would disprove the smooth 4D Poincaré conjecture.",
+      "tags": ["Paper", "OpenAI", "Reasoning"]
+    }
+  }
+}

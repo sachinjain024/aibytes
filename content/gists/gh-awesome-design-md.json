@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "slug": "gh-awesome-design-md",
+  "kind": "repo",
+  "title": "VoltAgent/awesome-design-md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "source_url": "https://github.com/VoltAgent/awesome-design-md",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Code Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/VoltAgent.png?size=80"
+  },
+  "depth": "full",
+  "lede": "awesome-design-md collects DESIGN.md files, plain markdown write-ups of real brands' design systems, so a coding agent can build UI that matches a chosen look.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "DESIGN.md is pitched as the visual counterpart to AGENTS.md: one describes look and feel, the other how to build.",
+        "Each file is extracted from a real website, with analysed patterns, tokens and rules, and needs no Figma export or JSON schema.",
+        "The collection spans AI labs, developer tools, fintech, retail, automotive and media, from Anthropic and Vercel to Stripe and Ferrari.",
+        "A Saturday series adds files for 1990s websites, for period-style interfaces.",
+        "Users can request a DESIGN.md for a specific site, including private requests."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Most open issues are requests for new files, such as shadcn/ui, Cloudflare, Ant Design and Attio.",
+          "url": "https://github.com/VoltAgent/awesome-design-md/issues/247"
+        },
+        {
+          "text": "A ChatGPT DESIGN.md is one of the oldest outstanding requests.",
+          "url": "https://github.com/VoltAgent/awesome-design-md/issues/47"
+        },
+        {
+          "text": "Links from the README files to getdesign.md are reported broken.",
+          "url": "https://github.com/VoltAgent/awesome-design-md/issues/377"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-awesome-design-md-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "stars": 134392,
+    "forks": 14739,
+    "license": "MIT",
+    "created_on": "2026-03-31",
+    "contributors": 4,
+    "open_issues": 301,
+    "stars_gained": 1682
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

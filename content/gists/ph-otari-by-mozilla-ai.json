@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-otari-by-mozilla-ai",
+  "kind": "launch",
+  "title": "Otari by Mozilla AI",
+  "url": "https://www.producthunt.com/products/mozilla-ai",
+  "source_url": "https://www.producthunt.com/products/mozilla-ai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "MCP",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/c552441d-86cf-4bbc-89e4-38df991b3a85.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Otari is Mozilla AI's open-source gateway that puts agents behind one OpenAI- and Anthropic-compatible endpoint for over 40 providers, with central control of models, tools, permissions and spend.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Admins choose which models and tools each agent may use, and guardrails run on every request.",
+        "Budgets are checked before a request goes out, and a failing provider is rerouted to a fallback.",
+        "Open-weight models get the same built-in web search, code execution and MCP tools as proprietary ones.",
+        "Logs cover requests, failures and costs per key and session without keeping prompts or responses.",
+        "Switching models is a config change; the code is Apache 2.0 and can be self-hosted from GitHub."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams shipping agents or AI features who need to control which models and tools those agents reach and what they spend. One commenter running several coding agents, each with its own keys, describes exactly that gap."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says the hosted version is free to use, with Go and Pro plans when you need more. Self-hosting the open-source code is the other option."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Otari by Mozilla AI on Product Hunt",
+      "url": "https://www.producthunt.com/products/mozilla-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-otari-by-mozilla-ai-2026-12-05",
+      "edition_date": "2026-12-05"
+    }
+  ],
+  "created_at": "2026-12-05T17:08:43Z",
+  "updated_at": "2026-12-05T17:08:43Z",
+  "stats": {
+    "upvotes": 317,
+    "comments": 31
+  },
+  "stats_as_of": "2026-12-05T17:05:13Z"
+}

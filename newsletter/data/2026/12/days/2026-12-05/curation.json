@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T17:04:08Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-soduwork-2026-12-05",
+      "title": "SoduWork",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "source_url": "https://www.producthunt.com/products/soduwork",
+      "source_text": "SoduWork AI that works for every role SoduWork is an open-source workspace where people set the standard and AI agents do the work. Assign tasks to AI like a teammate: write the goal and acceptance criteria, AI plans, executes, and shows its work. You approve at human checkpoints, and every deliverable is signed off against evidence. Toggle 37+ work skills into any chat, plug in the AI agents you already use, and keep every action on the record. Free and open source (MIT). Now in public beta. Productivity Open Source Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 397,
+        "comments": 93
+      },
+      "published_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "id": "ph-finerd-split-2-2026-12-05",
+      "title": "finerd split",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "source_url": "https://www.producthunt.com/products/finerd-split",
+      "source_text": "finerd split An AI agent for splitting expenses in your group chat Add finerd split to your existing WhatsApp, Telegram or iMessage group. Just type “I paid $300 for Airbnb” and the AI agent records the expense and calculates who owes whom. Get paid back without chasing anyone. No Splitwise, Tricount, or extra apps for friends. Free, in any currency. Productivity Personal Finance",
+      "signals": {
+        "upvotes": 375,
+        "comments": 59
+      },
+      "published_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "id": "ph-otari-by-mozilla-ai-2026-12-05",
+      "title": "Otari by Mozilla AI",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "source_url": "https://www.producthunt.com/products/mozilla-ai",
+      "source_text": "Otari by Mozilla AI Every model and tool your agents need Otari is an open-source AI gateway built by Mozilla AI. Put your agents behind one API for every model, open-weight and frontier, with built-in web search, code execution and MCP. Set which models and tools each agent can use, run guardrails on every request, and log every call without storing prompts or responses. Fallbacks keep agents running when a provider fails. Get started for free at otari.ai Open Source Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 317,
+        "comments": 31
+      },
+      "published_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "id": "ph-pictory-2-2026-12-05",
+      "title": "Pictory",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/pictory",
+      "source_url": "https://www.producthunt.com/products/pictory",
+      "source_text": "Pictory Make complete videos in Pictory, Claude, or ChatGPT Your team already has enough ideas, articles, presentations, and recordings to make great videos. Pictory 3 does the production work. Brief its AI video agent, and it plans the script, creates scenes, picks footage, adds narration and music. Make scene-by-scene changes, compare Lite, Standard, and new Max Mode, and approve the cost before rendering. Review the script and scenes, edit exactly what needs changing, then choose Lite, Standard, or the new Max Mode before rendering. Free to try. Marketing Artificial Intelligence Video",
+      "signals": {
+        "upvotes": 288,
+        "comments": 37
+      },
+      "published_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "id": "ph-clipjack-2026-12-05",
+      "title": "Clipjack",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "source_url": "https://www.producthunt.com/products/clipjack",
+      "source_text": "Clipjack Turn GTA VI streams into clips people replay Paste a GTA VI stream or drop a recording. Clipjack finds the moments worth posting and cuts them into vertical, captioned clips for TikTok, Shorts and Reels in minutes. For streamers growing a channel and clippers getting paid per view. Artificial Intelligence Games Video",
+      "signals": {
+        "upvotes": 175,
+        "comments": 29
+      },
+      "published_at": "2026-12-05T08:01:00Z"
+    },
+    {
+      "id": "gh-awesome-design-md-2026-12-05",
+      "title": "VoltAgent/awesome-design-md",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md",
+      "source_text": "VoltAgent/awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "signals": {
+        "stars": 134391,
+        "stars_gained": 1682,
+        "forks": 14739
+      }
+    },
+    {
+      "id": "gh-skills-2026-12-05",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 340222,
+        "stars_gained": 1117,
+        "forks": 28831
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-strata-2026-12-05",
+      "title": "Niko1221/Strata",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Niko1221/Strata",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "source_text": "Niko1221/Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. C++",
+      "signals": {
+        "stars": 51725,
+        "stars_gained": 787,
+        "forks": 5949
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-infisical-2026-12-05",
+      "title": "Infisical/infisical",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Infisical/infisical",
+      "source_url": "https://github.com/Infisical/infisical",
+      "source_text": "Infisical/infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. TypeScript",
+      "signals": {
+        "stars": 31765,
+        "stars_gained": 513,
+        "forks": 2667
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-free-claude-code-2026-12-05",
+      "title": "Alishahryar1/free-claude-code",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source_url": "https://github.com/Alishahryar1/free-claude-code",
+      "source_text": "Alishahryar1/free-claude-code Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) Python",
+      "signals": {
+        "stars": 77042,
+        "stars_gained": 388,
+        "forks": 12004
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-05",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_text": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents TypeScript",
+      "signals": {
+        "stars": 60879,
+        "stars_gained": 346,
+        "forks": 4983
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-plugins-2026-12-05",
+      "title": "cursor/plugins",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/cursor/plugins",
+      "source_url": "https://github.com/cursor/plugins",
+      "source_text": "cursor/plugins Cursor plugin specification and official plugins TypeScript",
+      "signals": {
+        "stars": 21835,
+        "stars_gained": 276,
+        "forks": 2707
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-unsloth-2026-12-05",
+      "title": "unslothai/unsloth",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_text": "unslothai/unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Python",
+      "signals": {
+        "stars": 81065,
+        "stars_gained": 175,
+        "forks": 7624
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-llama-cpp-2026-12-05",
+      "title": "ggml-org/llama.cpp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "source_url": "https://github.com/ggml-org/llama.cpp",
+      "source_text": "ggml-org/llama.cpp LLM inference in C/C++ C++",
+      "signals": {
+        "stars": 137501,
+        "stars_gained": 169,
+        "forks": 26606
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-omlx-2026-12-05",
+      "title": "jundot/omlx",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jundot/omlx",
+      "source_url": "https://github.com/jundot/omlx",
+      "source_text": "jundot/omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar Python",
+      "signals": {
+        "stars": 24381,
+        "stars_gained": 75,
+        "forks": 2311
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-openai-is-restricting-its-independent-2026-12-05",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source_text": "OpenAI is restricting its independent evaluators, Apollo Research exec says OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-04T21:02:42Z"
+    },
+    {
+      "id": "tc-jensen-huang-does-not-recall-2026-12-05",
+      "title": "Jensen Huang does not recall",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source_text": "Jensen Huang does not recall Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-05T16:45:11Z"
+    },
+    {
+      "id": "tc-in-new-sec-filing-nvidia-faults-its-own-bosses-2026-12-05",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source_text": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-05T01:29:08Z"
+    },
+    {
+      "id": "tc-openais-annualized-revenue-reportedly-hovers-at-2026-12-05",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source_text": "OpenAI’s annualized revenue reportedly hovers at $50B Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-05T00:14:47Z"
+    },
+    {
+      "id": "tc-tsmc-adds-100b-to-arizona-factory-because-2026-12-05",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source_text": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "meta": {
+        "author": "Kirsten Korosec",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-04T22:07:35Z"
+    },
+    {
+      "id": "tc-jensen-huangs-testimony-has-made-nvidias-mess-a-2026-12-05",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source_text": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-04T18:52:15Z"
+    },
+    {
+      "id": "tc-the-biggest-obstacle-to-runaway-ai-is-paying-2026-12-05",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source_text": "The biggest obstacle to runaway AI is paying for compute A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-04T13:00:00Z"
+    },
+    {
+      "id": "hn-qwen4-35b-a3b-2026-12-05",
+      "title": "Qwen4-35B-A3B",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source_url": "https://news.ycombinator.com/item?id=50755448",
+      "source_text": "Qwen4-35B-A3B",
+      "signals": {
+        "points": 1002,
+        "comments": 246
+      },
+      "meta": {
+        "author": "Philpax"
+      },
+      "published_at": "2026-12-04T02:12:12Z"
+    },
+    {
+      "id": "hn-did-ai-rediscover-a-cryptographic-attack-nsa-2026-12-05",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source_url": "https://news.ycombinator.com/item?id=50762585",
+      "source_text": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "signals": {
+        "points": 965,
+        "comments": 648
+      },
+      "meta": {
+        "author": "cbeuw"
+      },
+      "published_at": "2026-12-04T16:00:11Z"
+    },
+    {
+      "id": "hn-i-quit-big-tech-to-build-with-ai-2026-12-05",
+      "title": "I quit big tech to build with AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source_url": "https://news.ycombinator.com/item?id=50754860",
+      "source_text": "I quit big tech to build with AI",
+      "signals": {
+        "points": 857,
+        "comments": 474
+      },
+      "meta": {
+        "author": "James_Stryker_D"
+      },
+      "published_at": "2026-12-04T00:55:48Z"
+    },
+    {
+      "id": "hn-my-openai-dot-made-a-discovery-without-me-asking-2026-12-05",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://echo.ls/dots-cwc/",
+      "source_url": "https://news.ycombinator.com/item?id=50768834",
+      "source_text": "My OpenAI Dot made a discovery without me asking",
+      "signals": {
+        "points": 754,
+        "comments": 383
+      },
+      "meta": {
+        "author": "maplet"
+      },
+      "published_at": "2026-12-05T00:32:42Z"
+    },
+    {
+      "id": "hn-intellectual-debt-after-generative-ai-2026-12-05",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source_url": "https://news.ycombinator.com/item?id=50757517",
+      "source_text": "Intellectual Debt After Generative AI",
+      "signals": {
+        "points": 649,
+        "comments": 438
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-04T07:24:44Z"
+    },
+    {
+      "id": "hn-google-sent-me-to-collections-gcp-s-20-min-ai-2026-12-05",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source_url": "https://news.ycombinator.com/item?id=50760520",
+      "source_text": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "signals": {
+        "points": 609,
+        "comments": 343
+      },
+      "meta": {
+        "author": "sheep1165"
+      },
+      "published_at": "2026-12-04T13:35:38Z"
+    },
+    {
+      "id": "hn-claude-still-falls-for-old-jailbreak-exploits-2026-12-05",
+      "title": "Claude still falls for old jailbreak exploits",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source_url": "https://news.ycombinator.com/item?id=50764475",
+      "source_text": "Claude still falls for old jailbreak exploits",
+      "signals": {
+        "points": 392,
+        "comments": 229
+      },
+      "meta": {
+        "author": "speckx"
+      },
+      "published_at": "2026-12-04T18:03:19Z"
+    },
+    {
+      "id": "hn-openai-is-struggling-to-raise-capital-air-has-2026-12-05",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "source_url": "https://news.ycombinator.com/item?id=50756365",
+      "source_text": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "signals": {
+        "points": 365,
+        "comments": 339
+      },
+      "meta": {
+        "author": "ryan_j_naughton"
+      },
+      "published_at": "2026-12-04T04:14:12Z"
+    },
+    {
+      "id": "hn-fears-over-openai-missing-revenue-targets-2026-12-05",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source_url": "https://news.ycombinator.com/item?id=50760716",
+      "source_text": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "signals": {
+        "points": 266,
+        "comments": 150
+      },
+      "meta": {
+        "author": "jcolot"
+      },
+      "published_at": "2026-12-04T13:52:04Z"
+    },
+    {
+      "id": "hn-openai-smooth-four-dimensional-poincare-2026-12-05",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source_url": "https://news.ycombinator.com/item?id=50769342",
+      "source_text": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "signals": {
+        "points": 240,
+        "comments": 149
+      },
+      "meta": {
+        "author": "xhevahir"
+      },
+      "published_at": "2026-12-05T01:56:13Z"
+    }
+  ]
+}
