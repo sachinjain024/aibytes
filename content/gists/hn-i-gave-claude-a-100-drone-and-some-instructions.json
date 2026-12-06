@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-i-gave-claude-a-100-drone-and-some-instructions",
+  "kind": "hn",
+  "title": "I gave Claude a $100 drone and some instructions",
+  "url": "https://oleksgorpynich.com/blog/claude-drone",
+  "source_url": "https://news.ycombinator.com/item?id=50778976",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Robotics",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A developer connected a $100 Ryze Tello drone to Claude through a safety harness and asked it to find and centre a picture hanging somewhere in a room, as a proof of concept for aerial autonomy.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The Tello has only a forward camera and a downward height sensor; commands, telemetry and 960x720 video all travel over plain UDP.",
+        "Claude acts only through tool calls; Depth Anything V2 estimates distances, and a guard rejects any move that would end within 0.35 m of a seen object.",
+        "A matcher grades frames so Claude cannot falsely declare success, and every step is logged.",
+        "Each step takes about 9 s, most of it Claude's 5.6 s of thinking, so latency is the first thing the author wants to cut.",
+        "Next steps floated: a faster or specialised model, then inference on the Mac hub or on board via hardware like a Jetson."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters note general models are starting to replace autonomy stacks that once took $100M startups to build.",
+          "url": "https://news.ycombinator.com/item?id=50780420"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others argue specialised models still win for now, since the loop is far too slow and the model too large to run on the drone.",
+          "url": "https://news.ycombinator.com/item?id=50782518"
+        },
+        {
+          "stance": "theme",
+          "text": "Some compare it with older DARPA challenges such as SubT, which a reply notes ran without WiFi.",
+          "url": "https://news.ycombinator.com/item?id=50780142"
+        },
+        {
+          "stance": "disputed",
+          "text": "Inference on the hub is questioned as a weak, range-limiting link, and replies doubt low-power boards like the Jetson Nano could carry the model.",
+          "url": "https://news.ycombinator.com/item?id=50782482"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone"
+    },
+    {
+      "role": "discussion",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://news.ycombinator.com/item?id=50778976"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-i-gave-claude-a-100-drone-and-some-instructions-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z",
+  "stats": {
+    "points": 291,
+    "comments": 110,
+    "submitted_by": "oleksg",
+    "posted_at": "2026-12-05T23:13:03Z"
+  },
+  "stats_as_of": "2026-12-06T17:00:06Z",
+  "front_page": true
+}

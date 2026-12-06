@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-joint-statement-from-anthropic-and-openai-on",
+  "kind": "hn",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "source_url": "https://news.ycombinator.com/item?id=50775641",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic and OpenAI say their researchers separately found long-standing mathematical weaknesses in widely used cryptography while testing unreleased models, and are keeping the details private.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The labs say the weaknesses do not affect NIST's post-quantum standards, are unrelated to Anthropic's lattice papers, and pose no immediate public threat.",
+        "Both reported the findings to the US government and agreed with it on what to disclose; its December 2 announcement referred to them.",
+        "They are moving their own systems to post-quantum cryptography by the first half of 2027, with critical systems earlier.",
+        "Methods and discovery timelines stay unpublished, and both are adding safeguards so their models do not help build new attacks on common cryptography."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters circulate the leading guess: a new algorithm cuts an N-bit elliptic curve key from N/2 to N/3 bits of security, with RSA unaffected.",
+          "url": "https://news.ycombinator.com/item?id=50775928"
+        },
+        {
+          "stance": "disputed",
+          "text": "The thread splits on secrecy: some say defenders need the details to manage risk, others that the labs are deferring to the government.",
+          "url": "https://news.ycombinator.com/item?id=50776242"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Several point out that the statement cites Goldwasser against slowing research in the same breath as withholding its own methods.",
+          "url": "https://news.ycombinator.com/item?id=50776089"
+        },
+        {
+          "stance": "theme",
+          "text": "One reply frames the rumoured impact as mainstream curves like P-256 and Curve25519 falling to roughly RSA-1024 strength.",
+          "url": "https://news.ycombinator.com/item?id=50776300"
+        },
+        {
+          "stance": "agreed",
+          "text": "Others read the accelerated migration as the real signal: follow the labs, Mozilla and Cloudflare to post-quantum, calmly rather than in a panic.",
+          "url": "https://news.ycombinator.com/item?id=50775965"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "role": "discussion",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://news.ycombinator.com/item?id=50775641"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-joint-statement-from-anthropic-and-openai-on-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z",
+  "stats": {
+    "points": 1198,
+    "comments": 791,
+    "submitted_by": "aghuang",
+    "posted_at": "2026-12-05T17:22:31Z"
+  },
+  "stats_as_of": "2026-12-06T17:00:06Z",
+  "front_page": true
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-pangram-ceo-says-we-should-not-pretend-its-ai",
+  "kind": "news",
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+  },
+  "depth": "full",
+  "lede": "Pangram CEO Max Spero told users on X not to treat the startup's AI-text detector as infallible, after Eric S. Raymond called it a scam over a flagged LessWrong post.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Spero says Pangram reliably scores fully human writing as 100% human, but may not always give fully AI-generated text a 100% AI score.",
+        "Mixed text, such as an AI draft later edited by a person, is its weakest case and the company's current focus.",
+        "Raymond says his post was human-written after a research chat with a model; Spero suggested the detector overweighted AI signals in its bullet points.",
+        "Pangram is becoming a default AI-writing test: Substack integrated it this summer, and it just raised $50 million led by Andreessen Horowitz.",
+        "Writers have pushed back: the Caine Prize cleared winner Simbarashe Kundizeza after Pangram flagged his work, and Marcus Olang' argues formal Commonwealth English gets read as AI."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Anyone wiring an AI detector into a moderation or publishing pipeline should treat its score as a prompt for human review, not a verdict, especially on human-edited AI drafts."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-pangram-ceo-says-we-should-not-pretend-its-ai-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z"
+}

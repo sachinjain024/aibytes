@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-mistral-vibe-the-coding-agent-for-chonky",
+  "kind": "hn",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "url": "https://mistral.ai/products/vibe/",
+  "source_url": "https://news.ycombinator.com/item?id=50774578",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Code Gen",
+    "Agents",
+    "Mistral"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Mistral has renamed Le Chat to Vibe and pitches it as an agent for large codebases and long-running tasks, available across desktop, mobile, terminal, VS Code and Slack.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Existing Le Chat conversations, settings and subscriptions move over to Vibe, according to the page's FAQ.",
+        "Vibe writes, tests and deploys code, and also covers research, document creation and agents that automate repeated work.",
+        "Apps exist for macOS, Windows, iOS, Android, web, terminal, VS Code and Slack; Linux is listed as coming soon.",
+        "Plans: Free, Pro at $14.99 a month, Team at $24.99 per user a month, and Enterprise with private deployments and custom models."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Users trying it say Mistral is good enough for everyday development, though clearly behind Opus on harder coding tasks.",
+          "url": "https://news.ycombinator.com/item?id=50775703"
+        },
+        {
+          "stance": "theme",
+          "text": "European hosting and avoiding US providers come up again and again as reasons to pick Mistral.",
+          "url": "https://news.ycombinator.com/item?id=50776371"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says Mistral recently blocked third-party harnesses, and a reply plans to cancel rather than move to Vibe.",
+          "url": "https://news.ycombinator.com/item?id=50775700"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers found the page hard to parse and only learned from the FAQ that Vibe is the renamed Le Chat.",
+          "url": "https://news.ycombinator.com/item?id=50775472"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Mistral Vibe (formerly Le Chat) - AI chat and coding agent",
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "role": "discussion",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://news.ycombinator.com/item?id=50774578"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-mistral-vibe-the-coding-agent-for-chonky-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z",
+  "stats": {
+    "points": 465,
+    "comments": 156,
+    "submitted_by": "doener",
+    "posted_at": "2026-12-05T15:38:36Z"
+  },
+  "stats_as_of": "2026-12-06T17:00:06Z",
+  "front_page": true
+}

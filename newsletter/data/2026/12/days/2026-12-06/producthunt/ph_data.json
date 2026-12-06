@@ -1,0 +1,491 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-06",
+  "window": {
+    "postedAfter": "2026-12-05T00:00:00Z",
+    "postedBefore": "2026-12-07T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 49,
+  "posts": [
+    {
+      "id": "1322203",
+      "name": "Clipjack",
+      "tagline": "Turn GTA VI streams into clips people replay",
+      "description": "Paste a GTA VI stream or drop a recording. Clipjack finds the moments worth posting and cuts them into vertical, captioned clips for TikTok, Shorts and Reels in minutes. For streamers growing a channel and clippers getting paid per view.",
+      "slug": "clipjack",
+      "votesCount": 241,
+      "commentsCount": 37,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 17,
+      "url": "https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/APFP4SG4XNV434?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-05T08:01:00Z",
+      "createdAt": "2026-12-05T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/6b5722fc-9e8d-497f-89a3-b39993cf068a.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/fd353479-ba67-4f91-9960-991817b87c12.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1fb47575-8132-4296-b5ec-59ede5f13446.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/013474a3-d82c-4fa2-ae8a-652f8c8be190.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2fae319f-5af8-45f0-b38e-48a09b7d4111.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4ce5b624-0d39-4ad2-8605-09d85e5eec82.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b749692b-9fbe-400f-8fa1-109f33796652.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0bda97c3-2908-425c-ab9c-1f9e45e37336.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0c15ba80-d707-49d6-8e23-2a24a1ec9d2c.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/976e8f5f-5860-4db9-be45-b609c7e81c9e.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/432711fa-9a55-4d3a-afec-0b06b3b82cb5.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=UoLW5tiUFLA"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/APFP4SG4XNV434?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/BLKY3ZMMI4HWOR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Games",
+            "slug": "games"
+          },
+          {
+            "name": "Video",
+            "slug": "video"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "ISLAM HACHIMI",
+          "username": "thislam",
+          "headline": "founder @clipjack.gg & @mycelhq.com",
+          "url": "https://www.producthunt.com/@thislam?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Zac Zuo",
+        "username": "zaczuo",
+        "headline": "Flowtica & AI Frontiers",
+        "url": "https://www.producthunt.com/@zaczuo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1329640",
+      "name": "Wispr Flow Canto-2",
+      "tagline": "Wispr Flow's new speech model, 10x bigger than Canto-1",
+      "description": "Canto-2 is Wispr Flow's newest speech model, about 10 times larger than Canto-1 and trained on more conversational and multilingual speech. Per Wispr, hard-term recall rose from 41.2% to 69.2%, average word error rate across 14 languages fell from 9.9% to 6.3%, and English dictation error fell from 3.16% to 2.73%. It uses file names and personal dictionaries as context and handles mixed-language speech. All results are Wispr's own.",
+      "slug": "wispr-flow-canto-2",
+      "votesCount": 212,
+      "commentsCount": 5,
+      "reviewsRating": 4.76,
+      "reviewsCount": 84,
+      "dailyRank": 2,
+      "weeklyRank": 22,
+      "url": "https://www.producthunt.com/products/wisprflow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/3NRFN3CCQGF2YJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-05T08:01:00Z",
+      "createdAt": "2026-12-05T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/b9828033-99aa-4122-8591-d44f1022bb97.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/782e7103-428a-436f-8e4e-a5254a131558.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/dea4707e-6ba6-46f7-a7a9-e00c497510f0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a8ab32af-12cd-4dad-8a9d-1ddcb163bf04.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/18e3dbd4-8864-4738-afd3-de9ec2903009.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d38819a2-86ab-4da2-af53-81d512bbe2f9.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b67e2eff-1513-4461-910d-b4ad34e0725a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a83f8034-a01e-4f6e-a63c-9e86c1b10294.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e95b0408-4ac1-48b5-b7f4-affbec81bf65.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/634fcfe1-f896-4f36-9544-3767699130fd.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/5f40e87a-2764-4645-8a34-9391265d8f17.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/3NRFN3CCQGF2YJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1321414",
+      "name": "Mira",
+      "tagline": "The agent workspace for builders who can't stop shipping",
+      "description": "IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud & mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import.",
+      "slug": "mira-e27a9fa4-e041-4713-ad55-440a168d0857",
+      "votesCount": 210,
+      "commentsCount": 15,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 27,
+      "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-06T08:01:00Z",
+      "createdAt": "2026-12-06T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/005b42d1-6f96-4392-aaec-6826ef8287be.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1dc5189d-7f7c-49c7-a361-7d26af50fc5c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7e08872e-4a4c-4114-88b0-ba12442c60b5.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4e8ec65e-d55b-486e-b764-d3911cf3e178.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e25ff8fa-f8a6-4de4-92ab-8d89f2c8ccba.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/24af5ba1-a267-42c7-8ec5-080d70d7fa12.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/f1c2a589-d8e0-42c3-8353-5161aa80a5bb.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=-EHUpej4kuk"
+        },
+        {
+          "type": "interactive_demo",
+          "url": "https://ph-files.imgix.net/041fe8bd-a93b-456f-b53c-a83de89c27b0.png?auto=format",
+          "videoUrl": "https://app.arcade.software/share/JZ93g5x9p2ooSgCnfQt3"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/5ZF5FRBQIWRN6O?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/WXDVTHVEA6RQ4N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Jeremy Wen",
+          "username": "chenye_wen",
+          "headline": "ex pm @tiktok",
+          "url": "https://www.producthunt.com/@chenye_wen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "Mirasim_ADE"
+        }
+      ],
+      "user": {
+        "name": "fmerian",
+        "username": "fmerian",
+        "headline": "hunting devtools - kilo.ai, mastra.ai",
+        "url": "https://www.producthunt.com/@fmerian?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1338937",
+      "name": "Notion Notetaker",
+      "tagline": "Meeting memory for you, your team and your AI agents",
+      "description": "Notion Notetaker captures the ideas, decisions and next steps from your team's meetings and builds a long-term memory for you, your team and your agents that improves with use. It records and transcribes meetings, produces summaries with action items, and files them with tasks and projects in Notion. Works with Zoom, Google Meet, Microsoft Teams and Slack, and mobile for in-person chats. Notion says meetings are never used to train AI.",
+      "slug": "notion-notetaker",
+      "votesCount": 190,
+      "commentsCount": 4,
+      "reviewsRating": 4.83,
+      "reviewsCount": 1426,
+      "dailyRank": 3,
+      "weeklyRank": 25,
+      "url": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/UHQX5UYYTPB4RD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-05T08:01:00Z",
+      "createdAt": "2026-12-05T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/8f957b7a-18b9-4d2f-96d0-80e0cd375b08.svg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/63a48ad3-3a1d-444f-b03b-2320b67a0759.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2b821b56-d119-406e-9bf7-173382cfedcd.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7e1ed72c-a45d-4694-9991-95c1a2b937ac.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2034493e-776f-4646-920c-7eb7ee641626.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/06113233-ff9f-4a30-a319-24482a5b88c9.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=cpGUz4a8W1A"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/UHQX5UYYTPB4RD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/VLYH5TSYLQY42X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1338542",
+      "name": "2026 Year in Code",
+      "tagline": "Your coding year summarized with GitHub Wrapped",
+      "description": "GitHub Wrapped is back for 2026. Type your GitHub username and get your year in code as a short story: commits, longest streak, best month and day, stars, top languages, your rank and your power level. Then download a share card in 4 styles and 5 colours. No sign-in and no permissions: it only reads what is already public on your profile. Free and unofficial.",
+      "slug": "2026-year-in-code",
+      "votesCount": 186,
+      "commentsCount": 4,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 31,
+      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/QABHUA3D6DGNCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-06T08:01:00Z",
+      "createdAt": "2026-12-06T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/6f6fb48a-b3a1-4aef-a987-ed1240897341.svg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/5229d2bd-bc32-41f6-84e5-a3d8a6bd946e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9a6011cf-2dad-4ef3-81bd-85dfe88dbe70.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/69a83820-732e-475f-a008-c4642ffe9ff0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/44d268d8-721e-4130-be1a-e4beb2525b91.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/64787213-5091-4462-867f-d3796b111c7d.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/QABHUA3D6DGNCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Gabriel P.",
+          "username": "gabrielpineda",
+          "headline": "Software Engineer",
+          "url": "https://www.producthunt.com/@gabrielpineda?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Gabriel P.",
+        "username": "gabrielpineda",
+        "headline": "Software Engineer",
+        "url": "https://www.producthunt.com/@gabrielpineda?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

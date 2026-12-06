@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T17:00:06Z",
+  "counts": {
+    "launches": 4,
+    "repos": 6,
+    "news": 4,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-clipjack-2026-12-06",
+      "title": "Clipjack",
+      "summary": "Takes a pasted GTA VI stream or an uploaded recording, picks the highlight moments, and exports captioned vertical clips for TikTok, Shorts and Reels.",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/clipjack",
+      "category": "launches",
+      "tags": [
+        "Video",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/6b5722fc-9e8d-497f-89a3-b39993cf068a.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 241,
+        "comments": 37
+      },
+      "published_at": "2026-12-05T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-clipjack"
+    },
+    {
+      "id": "ph-wispr-flow-canto-2-2026-12-06",
+      "title": "Wispr Flow Canto-2",
+      "summary": "By Wispr's own numbers, hard-term recall rises from 41.2% to 69.2% and 14-language WER drops from 9.9% to 6.3%, using file names and personal dictionaries as context.",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/wisprflow",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/b9828033-99aa-4122-8591-d44f1022bb97.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 212,
+        "comments": 5
+      },
+      "published_at": "2026-12-05T08:01:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "ph-wispr-flow-canto-2"
+    },
+    {
+      "id": "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857-2026-12-06",
+      "title": "Mira",
+      "summary": "Workspace for running many coding agents at once with triage and cross-session handoffs, frontier models on one plan or BYOK, MCP tools, and project import from Cursor.",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mirasim",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Code Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/005b42d1-6f96-4392-aaec-6826ef8287be.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 210,
+        "comments": 15
+      },
+      "published_at": "2026-12-06T08:01:00Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857"
+    },
+    {
+      "id": "ph-notion-notetaker-2026-12-06",
+      "title": "Notion Notetaker",
+      "summary": "Records and transcribes Zoom, Meet, Teams and Slack calls, then files summaries and action items into Notion tasks and projects; Notion says recordings never train AI.",
+      "url": "https://www.producthunt.com/products/notion",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/notion",
+      "category": "launches",
+      "tags": [
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/8f957b7a-18b9-4d2f-96d0-80e0cd375b08.svg?auto=format"
+      },
+      "signals": {
+        "upvotes": 190,
+        "comments": 4
+      },
+      "published_at": "2026-12-05T08:01:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "ph-notion-notetaker"
+    },
+    {
+      "id": "gh-icm-architect-2026-12-06",
+      "title": "RinDig/icm-architect",
+      "summary": "Python agent skill that designs a process or problem as an ICM workspace, where folder structure is the agent architecture, or restructures an existing folder into one.",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "github",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/RinDig.png?size=80"
+      },
+      "signals": {
+        "stars": 6934,
+        "stars_gained": 2810,
+        "forks": 585
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-icm-architect"
+    },
+    {
+      "id": "gh-strata-2026-12-06",
+      "title": "Niko1221/Strata",
+      "summary": "C++ inference engine with one-click installers for Windows, Linux and Mac, aimed at running large models on Intel, AMD, Nvidia and Apple consumer hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "github",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "Local LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Niko1221.png?size=80"
+      },
+      "signals": {
+        "stars": 53216,
+        "stars_gained": 1171,
+        "forks": 6118
+      },
+      "meta": {
+        "language": "C++"
+      },
+      "hidden": false,
+      "rank": 6,
+      "gist": "gh-strata"
+    },
+    {
+      "id": "gh-infisical-2026-12-06",
+      "title": "Infisical/infisical",
+      "summary": "Open-source TypeScript platform for managing secrets, certificates and access, with its scope extended to securing AI agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "github",
+      "source_url": "https://github.com/Infisical/infisical",
+      "category": "repos",
+      "tags": [
+        "Security",
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Infisical.png?size=80"
+      },
+      "signals": {
+        "stars": 32408,
+        "stars_gained": 702,
+        "forks": 2751
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-infisical"
+    },
+    {
+      "id": "gh-unsloth-2026-12-06",
+      "title": "unslothai/unsloth",
+      "summary": "Python local UI for running and training LLMs and diffusion models, with GGUF and MLX support and coverage for Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 and FLUX.",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "github",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "category": "repos",
+      "tags": [
+        "Fine-tuning",
+        "Local LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/unslothai.png?size=80"
+      },
+      "signals": {
+        "stars": 81535,
+        "stars_gained": 476,
+        "forks": 7693
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 13,
+      "gist": "gh-unsloth"
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-06",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "TypeScript MCP server from the Chrome DevTools team that gives coding agents access to Chrome DevTools.",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "github",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "tags": [
+        "MCP",
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/ChromeDevTools.png?size=80"
+      },
+      "signals": {
+        "stars": 61246,
+        "stars_gained": 405,
+        "forks": 5063
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 18,
+      "gist": "gh-chrome-devtools-mcp"
+    },
+    {
+      "id": "gh-omlx-2026-12-06",
+      "title": "jundot/omlx",
+      "summary": "Python LLM inference server for Apple Silicon with continuous batching and SSD caching, run and managed from the macOS menu bar.",
+      "url": "https://github.com/jundot/omlx",
+      "source": "github",
+      "source_url": "https://github.com/jundot/omlx",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "Local LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jundot.png?size=80"
+      },
+      "signals": {
+        "stars": 24665,
+        "stars_gained": 307,
+        "forks": 2376
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 23,
+      "gist": "gh-omlx"
+    },
+    {
+      "id": "tc-pangram-ceo-says-we-should-not-pretend-its-ai-2026-12-06",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "CEO Max Spero says the startup's AI-text detection tool should not be treated as definitive, acknowledging it can get calls wrong.",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "category": "news",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-06T16:32:36Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-pangram-ceo-says-we-should-not-pretend-its-ai"
+    },
+    {
+      "id": "tc-openai-and-anthropic-say-newfound-cryptography-2026-12-06",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "The two labs issued a joint statement on recent cryptography research that reportedly set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "category": "news",
+      "tags": [
+        "Security",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-05T20:22:40Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "tc-openai-and-anthropic-say-newfound-cryptography"
+    },
+    {
+      "id": "tc-youtube-says-its-cutting-off-fully-ai-tracks-2026-12-06",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "Fully AI-generated music loses its share of subscription revenue, though YouTube stopped short of removing it or fully demonetizing it.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "category": "news",
+      "tags": [
+        "Policy",
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-05T18:51:03Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "tc-youtube-says-its-cutting-off-fully-ai-tracks"
+    },
+    {
+      "id": "tc-jensen-huang-does-not-recall-2026-12-06",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia's CEO said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-05T16:45:11Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "tc-jensen-huang-does-not-recall"
+    },
+    {
+      "id": "hn-joint-statement-from-anthropic-and-openai-on-2026-12-06",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "Statement on Anthropic's site, co-signed with OpenAI, on cryptography research that per TechCrunch alarmed federal agencies; both call it no immediate threat.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50775641",
+      "category": "hn",
+      "tags": [
+        "Security",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1198,
+        "comments": 791
+      },
+      "meta": {
+        "author": "aghuang"
+      },
+      "published_at": "2026-12-05T17:22:31Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-joint-statement-from-anthropic-and-openai-on"
+    },
+    {
+      "id": "hn-my-openai-dot-made-a-discovery-without-me-asking-2026-12-06",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "Personal blog post on echo.ls recounting an OpenAI Dot surfacing a finding on its own, without being prompted by its owner.",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50768834",
+      "category": "hn",
+      "tags": [
+        "Agents",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 807,
+        "comments": 423
+      },
+      "meta": {
+        "author": "maplet"
+      },
+      "published_at": "2026-12-05T00:32:42Z",
+      "hidden": false,
+      "rank": 5,
+      "gist": "hn-my-openai-dot-made-a-discovery-without-me-asking"
+    },
+    {
+      "id": "hn-mistral-vibe-the-coding-agent-for-chonky-2026-12-06",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "Mistral's product page for Vibe, its coding agent pitched at working across very large codebases.",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50774578",
+      "category": "hn",
+      "tags": [
+        "Code Gen",
+        "Agents",
+        "Mistral"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 465,
+        "comments": 156
+      },
+      "meta": {
+        "author": "doener"
+      },
+      "published_at": "2026-12-05T15:38:36Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 7,
+      "gist": "hn-mistral-vibe-the-coding-agent-for-chonky"
+    },
+    {
+      "id": "hn-anthropic-is-not-living-up-to-its-ideals-2026-12-06",
+      "title": "Anthropic is not living up to its ideals",
+      "summary": "LessWrong post critiquing the gap between Anthropic's stated ideals and how the company actually operates.",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50777628",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 386,
+        "comments": 265
+      },
+      "meta": {
+        "author": "eatitraw"
+      },
+      "published_at": "2026-12-05T20:43:01Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "hn-anthropic-is-not-living-up-to-its-ideals"
+    },
+    {
+      "id": "hn-i-gave-claude-a-100-drone-and-some-instructions-2026-12-06",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "summary": "Personal blog write-up of an experiment handing Claude control of a cheap consumer drone along with a set of written instructions.",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50778976",
+      "category": "hn",
+      "tags": [
+        "Robotics",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 291,
+        "comments": 110
+      },
+      "meta": {
+        "author": "oleksg"
+      },
+      "published_at": "2026-12-05T23:13:03Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 12,
+      "gist": "hn-i-gave-claude-a-100-drone-and-some-instructions"
+    },
+    {
+      "id": "hn-openai-smooth-four-dimensional-poincare-2026-12-06",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "Preprint in OpenAI's math repo claiming exotic four-spheres detected via Khovanov homology, which would disprove the smooth 4D Poincaré conjecture.",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50769342",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "Reasoning",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 254,
+        "comments": 160
+      },
+      "meta": {
+        "author": "xhevahir"
+      },
+      "published_at": "2026-12-05T01:56:13Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "hn-openai-smooth-four-dimensional-poincare"
+    },
+    {
+      "id": "hn-llm-ui-smells-and-how-to-avoid-them-2026-12-06",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "GitHub gist cataloguing recurring design anti-patterns in LLM-powered user interfaces and how to avoid each one.",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50783703",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 241,
+        "comments": 114
+      },
+      "meta": {
+        "author": "supermatt"
+      },
+      "published_at": "2026-12-06T13:36:11Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 17,
+      "gist": "hn-llm-ui-smells-and-how-to-avoid-them"
+    },
+    {
+      "id": "hn-brazil-sends-google-the-bill-for-youtube-s-fake-2026-12-06",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "summary": "Latin American Post report on Brazil holding Google financially liable for YouTube videos featuring AI-generated fake doctors.",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50777949",
+      "category": "hn",
+      "tags": [
+        "Legal",
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 193,
+        "comments": 84
+      },
+      "meta": {
+        "author": "gnabgib"
+      },
+      "published_at": "2026-12-05T21:20:56Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "hn-brazil-sends-google-the-bill-for-youtube-s-fake"
+    },
+    {
+      "id": "hn-claude-refuses-to-share-information-on-dario-2026-12-06",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "summary": "Reddit r/artificial thread asking why Claude declines questions about the wife of Anthropic CEO Dario Amodei.",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50773686",
+      "category": "hn",
+      "tags": [
+        "Privacy",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 160,
+        "comments": 82
+      },
+      "meta": {
+        "author": "mgh2"
+      },
+      "published_at": "2026-12-05T14:04:26Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "hn-claude-refuses-to-share-information-on-dario"
+    },
+    {
+      "id": "hn-ai-driven-scam-economy-persuasion-knowledge-2026-12-06",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "Peer-reviewed SAGE journal article on AI-driven scams, framed around consumers' persuasion knowledge and vulnerability.",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50773867",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 147,
+        "comments": 54
+      },
+      "meta": {
+        "author": "rbanffy"
+      },
+      "published_at": "2026-12-05T14:23:49Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-ai-driven-scam-economy-persuasion-knowledge"
+    }
+  ]
+}

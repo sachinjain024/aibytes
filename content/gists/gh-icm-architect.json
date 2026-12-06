@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-icm-architect",
+  "kind": "repo",
+  "title": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "source_url": "https://github.com/RinDig/icm-architect",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/RinDig.png?size=80"
+  },
+  "depth": "full",
+  "lede": "icm-architect is an Agent Skills package that lays out a process as an ICM workspace, where numbered folders and markdown files stand in for orchestration code, or reorganises an existing folder into one.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "ICM uses folder order for sequencing, hierarchy for context scoping and plain markdown for state, so a single agent can do a multi-agent framework's job.",
+        "Build mode scaffolds the smallest workspace from how you describe the work; Restructure mode classifies existing files and proposes a migration map for approval.",
+        "Workspaces combine three primitives (sequence, shelf, catalog) into forms such as Pipeline, Record library, Knowledge bundle, Context map and System map.",
+        "Each step ends at a check, and results must pass a walk test: an agent with no memory has to orient and report status from the files alone.",
+        "It runs in any client that reads SKILL.md, including Codex, Gemini CLI, Claude Code and Cursor; optional stdlib Python scripts check links and quotes."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "A field report from running Restructure on a 15-repo workspace found a blind spot in the audit.",
+          "url": "https://github.com/RinDig/icm-architect/issues/6"
+        },
+        {
+          "text": "The bundled link checker has rough edges, such as exiting 0 on a missing root and scanning gitignored files.",
+          "url": "https://github.com/RinDig/icm-architect/issues/29"
+        },
+        {
+          "text": "Users want the index script to keep catalogs within a token budget as bundles grow.",
+          "url": "https://github.com/RinDig/icm-architect/issues/23"
+        },
+        {
+          "text": "A discussion asks whether a deterministic file walker removes the need for framework code when workflows branch.",
+          "url": "https://github.com/RinDig/icm-architect/issues/27"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-icm-architect-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z",
+  "stats": {
+    "stars": 6935,
+    "forks": 585,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-07-18",
+    "contributors": 1,
+    "open_issues": 9,
+    "stars_gained": 2810
+  },
+  "stats_as_of": "2026-12-06T17:00:06Z"
+}

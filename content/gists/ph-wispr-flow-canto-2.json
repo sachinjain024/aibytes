@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-wispr-flow-canto-2",
+  "kind": "launch",
+  "title": "Wispr Flow Canto-2",
+  "url": "https://www.producthunt.com/products/wisprflow",
+  "source_url": "https://www.producthunt.com/products/wisprflow",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Voice / Speech",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/b9828033-99aa-4122-8591-d44f1022bb97.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Canto-2 is the new speech model behind the Wispr Flow dictation app, roughly ten times the size of Canto-1 and built to use your personal dictionary and on-screen context to get names and jargon right.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Wispr reports hard-term recall up from 41.2% to 69.2%, with the false-flip rate (a dictionary term inserted where it does not belong) roughly level at 3.75% vs 3.4%.",
+        "Average word error rate across 14 languages fell from 9.9% to 6.3%, and English dictation error from 3.16% to 2.73%.",
+        "It was trained with Entity-GRPO, a reinforcement learning method meant to apply dictionary entries only where they fit.",
+        "While you code, file and directory names act as context; it also follows code-switching such as Hindi mixed with English and picks Latin or Devanagari script.",
+        "Wispr notes recall drops with very large dictionaries, to 54.4% at 1,000 entries. Every figure comes from Wispr's own tests."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who dictate heavily, switch between languages, or need speech-to-text that gets names, jargon and code identifiers right."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says Wispr Flow is a free download on Apple, Windows and Android, but does not say when Canto-2 reaches the app."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Wispr Flow Canto-2 on Product Hunt",
+      "url": "https://www.producthunt.com/products/wisprflow"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-wispr-flow-canto-2-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z",
+  "stats": {
+    "upvotes": 212,
+    "comments": 5
+  },
+  "stats_as_of": "2026-12-06T17:00:06Z"
+}

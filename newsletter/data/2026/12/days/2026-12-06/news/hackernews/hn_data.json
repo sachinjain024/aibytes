@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-06",
+  "window": {
+    "after": "2026-12-05",
+    "before": "2026-12-07"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 19,
+  "poolCount": 67,
+  "stories": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "type": "story",
+      "points": 1198,
+      "num_comments": 791,
+      "author": "aghuang",
+      "created_at": "2026-12-05T17:22:31Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50775641",
+      "front_page": true
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "type": "story",
+      "points": 807,
+      "num_comments": 423,
+      "author": "maplet",
+      "created_at": "2026-12-05T00:32:42Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50768834",
+      "front_page": false
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "type": "story",
+      "points": 465,
+      "num_comments": 156,
+      "author": "doener",
+      "created_at": "2026-12-05T15:38:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50774578",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "type": "story",
+      "points": 386,
+      "num_comments": 265,
+      "author": "eatitraw",
+      "created_at": "2026-12-05T20:43:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50777628",
+      "front_page": false
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "type": "story",
+      "points": 291,
+      "num_comments": 110,
+      "author": "oleksg",
+      "created_at": "2026-12-05T23:13:03Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50778976",
+      "front_page": true
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "type": "story",
+      "points": 254,
+      "num_comments": 160,
+      "author": "xhevahir",
+      "created_at": "2026-12-05T01:56:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50769342",
+      "front_page": false
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "type": "story",
+      "points": 241,
+      "num_comments": 114,
+      "author": "supermatt",
+      "created_at": "2026-12-06T13:36:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50783703",
+      "front_page": true
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "type": "story",
+      "points": 193,
+      "num_comments": 84,
+      "author": "gnabgib",
+      "created_at": "2026-12-05T21:20:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50777949",
+      "front_page": false
+    },
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "type": "story",
+      "points": 160,
+      "num_comments": 82,
+      "author": "mgh2",
+      "created_at": "2026-12-05T14:04:26Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50773686",
+      "front_page": false
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "type": "story",
+      "points": 147,
+      "num_comments": 54,
+      "author": "rbanffy",
+      "created_at": "2026-12-05T14:23:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50773867",
+      "front_page": false
+    }
+  ]
+}

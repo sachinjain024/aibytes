@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-openai-and-anthropic-say-newfound-cryptography",
+  "kind": "news",
+  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Security",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
+  },
+  "depth": "full",
+  "lede": "OpenAI and Anthropic say the cryptography weaknesses their models found, which sat behind an NSA-led warning this week, are flaws in the underlying math rather than an immediate public threat.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The NSA and other agencies said recent AI advances pose no immediate, widespread threat to cryptography but urged industry and government to upgrade quickly.",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle backed the guidance and pledged to speed the move to post-quantum cryptography.",
+        "Cloudflare CEO Matthew Prince suggested RSA and elliptic curve systems could be affected, and cryptocurrencies sold off on the speculation.",
+        "The two labs say they have limited access to the findings, hardened security around their strongest models, and will not publish methods or timelines.",
+        "Sociologist Zeynep Tufekci called the alarm overblown but still argued the industry needs standards, monitoring and liability."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Teams relying on RSA or elliptic curve cryptography have a stronger reason to plan a post-quantum migration now, since the labs say the new standards rest on different math."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-openai-and-anthropic-say-newfound-cryptography-2026-12-06",
+      "edition_date": "2026-12-06"
+    }
+  ],
+  "created_at": "2026-12-06T17:03:19Z",
+  "updated_at": "2026-12-06T17:03:19Z"
+}
