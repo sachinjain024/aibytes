@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-cohere-updates-its-open-source-transcription",
+  "kind": "news",
+  "title": "Cohere updates its open source transcription model, launches a nano version",
+  "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Model Release",
+    "Voice / Speech",
+    "Open Source"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Cohere released Transcribe 2, an open speech recognition model with a lower word error rate than its predecessor, plus a 450M-parameter Nano version that runs on consumer devices.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Transcribe 2 stays at 2 billion parameters and adds word-level timestamps and automatic language detection.",
+        "It has verbatim and clean output modes; clean suits dictation apps such as Superwhisper, Handy and TypeWhisper.",
+        "Cohere says it tops Hugging Face's OpenASR leaderboard among open models and beats ElevenLabs' Scribe v3.",
+        "Training targeted background noise, far-field speech and echo.",
+        "Cohere's first transcription model shipped in March with 14 languages, followed by an Arabic version in July."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "A competitive open ASR model with an on-device variant lets developers add dictation or meeting transcription while keeping control of cost and of where user audio goes."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-cohere-updates-its-open-source-transcription-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z"
+}

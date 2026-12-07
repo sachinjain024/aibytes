@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-07",
+  "items": {
+    "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857-2026-12-07": {
+      "summary": "Workspace for directing many coding agents with AI triage and cross-session @-handoffs, frontier models on one plan or BYOK, and one-click import from Cursor.",
+      "tags": ["Dev Tool", "Agents", "Code Gen", "Launch"]
+    },
+    "ph-pandaprobe-3-2026-12-07": {
+      "summary": "Open-source tool that records agent runs, evaluates outcomes, and proposes revisions to the agent's own operating rules, with your checks deciding which changes stick.",
+      "tags": ["Open Source", "Agents", "Eval", "Launch"]
+    },
+    "ph-featurebase-3-2026-12-07": {
+      "summary": "Support inbox, help center, API docs, feedback boards and drip campaigns on one customer dataset, with the Fibi AI agent answering across chat, email, Slack and WhatsApp.",
+      "tags": ["Agents", "Launch"]
+    },
+    "gh-strata-2026-12-07": {
+      "summary": "C++ inference engine with one-click install on Windows, Linux and Mac, built to run large models on consumer Intel, AMD, Nvidia and Apple hardware.",
+      "tags": ["Open Source", "Inference", "Local LLM"]
+    },
+    "gh-icm-architect-2026-12-07": {
+      "summary": "Python agent skill that designs a process or problem into an ICM workspace, using folder structure as the agent architecture, or restructures an existing folder into one.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-magnitude-2026-12-07": {
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, NVIDIA, AMD, Intel or CPU alone.",
+      "tags": ["Open Source", "Inference", "Local LLM"]
+    },
+    "gh-archify-2026-12-07": {
+      "summary": "Agent skill for Claude Code, Codex and Cursor that turns an idea, plan or codebase into one of 10 interactive diagram types, plus architecture diagnosis and PR walkthroughs.",
+      "tags": ["Dev Tool", "Agents", "Claude Code"]
+    },
+    "gh-infisical-2026-12-07": {
+      "summary": "Open-source TypeScript platform that manages secrets, certificates and access control, with AI agents in scope alongside the usual infrastructure.",
+      "tags": ["Open Source", "Security", "Agents"]
+    },
+    "gh-unsloth-2026-12-07": {
+      "summary": "Local Python UI for running and training LLMs and diffusion models, with GGUF and MLX support and models such as Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "tags": ["Open Source", "Fine-tuning", "Local LLM"]
+    },
+    "gh-chrome-devtools-mcp-2026-12-07": {
+      "summary": "MCP server from the Chrome DevTools team that gives coding agents access to Chrome DevTools in a live browser.",
+      "tags": ["Dev Tool", "Agents", "MCP"]
+    },
+    "gh-omlx-2026-12-07": {
+      "summary": "Python LLM server for Apple Silicon with continuous batching and SSD caching, controlled from the macOS menu bar.",
+      "tags": ["Inference", "Local LLM"]
+    },
+    "gh-basalt-2026-12-07": {
+      "summary": "C++ local inference engine tuned specifically for NVIDIA Blackwell GPUs.",
+      "tags": ["Inference", "Local LLM"]
+    },
+    "gh-opencli-2026-12-07": {
+      "summary": "JavaScript tool that wraps any website as a CLI and lets AI agents act through your already logged-in browser session.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "tc-vibe-coding-startup-anything-shuts-down-its-ai-2026-12-07": {
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit as the product winds down.",
+      "tags": ["Code Gen"]
+    },
+    "tc-nvidias-secret-deal-with-beijing-regulators-2026-12-07": {
+      "summary": "DeepSeek said it trained a frontier LLM in 2024 using technology covered by a secret arrangement between Nvidia and the Chinese government.",
+      "tags": ["Nvidia", "Policy", "LLM"]
+    },
+    "tc-suno-wants-to-redefine-what-counts-as-ai-2026-12-07": {
+      "summary": "Suno's new label does not mean a track was made with no or minimal AI in the creation process.",
+      "tags": ["Policy"]
+    },
+    "tc-openai-seeks-to-dismiss-school-shooting-2026-12-07": {
+      "summary": "OpenAI denies legal responsibility for the Tumbler Ridge shooting, days after a federal judge refused to keep ChatGPT conversation excerpts under seal.",
+      "tags": ["OpenAI", "Legal"]
+    },
+    "tc-tesla-spacex-call-off-merger-over-disagreements-2026-12-07": {
+      "summary": "Tesla is also dissolving the special committee it formed to handle the merger.",
+      "tags": ["Acquisition"]
+    },
+    "tc-cohere-updates-its-open-source-transcription-2026-12-07": {
+      "summary": "Cohere's Transcription model has a clean-speech mode suited to dictation, and now also ships in a nano-sized version.",
+      "tags": ["Model Release", "Voice / Speech", "Open Source"]
+    },
+    "tc-qiz-security-raises-19m-series-a-promising-2026-12-07": {
+      "summary": "QIZ Security is focused on encryption, an omnipresent but often overlooked layer of online security.",
+      "tags": ["Security", "Funding"]
+    },
+    "tc-snl-lampoons-the-bipartisan-whoop-ass-of-jensen-2026-12-07": {
+      "summary": "Saturday Night Live sketch parodying the Nvidia CEO's Senate hearing.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-attorney-general-todd-blanche-doesnt-think-2026-12-07": {
+      "summary": "The U.S. attorney general used appearances on multiple Sunday news shows to defend Nvidia.",
+      "tags": ["Nvidia", "Legal"]
+    },
+    "tc-pangram-ceo-says-we-should-not-pretend-its-ai-2026-12-07": {
+      "summary": "CEO Max Spero says it is a mistake to treat the startup's AI text detection tool as a definitive verdict.",
+      "tags": ["LLM"]
+    },
+    "hn-llm-ui-smells-and-how-to-avoid-them-2026-12-07": {
+      "summary": "A GitHub Gist write-up cataloguing design anti-patterns in LLM interfaces and how to avoid them.",
+      "tags": ["LLM", "Tutorial"]
+    },
+    "hn-claude-now-burns-your-own-tokens-preparing-bug-2026-12-07": {
+      "summary": "A post on X reporting that Claude spends the user's own token budget assembling bug reports sent to Anthropic.",
+      "tags": ["Anthropic", "Pricing"]
+    },
+    "hn-nsa-weighing-restrictions-on-ai-powered-2026-12-07": {
+      "summary": "Reuters report on the U.S. NSA considering limits on using AI for cryptography work.",
+      "tags": ["Policy", "Security"]
+    },
+    "hn-openai-s-cfo-reveals-3b-ad-run-rate-was-2026-12-07": {
+      "summary": "A post on X saying OpenAI's CFO disclosed that the $3B ad run-rate figure was extrapolated from a single day of revenue.",
+      "tags": ["OpenAI"]
+    },
+    "hn-what-ai-math-is-like-a-look-into-the-sub-n-log-2026-12-07": {
+      "summary": "Vitalik Buterin's blog post using a sub-n-log-n multiplication algorithm as a case study in what doing math with AI is like.",
+      "tags": ["Reasoning", "Deep Dive"]
+    },
+    "hn-the-flattening-of-culture-enters-the-a-i-era-2026-12-07": {
+      "summary": "New Yorker Infinite Scroll essay carrying the argument about cultural homogenization into the age of AI.",
+      "tags": ["Deep Dive"]
+    },
+    "hn-claude-coke-would-al-agents-buy-cocaine-from-2026-12-07": {
+      "summary": "Blog experiment testing whether Claude-based AI agents would purchase cocaine on a dark web marketplace.",
+      "tags": ["Safety", "Agents"]
+    },
+    "hn-learnings-from-running-an-llm-honeypot-network-2026-12-07": {
+      "summary": "Vectoral blog post sharing what it learned from operating a network of LLM honeypots.",
+      "tags": ["Security", "LLM"]
+    },
+    "hn-plato-s-key-a-rotation-and-a-global-scale-let-2026-12-07": {
+      "summary": "Stanford Hazy Research post showing that a rotation plus a single global scale lets one LLM use another model's internal representations.",
+      "tags": ["LLM", "Embeddings"]
+    },
+    "hn-nyc-schools-shut-off-ai-features-in-google-2026-12-07": {
+      "summary": "Report from THE CITY on New York City public schools turning off Google's AI search features.",
+      "tags": ["Google", "Policy"]
+    }
+  }
+}

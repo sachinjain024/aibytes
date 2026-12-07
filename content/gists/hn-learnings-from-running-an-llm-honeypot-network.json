@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-learnings-from-running-an-llm-honeypot-network",
+  "kind": "hn",
+  "title": "Learnings from running an LLM honeypot network",
+  "url": "https://vectoral.com/blog/llm-honeypot-network",
+  "source_url": "https://news.ycombinator.com/item?id=50787125",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Vectoral ran decoy LiteLLM, vLLM and Ollama servers that looked open for free inference, and logged 426,832 requests from 11,312 IPs over four weeks.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The first malicious request came within five hours; within a week 700 to 1,000 distinct IPs hit the fleet daily.",
+        "Only about 6% of addresses asked for any generation; around three quarters of requests were model lists, version and health checks.",
+        "Others hunted for .env files, git config and cloud credentials, fired exploits at software that was not running, or probed for internal MCP servers.",
+        "Clients tested the model with riddles whose numbers changed each time, apparently to catch canned answers; jailbreaks came from only about 33 IPs.",
+        "Unauthenticated Ollama management routes drew attempts to read system files, scan the internal network and swap the served model."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Most commenters see nothing new: every exposed host is scanned constantly, and the answer is a firewall.",
+          "url": "https://news.ycombinator.com/item?id=50788339"
+        },
+        {
+          "stance": "theme",
+          "text": "Several compare it to exposing SSH, which draws login bots at once; one moves sshd to a nonstandard port to cut log noise.",
+          "url": "https://news.ycombinator.com/item?id=50787713"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Some say the post reads as LLM-written; a reply boils it down to scanners hunting LiteLLM and vLLM for exploits or free compute.",
+          "url": "https://news.ycombinator.com/item?id=50787815"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter sees probes starting to include reasoning, which makes them quicker to exploit what they find.",
+          "url": "https://news.ycombinator.com/item?id=50791225"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "What we learned running an LLM Honeypot network | Vectoral",
+      "url": "https://vectoral.com/blog/llm-honeypot-network"
+    },
+    {
+      "role": "discussion",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://news.ycombinator.com/item?id=50787125"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-learnings-from-running-an-llm-honeypot-network-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "points": 115,
+    "comments": 21,
+    "submitted_by": "konnora",
+    "posted_at": "2026-12-06T20:02:17Z"
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}

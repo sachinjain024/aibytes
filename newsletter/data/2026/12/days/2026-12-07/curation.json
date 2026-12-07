@@ -1,0 +1,752 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:44:55Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857-2026-12-07",
+      "title": "Mira",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "source_url": "https://www.producthunt.com/products/mirasim",
+      "source_text": "Mira The agent workspace for builders who can't stop shipping IDEs gave you autocomplete. ADEs gave you solo coding windows. Mira is the next-gen AI workspace where you direct unlimited agents with AI triage and cross-session @-handoffs. Run all frontier models on one plan (up to 90% off from $10, or BYOK free). Go beyond code with all-in-one Agent Tools (35 platforms, 128 APIs, 60+ MCP; save $1,000+/mo). Work multiplayer with always-on cloud & mobile approval, plain files on your disk, and 1-click Cursor, Orca T3 Code import. Productivity Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 346,
+        "comments": 33
+      },
+      "published_at": "2026-12-06T08:01:00Z"
+    },
+    {
+      "id": "ph-pandaprobe-3-2026-12-07",
+      "title": "PandaProbe",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "source_url": "https://www.producthunt.com/products/pandaprobe",
+      "source_text": "PandaProbe Help your agents make fewer mistakes. PandaProbe records what happened, evaluates what worked, and helps your agent learn from mistakes by proposing revisions to its own operating rules, while your checks decide what it keeps. Open Source Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 249,
+        "comments": 48
+      },
+      "published_at": "2026-12-06T08:00:00Z"
+    },
+    {
+      "id": "ph-featurebase-3-2026-12-07",
+      "title": "Featurebase",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/featurebase",
+      "source_url": "https://www.producthunt.com/products/featurebase",
+      "source_text": "Featurebase All your customer-facing tools in one place Your support, docs, and feedback, finally in one app. Built for modern software teams. Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill. Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data. Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start 💫 Customer Success Customer Communication SaaS",
+      "signals": {
+        "upvotes": 226,
+        "comments": 81
+      },
+      "published_at": "2026-12-07T08:01:00Z"
+    },
+    {
+      "id": "gh-strata-2026-12-07",
+      "title": "Niko1221/Strata",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Niko1221/Strata",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "source_text": "Niko1221/Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. C++",
+      "signals": {
+        "stars": 56059,
+        "stars_gained": 2847,
+        "forks": 6489
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-icm-architect-2026-12-07",
+      "title": "RinDig/icm-architect",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "source_text": "RinDig/icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one Python",
+      "signals": {
+        "stars": 8615,
+        "stars_gained": 1292,
+        "forks": 790
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-magnitude-2026-12-07",
+      "title": "magnitudedev/magnitude",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "source_text": "magnitudedev/magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. Rust",
+      "signals": {
+        "stars": 11638,
+        "stars_gained": 1026,
+        "forks": 908
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-archify-2026-12-07",
+      "title": "tt-a1i/archify",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/tt-a1i/archify",
+      "source_url": "https://github.com/tt-a1i/archify",
+      "source_text": "tt-a1i/archify Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. JavaScript",
+      "signals": {
+        "stars": 105333,
+        "stars_gained": 713,
+        "forks": 7235
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-infisical-2026-12-07",
+      "title": "Infisical/infisical",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Infisical/infisical",
+      "source_url": "https://github.com/Infisical/infisical",
+      "source_text": "Infisical/infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. TypeScript",
+      "signals": {
+        "stars": 33030,
+        "stars_gained": 582,
+        "forks": 2889
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-unsloth-2026-12-07",
+      "title": "unslothai/unsloth",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_text": "unslothai/unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Python",
+      "signals": {
+        "stars": 82079,
+        "stars_gained": 483,
+        "forks": 7830
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-07",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_text": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents TypeScript",
+      "signals": {
+        "stars": 61732,
+        "stars_gained": 432,
+        "forks": 5181
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-omlx-2026-12-07",
+      "title": "jundot/omlx",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jundot/omlx",
+      "source_url": "https://github.com/jundot/omlx",
+      "source_text": "jundot/omlx LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar Python",
+      "signals": {
+        "stars": 24994,
+        "stars_gained": 305,
+        "forks": 2521
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-basalt-2026-12-07",
+      "title": "jesdga95/basalt",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jesdga95/basalt",
+      "source_url": "https://github.com/jesdga95/basalt",
+      "source_text": "jesdga95/basalt Local inference engine optimized for NVIDIA Blackwell C++",
+      "signals": {
+        "stars": 3972,
+        "stars_gained": 304,
+        "forks": 755
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-opencli-2026-12-07",
+      "title": "jackwener/OpenCLI",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source_url": "https://github.com/jackwener/OpenCLI",
+      "source_text": "jackwener/OpenCLI Make Any Website into CLI & Use your logged-in browser by AI agent. JavaScript",
+      "signals": {
+        "stars": 32144,
+        "stars_gained": 217,
+        "forks": 3175
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "tc-vibe-coding-startup-anything-shuts-down-its-ai-2026-12-07",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source_text": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation Anything is recommending that its app-building customers migrate to rival Replit.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-06T21:42:49Z"
+    },
+    {
+      "id": "tc-nvidias-secret-deal-with-beijing-regulators-2026-12-07",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source_text": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T21:23:35Z"
+    },
+    {
+      "id": "tc-suno-wants-to-redefine-what-counts-as-ai-2026-12-07",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source_text": "Suno wants to redefine what counts as AI-generated music with new label The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T20:00:00Z"
+    },
+    {
+      "id": "tc-openai-seeks-to-dismiss-school-shooting-2026-12-07",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source_text": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "meta": {
+        "author": "Anthony Ha, Rebecca Bellan",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-07T15:47:33Z"
+    },
+    {
+      "id": "tc-tesla-spacex-call-off-merger-over-disagreements-2026-12-07",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_text": "Tesla, SpaceX call off merger over disagreements on valuation Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T14:09:15Z"
+    },
+    {
+      "id": "tc-cohere-updates-its-open-source-transcription-2026-12-07",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source_text": "Cohere updates its open source transcription model, launches a nano version Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-07T14:00:00Z"
+    },
+    {
+      "id": "tc-qiz-security-raises-19m-series-a-promising-2026-12-07",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source_text": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T13:00:00Z"
+    },
+    {
+      "id": "tc-snl-lampoons-the-bipartisan-whoop-ass-of-jensen-2026-12-07",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source_text": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing This was probably inevitable.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-06T21:03:40Z"
+    },
+    {
+      "id": "tc-attorney-general-todd-blanche-doesnt-think-2026-12-07",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source_text": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-06T20:29:22Z"
+    },
+    {
+      "id": "tc-pangram-ceo-says-we-should-not-pretend-its-ai-2026-12-07",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source_text": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-06T16:32:36Z"
+    },
+    {
+      "id": "hn-llm-ui-smells-and-how-to-avoid-them-2026-12-07",
+      "title": "LLM UI smells and how to avoid them",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source_url": "https://news.ycombinator.com/item?id=50783703",
+      "source_text": "LLM UI smells and how to avoid them",
+      "signals": {
+        "points": 1077,
+        "comments": 346
+      },
+      "meta": {
+        "author": "supermatt"
+      },
+      "published_at": "2026-12-06T13:36:11Z"
+    },
+    {
+      "id": "hn-claude-now-burns-your-own-tokens-preparing-bug-2026-12-07",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source_url": "https://news.ycombinator.com/item?id=50788769",
+      "source_text": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "signals": {
+        "points": 567,
+        "comments": 160
+      },
+      "meta": {
+        "author": "bennydog224"
+      },
+      "published_at": "2026-12-06T22:53:09Z"
+    },
+    {
+      "id": "hn-nsa-weighing-restrictions-on-ai-powered-2026-12-07",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source_url": "https://news.ycombinator.com/item?id=50787397",
+      "source_text": "NSA weighing restrictions on AI-powered cryptography work",
+      "signals": {
+        "points": 471,
+        "comments": 484
+      },
+      "meta": {
+        "author": "m-hodges"
+      },
+      "published_at": "2026-12-06T20:29:13Z"
+    },
+    {
+      "id": "hn-openai-s-cfo-reveals-3b-ad-run-rate-was-2026-12-07",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source_url": "https://news.ycombinator.com/item?id=50784182",
+      "source_text": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "signals": {
+        "points": 358,
+        "comments": 199
+      },
+      "meta": {
+        "author": "Noaidi"
+      },
+      "published_at": "2026-12-06T14:46:23Z"
+    },
+    {
+      "id": "hn-what-ai-math-is-like-a-look-into-the-sub-n-log-2026-12-07",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source_url": "https://news.ycombinator.com/item?id=50792109",
+      "source_text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "signals": {
+        "points": 230,
+        "comments": 92
+      },
+      "meta": {
+        "author": "fbrusch"
+      },
+      "published_at": "2026-12-07T07:08:03Z"
+    },
+    {
+      "id": "hn-the-flattening-of-culture-enters-the-a-i-era-2026-12-07",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source_url": "https://news.ycombinator.com/item?id=50795092",
+      "source_text": "The Flattening of Culture Enters the A.I. Era",
+      "signals": {
+        "points": 146,
+        "comments": 114
+      },
+      "meta": {
+        "author": "rubslopes"
+      },
+      "published_at": "2026-12-07T13:37:15Z"
+    },
+    {
+      "id": "hn-claude-coke-would-al-agents-buy-cocaine-from-2026-12-07",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source_url": "https://news.ycombinator.com/item?id=50779417",
+      "source_text": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "signals": {
+        "points": 134,
+        "comments": 91
+      },
+      "meta": {
+        "author": "flawn"
+      },
+      "published_at": "2026-12-06T00:06:27Z"
+    },
+    {
+      "id": "hn-learnings-from-running-an-llm-honeypot-network-2026-12-07",
+      "title": "Learnings from running an LLM honeypot network",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source_url": "https://news.ycombinator.com/item?id=50787125",
+      "source_text": "Learnings from running an LLM honeypot network",
+      "signals": {
+        "points": 115,
+        "comments": 21
+      },
+      "meta": {
+        "author": "konnora"
+      },
+      "published_at": "2026-12-06T20:02:17Z"
+    },
+    {
+      "id": "hn-plato-s-key-a-rotation-and-a-global-scale-let-2026-12-07",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source_url": "https://news.ycombinator.com/item?id=50780294",
+      "source_text": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "signals": {
+        "points": 111,
+        "comments": 34
+      },
+      "meta": {
+        "author": "tomrod"
+      },
+      "published_at": "2026-12-06T02:30:00Z"
+    },
+    {
+      "id": "hn-nyc-schools-shut-off-ai-features-in-google-2026-12-07",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source_url": "https://news.ycombinator.com/item?id=50798847",
+      "source_text": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "signals": {
+        "points": 105,
+        "comments": 67
+      },
+      "meta": {
+        "author": "cdrnsf"
+      },
+      "published_at": "2026-12-07T18:47:02Z"
+    }
+  ]
+}

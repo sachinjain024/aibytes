@@ -1,0 +1,894 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:46:02Z",
+  "counts": {
+    "launches": 3,
+    "repos": 10,
+    "news": 10,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857-2026-12-07",
+      "title": "Mira",
+      "summary": "Workspace for directing many coding agents with AI triage and cross-session @-handoffs, frontier models on one plan or BYOK, and one-click import from Cursor.",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mirasim",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Code Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/005b42d1-6f96-4392-aaec-6826ef8287be.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 346,
+        "comments": 33
+      },
+      "published_at": "2026-12-06T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-mira-e27a9fa4-e041-4713-ad55-440a168d0857"
+    },
+    {
+      "id": "ph-pandaprobe-3-2026-12-07",
+      "title": "PandaProbe",
+      "summary": "Open-source tool that records agent runs, evaluates outcomes, and proposes revisions to the agent's own operating rules, with your checks deciding which changes stick.",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pandaprobe",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Eval",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f5339686-1109-41f4-b263-628fb64ebad6.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 249,
+        "comments": 48
+      },
+      "published_at": "2026-12-06T08:00:00Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "ph-pandaprobe-3"
+    },
+    {
+      "id": "ph-featurebase-3-2026-12-07",
+      "title": "Featurebase",
+      "summary": "Support inbox, help center, API docs, feedback boards and drip campaigns on one customer dataset, with the Fibi AI agent answering across chat, email, Slack and WhatsApp.",
+      "url": "https://www.producthunt.com/products/featurebase",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/featurebase",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/24d110ef-3a61-4027-8e14-a75a1d418bd8.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 226,
+        "comments": 81
+      },
+      "published_at": "2026-12-07T08:01:00Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "ph-featurebase-3"
+    },
+    {
+      "id": "gh-strata-2026-12-07",
+      "title": "Niko1221/Strata",
+      "summary": "C++ inference engine with one-click install on Windows, Linux and Mac, built to run large models on consumer Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "github",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Inference",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Niko1221.png?size=80"
+      },
+      "signals": {
+        "stars": 56059,
+        "stars_gained": 2847,
+        "forks": 6489
+      },
+      "meta": {
+        "language": "C++"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-strata"
+    },
+    {
+      "id": "gh-icm-architect-2026-12-07",
+      "title": "RinDig/icm-architect",
+      "summary": "Python agent skill that designs a process or problem into an ICM workspace, using folder structure as the agent architecture, or restructures an existing folder into one.",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "github",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/RinDig.png?size=80"
+      },
+      "signals": {
+        "stars": 8615,
+        "stars_gained": 1292,
+        "forks": 790
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-icm-architect"
+    },
+    {
+      "id": "gh-magnitude-2026-12-07",
+      "title": "magnitudedev/magnitude",
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, NVIDIA, AMD, Intel or CPU alone.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "github",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Inference",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/magnitudedev.png?size=80"
+      },
+      "signals": {
+        "stars": 11638,
+        "stars_gained": 1026,
+        "forks": 908
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-magnitude"
+    },
+    {
+      "id": "gh-archify-2026-12-07",
+      "title": "tt-a1i/archify",
+      "summary": "Agent skill for Claude Code, Codex and Cursor that turns an idea, plan or codebase into one of 10 interactive diagram types, plus architecture diagnosis and PR walkthroughs.",
+      "url": "https://github.com/tt-a1i/archify",
+      "source": "github",
+      "source_url": "https://github.com/tt-a1i/archify",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/tt-a1i.png?size=80"
+      },
+      "signals": {
+        "stars": 105333,
+        "stars_gained": 713,
+        "forks": 7235
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-archify"
+    },
+    {
+      "id": "gh-infisical-2026-12-07",
+      "title": "Infisical/infisical",
+      "summary": "Open-source TypeScript platform that manages secrets, certificates and access control, with AI agents in scope alongside the usual infrastructure.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "github",
+      "source_url": "https://github.com/Infisical/infisical",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Security",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Infisical.png?size=80"
+      },
+      "signals": {
+        "stars": 33030,
+        "stars_gained": 582,
+        "forks": 2889
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-infisical"
+    },
+    {
+      "id": "gh-unsloth-2026-12-07",
+      "title": "unslothai/unsloth",
+      "summary": "Local Python UI for running and training LLMs and diffusion models, with GGUF and MLX support and models such as Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "github",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Fine-tuning",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/unslothai.png?size=80"
+      },
+      "signals": {
+        "stars": 82079,
+        "stars_gained": 483,
+        "forks": 7830
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 18,
+      "gist": "gh-unsloth"
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-07",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "summary": "MCP server from the Chrome DevTools team that gives coding agents access to Chrome DevTools in a live browser.",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "github",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/ChromeDevTools.png?size=80"
+      },
+      "signals": {
+        "stars": 61732,
+        "stars_gained": 432,
+        "forks": 5181
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 21,
+      "gist": "gh-chrome-devtools-mcp"
+    },
+    {
+      "id": "gh-omlx-2026-12-07",
+      "title": "jundot/omlx",
+      "summary": "Python LLM server for Apple Silicon with continuous batching and SSD caching, controlled from the macOS menu bar.",
+      "url": "https://github.com/jundot/omlx",
+      "source": "github",
+      "source_url": "https://github.com/jundot/omlx",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jundot.png?size=80"
+      },
+      "signals": {
+        "stars": 24994,
+        "stars_gained": 305,
+        "forks": 2521
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-omlx"
+    },
+    {
+      "id": "gh-basalt-2026-12-07",
+      "title": "jesdga95/basalt",
+      "summary": "C++ local inference engine tuned specifically for NVIDIA Blackwell GPUs.",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "github",
+      "source_url": "https://github.com/jesdga95/basalt",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jesdga95.png?size=80"
+      },
+      "signals": {
+        "stars": 3972,
+        "stars_gained": 304,
+        "forks": 755
+      },
+      "meta": {
+        "language": "C++"
+      },
+      "hidden": false,
+      "rank": 28,
+      "gist": "gh-basalt"
+    },
+    {
+      "id": "gh-opencli-2026-12-07",
+      "title": "jackwener/OpenCLI",
+      "summary": "JavaScript tool that wraps any website as a CLI and lets AI agents act through your already logged-in browser session.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "github",
+      "source_url": "https://github.com/jackwener/OpenCLI",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jackwener.png?size=80"
+      },
+      "signals": {
+        "stars": 32144,
+        "stars_gained": 217,
+        "forks": 3175
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 31,
+      "gist": "gh-opencli"
+    },
+    {
+      "id": "tc-vibe-coding-startup-anything-shuts-down-its-ai-2026-12-07",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit as the product winds down.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "news",
+      "tags": [
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-06T21:42:49Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-vibe-coding-startup-anything-shuts-down-its-ai"
+    },
+    {
+      "id": "tc-nvidias-secret-deal-with-beijing-regulators-2026-12-07",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it trained a frontier LLM in 2024 using technology covered by a secret arrangement between Nvidia and the Chinese government.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy",
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T21:23:35Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-nvidias-secret-deal-with-beijing-regulators"
+    },
+    {
+      "id": "tc-suno-wants-to-redefine-what-counts-as-ai-2026-12-07",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "Suno's new label does not mean a track was made with no or minimal AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "category": "news",
+      "tags": [
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T20:00:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "tc-suno-wants-to-redefine-what-counts-as-ai"
+    },
+    {
+      "id": "tc-openai-seeks-to-dismiss-school-shooting-2026-12-07",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI denies legal responsibility for the Tumbler Ridge shooting, days after a federal judge refused to keep ChatGPT conversation excerpts under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Anthony Ha, Rebecca Bellan",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-07T15:47:33Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "tc-openai-seeks-to-dismiss-school-shooting"
+    },
+    {
+      "id": "tc-tesla-spacex-call-off-merger-over-disagreements-2026-12-07",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla is also dissolving the special committee it formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "category": "news",
+      "tags": [
+        "Acquisition"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T14:09:15Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-tesla-spacex-call-off-merger-over-disagreements"
+    },
+    {
+      "id": "tc-cohere-updates-its-open-source-transcription-2026-12-07",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a clean-speech mode suited to dictation, and now also ships in a nano-sized version.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "Voice / Speech",
+        "Open Source"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-07T14:00:00Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "tc-cohere-updates-its-open-source-transcription"
+    },
+    {
+      "id": "tc-qiz-security-raises-19m-series-a-promising-2026-12-07",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "summary": "QIZ Security is focused on encryption, an omnipresent but often overlooked layer of online security.",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "category": "news",
+      "tags": [
+        "Security",
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T13:00:00Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "tc-qiz-security-raises-19m-series-a-promising"
+    },
+    {
+      "id": "tc-snl-lampoons-the-bipartisan-whoop-ass-of-jensen-2026-12-07",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+      "summary": "Saturday Night Live sketch parodying the Nvidia CEO's Senate hearing.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-06T21:03:40Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-snl-lampoons-the-bipartisan-whoop-ass-of-jensen"
+    },
+    {
+      "id": "tc-attorney-general-todd-blanche-doesnt-think-2026-12-07",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general used appearances on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-06T20:29:22Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "tc-attorney-general-todd-blanche-doesnt-think"
+    },
+    {
+      "id": "tc-pangram-ceo-says-we-should-not-pretend-its-ai-2026-12-07",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "CEO Max Spero says it is a mistake to treat the startup's AI text detection tool as a definitive verdict.",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "category": "news",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+      },
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-06T16:32:36Z",
+      "hidden": false,
+      "rank": 33,
+      "gist": "tc-pangram-ceo-says-we-should-not-pretend-its-ai"
+    },
+    {
+      "id": "hn-llm-ui-smells-and-how-to-avoid-them-2026-12-07",
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "A GitHub Gist write-up cataloguing design anti-patterns in LLM interfaces and how to avoid them.",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50783703",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1077,
+        "comments": 346
+      },
+      "meta": {
+        "author": "supermatt"
+      },
+      "published_at": "2026-12-06T13:36:11Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-llm-ui-smells-and-how-to-avoid-them"
+    },
+    {
+      "id": "hn-claude-now-burns-your-own-tokens-preparing-bug-2026-12-07",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "A post on X reporting that Claude spends the user's own token budget assembling bug reports sent to Anthropic.",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50788769",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Pricing"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 567,
+        "comments": 160
+      },
+      "meta": {
+        "author": "bennydog224"
+      },
+      "published_at": "2026-12-06T22:53:09Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "hn-claude-now-burns-your-own-tokens-preparing-bug"
+    },
+    {
+      "id": "hn-nsa-weighing-restrictions-on-ai-powered-2026-12-07",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "summary": "Reuters report on the U.S. NSA considering limits on using AI for cryptography work.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50787397",
+      "category": "hn",
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 471,
+        "comments": 484
+      },
+      "meta": {
+        "author": "m-hodges"
+      },
+      "published_at": "2026-12-06T20:29:13Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "hn-nsa-weighing-restrictions-on-ai-powered"
+    },
+    {
+      "id": "hn-openai-s-cfo-reveals-3b-ad-run-rate-was-2026-12-07",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "summary": "A post on X saying OpenAI's CFO disclosed that the $3B ad run-rate figure was extrapolated from a single day of revenue.",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50784182",
+      "category": "hn",
+      "tags": [
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 358,
+        "comments": 199
+      },
+      "meta": {
+        "author": "Noaidi"
+      },
+      "published_at": "2026-12-06T14:46:23Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-openai-s-cfo-reveals-3b-ad-run-rate-was"
+    },
+    {
+      "id": "hn-what-ai-math-is-like-a-look-into-the-sub-n-log-2026-12-07",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "Vitalik Buterin's blog post using a sub-n-log-n multiplication algorithm as a case study in what doing math with AI is like.",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50792109",
+      "category": "hn",
+      "tags": [
+        "Reasoning",
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 230,
+        "comments": 92
+      },
+      "meta": {
+        "author": "fbrusch"
+      },
+      "published_at": "2026-12-07T07:08:03Z",
+      "hidden": false,
+      "rank": 16
+    },
+    {
+      "id": "hn-the-flattening-of-culture-enters-the-a-i-era-2026-12-07",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "summary": "New Yorker Infinite Scroll essay carrying the argument about cultural homogenization into the age of AI.",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50795092",
+      "category": "hn",
+      "tags": [
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 146,
+        "comments": 114
+      },
+      "meta": {
+        "author": "rubslopes"
+      },
+      "published_at": "2026-12-07T13:37:15Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 19,
+      "gist": "hn-the-flattening-of-culture-enters-the-a-i-era"
+    },
+    {
+      "id": "hn-claude-coke-would-al-agents-buy-cocaine-from-2026-12-07",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "summary": "Blog experiment testing whether Claude-based AI agents would purchase cocaine on a dark web marketplace.",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50779417",
+      "category": "hn",
+      "tags": [
+        "Safety",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 134,
+        "comments": 91
+      },
+      "meta": {
+        "author": "flawn"
+      },
+      "published_at": "2026-12-06T00:06:27Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "hn-claude-coke-would-al-agents-buy-cocaine-from"
+    },
+    {
+      "id": "hn-learnings-from-running-an-llm-honeypot-network-2026-12-07",
+      "title": "Learnings from running an LLM honeypot network",
+      "summary": "Vectoral blog post sharing what it learned from operating a network of LLM honeypots.",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50787125",
+      "category": "hn",
+      "tags": [
+        "Security",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 115,
+        "comments": 21
+      },
+      "meta": {
+        "author": "konnora"
+      },
+      "published_at": "2026-12-06T20:02:17Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "hn-learnings-from-running-an-llm-honeypot-network"
+    },
+    {
+      "id": "hn-plato-s-key-a-rotation-and-a-global-scale-let-2026-12-07",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "summary": "Stanford Hazy Research post showing that a rotation plus a single global scale lets one LLM use another model's internal representations.",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50780294",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Embeddings"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 111,
+        "comments": 34
+      },
+      "meta": {
+        "author": "tomrod"
+      },
+      "published_at": "2026-12-06T02:30:00Z",
+      "hidden": false,
+      "rank": 29,
+      "gist": "hn-plato-s-key-a-rotation-and-a-global-scale-let"
+    },
+    {
+      "id": "hn-nyc-schools-shut-off-ai-features-in-google-2026-12-07",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "summary": "Report from THE CITY on New York City public schools turning off Google's AI search features.",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50798847",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 105,
+        "comments": 67
+      },
+      "meta": {
+        "author": "cdrnsf"
+      },
+      "published_at": "2026-12-07T18:47:02Z",
+      "hidden": false,
+      "rank": 32,
+      "gist": "hn-nyc-schools-shut-off-ai-features-in-google"
+    }
+  ]
+}

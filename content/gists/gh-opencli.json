@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-opencli",
+  "kind": "repo",
+  "title": "jackwener/OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "source_url": "https://github.com/jackwener/OpenCLI",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/jackwener.png?size=80"
+  },
+  "depth": "full",
+  "lede": "OpenCLI turns websites into deterministic command-line tools and lets AI agents drive your already logged-in Chrome through a bridge extension and a local daemon.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Built-in adapters cover sites such as Bilibili, Zhihu, Xiaohongshu, Reddit, Hacker News and X.",
+        "Agents get browser primitives to open, click, fill, extract and inspect pages, reading structured DOM snapshots rather than screenshots.",
+        "Commands return JSON with an ok flag, or an error carrying a code, message and hint, and exit nonzero on failure.",
+        "Skills for Claude Code, Cursor and others cover ad-hoc browsing, writing new adapters and repairing broken ones.",
+        "Ships as a desktop app for macOS and Windows, or as an npm package that needs Node.js 20.18.1 or later."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npm install -g @jackwener/opencli"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Instagram user and search commands fail with a JSON parse error after navigation succeeds.",
+          "url": "https://github.com/jackwener/OpenCLI/issues/2553"
+        },
+        {
+          "text": "Under WSL the CLI intermittently cannot reach the browser extension.",
+          "url": "https://github.com/jackwener/OpenCLI/issues/1565"
+        },
+        {
+          "text": "Users ask for new site actions, such as requesting résumés on the BOSS Zhipin job site.",
+          "url": "https://github.com/jackwener/OpenCLI/issues/1068"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-opencli-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "stars": 32144,
+    "forks": 3175,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "created_on": "2026-03-14",
+    "contributors": 277,
+    "last_release": {
+      "tag": "v2.0.3",
+      "published_on": "2026-11-07"
+    },
+    "open_issues": 108,
+    "stars_gained": 217
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-basalt",
+  "kind": "repo",
+  "title": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "source_url": "https://github.com/jesdga95/basalt",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Inference",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/jesdga95.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Basalt is an MIT-licensed C++ inference engine built for NVIDIA Blackwell GPUs that keeps a mixture-of-experts model's experts in system RAM when they do not fit in VRAM.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Targets compute capability 12.0 GPUs on Linux and Windows x64, plus GB10 machines such as the DGX Spark on Arm64; it needs CUDA 13.",
+        "Supports ten model families including Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen4-35B-A3B, Gemma 4 and GLM-5.3-Flash, most with a drafter on by default.",
+        "The server speaks both the OpenAI and Anthropic APIs and can spread a model over several GPUs.",
+        "Models ship in its own .basalt format on Hugging Face; several also read images, documents and video.",
+        "It forks Strata and adapts kernels from Infernix, llama.cpp and NInfer."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "git clone https://github.com/jesdga95/basalt && cd basalt"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Decode is about 28% slower in the serving engine with --kv-resident since a recent change.",
+          "url": "https://github.com/jesdga95/basalt/issues/1248"
+        },
+        {
+          "text": "Inkling 2 Mini has quality regressions between releases, including garbage output when part of its experts sit in RAM.",
+          "url": "https://github.com/jesdga95/basalt/issues/1535"
+        },
+        {
+          "text": "Batch identity tests fail for every KV format on Qwen4-35B-A3B, possibly from expert-cache rounding.",
+          "url": "https://github.com/jesdga95/basalt/issues/1493"
+        },
+        {
+          "text": "A tester on an RTX 5090 reports timeouts in the verify chain.",
+          "url": "https://github.com/jesdga95/basalt/issues/1448"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-basalt-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "stars": 3972,
+    "forks": 755,
+    "language": "C++",
+    "license": "MIT",
+    "created_on": "2026-10-06",
+    "contributors": 349,
+    "last_release": {
+      "tag": "v0.7.1",
+      "published_on": "2026-12-06"
+    },
+    "open_issues": 208,
+    "stars_gained": 304
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}

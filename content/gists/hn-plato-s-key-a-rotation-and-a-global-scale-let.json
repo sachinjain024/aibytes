@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-plato-s-key-a-rotation-and-a-global-scale-let",
+  "kind": "hn",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "source_url": "https://news.ycombinator.com/item?id=50780294",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Embeddings"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Stanford's Hazy Research shows one LLM can use another's hidden states for factual recall after a closed-form rotation and a single global scale, with no gradient training.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Swapping a rotated donor key into a recipient's subject token flips its answer, say from Berlin to Paris, with 41% median accuracy against 55% for a self-swap.",
+        "Tested on 12 base LLMs from eight families, 1.5B to 27B parameters, across 20 pairs; ridge regression and trained MLPs rarely did better.",
+        "Chaining rotations through a third model kept a median 99% of direct accuracy, and 256 principal components kept 74%.",
+        "Rotated donor keys recovered 18% of dark memories, facts a model holds but fails to recall.",
+        "Layers picked by geometric similarity transferred far worse, so similar representations are not automatically interchangeable."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters debate what models converge on; a reply argues it is the reality described by training text, not physical reality.",
+          "url": "https://news.ycombinator.com/item?id=50782050"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One suspects an artefact of shared architecture and English-heavy data, since languages carry concepts that do not translate directly.",
+          "url": "https://news.ycombinator.com/item?id=50784685"
+        },
+        {
+          "stance": "theme",
+          "text": "Some ask whether rotating embeddings could defeat guardrails as an alternative to ablating refusal directions.",
+          "url": "https://news.ycombinator.com/item?id=50783651"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Another asks whether this is anything more than the latent space with a philosophical label.",
+          "url": "https://news.ycombinator.com/item?id=50787022"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Plato’s Key",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "role": "discussion",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://news.ycombinator.com/item?id=50780294"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-plato-s-key-a-rotation-and-a-global-scale-let-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "points": 111,
+    "comments": 34,
+    "submitted_by": "tomrod",
+    "posted_at": "2026-12-06T02:30:00Z"
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}

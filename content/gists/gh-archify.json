@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-archify",
+  "kind": "repo",
+  "title": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "source_url": "https://github.com/tt-a1i/archify",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Claude Code"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/tt-a1i.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Archify is an Agent Skill for Claude Code, Codex, Cursor and similar agents that turns a description, question or repository into a self-contained interactive HTML diagram or one-page explainer.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Ten diagram types, plus explainer pages that lead with the conclusion, give each question its own panel and cite numbered sources.",
+        "Architecture Diagnosis maps dependency cycles, coupled modules, complexity hotspots and layer violations for JS/TS, Python, Java, Go, Rust, C and C++.",
+        "A companion archify-pr skill marks what a pull request changed on the diagram and can attach it to a GitHub PR or GitLab MR.",
+        "Diagrams can gain a guided Story mode exported as 1080p video, or be saved as PNG, WebP or JPG.",
+        "Output is one HTML file that opens without Archify installed; the optional update check can be turned off with an environment variable."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills use tt-a1i/archify@archify --agent codex"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-archify-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "stars": 105333,
+    "forks": 7236,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "created_on": "2026-04-15",
+    "contributors": 114,
+    "last_release": {
+      "tag": "v3.3.5",
+      "published_on": "2026-12-06"
+    },
+    "open_issues": 171,
+    "stars_gained": 713
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}

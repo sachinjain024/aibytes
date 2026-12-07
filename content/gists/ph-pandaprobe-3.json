@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-pandaprobe-3",
+  "kind": "launch",
+  "title": "PandaProbe",
+  "url": "https://www.producthunt.com/products/pandaprobe",
+  "source_url": "https://www.producthunt.com/products/pandaprobe",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Eval",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/f5339686-1109-41f4-b263-628fb64ebad6.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "PandaProbe is an open-source agent platform that traces runs, scores them, and lets the agent draft changes to its own operating rules, which take effect only after your checks validate them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The loop has four stages: trace model calls, tools and sessions; evaluate runs; reflect on failures; validate proposed rule changes.",
+        "Evaluation uses LLM-as-judge metrics such as task completion and tool correctness.",
+        "When a check fails, the agent receives the evidence and drafts a revision to its rules; it cannot approve that revision itself.",
+        "Python and TypeScript SDKs plug into the major agent frameworks, and the code is licensed AGPL-3.0.",
+        "The founder's technical report says it outperformed a baseline across 16 paired comparisons spanning τ²-bench and Terminal-Bench."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Support and operations teams whose agents take real actions such as refunds or account changes, plus finance, healthcare and enterprise platform teams that need evidence behind every behaviour change."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment lists a free cloud tier, a paid Startup plan, and an Enterprise option deployed in your own VPC. No prices are given."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "PandaProbe on Product Hunt",
+      "url": "https://www.producthunt.com/products/pandaprobe"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-pandaprobe-3-2026-12-07",
+      "edition_date": "2026-12-07"
+    }
+  ],
+  "created_at": "2026-12-07T21:49:33Z",
+  "updated_at": "2026-12-07T21:49:33Z",
+  "stats": {
+    "upvotes": 249,
+    "comments": 48
+  },
+  "stats_as_of": "2026-12-07T21:46:02Z"
+}
