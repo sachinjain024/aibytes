@@ -39,7 +39,7 @@ before(() => {
   for (const sub of ["editions", "gists", "weekly/issues"]) mkdirSync(path.join(content, sub), { recursive: true });
   const w = (file, data) => writeFileSync(path.join(content, file), JSON.stringify(data));
   w("index.json", { schema_version: 1, editions: [{ date: "2026-08-27", path: "editions/2026-08-27.json" }] });
-  w("editions/2026-08-27.json", { schema_version: 1, date: "2026-08-27", items: [item("full", 1), item("brief", 2), item("gone", 3, { hidden: true }), item("other", 4, { front_page: true }), item("more", 5)] });
+  w("editions/2026-08-27.json", { schema_version: 1, date: "2026-08-27", items: [item("full", 1, { gist: "full-one" }), item("brief", 2), item("gone", 3, { hidden: true }), item("other", 4, { front_page: true }), item("more", 5, { gist: "no-such-gist" })] });
   w("weekly/index.json", { schema_version: 1, issues: [] });
   w("tags.json", { schema_version: 1, groups: [] });
   w("gists/full-one.json", gist("full-one", "full", "full"));
@@ -161,6 +161,35 @@ test("the home page and an edition page carry their own head; 404.html stays the
   for (const page of [home, day]) assert.match(page, /<meta property="og:image" content="https:\/\/aibytes\.io\/og-image\.png" \/>/);
   // The shell the gist pages were built from was bare: one canonical each.
   assert.equal(read("gists", "full-one", "index.html").match(/rel="canonical"/g).length, 1);
+});
+
+// AIB-171i item 3: content a crawler can read without running the script.
+const preloadOf = (page) => JSON.parse(/<script type="application\/json" id="content-preload">([\s\S]*?)<\/script>/.exec(page)[1]);
+
+test("an edition page carries its items, one H1 and the JSON for its first render", () => {
+  const day = read("2026-08-27", "index.html");
+  assert.equal(day.match(/<h1/g).length, 1);
+  assert.match(day, /<h1 class="weekly-archive__title">aiBytes_ edition, Thursday, August 27, 2026<\/h1>/);
+  assert.match(day, /<div id="root"><main id="main"/);
+  assert.match(day, /href="\/gists\/full-one\/"/);
+  // An item whose gist has no file is linked to the item itself, never to a missing page.
+  const root = /<div id="root">([\s\S]*?)<\/div><script type="application\/json" id="content-preload">/.exec(day)[1];
+  assert.doesNotMatch(root, /no-such-gist/);
+  assert.match(root, /href="https:\/\/example\.com\/more"/);
+  const files = preloadOf(day);
+  assert.deepEqual(Object.keys(files).filter((k) => files[k] !== undefined && files[k] !== null).sort().filter((k) => k !== "tags.json"), ["editions/2026-08-27.json", "index.json"]);
+  assert.equal(files["editions/2026-08-27.json"].date, "2026-08-27");
+});
+
+test("the home page carries the latest edition's snapshot; 404 and saved stay empty", () => {
+  const home = read("index.html");
+  const latest = preloadOf(home)["index.json"].editions[0].date;
+  assert.ok(preloadOf(home)[`editions/${latest}.json`]);
+  assert.match(home, /<h1 class="weekly-archive__title">aiBytes_ edition, /);
+  for (const page of [read("404.html"), read("saved", "index.html")]) {
+    assert.match(page, /<div id="root"><\/div>/);
+    assert.doesNotMatch(page, /content-preload/);
+  }
 });
 
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {

@@ -4,6 +4,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { build as viteBuild, defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { writeGistSite } from "./src/buildGistSite.js";
+import { editionSnapshot, weeklyArchiveSnapshot, weeklyIssueSnapshot, withSnapshot } from "./src/feedSnapshot.js";
 import { editionHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./src/pageMeta.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -26,6 +27,33 @@ const BASE = "/";
 function isPublished(src) {
   const name = path.basename(src);
   return !name.startsWith(".") && (!path.extname(name) || name.endsWith(".json"));
+}
+
+const readJson = async (file) => JSON.parse(await readFile(file, "utf8"));
+// A content file the build can do without (a fixture may not have tags.json): undefined when missing.
+const readJsonIf = async (file) => { try { return await readJson(file); } catch (err) { if (err.code === "ENOENT") return undefined; throw err; } };
+
+// The JSON the home page and an edition page embed for their first render (feedSnapshot.js).
+async function editionPreload(index, date) {
+  return { "index.json": index, "tags.json": await readJsonIf(path.join(CONTENT, "tags.json")), [`editions/${date}.json`]: await readJson(path.join(CONTENT, "editions", date + ".json")) };
+}
+
+// Which gists have a file, so a snapshot links only to gist pages that exist.
+async function gistFiles() {
+  let names = [];
+  try { names = await readdir(path.join(CONTENT, "gists")); } catch (err) { if (err.code !== "ENOENT") throw err; }
+  const slugs = new Set(names.filter((n) => n.endsWith(".json") && n !== "index.json").map((n) => n.slice(0, -5)));
+  return (slug) => slugs.has(slug);
+}
+
+// The home page: the latest edition's snapshot, as / shows it.
+async function homeSnapshot(html) {
+  const index = await readJson(path.join(CONTENT, "index.json"));
+  const latest = index.editions[0];
+  if (!latest) return html;
+  const files = await editionPreload(index, latest.date);
+  const snapshot = editionSnapshot({ date: latest.date, items: files[`editions/${latest.date}.json`].items, older: index.editions[1], hasGist: await gistFiles() });
+  return withSnapshot(html, snapshot, files);
 }
 
 async function loadWeeklyIssues() {
@@ -75,7 +103,9 @@ function content() {
 // /extension-onboarding (AIB-76n), noindex since only the extension opens it. Edition and weekly pages
 // also get their own title, description, canonical URL and OG tags, since they
 // are meant to be indexed and shared. Assets are absolute (/assets/...), so the
-// copy works one directory down. 404.html catches everything else, including
+// copy works one directory down. Edition, weekly and home pages also carry a
+// snapshot of their content in #root and the JSON for their first render
+// (feedSnapshot.js, AIB-171i). 404.html catches everything else, including
 // old /p/<slug> newsletter links, which the app sends on to newsletter.aibytes.io.
 function editionPages() {
   return {
@@ -83,10 +113,13 @@ function editionPages() {
     async writeBundle(options) {
       const html = await readFile(path.join(options.dir, "index.html"), "utf8");
       const index = JSON.parse(await readFile(path.join(CONTENT, "index.json"), "utf8"));
-      for (const { date } of index.editions) {
+      const hasGist = await gistFiles();
+      for (const [at, { date }] of index.editions.entries()) {
         await mkdir(path.join(options.dir, date), { recursive: true });
-        const edition = JSON.parse(await readFile(path.join(CONTENT, "editions", date + ".json"), "utf8"));
-        await writeFile(path.join(options.dir, date, "index.html"), withHead(html, editionHead(date, edition.items)));
+        const files = await editionPreload(index, date);
+        const items = files[`editions/${date}.json`].items;
+        const snapshot = editionSnapshot({ date, items, older: index.editions[at + 1], hasGist });
+        await writeFile(path.join(options.dir, date, "index.html"), withSnapshot(withHead(html, editionHead(date, items)), snapshot, files));
       }
       await writeFile(path.join(options.dir, "404.html"), html);
       await mkdir(path.join(options.dir, "saved"), { recursive: true });
@@ -97,11 +130,17 @@ function editionPages() {
       await writeFile(path.join(options.dir, "extension-onboarding", "index.html"), withHead(html, ONBOARDING_HEAD));
 
       await mkdir(path.join(options.dir, "weekly"), { recursive: true });
-      await writeFile(path.join(options.dir, "weekly", "index.html"), withHead(html, WEEKLY_ARCHIVE_HEAD));
-      for (const entry of await loadWeeklyIssues()) {
+      const weeklyIndex = (await readJsonIf(WEEKLY_INDEX)) ?? { issues: [] };
+      const issues = await loadWeeklyIssues();
+      await writeFile(path.join(options.dir, "weekly", "index.html"),
+        withSnapshot(withHead(html, WEEKLY_ARCHIVE_HEAD), weeklyArchiveSnapshot({ issues }), { "weekly/index.json": weeklyIndex }));
+      for (const [at, entry] of issues.entries()) {
         const dir = path.join(options.dir, "weekly", entry.slug);
         await mkdir(dir, { recursive: true });
-        await writeFile(path.join(dir, "index.html"), withHead(html, weeklyIssueHead(entry)));
+        const issue = await readJson(path.join(CONTENT, entry.path));
+        const files = { "weekly/index.json": weeklyIndex, "tags.json": await readJsonIf(path.join(CONTENT, "tags.json")), [entry.path]: issue };
+        const snapshot = weeklyIssueSnapshot({ issue: { ...entry, ...issue }, older: issues[at + 1], hasGist });
+        await writeFile(path.join(dir, "index.html"), withSnapshot(withHead(html, weeklyIssueHead(entry)), snapshot, files));
       }
     },
   };
@@ -143,7 +182,7 @@ function homePage() {
       order: "post",
       async handler(options) {
         const file = path.join(options.dir, "index.html");
-        await writeFile(file, withHead(await readFile(file, "utf8"), HOME_HEAD));
+        await writeFile(file, await homeSnapshot(withHead(await readFile(file, "utf8"), HOME_HEAD)));
       },
     },
   };

@@ -1,10 +1,18 @@
 import { listKey, pageData } from "./gistSite.js";
+import { createPreload } from "./preload.js";
 
 // Where the published JSON lives. BASE_URL is Vite's `base` ("/"), so this
 // resolves to the same URL in dev, in `vite preview`, and on Pages.
 export const CONTENT_URL = new URL(import.meta.env.BASE_URL + "content/", window.location.origin);
 
+// The JSON a built page embeds for its first render (AIB-171i): used once, then fetched.
+const takePreloaded = createPreload(document);
+
 async function getJson(url) {
+  if (url.pathname.startsWith(CONTENT_URL.pathname)) {
+    const preloaded = takePreloaded(url.pathname.slice(CONTENT_URL.pathname.length));
+    if (preloaded !== undefined) return preloaded;
+  }
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url.pathname}: HTTP ${res.status}`);
   return res.json();
