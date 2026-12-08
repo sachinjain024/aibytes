@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-08T16:01:31.143Z",
+        "reason": "Ledger design system mandates Inter for UI/metadata (packages/design-system/tokens/token.css --font-body, aibytes-design skill non-negotiables); the share card matches the site's brand fonts"
+      }
+    ]
+  }
+}
