@@ -205,6 +205,48 @@ test("every image on every built page has alt text, and no gist page skips a hea
   for (let i = 1; i < levels.length; i++) assert.ok(levels[i] <= levels[i - 1] + 1, `h${levels[i - 1]} then h${levels[i]}`);
 });
 
+// AIB-171i item 8: the guard over the whole built site. Every indexable page
+// names itself once, uniquely, at the address that answers 200, with a share
+// image; the sitemap holds those pages and nothing else.
+function builtPages() {
+  const pages = [];
+  const walk = (dir) => { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = path.join(dir, e.name); if (e.isDirectory()) walk(p); else if (e.name === "index.html") pages.push(p); } };
+  walk(out);
+  return pages.map((file) => ({ file: path.relative(out, file), html: readFileSync(file, "utf8") }));
+}
+const one = (html, re) => { const all = [...html.matchAll(re)]; return all.length === 1 ? all[0][1] : null; };
+
+test("every indexable page has one unique title and description, a trailing-slash canonical and a share image", () => {
+  const indexable = builtPages().filter((p) => !/<meta name="robots" content="noindex"/.test(p.html));
+  assert.ok(indexable.length >= 4);
+  const titles = new Map();
+  const descriptions = new Map();
+  for (const { file, html } of indexable) {
+    const title = one(html, /<title>([^<]*)<\/title>/g);
+    const description = one(html, /<meta name="description" content="([^"]*)" \/>/g);
+    const canonical = one(html, /<link rel="canonical" href="([^"]*)" \/>/g);
+    assert.ok(title, file + ": one <title>");
+    assert.ok(description, file + ": one description");
+    assert.ok(canonical, file + ": one canonical");
+    const expected = "https://aibytes.io/" + path.dirname(file).replace(/^\.$/, "").split(path.sep).filter(Boolean).map((p) => p + "/").join("");
+    assert.equal(canonical, expected, file + ": canonical is its own trailing-slash address");
+    assert.ok(one(html, /<meta property="og:image" content="([^"]*)" \/>/g), file + ": one og:image");
+    assert.ok(!titles.has(title), `${file} shares its title with ${titles.get(title)}`);
+    assert.ok(!descriptions.has(description), `${file} shares its description with ${descriptions.get(description)}`);
+    titles.set(title, file);
+    descriptions.set(description, file);
+  }
+});
+
+test("the sitemap holds only built, indexable pages, each once", () => {
+  const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.equal(new Set(locs).size, locs.length, "no address twice");
+  for (const loc of locs) {
+    const html = readFileSync(path.join(out, ...new URL(loc).pathname.split("/").filter(Boolean), "index.html"), "utf8");
+    assert.doesNotMatch(html, /<meta name="robots" content="noindex"/, loc + " is noindex");
+  }
+});
+
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {
   const page = read("extension-onboarding", "index.html");
   assert.match(page, /<meta name="robots" content="noindex" \/>/);

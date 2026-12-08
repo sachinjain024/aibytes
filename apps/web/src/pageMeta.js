@@ -239,9 +239,10 @@ function cutAtWord(text) {
  * is indexed and carries structured data; a `brief` or `preview` one is noindex
  * but keeps its canonical address and share tags.
  */
-export function gistHead(gist) {
+export function gistHead(gist, { titleSuffix } = {}) {
   const url = gistUrl(gist.slug);
-  const title = `${gist.title} · aiBytes_`;
+  // A suffix tells apart gists that share a title (gistSite.js titleSuffixes).
+  const title = titleSuffix ? `${gist.title} (${titleSuffix}) · aiBytes_` : `${gist.title} · aiBytes_`;
   const description = cutAtWord(gist.lede ?? `${gist.preview?.author_name} on X: ${gist.preview?.text}`);
   const head = { title, description, url };
   // The share preview: a figure first (AIB-167e), else the item's thumbnail, both

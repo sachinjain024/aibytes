@@ -985,7 +985,7 @@ function GistApp({ saves: store, route, location, navigate, theme, onToggleTheme
   // The reaction row is drawn after mount only: the server's markup has none.
   const gistReactions = useGistReactions(mounted ? route.slug : null);
   const ready = state.status === "ready" && state.gist.slug === route.slug;
-  React.useEffect(() => { if (ready) document.title = gistHead(state.gist).title; }, [ready, state.gist]);
+  React.useEffect(() => { if (ready) document.title = gistHead(state.gist, { titleSuffix: state.titleSuffix }).title; }, [ready, state.gist, state.titleSuffix]);
 
   if (state.status === "missing") {
     return <EditionApp saves={store} route={{ kind: "notfound" }} location={location} navigate={navigate} theme={theme} onToggleTheme={onToggleTheme} />;

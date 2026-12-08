@@ -279,3 +279,10 @@ test("a gist's breadcrumbs go through the edition, or the archive and issue, it 
   assert.equal(gistHead(GIST).jsonLd.publisher.logo.url, "https://aibytes.io/apple-touch-icon.png");
   assert.equal(gistHead(GIST).jsonLd.image, "https://aibytes.io/og-image.png");
 });
+
+test("a gist that shares its title carries its suffix in <title> and og:title, not in its headline", () => {
+  const head = gistHead(GIST, { titleSuffix: "Hacker News" });
+  assert.equal(head.title, "Show HN: TinyEval – an eval harness in one file (Hacker News) · aiBytes_");
+  assert.equal(head.jsonLd.headline, GIST.title);
+  assert.equal(gistHead(GIST).title, "Show HN: TinyEval – an eval harness in one file · aiBytes_");
+});

@@ -3,7 +3,7 @@
 // tested on its own. Node only. `renderGistPage` is the server build's export.
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import { listKey, pageData, robotsTxt, shownGists, siteEntries, sitemapXml } from "./gistSite.js";
+import { listKey, pageData, robotsTxt, shownGists, siteEntries, sitemapXml, titleSuffixes } from "./gistSite.js";
 import { gistHead, withHead } from "./pageMeta.js";
 
 // The slug becomes a directory name, so it is checked here too: the Pages build does not run validate.py.
@@ -43,13 +43,16 @@ export async function writeGistSite({ outDir, contentDir, html, renderGistPage }
   }
 
   const gists = shownGists(await loadGists(contentDir), itemsById);
+  const suffixes = titleSuffixes(gists);
   for (const gist of gists) {
     if (!SLUG.test(gist.slug ?? "")) throw new Error(`gist slug ${JSON.stringify(gist.slug)} is not a plain slug; refusing to write a page for it`);
-    const data = pageData(gist, listOf);
+    const titleSuffix = suffixes.get(gist.slug);
+    // The suffix rides in the embedded data, so the app sets the same title the build wrote.
+    const data = { ...pageData(gist, listOf), ...(titleSuffix ? { titleSuffix } : {}) };
     const markup = renderGistPage(data);
     // The same data goes in the page, so the browser hydrates the markup without a fetch.
     const embedded = `<script type="application/json" id="gist-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;
-    const page = withHead(html, gistHead(gist)).replace('<div id="root"></div>', () => `<div id="root">${markup}</div>${embedded}`);
+    const page = withHead(html, gistHead(gist, { titleSuffix })).replace('<div id="root"></div>', () => `<div id="root">${markup}</div>${embedded}`);
     const dir = path.join(outDir, "gists", gist.slug);
     await mkdir(dir, { recursive: true });
     await writeFile(path.join(dir, "index.html"), page);

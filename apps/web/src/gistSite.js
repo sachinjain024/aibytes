@@ -7,6 +7,7 @@ import { gistIsShown } from "./gistShown.js";
 import { inFeed } from "@aibytes/app-core/visibility.js";
 import { rankedItems } from "@aibytes/app-core/order.js";
 import { editionPath, gistPath, SITE_ORIGIN, weeklyPath } from "./route.js";
+import { SOURCES } from "./filters.js";
 
 export const MORE_FROM = 4;
 export const SITEMAP_LIMIT = 45_000;
@@ -30,6 +31,40 @@ export function backLink(gist) {
   if (first.edition_date) return { href: editionPath(first.edition_date), label: midDate(first.edition_date) };
   const number = /^issue-(\d+)$/.exec(first.issue_slug || "");
   return { href: weeklyPath(first.issue_slug), label: number ? "Issue " + number[1] : first.issue_slug };
+}
+
+const SOURCE_LABEL = Object.fromEntries([...SOURCES.map((s) => [s.key, s.label]), ["x", "X"]]);
+const sourceOf = (gist) => SOURCE_LABEL[gist.source] ?? (gist.kind === "x_post" ? "X" : gist.source ?? "");
+const firstDay = (gist) => {
+  const first = gist.appearances?.[0];
+  const date = first?.edition_date ?? gist.created_at?.slice(0, 10);
+  return date ? midDate(date) : "";
+};
+
+/**
+ * What tells apart gists that share a title (AIB-171i): slug -> suffix, for the
+ * colliding ones only. The source when the sources differ ("Hacker News",
+ * "Product Hunt"), the day first covered when they are the same, both when
+ * that is still not enough. Two pages must never share a <title>.
+ */
+export function titleSuffixes(gists) {
+  const groups = new Map();
+  for (const gist of gists) {
+    const key = String(gist.title ?? "").trim().toLowerCase();
+    groups.set(key, [...(groups.get(key) ?? []), gist]);
+  }
+  const suffixes = new Map();
+  for (const group of groups.values()) {
+    if (group.length < 2) continue;
+    const sources = group.map(sourceOf);
+    const days = group.map(firstDay);
+    const distinct = (list) => new Set(list).size === list.length;
+    const pick = distinct(sources) ? (i) => sources[i]
+      : distinct(days) && new Set(sources).size === 1 ? (i) => days[i]
+      : (i) => `${sources[i]}, ${days[i]}`;
+    group.forEach((gist, i) => suffixes.set(gist.slug, pick(i)));
+  }
+  return suffixes;
 }
 
 /** The key of the edition or issue an appearance points into, for a map of item lists. */

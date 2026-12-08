@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { backLink, listKey, moreFrom, pageData, robotsTxt, shownGists, sitemapXml, siteEntries } from "./gistSite.js";
+import { backLink, listKey, moreFrom, pageData, robotsTxt, shownGists, siteEntries, sitemapXml, titleSuffixes } from "./gistSite.js";
 
 const item = (id, rank, extra = {}) => ({ id, rank, hidden: false, source: "hackernews", ...extra });
 const gist = (slug, depth, appearances, extra = {}) => ({ slug, depth, kind: "hn", appearances, updated_at: "2026-08-28T09:00:00Z", ...extra });
@@ -85,4 +85,26 @@ test("page data is the gist and its more-from list, or null when the gist is not
 test("the keys of an appearance's list", () => {
   assert.equal(listKey({ edition_date: "2026-08-27" }), "edition:2026-08-27");
   assert.equal(listKey({ issue_slug: "issue-9" }), "issue:issue-9");
+});
+
+// AIB-171i: no two gist pages share a <title>.
+test("gists that share a title are told apart by source, else by day, else by both", () => {
+  const g = (slug, title, source, date) => ({ slug, title, source, appearances: [{ item_id: slug, edition_date: date }] });
+  const suffixes = titleSuffixes([
+    g("hn-meet", "Claude Meetings", "hackernews", "2026-11-14"),
+    g("ph-meet", "Claude Meetings", "producthunt", "2026-11-14"),
+    g("tc-a", "A timeline", "techcrunch", "2026-11-13"),
+    g("tc-a-2", "a timeline ", "techcrunch", "2026-11-20"),
+    g("x1", "Same", "github", "2026-11-01"),
+    g("x2", "Same", "github", "2026-11-02"),
+    g("x3", "Same", "hackernews", "2026-11-02"),
+    g("solo", "Only one", "github", "2026-11-01"),
+  ]);
+  assert.equal(suffixes.get("hn-meet"), "Hacker News");
+  assert.equal(suffixes.get("ph-meet"), "Product Hunt");
+  assert.equal(suffixes.get("tc-a"), "Fri, Nov 13");
+  assert.equal(suffixes.get("tc-a-2"), "Fri, Nov 20");
+  assert.equal(suffixes.get("x1"), "GitHub, Sun, Nov 1");
+  assert.equal(suffixes.get("x3"), "Hacker News, Mon, Nov 2");
+  assert.equal(suffixes.has("solo"), false);
 });
