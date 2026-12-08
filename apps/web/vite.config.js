@@ -5,7 +5,7 @@ import { build as viteBuild, defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { writeGistSite } from "./src/buildGistSite.js";
 import { editionSnapshot, weeklyArchiveSnapshot, weeklyIssueSnapshot, withSnapshot } from "./src/feedSnapshot.js";
-import { editionHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./src/pageMeta.js";
+import { editionHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, weeklyArchiveHead, weeklyIssueHead, withHead } from "./src/pageMeta.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 // AIBYTES_CONTENT points the build at another content tree (the build test uses a fixture).
@@ -119,7 +119,7 @@ function editionPages() {
         const files = await editionPreload(index, date);
         const items = files[`editions/${date}.json`].items;
         const snapshot = editionSnapshot({ date, items, older: index.editions[at + 1], hasGist });
-        await writeFile(path.join(options.dir, date, "index.html"), withSnapshot(withHead(html, editionHead(date, items)), snapshot, files));
+        await writeFile(path.join(options.dir, date, "index.html"), withSnapshot(withHead(html, editionHead(date, items, hasGist)), snapshot, files));
       }
       await writeFile(path.join(options.dir, "404.html"), html);
       await mkdir(path.join(options.dir, "saved"), { recursive: true });
@@ -133,14 +133,14 @@ function editionPages() {
       const weeklyIndex = (await readJsonIf(WEEKLY_INDEX)) ?? { issues: [] };
       const issues = await loadWeeklyIssues();
       await writeFile(path.join(options.dir, "weekly", "index.html"),
-        withSnapshot(withHead(html, WEEKLY_ARCHIVE_HEAD), weeklyArchiveSnapshot({ issues }), { "weekly/index.json": weeklyIndex }));
+        withSnapshot(withHead(html, weeklyArchiveHead(issues)), weeklyArchiveSnapshot({ issues }), { "weekly/index.json": weeklyIndex }));
       for (const [at, entry] of issues.entries()) {
         const dir = path.join(options.dir, "weekly", entry.slug);
         await mkdir(dir, { recursive: true });
         const issue = await readJson(path.join(CONTENT, entry.path));
         const files = { "weekly/index.json": weeklyIndex, "tags.json": await readJsonIf(path.join(CONTENT, "tags.json")), [entry.path]: issue };
         const snapshot = weeklyIssueSnapshot({ issue: { ...entry, ...issue }, older: issues[at + 1], hasGist });
-        await writeFile(path.join(dir, "index.html"), withSnapshot(withHead(html, weeklyIssueHead(entry)), snapshot, files));
+        await writeFile(path.join(dir, "index.html"), withSnapshot(withHead(html, weeklyIssueHead(entry, issue.items, hasGist)), snapshot, files));
       }
     },
   };

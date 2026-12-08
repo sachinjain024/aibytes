@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { DEFAULT_IMAGE, editionHead, editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./pageMeta.js";
+import { DEFAULT_IMAGE, editionHead, editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyArchiveHead, weeklyIssueHead, withHead } from "./pageMeta.js";
 
 const SHELL = `<!doctype html>
 <html lang="en">
@@ -111,7 +111,10 @@ test("a full gist carries one Article block that says what it is based on", () =
   assert.equal(head.jsonLd.dateModified, GIST.updated_at);
   assert.equal(head.jsonLd.mainEntityOfPage, head.url);
   const html = withHead(SHELL, head);
-  assert.equal(html.match(/application\/ld\+json/g).length, 1);
+  // The Article, then the gist's breadcrumbs (AIB-171i).
+  assert.equal(html.match(/application\/ld\+json/g).length, 2);
+  assert.equal(html.match(/"@type":"Article"/g).length, 1);
+  assert.equal(html.match(/"@type":"BreadcrumbList"/g).length, 1);
 });
 
 test("a brief or preview gist is noindex with no structured data, but still shares", () => {
@@ -158,10 +161,12 @@ test("nothing from a gist can break out of the head", () => {
   const html = withHead(SHELL, gistHead(nasty));
   assert.equal(html.match(/<title>/g).length, 1);
   assert.doesNotMatch(html, /<script>x<\/script>|<script>alert/);
-  assert.equal(html.match(/<script type="application\/ld\+json">/g).length, 1);
-  const block = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];
-  assert.doesNotMatch(block, /<\/script|<!--|<(?!\\)/);
-  assert.equal(JSON.parse(block).headline, nasty.title);
+  assert.equal(html.match(/<script type="application\/ld\+json">/g).length, 2);
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  for (const block of blocks) assert.doesNotMatch(block, /<\/script|<!--|<(?!\\)/);
+  const [article, crumbs] = blocks.map((block) => JSON.parse(block));
+  assert.equal(article.headline, nasty.title);
+  assert.equal(crumbs.itemListElement.at(-1).name, nasty.title);
 });
 
 test("a thumbnail is a large share card; a logo or avatar gives way to the site's card (AIB-171i)", () => {
@@ -218,4 +223,59 @@ test("two editions never share a title or description", () => {
   const b = editionHead("2026-12-07", [edItem("a", 1)]);
   assert.notEqual(a.title, b.title);
   assert.notEqual(a.description, b.description);
+});
+
+// AIB-171i item 4: structured data on every indexable page.
+const ldBlocks = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+test("the home page names the site and its publisher, one node each", () => {
+  const [graph] = ldBlocks(withHead(SHELL, HOME_HEAD));
+  const [site, org] = graph["@graph"];
+  assert.equal(site["@type"], "WebSite");
+  assert.equal(site.url, "https://aibytes.io/");
+  assert.equal(site.publisher["@id"], org["@id"]);
+  assert.equal(org["@type"], "Organization");
+  assert.equal(org.logo.url, "https://aibytes.io/apple-touch-icon.png");
+});
+
+test("an edition is a CollectionPage listing what a reader sees, with breadcrumbs", () => {
+  const items = [edItem("b", 2, { gist: "gh-b" }), edItem("a", 1, { url: "https://example.com/a" }), edItem("h", 3, { hidden: true })];
+  const [page, crumbs] = ldBlocks(withHead(SHELL, editionHead("2026-12-07", items)));
+  assert.equal(page["@type"], "CollectionPage");
+  assert.equal(page.url, "https://aibytes.io/2026-12-07/");
+  assert.equal(page.datePublished, "2026-12-07");
+  assert.equal(page.isPartOf["@id"], "https://aibytes.io/#website");
+  assert.equal(page.mainEntity.numberOfItems, 2);
+  assert.deepEqual(page.mainEntity.itemListElement.map((e) => [e.position, e.name, e.url]),
+    [[1, "Item a", "https://example.com/a"], [2, "Item b", "https://aibytes.io/gists/gh-b/"]]);
+  assert.deepEqual(crumbs.itemListElement.map((e) => e.item), ["https://aibytes.io/", "https://aibytes.io/2026-12-07/"]);
+});
+
+test("an edition item whose gist has no page is listed by its own URL", () => {
+  const head = editionHead("2026-12-07", [edItem("b", 1, { gist: "gh-b", url: "https://example.com/b" })], () => false);
+  assert.equal(head.jsonLd.mainEntity.itemListElement[0].url, "https://example.com/b");
+});
+
+test("a weekly issue built with its items is a CollectionPage; the app's call stays plain", () => {
+  assert.equal(weeklyIssueHead(ENTRY).jsonLd, undefined);
+  const head = weeklyIssueHead({ ...ENTRY, published_on: "2026-11-23" }, [edItem("a", 1)]);
+  assert.equal(head.jsonLd["@type"], "CollectionPage");
+  assert.equal(head.jsonLd.datePublished, "2026-11-23");
+  assert.deepEqual(head.breadcrumbs.map((c) => c.url), ["https://aibytes.io/", "https://aibytes.io/weekly/", "https://aibytes.io/weekly/issue-16/"]);
+});
+
+test("the archive lists its issues, newest first", () => {
+  const head = weeklyArchiveHead([{ number: 2, slug: "issue-2", title: "Two" }, { number: 1, slug: "issue-1", title: "One" }]);
+  assert.equal(head.title, WEEKLY_ARCHIVE_HEAD.title);
+  assert.deepEqual(head.jsonLd.mainEntity.itemListElement.map((e) => e.url), ["https://aibytes.io/weekly/issue-2/", "https://aibytes.io/weekly/issue-1/"]);
+});
+
+test("a gist's breadcrumbs go through the edition, or the archive and issue, it first appeared in", () => {
+  const day = gistHead(GIST).breadcrumbs.map((c) => c.url);
+  assert.equal(day[0], "https://aibytes.io/");
+  assert.equal(day.at(-1), "https://aibytes.io/gists/hn-show-hn-tinyeval/");
+  const weekly = gistHead({ ...GIST, appearances: [{ item_id: "w", issue_slug: "issue-9" }] }).breadcrumbs.map((c) => c.url);
+  assert.deepEqual(weekly.slice(1, 3), ["https://aibytes.io/weekly/", "https://aibytes.io/weekly/issue-9/"]);
+  assert.equal(gistHead(GIST).jsonLd.publisher.logo.url, "https://aibytes.io/apple-touch-icon.png");
+  assert.equal(gistHead(GIST).jsonLd.image, "https://aibytes.io/og-image.png");
 });
