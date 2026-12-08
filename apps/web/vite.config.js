@@ -4,7 +4,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { build as viteBuild, defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { writeGistSite } from "./src/buildGistSite.js";
-import { ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./src/pageMeta.js";
+import { editionHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./src/pageMeta.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 // AIBYTES_CONTENT points the build at another content tree (the build test uses a fixture).
@@ -72,7 +72,7 @@ function content() {
 // /weekly/issue-16 are 200s on GitHub Pages rather than a 404 that happens to
 // render. Each is index.html: the app reads the path from the URL. /saved is
 // one too, noindex since it is the reader's own, and so is /privacy; so is
-// /extension-onboarding (AIB-76n), noindex since only the extension opens it. Weekly pages
+// /extension-onboarding (AIB-76n), noindex since only the extension opens it. Edition and weekly pages
 // also get their own title, description, canonical URL and OG tags, since they
 // are meant to be indexed and shared. Assets are absolute (/assets/...), so the
 // copy works one directory down. 404.html catches everything else, including
@@ -85,7 +85,8 @@ function editionPages() {
       const index = JSON.parse(await readFile(path.join(CONTENT, "index.json"), "utf8"));
       for (const { date } of index.editions) {
         await mkdir(path.join(options.dir, date), { recursive: true });
-        await writeFile(path.join(options.dir, date, "index.html"), html);
+        const edition = JSON.parse(await readFile(path.join(CONTENT, "editions", date + ".json"), "utf8"));
+        await writeFile(path.join(options.dir, date, "index.html"), withHead(html, editionHead(date, edition.items)));
       }
       await writeFile(path.join(options.dir, "404.html"), html);
       await mkdir(path.join(options.dir, "saved"), { recursive: true });
@@ -130,7 +131,25 @@ function gistPages() {
   };
 }
 
+// The home page's own head, written last: editionPages and gistPages read
+// dist/index.html as the bare shell, so it must stay bare until both are done.
+// writeBundle hooks run in parallel; `sequential` makes this one wait for the
+// others, and `order: "post"` puts it after them.
+function homePage() {
+  return {
+    name: "aibytes-home-page",
+    writeBundle: {
+      sequential: true,
+      order: "post",
+      async handler(options) {
+        const file = path.join(options.dir, "index.html");
+        await writeFile(file, withHead(await readFile(file, "utf8"), HOME_HEAD));
+      },
+    },
+  };
+}
+
 export default defineConfig({
   base: BASE,
-  plugins: [react(), content(), editionPages(), gistPages()],
+  plugins: [react(), content(), editionPages(), gistPages(), homePage()],
 });

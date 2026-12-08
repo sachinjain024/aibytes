@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { gistHead, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./pageMeta.js";
+import { editionHead, editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./pageMeta.js";
 
 const SHELL = `<!doctype html>
 <html lang="en">
@@ -169,4 +169,39 @@ test("a figure wins the share preview, with its alt text, as a large card (AIB-1
   assert.match(html, /<meta property="og:image:alt" content="The announcement post" \/>/);
   assert.match(html, /<meta name="twitter:card" content="summary_large_image" \/>/);
   assert.doesNotMatch(html, /ph-files/);
+});
+
+// AIB-171i: the home page and each edition page have their own head.
+const edItem = (id, rank, extra = {}) => ({ id, title: "Item " + id, rank, category: "repos", hidden: false, ...extra });
+
+test("the home page is titled for search, canonical at /, and indexable", () => {
+  const html = withHead(SHELL, HOME_HEAD);
+  assert.ok(HOME_HEAD.title.length <= 60, HOME_HEAD.title);
+  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/" \/>/);
+  assert.match(html, /<meta property="og:url" content="https:\/\/aibytes\.io\/" \/>/);
+  assert.doesNotMatch(html, /name="robots"/);
+});
+
+test("an edition page names its day and its top three visible items, in rank order", () => {
+  const items = [edItem("c", 3), edItem("a", 1), edItem("h", 2, { hidden: true }), edItem("x", 4, { category: "x" }), edItem("b", 5), edItem("d", 6)];
+  const head = editionHead("2026-12-07", items);
+  assert.equal(head.title, "AI for developers, Dec 7, 2026 · aiBytes_");
+  assert.equal(head.title, editionTitle("2026-12-07"));
+  assert.equal(head.url, "https://aibytes.io/2026-12-07/");
+  assert.equal(head.description, "Dec 7, 2026: Item a; Item c; Item b and 1 more. AI launches, repos, threads and news for developers.");
+});
+
+test("an edition description is cut at a word, and an empty edition still has one", () => {
+  const long = Array.from({ length: 5 }, (_, i) => edItem("n" + i, i + 1, { title: "A rather long item title that goes on for a while " + i }));
+  const head = editionHead("2026-12-07", long);
+  assert.ok(head.description.length <= 156, head.description);
+  assert.ok(head.description.endsWith("…"));
+  assert.equal(editionHead("2026-12-07", []).description, "Dec 7, 2026. AI launches, repos, threads and news for developers.");
+});
+
+test("two editions never share a title or description", () => {
+  const a = editionHead("2026-12-06", [edItem("a", 1)]);
+  const b = editionHead("2026-12-07", [edItem("a", 1)]);
+  assert.notEqual(a.title, b.title);
+  assert.notEqual(a.description, b.description);
 });

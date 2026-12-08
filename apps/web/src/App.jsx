@@ -32,7 +32,7 @@ import { GistPage } from "./GistPage.jsx";
 import { FeedGistPanel } from "./FeedGistPanel.jsx";
 import { track } from "./analytics.js";
 import { focusMainAfterClose, isOpenCard, keepGist, planClose, planOpen, withoutGist } from "./gistPanel.js";
-import { gistHead, ONBOARDING_HEAD } from "./pageMeta.js";
+import { editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead } from "./pageMeta.js";
 import { failureReport, initialPrompt, promptReducer, shouldOpenPrompt } from "./newsletterPrompt.js";
 import { NEWSLETTER_PRIVACY, showSubscribeOptions } from "./subscribeOptions.js";
 import { extensionStatus, oneAtATime, reconcile } from "./extensionBridge.js";
@@ -664,8 +664,9 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const edition = useLoaded(loadEdition, ref, ref && ref.date);
 
   React.useEffect(() => {
-    document.title = ref ? `aiBytes_ · ${longDate(ref.date)}` : "aiBytes_";
-  }, [ref && ref.date]);
+    // The built page's title (pageMeta.js), so a crawler that runs the script sees the same one.
+    document.title = route.kind === "latest" ? HOME_HEAD.title : ref ? editionTitle(ref.date) : "aiBytes_";
+  }, [route.kind, ref && ref.date]);
 
   const older = ref && olderEdition(editions, ref.date);
   // Paging back or forward keeps the filters, as the edition bar does.
@@ -846,7 +847,7 @@ function OnboardingApp({ navigate, theme, onToggleTheme }) {
 }
 
 function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
-  React.useEffect(() => { document.title = "aiBytes_ · Privacy"; }, []);
+  React.useEffect(() => { document.title = PRIVACY_HEAD.title; }, []);
   const contact = <a href={mailto(PRIVACY_EMAIL, "Privacy: aiBytes_")}>{PRIVACY_EMAIL}</a>;
   return (
     <FeedShell saves={saves} page="privacy" theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
@@ -1017,7 +1018,7 @@ function WeeklyArchive({ saves: store, theme, onToggleTheme, navigate }) {
   const { subscribed } = React.useContext(AccountContext);
   const { saves } = useSaves(store);
   const weekly = useLoaded(loadWeeklyIndex, ONCE, "weekly");
-  React.useEffect(() => { document.title = "aiBytes_ · Weekly"; }, []);
+  React.useEffect(() => { document.title = WEEKLY_ARCHIVE_HEAD.title; }, []);
   const issues = weekly.status === "ready" ? weekly.data.issues : [];
 
   let list;
@@ -1076,7 +1077,7 @@ function WeeklyIssueApp({ saves, route, location, navigate, theme, onToggleTheme
   const issue = useLoaded(loadWeeklyIssue, ref, ref && ref.slug);
 
   React.useEffect(() => {
-    document.title = ref ? `aiBytes_ · Issue #${ref.number}: ${ref.title}` : "aiBytes_ · Weekly";
+    document.title = ref ? weeklyIssueHead(ref).title : WEEKLY_ARCHIVE_HEAD.title;
   }, [ref && ref.slug]);
 
   const older = ref && olderWeeklyIssue(issues, ref.slug);

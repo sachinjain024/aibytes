@@ -2,7 +2,9 @@
 // Graph tags, so a weekly issue is indexable and shares with a real preview
 // before any script runs. Pure string work, so `node --test` can check it;
 // vite.config.js applies it when it writes each page.
-import { gistUrl, onboardingPath, privacyPath, savedPath, SITE_ORIGIN, weeklyUrl } from "./route.js";
+import { rankedItems } from "@aibytes/app-core/order.js";
+import { inFeed } from "@aibytes/app-core/visibility.js";
+import { editionPath, gistUrl, onboardingPath, privacyPath, savedPath, SITE_ORIGIN, weeklyUrl } from "./route.js";
 
 const escape = (text) => String(text)
   .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -41,6 +43,37 @@ export function weeklyIssueHead(entry) {
     title: `aiBytes_ #${entry.number}: ${entry.title}`,
     description: entry.description || `Issue #${entry.number} of aiBytes_, the week in AI for developers.`,
     url: weeklyUrl(entry.slug),
+  };
+}
+
+/** The head for /, which shows the latest edition but is its own address (AIB-171i). */
+export const HOME_HEAD = {
+  title: "aiBytes_ · Daily AI news, launches and repos for developers",
+  description: "The latest in AI for developers: Product Hunt launches, trending GitHub repos, Hacker News threads and AI news, curated into one daily edition.",
+  url: SITE_ORIGIN + "/",
+};
+
+/** "Dec 7, 2026" for "2026-12-07", the same in every time zone. */
+const longDate = (date) => new Date(date + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+/**
+ * The head for /YYYY-MM-DD/, from that edition's items: a title naming the day
+ * and a description naming its top items, so no two edition pages look alike
+ * to a search engine (AIB-171i).
+ */
+/** An edition page's title; the app sets the same one when it moves between days. */
+export const editionTitle = (date) => `AI for developers, ${longDate(date)} · aiBytes_`;
+
+export function editionHead(date, items) {
+  const shown = rankedItems(Array.isArray(items) ? items : []).filter(inFeed);
+  const day = longDate(date);
+  const top = shown.slice(0, 3).map((item) => String(item.title).trim());
+  const rest = shown.length - top.length;
+  const lead = top.length ? `${day}: ${top.join("; ")}${rest > 0 ? ` and ${rest} more` : ""}.` : `${day}.`;
+  return {
+    title: editionTitle(date),
+    description: cutAtWord(`${lead} AI launches, repos, threads and news for developers.`),
+    url: SITE_ORIGIN + editionPath(date),
   };
 }
 

@@ -147,6 +147,19 @@ test("every sitemap address is a built page at its trailing-slash URL, and a pag
   }
 });
 
+test("the home page and an edition page carry their own head; 404.html stays the bare shell", () => {
+  const home = read("index.html");
+  assert.match(home, /<title>aiBytes_ · Daily AI news, launches and repos for developers<\/title>/);
+  assert.match(home, /<link rel="canonical" href="https:\/\/aibytes\.io\/" \/>/);
+  assert.equal(home.match(/rel="canonical"/g).length, 1);
+  const day = read("2026-08-27", "index.html");
+  assert.match(day, /<title>AI for developers, Aug 27, 2026 · aiBytes_<\/title>/);
+  assert.match(day, /<link rel="canonical" href="https:\/\/aibytes\.io\/2026-08-27\/" \/>/);
+  assert.doesNotMatch(read("404.html"), /rel="canonical"/);
+  // The shell the gist pages were built from was bare: one canonical each.
+  assert.equal(read("gists", "full-one", "index.html").match(/rel="canonical"/g).length, 1);
+});
+
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {
   const page = read("extension-onboarding", "index.html");
   assert.match(page, /<meta name="robots" content="noindex" \/>/);
