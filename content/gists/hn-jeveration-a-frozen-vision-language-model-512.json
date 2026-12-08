@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-jeveration-a-frozen-vision-language-model-512",
+  "kind": "hn",
+  "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+  "url": "https://carol-lyh.github.io/Jeveration/",
+  "source_url": "https://news.ycombinator.com/item?id=50805459",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Image Gen",
+    "Multimodal",
+    "Paper"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Jeveration generates a 512x512 image in one forward pass of a frozen Qwen3.5-4B, choosing all 128 image codes in parallel from a shared random state.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A shared random state conditions every position so parallel predictions converge on one coherent image.",
+        "Training runs in two phases: learn the code distribution by masked filling, then learn to map random states to whole images.",
+        "The authors report 78 ms per image on one H200 and 0.74 GenEval, up to 122x faster than Janus-Pro-7B.",
+        "The same checkpoint, with LoRA adapters and task heads, also does image-to-image and dense prediction like depth and segmentation."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Asked for the catch, commenters point to the 512 px resolution limit and English-only prompts.",
+          "url": "https://news.ycombinator.com/item?id=50806437"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reader cites benchmark numbers showing Z-Image Turbo scoring clearly higher on quality.",
+          "url": "https://news.ycombinator.com/item?id=50806955"
+        },
+        {
+          "stance": "disputed",
+          "text": "Users split on the demo: one found the images incoherent, another found them coherent if plain.",
+          "url": "https://news.ycombinator.com/item?id=50806862"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters report it running on 16 GB and 20 GB workstation cards, using about 15 GB of VRAM.",
+          "url": "https://news.ycombinator.com/item?id=50810348"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Jeveration: System One Models Now Generate",
+      "url": "https://carol-lyh.github.io/Jeveration/"
+    },
+    {
+      "role": "discussion",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://news.ycombinator.com/item?id=50805459"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-jeveration-a-frozen-vision-language-model-512-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "points": 148,
+    "comments": 25,
+    "submitted_by": "Naracion",
+    "posted_at": "2026-12-08T07:54:20Z"
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

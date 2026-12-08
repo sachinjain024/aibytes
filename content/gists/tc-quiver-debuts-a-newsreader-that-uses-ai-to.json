@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-quiver-debuts-a-newsreader-that-uses-ai-to",
+  "kind": "news",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Launch"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
+  },
+  "depth": "full",
+  "lede": "Quiver is a native Apple newsreader that pulls RSS, podcasts, YouTube, Vimeo, Mastodon and Bluesky into one timeline and sorts it by topic with a small model running on the device.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Built by developer Freddie Carthy for iPhone and iPad, with a Mac version coming.",
+        "A small on-device model he trained classifies articles by subject; it does not summarize or send data off the device.",
+        "Topic filters work across sources and can drive notifications.",
+        "It connects to FreshRSS, Miniflux or Feedbin, or imports an OPML file, and syncs over iCloud.",
+        "Free for up to 12 feeds; Quiver+ costs $1.99 a month, $14.99 a year or $39.99 once."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "It is a practical example of a tiny classifier running locally instead of a cloud model, used for filtering rather than generating text."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-quiver-debuts-a-newsreader-that-uses-ai-to-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z"
+}

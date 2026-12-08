@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-evals-by-agnost-ai",
+  "kind": "launch",
+  "title": "Evals by Agnost AI",
+  "url": "https://www.producthunt.com/products/agnost-ai",
+  "source_url": "https://www.producthunt.com/products/agnost-ai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Eval",
+    "Agents",
+    "Dev Tool",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/launch-image-uploads/28b9d1f0-7e41-46c6-ae51-28165dd3e8c8/ce43d26d448591dc457d7f6e3e7c2c9425cd97c0746bf1d0fb7b2a09d34193fa.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Agnost AI now builds and maintains evals for production agents: it mines real traces for test cases, drafts judges from observed failures, and checks those judges against human review.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Failed production conversations become test cases in a golden dataset, alongside happy paths and edge cases.",
+        "Evaluators are drafted as LLM judges or Python checks, with a preview of what each would have flagged over the last 24 hours.",
+        "Teams review a sample of conversations to calibrate how far each judge can be trusted.",
+        "Tools and world state are simulated so prompts, models and harnesses can be compared, run from MCP, CLI, SDK or CI.",
+        "The service is fully managed, including judge models and sandboxes, and refreshes the evals as traffic shifts."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams already running an agent in production who want regression tests built from its real failures, including those moving traces over from Braintrust, LangSmith or Langfuse."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment lists a free plan with 10k eval runs a month, plus a launch code for a discount on the Pro tier."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Evals by Agnost AI on Product Hunt",
+      "url": "https://www.producthunt.com/products/agnost-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-evals-by-agnost-ai-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "upvotes": 301,
+    "comments": 31
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

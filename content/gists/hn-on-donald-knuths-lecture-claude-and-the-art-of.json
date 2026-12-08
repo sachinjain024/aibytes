@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-on-donald-knuths-lecture-claude-and-the-art-of",
+  "kind": "hn",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+  "source_url": "https://news.ycombinator.com/item?id=50809071",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A LessWrong essay recounts Donald Knuth's Christmas lecture on Claude, in which he describes being swamped by AI-found errata in his books and AI answers to his open research questions.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Knuth traced his path from dismissing GPT output in 2022 to collecting chatbot mistakes, then to a flood of model-generated bug reports.",
+        "Reports arrived with dozens or hundreds of errors at once, and he has paused his $2.56 error bounty.",
+        "Models also began answering research questions posed at the ends of his chapters, and one found a deeper flaw in a proof.",
+        "He said the work had become hard to tell apart from his best graduate student, yet he avoids using AI himself."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters compare the moment to earlier shifts, such as compilers replacing assembly, and wonder how programmers felt then.",
+          "url": "https://news.ycombinator.com/item?id=50810276"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter argues programming was always a means to an end, and people romanticize work that machines can take over.",
+          "url": "https://news.ycombinator.com/item?id=50812802"
+        },
+        {
+          "stance": "agreed",
+          "text": "Others cast Knuth as an old master watching new styles arrive and hope he finds something of value in them.",
+          "url": "https://news.ycombinator.com/item?id=50809601"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers share links to the lecture video, noting the live stream has since been made private.",
+          "url": "https://news.ycombinator.com/item?id=50809552"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Donald Knuth, Near The End — LessWrong",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "role": "discussion",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://news.ycombinator.com/item?id=50809071"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-on-donald-knuths-lecture-claude-and-the-art-of-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "points": 436,
+    "comments": 320,
+    "submitted_by": "encyclopedism",
+    "posted_at": "2026-12-08T14:48:53Z"
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z",
+  "front_page": true
+}

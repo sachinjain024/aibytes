@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-googles-nano-banana-3-adds-layers-to-take-on",
+  "kind": "news",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Image Gen",
+    "Model Release",
+    "Google"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
+  },
+  "depth": "full",
+  "lede": "Google's Nano Banana 3 image model can split a picture into editable layers and objects, aiming at professional editing rather than one-shot generation.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Objects can be selected and changed by tapping, sketching or prompting without disturbing the rest of the image.",
+        "It produces transparent backgrounds, separates subjects into icons or stickers, and exports SVG with editable text.",
+        "Shadows adjust when an object moves or changes shape, and edits hold across multiple turns.",
+        "Every output carries a SynthID watermark.",
+        "Available in the Gemini app, Search, Antigravity and Flow, and through the Gemini API in AI Studio, with Adobe, Figma, Comfy and Unreal Engine integrations."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Layered output and SVG export through the Gemini API make generated images something developers can edit programmatically rather than regenerate."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-googles-nano-banana-3-adds-layers-to-take-on-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z"
+}

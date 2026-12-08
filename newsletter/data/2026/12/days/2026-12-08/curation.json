@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:16:13Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-evals-by-agnost-ai-2026-12-08",
+      "title": "Evals by Agnost AI",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/agnost-ai",
+      "source_url": "https://www.producthunt.com/products/agnost-ai",
+      "source_text": "Evals by Agnost AI Self-maintaining evals for your AI agents Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves. Analytics Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 301,
+        "comments": 31
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "ph-featurebase-3-2026-12-08",
+      "title": "Featurebase",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/featurebase",
+      "source_url": "https://www.producthunt.com/products/featurebase",
+      "source_text": "Featurebase All your customer-facing tools in one place Your support, docs, and feedback, finally in one app. Built for modern software teams. Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill. Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data. Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start 💫 Customer Success Customer Communication SaaS",
+      "signals": {
+        "upvotes": 279,
+        "comments": 86
+      },
+      "published_at": "2026-12-07T08:01:00Z"
+    },
+    {
+      "id": "ph-human-context-mcp-2026-12-08",
+      "title": "Human Context MCP",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "source_url": "https://www.producthunt.com/products/socialprofiler",
+      "source_text": "Human Context MCP Insights & icebreakers for every contact from Socialprofiler Your CRM know names and titles. Socialprofiler helps AI agents understand the people behind them. Enrich contacts with executive summaries, icebreakers, topics to avoid, common ground and potential red flags. Personalize outreach using social context from Instagram, Facebook, TikTok and X inside ChatGPT, Claude and any MCP-compatible agents and CRM workflows. Find people by name, job, username or U.S. phone; discover hidden truths in our interactive deep dives. Email Sales Meetings",
+      "signals": {
+        "upvotes": 244,
+        "comments": 52
+      },
+      "published_at": "2026-12-07T08:01:00Z"
+    },
+    {
+      "id": "ph-gemini-4-live-live-translate-2026-12-08",
+      "title": "Gemini 4 Live & Live Translate",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source_url": "https://www.producthunt.com/products/gemini-6",
+      "source_text": "Gemini 4 Live & Live Translate Faster live voice AI and speech translation in 70+ languages Gemini 4 Live is Google's real-time voice model for conversations and tasks. Per Google, it responds in 0.39 seconds and scores 79.6% on Tau Voice v2, up from 65.1%. Gemini 4 Live Translate starts translating in under two seconds. Both cover 70+ languages and 2,000+ voices, and reach the Gemini app, Google Translate, Search Live, and, in preview, the Gemini Live API and AI Studio. Artificial Intelligence",
+      "signals": {
+        "upvotes": 232,
+        "comments": 6
+      },
+      "published_at": "2026-12-07T08:01:00Z"
+    },
+    {
+      "id": "ph-concourse-3-2026-12-08",
+      "title": "Concourse",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/concourse-2",
+      "source_url": "https://www.producthunt.com/products/concourse-2",
+      "source_text": "Concourse Build proactive finance AI agents on your data Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source. Artificial Intelligence Finance Accounting",
+      "signals": {
+        "upvotes": 229,
+        "comments": 37
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "gh-icm-architect-2026-12-08",
+      "title": "RinDig/icm-architect",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "source_text": "RinDig/icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one Python",
+      "signals": {
+        "stars": 9904,
+        "stars_gained": 1704,
+        "forks": 962
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-magnitude-2026-12-08",
+      "title": "magnitudedev/magnitude",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "source_text": "magnitudedev/magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. Rust",
+      "signals": {
+        "stars": 12892,
+        "stars_gained": 1416,
+        "forks": 1087
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-basalt-2026-12-08",
+      "title": "jesdga95/basalt",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jesdga95/basalt",
+      "source_url": "https://github.com/jesdga95/basalt",
+      "source_text": "jesdga95/basalt Local inference engine optimized for NVIDIA Blackwell C++",
+      "signals": {
+        "stars": 4529,
+        "stars_gained": 616,
+        "forks": 906
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-opencli-2026-12-08",
+      "title": "jackwener/OpenCLI",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source_url": "https://github.com/jackwener/OpenCLI",
+      "source_text": "jackwener/OpenCLI Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. JavaScript",
+      "signals": {
+        "stars": 32700,
+        "stars_gained": 576,
+        "forks": 3294
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-unsloth-2026-12-08",
+      "title": "unslothai/unsloth",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_text": "unslothai/unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Python",
+      "signals": {
+        "stars": 82485,
+        "stars_gained": 464,
+        "forks": 7943
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-chrome-devtools-mcp-2026-12-08",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source_text": "ChromeDevTools/chrome-devtools-mcp Chrome DevTools for coding agents TypeScript",
+      "signals": {
+        "stars": 62170,
+        "stars_gained": 400,
+        "forks": 5244
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-ruflo-2026-12-08",
+      "title": "ruvnet/ruflo",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source_url": "https://github.com/ruvnet/ruflo",
+      "source_text": "ruvnet/ruflo 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated TypeScript",
+      "signals": {
+        "stars": 83339,
+        "stars_gained": 222,
+        "forks": 9853
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-ai-engineering-from-scratch-2026-12-08",
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "source_text": "rohitg00/ai-engineering-from-scratch Learn AI Engineering! Learn it. Build it. Ship it for others. Python",
+      "signals": {
+        "stars": 82329,
+        "stars_gained": 219,
+        "forks": 14885
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-nvidias-secret-deal-with-beijing-regulators-2026-12-08",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source_text": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-07T21:23:35Z"
+    },
+    {
+      "id": "tc-interesting-fact-nvidia-took-enrons-place-on-2026-12-08",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source_url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source_text": "Interesting fact: Nvidia took Enron’s place on the S&P 500 For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-08T20:08:46Z"
+    },
+    {
+      "id": "tc-anthropic-bans-use-of-claude-to-research-2026-12-08",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source_text": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-08T19:45:07Z"
+    },
+    {
+      "id": "tc-quiver-debuts-a-newsreader-that-uses-ai-to-2026-12-08",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source_text": "Quiver debuts a newsreader that uses AI to organize articles by topic Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-08T18:04:02Z"
+    },
+    {
+      "id": "tc-canva-launches-cora-a-new-ai-assistant-after-2026-12-08",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source_text": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-08T18:00:00Z"
+    },
+    {
+      "id": "tc-us-charges-3-men-with-diverting-nvidia-gpus-to-2026-12-08",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source_text": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-08T17:00:38Z"
+    },
+    {
+      "id": "tc-googles-nano-banana-3-adds-layers-to-take-on-2026-12-08",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source_text": "Google’s Nano Banana 3 adds layers to take on pro image editing The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-08T17:00:00Z"
+    },
+    {
+      "id": "tc-nori-launches-an-ai-agent-to-help-families-2026-12-08",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source_text": "Nori launches an AI agent to help families manage their everyday lives SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "id": "tc-nothings-199-notetaking-earbuds-is-the-companys-2026-12-08",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source_text": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "id": "tc-nvidia-keeps-finding-out-about-chip-diversion-2026-12-08",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source_text": "Nvidia keeps finding out about chip diversion from journalists Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-08T15:47:40Z"
+    },
+    {
+      "id": "hn-senators-at-jensen-huang-s-hearing-got-1-2m-in-2026-12-08",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source_url": "https://news.ycombinator.com/item?id=50812001",
+      "source_text": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "signals": {
+        "points": 495,
+        "comments": 229
+      },
+      "meta": {
+        "author": "yogthos"
+      },
+      "published_at": "2026-12-08T18:09:27Z"
+    },
+    {
+      "id": "hn-ask-hn-is-ai-skill-irrelevant-2026-12-08",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source_url": "https://news.ycombinator.com/item?id=50796504",
+      "source_text": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "signals": {
+        "points": 472,
+        "comments": 423
+      },
+      "meta": {
+        "author": "nonethewiser"
+      },
+      "published_at": "2026-12-07T15:39:06Z"
+    },
+    {
+      "id": "hn-on-donald-knuths-lecture-claude-and-the-art-of-2026-12-08",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source_url": "https://news.ycombinator.com/item?id=50809071",
+      "source_text": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "signals": {
+        "points": 436,
+        "comments": 320
+      },
+      "meta": {
+        "author": "encyclopedism"
+      },
+      "published_at": "2026-12-08T14:48:53Z"
+    },
+    {
+      "id": "hn-what-ai-math-is-like-a-look-into-the-sub-n-log-2026-12-08",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source_url": "https://news.ycombinator.com/item?id=50792109",
+      "source_text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "signals": {
+        "points": 258,
+        "comments": 105
+      },
+      "meta": {
+        "author": "fbrusch"
+      },
+      "published_at": "2026-12-07T07:08:03Z"
+    },
+    {
+      "id": "hn-the-flattening-of-culture-enters-the-a-i-era-2026-12-08",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "source_url": "https://news.ycombinator.com/item?id=50795092",
+      "source_text": "The Flattening of Culture Enters the A.I. Era",
+      "signals": {
+        "points": 168,
+        "comments": 144
+      },
+      "meta": {
+        "author": "rubslopes"
+      },
+      "published_at": "2026-12-07T13:37:15Z"
+    },
+    {
+      "id": "hn-jeveration-a-frozen-vision-language-model-512-2026-12-08",
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "source_url": "https://news.ycombinator.com/item?id=50805459",
+      "source_text": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "signals": {
+        "points": 148,
+        "comments": 25
+      },
+      "meta": {
+        "author": "Naracion"
+      },
+      "published_at": "2026-12-08T07:54:20Z"
+    },
+    {
+      "id": "hn-state-of-ai-2026-by-openrouter-2026-12-08",
+      "title": "State of AI 2026 by OpenRouter",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source_url": "https://news.ycombinator.com/item?id=50810899",
+      "source_text": "State of AI 2026 by OpenRouter",
+      "signals": {
+        "points": 146,
+        "comments": 52
+      },
+      "meta": {
+        "author": "vinhnx"
+      },
+      "published_at": "2026-12-08T17:00:16Z"
+    },
+    {
+      "id": "hn-anthropic-makes-first-payment-in-record-1-1b-2026-12-08",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "source_url": "https://news.ycombinator.com/item?id=50809692",
+      "source_text": "Anthropic makes first payment in record £1.1B settlement",
+      "signals": {
+        "points": 131,
+        "comments": 83
+      },
+      "meta": {
+        "author": "girish_r"
+      },
+      "published_at": "2026-12-08T15:34:23Z"
+    },
+    {
+      "id": "hn-local-llm-development-is-here-2026-12-08",
+      "title": "Local LLM Development is here?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source_url": "https://news.ycombinator.com/item?id=50806994",
+      "source_text": "Local LLM Development is here?",
+      "signals": {
+        "points": 123,
+        "comments": 164
+      },
+      "meta": {
+        "author": "mpweiher"
+      },
+      "published_at": "2026-12-08T11:43:29Z"
+    },
+    {
+      "id": "hn-nyc-schools-shut-off-ai-features-in-google-2026-12-08",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source_url": "https://news.ycombinator.com/item?id=50798847",
+      "source_text": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "signals": {
+        "points": 118,
+        "comments": 79
+      },
+      "meta": {
+        "author": "cdrnsf"
+      },
+      "published_at": "2026-12-07T18:47:02Z"
+    }
+  ]
+}

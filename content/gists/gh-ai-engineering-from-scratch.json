@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ai-engineering-from-scratch",
+  "kind": "repo",
+  "title": "rohitg00/ai-engineering-from-scratch",
+  "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Tutorial",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/rohitg00.png?size=80"
+  },
+  "depth": "full",
+  "lede": "An open MIT-licensed curriculum of 542 lessons in 20 phases that has learners write small versions of model internals, retrieval and agent runtimes before using production tools.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Lessons span Python, TypeScript, Rust, Julia and Go, from math foundations up to agent engineering and production.",
+        "Each lesson builds a minimal implementation first, then shows where real frameworks do the same job.",
+        "Three graded projects: a retrieval evaluation lab, an agent trace debugger and a Rust tool-call firewall.",
+        "A skills package turns a coding agent into a tutor with placement quizzes, per-lesson teaching and progress files.",
+        "Focused routes cover MCP, Agent Skills and reverse engineering, and the material is translated into dozens of languages."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add rohitg00/ai-engineering-from-scratch"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ai-engineering-from-scratch-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "stars": 82329,
+    "forks": 14885,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-03-18",
+    "contributors": 33,
+    "last_release": {
+      "tag": "v2026.12.1",
+      "published_on": "2026-12-06"
+    },
+    "open_issues": 13,
+    "stars_gained": 219
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

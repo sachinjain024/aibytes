@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "slug": "ph-concourse-3",
+  "kind": "launch",
+  "title": "Concourse",
+  "url": "https://www.producthunt.com/products/concourse-2",
+  "source_url": "https://www.producthunt.com/products/concourse-2",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/56ca472e-37d4-4f1c-9068-19e92e59f570.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Concourse lets finance teams describe agents in plain English that watch their ERP, warehouse and bank data, flag issues and carry out work such as reconciliations and collections.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agents monitor finance data for conditions like cash nearing a covenant floor, variances over threshold or invoices past 60 days, and draft the next step.",
+        "They run on a schedule or trigger and write results back: sending the email, posting the entry, updating the report.",
+        "Teams choose which actions need sign-off before an agent proceeds on its own.",
+        "Calculations run in code rather than through a model, so identical inputs give identical outputs.",
+        "Each figure links to its source rows, and every change and approval is logged for audit."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Treasury, FP&A and accounting teams that want custom automation on their existing systems instead of buying a separate tool for each finance process."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Concourse on Product Hunt",
+      "url": "https://www.producthunt.com/products/concourse-2"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-concourse-3-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "upvotes": 229,
+    "comments": 37
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

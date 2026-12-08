@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "items": {
+    "ph-evals-by-agnost-ai-2026-12-08": {
+      "summary": "Turns production agent traces into golden datasets and LLM judges, calibrates them with human review, and simulates tools to test agents from MCP, CLI, SDK or CI.",
+      "tags": ["Eval", "Agents", "Dev Tool", "Launch"]
+    },
+    "ph-featurebase-3-2026-12-08": {
+      "summary": "Support inbox, help center, API docs, feedback boards, product tours and drip email on one customer dataset, with the Fibi agent answering chat, email, Slack and WhatsApp.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-human-context-mcp-2026-12-08": {
+      "summary": "Socialprofiler's MCP server enriches CRM contacts with summaries, icebreakers and red flags built from their Instagram, Facebook, TikTok and X activity.",
+      "tags": ["MCP", "Agents", "Launch"]
+    },
+    "ph-gemini-4-live-live-translate-2026-12-08": {
+      "summary": "Google's real-time voice model answers in 0.39s and scores 79.6% on Tau Voice v2, up from 65.1%; Live Translate starts within two seconds, across 70+ languages.",
+      "tags": ["Voice / Speech", "Model Release", "Google", "Launch"]
+    },
+    "ph-concourse-3-2026-12-08": {
+      "summary": "Agents that watch your finance data and run bank reconciliations and collections, writing back within your approval rules and tracing every number to its source.",
+      "tags": ["Agents", "Launch"]
+    },
+    "gh-icm-architect-2026-12-08": {
+      "summary": "Python agent skill that designs a process or idea as an ICM workspace, where folder structure serves as the agent architecture, or restructures an existing folder into one.",
+      "tags": ["Agents", "Dev Tool", "Open Source"]
+    },
+    "gh-magnitude-2026-12-08": {
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, NVIDIA, AMD, Intel or CPU alone.",
+      "tags": ["Inference", "Local LLM", "Open Source"]
+    },
+    "gh-basalt-2026-12-08": {
+      "summary": "C++ local inference engine tuned specifically for NVIDIA's Blackwell GPUs.",
+      "tags": ["Inference", "Local LLM", "Open Source"]
+    },
+    "gh-opencli-2026-12-08": {
+      "summary": "JavaScript tool that turns websites into CLI commands and drives your logged-in Chrome for agents like Claude Code and Cursor, with 170+ site adapters and MCP support.",
+      "tags": ["Agents", "Dev Tool", "MCP", "Open Source"]
+    },
+    "gh-unsloth-2026-12-08": {
+      "summary": "Python local UI for running and fine-tuning LLMs and diffusion models, with GGUF and MLX support and models including Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "tags": ["Fine-tuning", "Local LLM", "Open Source"]
+    },
+    "gh-chrome-devtools-mcp-2026-12-08": {
+      "summary": "TypeScript MCP server from the Chrome DevTools team that exposes DevTools to coding agents.",
+      "tags": ["MCP", "Dev Tool", "Open Source"]
+    },
+    "gh-ruflo-2026-12-08": {
+      "summary": "TypeScript agent harness for multi-agent swarms and workflows, with adaptive memory, vector RAG and integrations for Claude Code, Codex and Hermes.",
+      "tags": ["Agents", "Framework", "Open Source"]
+    },
+    "gh-ai-engineering-from-scratch-2026-12-08": {
+      "summary": "Python course repo that teaches AI engineering by having you build and ship projects.",
+      "tags": ["Tutorial", "Open Source"]
+    },
+    "tc-nvidias-secret-deal-with-beijing-regulators-2026-12-08": {
+      "summary": "DeepSeek says it trained a frontier LLM in 2024 using technology covered by a secret arrangement between Nvidia and the Chinese government.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-interesting-fact-nvidia-took-enrons-place-on-2026-12-08": {
+      "summary": "A short note for readers already comparing the Nvidia scandal to Enron: the two companies share a slot in the S&P 500's history.",
+      "tags": ["Nvidia"]
+    },
+    "tc-anthropic-bans-use-of-claude-to-research-2026-12-08": {
+      "summary": "New Claude guardrails aim to stop users from probing for ways to break widely used encryption algorithms.",
+      "tags": ["Anthropic", "Security", "Policy"]
+    },
+    "tc-quiver-debuts-a-newsreader-that-uses-ai-to-2026-12-08": {
+      "summary": "The app merges news, podcasts, videos and social posts into one timeline and uses on-device AI to filter it by topic.",
+      "tags": ["Launch"]
+    },
+    "tc-canva-launches-cora-a-new-ai-assistant-after-2026-12-08": {
+      "summary": "Canva is counting on the Cora assistant to attract new users after its growth slowed.",
+      "tags": ["Agents", "Launch"]
+    },
+    "tc-us-charges-3-men-with-diverting-nvidia-gpus-to-2026-12-08": {
+      "summary": "The three face charges under the Export Control Reform Act plus conspiracy to smuggle goods and to defraud the United States.",
+      "tags": ["Nvidia", "Legal", "Policy"]
+    },
+    "tc-googles-nano-banana-3-adds-layers-to-take-on-2026-12-08": {
+      "summary": "Google says the image model separates objects better than its predecessors, splits a picture into layers, and holds edits across many turns.",
+      "tags": ["Image Gen", "Model Release", "Google"]
+    },
+    "tc-nori-launches-an-ai-agent-to-help-families-2026-12-08": {
+      "summary": "SuperNori plans meals, orders groceries, makes phone calls and organizes family documents for a household.",
+      "tags": ["Agents", "Launch"]
+    },
+    "tc-nothings-199-notetaking-earbuds-is-the-companys-2026-12-08": {
+      "summary": "Nothing picked earbuds as the form factor for meeting notetaking because people already carry them.",
+      "tags": ["Voice / Speech", "Launch"]
+    },
+    "tc-nvidia-keeps-finding-out-about-chip-diversion-2026-12-08": {
+      "summary": "Many senior Nvidia executives appear to have learned of the problems at Megaspeed from a New York Times report in October 2025.",
+      "tags": ["Nvidia"]
+    },
+    "hn-senators-at-jensen-huang-s-hearing-got-1-2m-in-2026-12-08": {
+      "summary": "IBTimes UK report tying Anthropic-linked campaign contributions to Senate Banking Committee members at the Nvidia CEO's hearing.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-ask-hn-is-ai-skill-irrelevant-2026-12-08": {
+      "summary": "An Ask HN thread questioning whether skill at using AI tools makes any real difference.",
+      "tags": ["LLM"]
+    },
+    "hn-on-donald-knuths-lecture-claude-and-the-art-of-2026-12-08": {
+      "summary": "A LessWrong post reflecting on Donald Knuth's lecture on Claude and The Art of Computer Programming.",
+      "tags": ["Anthropic", "Code Gen"]
+    },
+    "hn-what-ai-math-is-like-a-look-into-the-sub-n-log-2026-12-08": {
+      "summary": "Vitalik Buterin's blog essay walks through a sub-n-log-n multiplication algorithm to show what doing math with AI is like.",
+      "tags": ["Reasoning", "Deep Dive"]
+    },
+    "hn-the-flattening-of-culture-enters-the-a-i-era-2026-12-08": {
+      "summary": "A New Yorker Infinite Scroll essay on cultural homogenization carrying over into the age of AI.",
+      "tags": ["Deep Dive"]
+    },
+    "hn-jeveration-a-frozen-vision-language-model-512-2026-12-08": {
+      "summary": "Research project page for a method that uses a frozen vision-language model to produce a 512 px image as a single decision.",
+      "tags": ["Image Gen", "Multimodal", "Paper"]
+    },
+    "hn-state-of-ai-2026-by-openrouter-2026-12-08": {
+      "summary": "OpenRouter's annual State of AI report, published on the model routing platform's own site.",
+      "tags": ["LLM", "Deep Dive"]
+    },
+    "hn-anthropic-makes-first-payment-in-record-1-1b-2026-12-08": {
+      "summary": "The Independent reports on the settlement in a lawsuit involving Bloomsbury, the Harry Potter publisher.",
+      "tags": ["Anthropic", "Legal"]
+    },
+    "hn-local-llm-development-is-here-2026-12-08": {
+      "summary": "A Klabbet blog post asking whether writing software with local LLMs has become practical.",
+      "tags": ["Local LLM", "Code Gen"]
+    },
+    "hn-nyc-schools-shut-off-ai-features-in-google-2026-12-08": {
+      "summary": "The City Reporter covers New York City public schools disabling AI features in Google Search, a story that also involves Google Classroom.",
+      "tags": ["Google", "Policy"]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ruflo",
+  "kind": "repo",
+  "title": "ruvnet/ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "source_url": "https://github.com/ruvnet/ruflo",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Framework",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/ruvnet.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Ruflo is a TypeScript meta-harness that installs agents, hooks, memory and an MCP server into a project so Claude Code, Codex and other MCP clients can run multi-agent swarms.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The CLI init adds around 98 agents, 60+ commands, 30 skills, hooks and a daemon; a lighter Claude Code plugin route adds no files to the project.",
+        "Ships a Mission Control console inside Claude Code for monitoring runs, token use and cost, with permission levels for what Claude may operate.",
+        "Memory uses an HNSW-indexed vector store, with plugins for RAG, knowledge graphs and saving state across sessions.",
+        "A plugin marketplace covers testing, security scanning, cost tracking, federation between machines and local models.",
+        "An opt-in phone connector pairs a mobile app over LAN or Tailscale, read-only unless enabled for full access."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx ruflo@latest init"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Release verification keeps failing: witness manifests report missing signatures and source drift across platforms.",
+          "url": "https://github.com/ruvnet/ruflo/issues/3189"
+        },
+        {
+          "text": "Packaging lags, with the alpha dist-tag several versions behind latest.",
+          "url": "https://github.com/ruvnet/ruflo/issues/5114"
+        },
+        {
+          "text": "The alpha CLI can time out on a cold npx cache.",
+          "url": "https://github.com/ruvnet/ruflo/issues/3154"
+        },
+        {
+          "text": "Some users still cannot get v3 to carry out actual work.",
+          "url": "https://github.com/ruvnet/ruflo/issues/958"
+        },
+        {
+          "text": "An embeddings upgrade to the newer ruvector packages is being tracked.",
+          "url": "https://github.com/ruvnet/ruflo/issues/2036"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ruflo-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "stars": 83339,
+    "forks": 9853,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2025-06-02",
+    "contributors": 110,
+    "last_release": {
+      "tag": "v3.85.1",
+      "published_on": "2026-12-08"
+    },
+    "open_issues": 308,
+    "stars_gained": 222
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

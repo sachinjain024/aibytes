@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "slug": "ph-gemini-4-live-live-translate",
+  "kind": "launch",
+  "title": "Gemini 4 Live & Live Translate",
+  "url": "https://www.producthunt.com/products/gemini-6",
+  "source_url": "https://www.producthunt.com/products/gemini-6",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Voice / Speech",
+    "Model Release",
+    "Google",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/cbbd23c6-d5c9-4b6e-98f3-658bb65f4598.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Google shipped two real-time audio models: Gemini 4 Live for spoken conversation and tasks, and Gemini 4 Live Translate for speech translation as people talk.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Gemini 4 Live answers in 0.39 seconds, which Google puts at more than three times faster than Gemini 3.8 Live.",
+        "Developers can set thinking levels per turn; at high thinking it scores 79.6% on Tau Voice v2, against 65.1% before, on Google's own evaluation.",
+        "Tool calls run in the background, so the model acknowledges the user and finishes multi-step work in parallel.",
+        "A preview mode watches a live camera or screen feed and speaks up when the scene changes.",
+        "Live Translate starts in under two seconds, handles pairs like English and Hindi better, and reduces echo so it does not re-translate itself."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Builders of voice agents, live translation or camera-based assistants, via preview access in AI Studio, Antigravity and the Gemini Live API; consumers get it in the Gemini app, Search Live and Translate."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Gemini 4 Live & Live Translate on Product Hunt",
+      "url": "https://www.producthunt.com/products/gemini-6"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-gemini-4-live-live-translate-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "upvotes": 232,
+    "comments": 6
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z"
+}

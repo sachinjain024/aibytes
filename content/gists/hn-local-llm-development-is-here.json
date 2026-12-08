@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-local-llm-development-is-here",
+  "kind": "hn",
+  "title": "Local LLM Development is here?",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "source_url": "https://news.ycombinator.com/item?id=50806994",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Local LLM",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A developer ran the same work task through Copilot's GPT routing and a local Qwen4 35B A3B, and found the local model viable but weaker at inferring unstated requirements.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Qwen4 produced a plan faster and nearly as good, but left out security checks GPT included.",
+        "Implementation took longer with Qwen4 because it needed more correction rounds, not because it generated slower.",
+        "Copilot Review found two security issues in the Qwen4 code and none in GPT's, with a caveat about reviewer bias.",
+        "The author suggests planning with a frontier model and implementing locally to cut token spend."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether frontier models are worth it: one says developer time outweighs token costs, a reply says most tasks never need them.",
+          "url": "https://news.ycombinator.com/item?id=50807306"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reader works out that the author's $6000 laptop buys years of a Claude subscription, so local is not cheaper.",
+          "url": "https://news.ycombinator.com/item?id=50813525"
+        },
+        {
+          "stance": "agreed",
+          "text": "Several report recent Qwen models running well enough for daily coding on their own hardware.",
+          "url": "https://news.ycombinator.com/item?id=50813167"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers with modest laptops say the hardware others call old is often a repurposed high-VRAM gaming machine.",
+          "url": "https://news.ycombinator.com/item?id=50812915"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "role": "discussion",
+      "title": "Local LLM Development is here?",
+      "url": "https://news.ycombinator.com/item?id=50806994"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-local-llm-development-is-here-2026-12-08",
+      "edition_date": "2026-12-08"
+    }
+  ],
+  "created_at": "2026-12-08T20:19:31Z",
+  "updated_at": "2026-12-08T20:19:31Z",
+  "stats": {
+    "points": 123,
+    "comments": 164,
+    "submitted_by": "mpweiher",
+    "posted_at": "2026-12-08T11:43:29Z"
+  },
+  "stats_as_of": "2026-12-08T20:17:19Z",
+  "front_page": true
+}

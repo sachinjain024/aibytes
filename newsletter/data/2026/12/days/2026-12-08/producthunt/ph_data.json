@@ -1,0 +1,673 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-08",
+  "window": {
+    "postedAfter": "2026-12-07T00:00:00Z",
+    "postedBefore": "2026-12-09T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 76,
+  "posts": [
+    {
+      "id": "1347360",
+      "name": "Evals by Agnost AI",
+      "tagline": "Self-maintaining evals for your AI agents",
+      "description": "Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves.",
+      "slug": "evals-by-agnost-ai",
+      "votesCount": 301,
+      "commentsCount": 31,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/NIMBDT3YEHCQK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-08T08:01:00Z",
+      "createdAt": "2026-12-08T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/28b9d1f0-7e41-46c6-ae51-28165dd3e8c8/ce43d26d448591dc457d7f6e3e7c2c9425cd97c0746bf1d0fb7b2a09d34193fa.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/0fd61edb-4cd2-4e58-9606-a18961c25658/db046ee878559043dd4141ab832253e5daa8509f4d9f7aa478ab30e586c19f15.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/286882c6-406a-4411-8153-4c3bf0fa7ad6/d62152294825a4c54b3397a50658e63de02c005beba33bee70fbae0adee34541.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/6402fa7a-ebd8-42a3-b4aa-9eac9921d134/0b1d890a6bfdb2fbe7a0671f4d00d46d3c318cb29e968802234c57c6c3e1e382.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/997b3f3b-2ac1-48ad-93f0-4735699655d9/68abef91d5119ca2ed4a43b6d3841aac5994640ca9d0624e35f2bb5912f78e1e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3218056d-fd11-4761-b07d-1057a3b3963d/2d03de3d9bad72264cdc5d772a8572dadc79ff2a8d5a4a1ec75885f2a3eae468.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/9f991591-3211-42de-bdf1-a08727829152/d4c92e4f93f1a3550fa1b79153233893179338a5607d2b2393a81e071334a666.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e6c354e7-405b-4552-b895-2c2a76c4167b/339536d77820f81f3f3a405e83a88760526c33e0d33f24c3edc3dfec6f8ba55e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/fd1521d4-6a4e-4775-bb80-3e0c1a56b563/2f70a19324a21c1a09133233a20b5548e0061621c508d476b61830d4a9d6a72b.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3037c63e-804a-48d4-b4b4-6fc3cd52ef1d/babd90f22a6434b109e3a0a447457da878b83e0bda99ba0ecd93e52a7756a9be.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/a6ce5420-a847-4265-9429-71959b113115/f0b90cf17125740da88b2e41a5170c0dbe51aad89a394f7c037ba1100fde375c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/7b54cb65-c0d9-4b5f-a471-9b48ac5b8d1b.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/PWdPsX3H70E"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/52NHQC7L2D4GPY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/NIMBDT3YEHCQK3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/GW4RJZ4XK5Q2AK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Analytics",
+            "slug": "analytics"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Parth Ajmera",
+          "username": "prrthh132",
+          "headline": "Co-Founder Agnost AI(YC S26)",
+          "url": "https://www.producthunt.com/@prrthh132?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Shubham",
+          "username": "shubhampalriwala",
+          "headline": "CEO Agnost AI (YC S26)",
+          "url": "https://www.producthunt.com/@shubhampalriwala?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Garry Tan",
+        "username": "garrytan",
+        "headline": "President & CEO, Y Combinator",
+        "url": "https://www.producthunt.com/@garrytan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1341842",
+      "name": "Featurebase",
+      "tagline": "All your customer-facing tools in one place",
+      "description": "Your support, docs, and feedback, finally in one app. Built for modern software teams. Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill. Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data. Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start \ud83d\udcab",
+      "slug": "featurebase-3",
+      "votesCount": 279,
+      "commentsCount": 86,
+      "reviewsRating": 5.0,
+      "reviewsCount": 23,
+      "dailyRank": 1,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/G2VXGOS5L3NIUJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-07T08:01:00Z",
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/24d110ef-3a61-4027-8e14-a75a1d418bd8.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/10f202a6-a54e-43f2-b31b-675d51a09a03/8a2ae765d91af6952bb0d6036cc6b85709808b4ece962b6ba2f3b8c82c164065.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/5eabce2a-1ab7-4f3b-a6d6-85d7592a85c6/e2e08e93adee4c18af4e64d9734ef9a3b32a14a19b5c5faad16c46d9c5406fa4.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3a96fd90-b85d-4a4d-a50d-797b2c13815f/178935e749279b0807c13f0294954b218a998dc4f1a84d2f9658425abd9ea9ac.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b187a955-a9e0-4ec3-8d5b-63457a63a5cb/ea2c4b700d200020de83ddfaef807537905c387bd643bc307d954df0931e74fb.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/7c09d4ac-e3e6-4bae-96ea-6c8bfb78ee8f/92bce30c19962a30fd7a319146b4f2b9e6a1aa5449f3315104a14106efe29609.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/ecb1ae64-41ca-4e85-bcad-361fac464dab/bbb6a51f07178aa3c4f41f34685189753c55cbc62bacbdfa9c1d016dc4c8ab68.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/f78b2942-d90c-4dec-9677-b14829d08ffc.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/k8waeTE8YOo?si=rtBNoVCBEPSTot5j"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/G2VXGOS5L3NIUJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/JMIUBPHBBNUN76?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/MROD54GZHOPKDN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Reddit",
+          "url": "https://www.producthunt.com/r/WZE3YOAKAOBXFC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.producthunt.com/r/VVD4CPJYFFKB5R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/YZLE3DUGTIYHG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/KL63FJ3VXUHXCN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/RTAH2F3DWDH2PZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Customer Success",
+            "slug": "customer-success"
+          },
+          {
+            "name": "Customer Communication",
+            "slug": "customer-communication"
+          },
+          {
+            "name": "SaaS",
+            "slug": "saas"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Robi Rohumaa",
+          "username": "rohukas",
+          "headline": "Co-founder @ Featurebase",
+          "url": "https://www.producthunt.com/@rohukas?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "rohukas"
+        }
+      ],
+      "user": {
+        "name": "Bruno Hiis",
+        "username": "bruno_hiis",
+        "headline": "Co-founder @ Featurebase",
+        "url": "https://www.producthunt.com/@bruno_hiis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1336386",
+      "name": "Human Context MCP",
+      "tagline": "Insights & icebreakers for every contact from Socialprofiler",
+      "description": "Your CRM know names and titles. Socialprofiler helps AI agents understand the people behind them. Enrich contacts with executive summaries, icebreakers, topics to avoid, common ground and potential red flags. Personalize outreach using social context from Instagram, Facebook, TikTok and X inside ChatGPT, Claude and any MCP-compatible agents and CRM workflows. Find people by name, job, username or U.S. phone; discover hidden truths in our interactive deep dives.",
+      "slug": "human-context-mcp",
+      "votesCount": 244,
+      "commentsCount": 52,
+      "reviewsRating": 5.0,
+      "reviewsCount": 3,
+      "dailyRank": 2,
+      "weeklyRank": 3,
+      "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/E43OCWRSEMP5NI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-07T08:01:00Z",
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/f90a7d28-9ba3-4ef8-871c-c80f04d6bb07.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/25728793-89d6-4a0a-9837-71938ede61fe.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d32b84c2-dbe4-48ec-bd3f-b904c37b8ad1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/29d77efd-e59a-423e-a072-279d82a32c0c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/980a18a8-749e-40fe-8a46-5f11a6925b9c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3ef09a00-b2c1-409d-9bc8-9db651f45a01.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/5e68b344-b002-4148-9ecf-203fcdb72535.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/47497ff6-d202-4442-bb81-958d8061938a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e781ec96-2a86-4396-bd47-2f4d2c39b166.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d79173ed-a7fa-4833-ac3b-e1ca58933148.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/E43OCWRSEMP5NI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/B6YQ2XXPM5MWDB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Email",
+            "slug": "email"
+          },
+          {
+            "name": "Sales",
+            "slug": "sales"
+          },
+          {
+            "name": "Meetings",
+            "slug": "meetings"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Artem Korolev",
+          "username": "korolevart",
+          "headline": "Cross-network intelligence",
+          "url": "https://www.producthunt.com/@korolevart?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Chris Messina",
+        "username": "chrismessina",
+        "headline": "\ud83c\udfc6 #1 Hunter!",
+        "url": "https://www.producthunt.com/@chrismessina?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1340596",
+      "name": "Gemini 4 Live & Live Translate",
+      "tagline": "Faster live voice AI and speech translation in 70+ languages",
+      "description": "Gemini 4 Live is Google's real-time voice model for conversations and tasks. Per Google, it responds in 0.39 seconds and scores 79.6% on Tau Voice v2, up from 65.1%. Gemini 4 Live Translate starts translating in under two seconds. Both cover 70+ languages and 2,000+ voices, and reach the Gemini app, Google Translate, Search Live, and, in preview, the Gemini Live API and AI Studio.",
+      "slug": "gemini-4-live-live-translate",
+      "votesCount": 232,
+      "commentsCount": 6,
+      "reviewsRating": 4.89,
+      "reviewsCount": 191,
+      "dailyRank": 3,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/ZDXAUDWZT7OAIJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-07T08:01:00Z",
+      "createdAt": "2026-12-07T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/cbbd23c6-d5c9-4b6e-98f3-658bb65f4598.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/342437b0-89c8-48dc-9e31-1d28858f9026.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/c0decea7-34d9-4ee0-b0de-75fb347f4294.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0b04aafe-b975-48fc-a721-27035d19ebb3.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/22fdaa99-b6d8-404b-8451-4413b5b55ef6.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/67361085-1ea3-4ea5-a053-a4e690064eae.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d2f31e59-6311-4e7c-9efc-5a26068eef80.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bfaf67aa-9713-4f39-ba0f-d409123fb824.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/dbb5d4db-5c18-4371-8fb2-d0f0a5a241e9.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/081ea694-5773-418f-9e24-596aaf4eb2a5.webp?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/ZDXAUDWZT7OAIJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1343924",
+      "name": "Concourse",
+      "tagline": "Build proactive finance AI agents on your data",
+      "description": "Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source.",
+      "slug": "concourse-3",
+      "votesCount": 229,
+      "commentsCount": 37,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/SJKP25JOXI4LYU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-08T08:01:00Z",
+      "createdAt": "2026-12-08T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/56ca472e-37d4-4f1c-9068-19e92e59f570.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/2bf58f8f-6107-4135-a12a-f5dd16fb009f/bfdef3efc05db1418945c60b55de9b129171c937161941a372e5423e370482e3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/924326bb-3fc0-4d39-a3b0-9c4026961fce/be08c59d48dba00a74d8ce9224abeace5e383e51600d16d9e70e17e1f7c74fe1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b95b0209-a7f7-456f-a260-b482bc854157/347f47d8187e9015cae7c5d818f36febcc16904520a6fdbc73246fc8c83f0041.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/f816f68f-2e2d-4c0e-b97e-02c169aae6b1/8844957c238754f3a36c6d744f0c8c1ae7eaf5971e0daf3c9078fa848a2542c8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1b8debec-f698-4226-8f76-78374117e47e/34ac900827c6319ac9c0a6e6387dbddd54fac5f64f1a873b23e3ba52a4fc92ba.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/a83d7071-9e5f-4467-8de5-d53af88874bb/3015abe0424f28007baa823a46f259f29a7e38517d4a304ba01c30665294c0a1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/05d2f96c-500d-4a5c-a791-c329be5d5f5e/ffa8c1edcdb12f8c9e57a6c93209c0b842fa4221a29bbac7a73475a39b6953ff.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/2e80a9a3-1563-41d0-bc0f-981ad0796018.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/Uc5V8buLzgM"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/SJKP25JOXI4LYU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/HNYYDNI426W7O4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/DZEXXL5MBVIYBC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Finance",
+            "slug": "finance"
+          },
+          {
+            "name": "Accounting",
+            "slug": "accounting"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Rohan Chaubey",
+          "username": "rohanrecommends",
+          "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+          "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "RohanRecommends"
+        }
+      ],
+      "user": {
+        "name": "Garry Tan",
+        "username": "garrytan",
+        "headline": "President & CEO, Y Combinator",
+        "url": "https://www.producthunt.com/@garrytan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}
