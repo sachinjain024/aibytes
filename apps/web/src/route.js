@@ -1,6 +1,11 @@
 // The app's URLs, as pure functions so `node --test` can check them without a
 // browser. Vite's base is "/", so a pathname maps straight onto a route.
 //
+// Every page is a directory with an index.html, so GitHub Pages serves it at
+// the trailing-slash address and 301s the bare one there. The helpers below
+// return the trailing-slash form, so canonicals, the sitemap and links name
+// the address that answers 200 (AIB-171i). parseRoute accepts both.
+//
 //   /                    the latest edition
 //   /2026-10-07          that edition (a real page at build time, see vite.config.js)
 //   /weekly              the weekly issue archive
@@ -57,23 +62,23 @@ export function gistParam(search) {
 }
 
 export function editionPath(date) {
-  return "/" + date;
+  return "/" + date + "/";
 }
 
 export function privacyPath() {
-  return "/privacy";
+  return "/privacy/";
 }
 
 export function onboardingPath() {
-  return "/extension-onboarding";
+  return "/extension-onboarding/";
 }
 
 export function savedPath() {
-  return "/saved";
+  return "/saved/";
 }
 
 export function gistPath(slug) {
-  return "/gists/" + slug;
+  return "/gists/" + slug + "/";
 }
 
 export function gistUrl(slug) {
@@ -81,7 +86,7 @@ export function gistUrl(slug) {
 }
 
 export function weeklyPath(slug) {
-  return slug ? "/weekly/" + slug : "/weekly";
+  return slug ? "/weekly/" + slug + "/" : "/weekly/";
 }
 
 export function weeklyUrl(slug) {

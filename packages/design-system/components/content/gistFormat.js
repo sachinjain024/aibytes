@@ -57,10 +57,10 @@ export function linkLabel(link) {
 /** Where an appearance links, and what it is called. */
 export function appearanceLink(appearance) {
   if (appearance.edition_date) {
-    return { href: "/" + appearance.edition_date, label: dayLabel(appearance.edition_date + "T00:00:00Z", "UTC") };
+    return { href: "/" + appearance.edition_date + "/", label: dayLabel(appearance.edition_date + "T00:00:00Z", "UTC") };
   }
   const number = /^issue-(\d+)$/.exec(appearance.issue_slug || "");
-  return { href: "/weekly/" + appearance.issue_slug, label: number ? "Issue " + number[1] : appearance.issue_slug };
+  return { href: "/weekly/" + appearance.issue_slug + "/", label: number ? "Issue " + number[1] : appearance.issue_slug };
 }
 
 const STANCES = { agreed: "Agreed", disputed: "Disputed", counterpoint: "Counterpoint", theme: "Theme" };

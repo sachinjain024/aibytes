@@ -61,7 +61,7 @@ test("a full gist's page holds its text, its head and its structured data, with 
   assert.match(page, /<h1[^>]*>Gist full-one<\/h1>/);
   assert.match(page, /One point for full-one\./);
   assert.match(page, /<title>Gist full-one · aiBytes_<\/title>/);
-  assert.match(page, /<link rel="canonical" href="https:\/\/aibytes\.io\/gists\/full-one" \/>/);
+  assert.match(page, /<link rel="canonical" href="https:\/\/aibytes\.io\/gists\/full-one\/" \/>/);
   assert.match(page, /application\/ld\+json/);
   assert.doesNotMatch(page, /name="robots"/);
   assert.match(page, /<div id="root"><div class="app-shell redesign"/);
@@ -69,7 +69,7 @@ test("a full gist's page holds its text, its head and its structured data, with 
 
 test("the page links back and offers more from the same edition, not the gist's own item or a hidden one", () => {
   const page = read("gists", "full-one", "index.html");
-  assert.match(page, /href="\/2026-08-27">← Back to Thu, Aug 27</);
+  assert.match(page, /href="\/2026-08-27\/">← Back to Thu, Aug 27</);
   assert.match(page, /More from Thu, Aug 27/);
   assert.match(page, /Item other/);
   assert.match(page, /Item more/);
@@ -125,16 +125,32 @@ test("a hidden gist has no page", () => {
 
 test("the sitemap lists the full gist and the edition, not the brief or hidden one", () => {
   const xml = read("sitemap.xml");
-  assert.match(xml, /<loc>https:\/\/aibytes\.io\/gists\/full-one<\/loc><lastmod>2026-08-28<\/lastmod>/);
-  assert.match(xml, /<loc>https:\/\/aibytes\.io\/2026-08-27<\/loc>/);
+  assert.match(xml, /<loc>https:\/\/aibytes\.io\/gists\/full-one\/<\/loc><lastmod>2026-08-28<\/lastmod>/);
+  assert.match(xml, /<loc>https:\/\/aibytes\.io\/2026-08-27\/<\/loc>/);
   assert.match(xml, /<loc>https:\/\/aibytes\.io\/<\/loc>/);
   assert.doesNotMatch(xml, /brief-one|hidden-one|saved|privacy/);
+});
+
+// GitHub Pages serves a directory's index.html at the trailing-slash address and
+// 301s the bare one, so a sitemap address without the slash is a redirect (AIB-171i).
+test("every sitemap address is a built page at its trailing-slash URL, and a page's canonical is that URL", () => {
+  const locs = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  assert.ok(locs.length > 3);
+  for (const loc of locs) {
+    const { origin, pathname } = new URL(loc);
+    assert.equal(origin, "https://aibytes.io", loc);
+    assert.ok(pathname.endsWith("/"), loc + " has no trailing slash");
+    const file = path.join(out, ...pathname.split("/").filter(Boolean), "index.html");
+    assert.ok(existsSync(file), loc + " has no index.html in dist/");
+    const canonical = /<link rel="canonical" href="([^"]+)"/.exec(readFileSync(file, "utf8"));
+    if (canonical) assert.equal(canonical[1], loc, loc + "'s canonical");
+  }
 });
 
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {
   const page = read("extension-onboarding", "index.html");
   assert.match(page, /<meta name="robots" content="noindex" \/>/);
-  assert.match(page, /<link rel="canonical" href="https:\/\/aibytes\.io\/extension-onboarding" \/>/);
+  assert.match(page, /<link rel="canonical" href="https:\/\/aibytes\.io\/extension-onboarding\/" \/>/);
   assert.doesNotMatch(read("sitemap.xml"), /extension-onboarding/);
 });
 

@@ -172,9 +172,9 @@ test('an X post draws the post and its counts, with no summary', () => {
 test('Appeared in lists each edition and issue as a link', () => {
   const html = render(hn);
   assert.match(html, /<h3>Appeared in<\/h3>/);
-  assert.match(html, /<a href="\/2026-11-05">5 Nov 2026<\/a>/);
-  assert.match(html, /<a href="\/weekly\/issue-9">Issue 9<\/a>/);
-  assert.deepEqual(appearanceLink({ item_id: 'a', edition_date: '2026-11-05' }), { href: '/2026-11-05', label: '5 Nov 2026' });
+  assert.match(html, /<a href="\/2026-11-05\/">5 Nov 2026<\/a>/);
+  assert.match(html, /<a href="\/weekly\/issue-9\/">Issue 9<\/a>/);
+  assert.deepEqual(appearanceLink({ item_id: 'a', edition_date: '2026-11-05' }), { href: '/2026-11-05/', label: '5 Nov 2026' });
   assert.match(render(hn, { appearanceHref: (a) => '/x/' + (a.edition_date || a.issue_slug) }), /<a href="\/x\/2026-11-05">/);
 });
 test('the actions slot comes last, and is absent when not given', () => {

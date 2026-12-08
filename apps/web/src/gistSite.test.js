@@ -28,8 +28,8 @@ test("more from is empty when the edition or issue could not be loaded", () => {
 });
 
 test("the back link names the first appearance", () => {
-  assert.deepEqual(backLink({ appearances: [{ item_id: "a", edition_date: "2026-08-27" }] }), { href: "/2026-08-27", label: "Thu, Aug 27" });
-  assert.deepEqual(backLink({ appearances: [{ item_id: "a", issue_slug: "issue-9" }] }), { href: "/weekly/issue-9", label: "Issue 9" });
+  assert.deepEqual(backLink({ appearances: [{ item_id: "a", edition_date: "2026-08-27" }] }), { href: "/2026-08-27/", label: "Thu, Aug 27" });
+  assert.deepEqual(backLink({ appearances: [{ item_id: "a", issue_slug: "issue-9" }] }), { href: "/weekly/issue-9/", label: "Issue 9" });
   assert.equal(backLink({ appearances: [] }), null);
 });
 
@@ -42,8 +42,8 @@ const SITE = {
 test("the sitemap lists the index pages, editions, issues and full gists, and nothing else", () => {
   const urls = siteEntries(SITE).map((e) => e.loc);
   assert.deepEqual(urls, [
-    "https://aibytes.io/", "https://aibytes.io/weekly", "https://aibytes.io/2026-08-28", "https://aibytes.io/2026-08-27",
-    "https://aibytes.io/weekly/issue-9", "https://aibytes.io/gists/full-one",
+    "https://aibytes.io/", "https://aibytes.io/weekly/", "https://aibytes.io/2026-08-28/", "https://aibytes.io/2026-08-27/",
+    "https://aibytes.io/weekly/issue-9/", "https://aibytes.io/gists/full-one/",
   ]);
   assert.ok(!urls.some((u) => /brief-one|x-one|saved|privacy/.test(u)));
 });
@@ -51,10 +51,10 @@ test("the sitemap lists the index pages, editions, issues and full gists, and no
 test("lastmod comes from the source's own date", () => {
   const by = Object.fromEntries(siteEntries(SITE).map((e) => [e.loc.replace("https://aibytes.io", "") || "/", e.lastmod]));
   assert.equal(by["/"], "2026-08-28");
-  assert.equal(by["/weekly"], "2026-08-24");
-  assert.equal(by["/2026-08-27"], "2026-08-27");
-  assert.equal(by["/weekly/issue-9"], "2026-08-24");
-  assert.equal(by["/gists/full-one"], "2026-08-28");
+  assert.equal(by["/weekly/"], "2026-08-24");
+  assert.equal(by["/2026-08-27/"], "2026-08-27");
+  assert.equal(by["/weekly/issue-9/"], "2026-08-24");
+  assert.equal(by["/gists/full-one/"], "2026-08-28");
 });
 
 test("sitemap XML is escaped and well formed", () => {

@@ -32,7 +32,7 @@ export interface GistViewProps {
   gist: Gist;
   /** "panel" draws the title as an h2; "page" draws it as the page's one h1, in larger type */
   as?: "panel" | "page";
-  /** where an "Appeared in" link goes; the default is /<date> for an edition and /weekly/<issue> for an issue */
+  /** where an "Appeared in" link goes; the default is /<date>/ for an edition and /weekly/<issue>/ for an issue, the trailing-slash addresses GitHub Pages serves without a redirect */
   appearanceHref?: (appearance: { item_id: string; edition_date?: string; issue_slug?: string }) => string;
   /** rendered last: the save control and reactions (the app owns what they do) */
   actions?: React.ReactNode;

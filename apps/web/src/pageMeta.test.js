@@ -22,8 +22,8 @@ test("an issue page carries its own title, description and canonical URL", () =>
   const html = withHead(SHELL, weeklyIssueHead(ENTRY));
   assert.match(html, /<title>aiBytes_ #16: 🪤 A backdoored Claude Code extension &amp; Anthropic's &quot;S-1&quot;<\/title>/);
   assert.match(html, /<meta name="description" content="Plus Google's Genie 4 &lt;world model&gt;\." \/>/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/weekly\/issue-16" \/>/);
-  assert.match(html, /<meta property="og:url" content="https:\/\/aibytes\.io\/weekly\/issue-16" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/weekly\/issue-16\/" \/>/);
+  assert.match(html, /<meta property="og:url" content="https:\/\/aibytes\.io\/weekly\/issue-16\/" \/>/);
   assert.equal(html.match(/<title>/g).length, 1);
   assert.equal(html.match(/name="description"/g).length, 1);
 });
@@ -39,11 +39,11 @@ test("an issue with no description still gets one", () => {
 });
 
 test("the archive is canonical at /weekly", () => {
-  assert.equal(WEEKLY_ARCHIVE_HEAD.url, "https://aibytes.io/weekly");
+  assert.equal(WEEKLY_ARCHIVE_HEAD.url, "https://aibytes.io/weekly/");
 });
 
 test("a $ in the title is kept literally, not read as a replacement pattern", () => {
-  const html = withHead(SHELL, { title: "Costs $& more", description: "d", url: "https://aibytes.io/weekly" });
+  const html = withHead(SHELL, { title: "Costs $& more", description: "d", url: "https://aibytes.io/weekly/" });
   assert.match(html, /<title>Costs \$&amp; more<\/title>/);
 });
 
@@ -62,14 +62,14 @@ test("a page without robots gets no robots tag", () => {
 test("the onboarding page is titled, canonical at /extension-onboarding, and noindex", () => {
   const html = withHead(SHELL, ONBOARDING_HEAD);
   assert.match(html, /<title>aiBytes_ · Chrome extension<\/title>/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/extension-onboarding" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/extension-onboarding\/" \/>/);
   assert.match(html, /<meta name="robots" content="noindex" \/>/);
 });
 
 test("the privacy page is titled, canonical at /privacy, and indexable", () => {
   const html = withHead(SHELL, PRIVACY_HEAD);
   assert.match(html, /<title>aiBytes_ · Privacy<\/title>/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/privacy" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/privacy\/" \/>/);
   assert.doesNotMatch(html, /name="robots"/);
 });
 
@@ -84,14 +84,14 @@ const GIST = {
 test("a full gist page is titled, described, canonical and indexable", () => {
   const head = gistHead(GIST);
   assert.equal(head.title, "Show HN: TinyEval – an eval harness in one file · aiBytes_");
-  assert.equal(head.url, "https://aibytes.io/gists/hn-show-hn-tinyeval");
+  assert.equal(head.url, "https://aibytes.io/gists/hn-show-hn-tinyeval/");
   assert.equal(head.robots, undefined);
   assert.ok(head.description.length <= 156);
   assert.ok(head.description.endsWith("…"));
   assert.ok(LEDE.startsWith(head.description.slice(0, -1).trimEnd()));
   const html = withHead(SHELL, head);
   assert.doesNotMatch(html, /name="robots"/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/gists\/hn-show-hn-tinyeval" \/>/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/gists\/hn-show-hn-tinyeval\/" \/>/);
   assert.match(html, /<meta name="twitter:card" content="summary" \/>/);
 });
 
