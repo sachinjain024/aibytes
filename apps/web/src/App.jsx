@@ -825,8 +825,8 @@ function SavedApp({ saves: store, location, navigate, theme, onToggleTheme }) {
 }
 
 // /privacy: what saving and signing in keep, and where (AIB-75v T11). Its facts
-// were checked against the built site: no cookies of the site's own, fonts from
-// Google Fonts, item images from the sites they belong to. Analytics is Umami
+// were checked against the built site: no cookies of the site's own, fonts served
+// by the site itself (AIB-171i), item images from the sites they belong to. Analytics is Umami
 // Cloud (AIB-145y T3); its fields were checked against Umami's "Metric
 // definitions" and privacy pages on 12 Nov 2026. Change them only with the
 // site; Google's sign-in consent screen links here.
@@ -857,9 +857,9 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
         <p>Last changed 27 November 2026.</p>
 
         <h2 className="ldg-section-h">Reading</h2>
-        <p>aiBytes_ sets no cookies. The site is hosted on GitHub Pages; its fonts come from Google Fonts, and item
-          images from the sites they belong to, such as GitHub, TechCrunch and Product Hunt. Like any web request,
-          those services see your IP address and browser.</p>
+        <p>aiBytes_ sets no cookies. The site and its fonts are hosted on GitHub Pages, and item images come from
+          the sites they belong to, such as GitHub, TechCrunch and Product Hunt. Like any web request, those
+          services see your IP address and browser.</p>
 
         <h2 className="ldg-section-h">Analytics</h2>
         <p>To see which pages are read and where readers come from, aiBytes_ uses <a href="https://umami.is">Umami</a>,
@@ -910,7 +910,6 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
           <li><strong>GitHub</strong> (GitHub Pages): hosts the site, so it sees each request.</li>
           <li><strong>Google Cloud</strong> (Firebase Authentication, Cloud Firestore, Cloud Functions): signs you
             in, stores your saves and newsletter choice, and reports a failed newsletter sign-up.</li>
-          <li><strong>Google Fonts</strong>: serves the site&apos;s fonts.</li>
           <li><strong>Umami</strong>: analytics, as described above.</li>
           <li><strong>Substack</strong>: sends the newsletter, if you subscribe.</li>
           <li><strong>Slack</strong>: receives the alert when a newsletter sign-up fails, with your email, so you

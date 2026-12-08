@@ -73,7 +73,12 @@ test("the app never identifies a reader to the analytics tool", () => {
 
 test("/privacy lists every service that handles reader data", () => {
   const section = app.slice(app.indexOf("Services that handle your data"), app.indexOf(">Questions<"));
-  for (const name of ["GitHub", "Google Cloud", "Google Fonts", "Umami", "Substack", "Slack"]) {
+  for (const name of ["GitHub", "Google Cloud", "Umami", "Substack", "Slack"]) {
     assert.match(section, new RegExp(`<strong>${name}</strong>`), name);
   }
+});
+
+test("/privacy no longer names Google Fonts: the site serves its own fonts (AIB-171i)", () => {
+  const page = app.slice(app.indexOf(">Reading<"), app.indexOf(">Questions<"));
+  assert.doesNotMatch(page, /Google Fonts/);
 });

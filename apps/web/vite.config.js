@@ -188,7 +188,44 @@ function homePage() {
   };
 }
 
+// Ledger's styles.css opens with a Google Fonts @import. The site serves the same
+// fonts itself (main.jsx imports them from @fontsource), so that line goes and
+// no request leaves for fonts (AIB-171i), as the extension already does.
+export const GOOGLE_FONTS_IMPORT = /@import\s+url\(\s*["']?https:\/\/fonts\.googleapis\.com\/[^)]*\)\s*;?/g;
+function selfHostedFonts() {
+  return {
+    name: "aibytes-self-hosted-fonts",
+    enforce: "pre",
+    transform(code, id) {
+      if (!id.split("?")[0].endsWith(".css")) return null;
+      const stripped = code.replace(GOOGLE_FONTS_IMPORT, "");
+      return stripped === code ? null : { code: stripped, map: null };
+    },
+  };
+}
+
+// The Latin files of the fonts every page paints with first, preloaded so they
+// arrive with the CSS rather than after it: text does not reflow when they swap
+// in (AIB-171i). Other weights and subsets load on demand by unicode-range.
+export const PRELOAD_FONTS = [/^inter-latin-400-normal-[\w-]+\.woff2$/, /^inter-latin-600-normal-[\w-]+\.woff2$/, /^bricolage-grotesque-latin-800-normal-[\w-]+\.woff2$/];
+function preloadFonts() {
+  return {
+    name: "aibytes-preload-fonts",
+    transformIndexHtml: {
+      order: "post",
+      handler(html, ctx) {
+        if (!ctx.bundle) return html;
+        const files = Object.keys(ctx.bundle).filter((name) => PRELOAD_FONTS.some((re) => re.test(path.basename(name))));
+        return {
+          html,
+          tags: files.map((file) => ({ tag: "link", attrs: { rel: "preload", as: "font", type: "font/woff2", href: BASE + file, crossorigin: "" }, injectTo: "head" })),
+        };
+      },
+    },
+  };
+}
+
 export default defineConfig({
   base: BASE,
-  plugins: [react(), content(), editionPages(), gistPages(), homePage()],
+  plugins: [selfHostedFonts(), preloadFonts(), react(), content(), editionPages(), gistPages(), homePage()],
 });

@@ -247,6 +247,24 @@ test("the sitemap holds only built, indexable pages, each once", () => {
   }
 });
 
+test("the site serves its own fonts: nothing built asks Google Fonts, and the CSS carries Inter and Bricolage (AIB-171i)", () => {
+  const assets = readdirSync(path.join(out, "assets"));
+  for (const name of assets.filter((n) => /\.(css|js)$/.test(n))) {
+    assert.doesNotMatch(readFileSync(path.join(out, "assets", name), "utf8"), /fonts\.googleapis\.com|fonts\.gstatic\.com/, name);
+  }
+  assert.doesNotMatch(read("index.html"), /fonts\.googleapis\.com/);
+  const css = assets.filter((n) => n.endsWith(".css")).map((n) => readFileSync(path.join(out, "assets", n), "utf8")).join("");
+  assert.match(css, /font-family:\s*['"]?Inter['"]?/);
+  assert.match(css, /font-family:\s*['"]?Bricolage Grotesque['"]?/);
+  assert.ok(assets.some((n) => /^inter-latin-400-normal.*\.woff2$/.test(n)), "Inter's Latin 400 ships");
+  // The first-paint fonts are preloaded on every page, built from the shell or not.
+  for (const page of [read("index.html"), read("2026-08-27", "index.html"), read("gists", "full-one", "index.html")]) {
+    const preloads = [...page.matchAll(/<link rel="preload" as="font" type="font\/woff2" href="\/assets\/([^"]+)" crossorigin="">/g)].map((m) => m[1]);
+    assert.equal(preloads.length, 3);
+    for (const file of preloads) assert.ok(assets.includes(file), file + " is built");
+  }
+});
+
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {
   const page = read("extension-onboarding", "index.html");
   assert.match(page, /<meta name="robots" content="noindex" \/>/);
