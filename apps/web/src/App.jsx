@@ -32,7 +32,7 @@ import { GistPage } from "./GistPage.jsx";
 import { FeedGistPanel } from "./FeedGistPanel.jsx";
 import { track } from "./analytics.js";
 import { focusMainAfterClose, isOpenCard, keepGist, planClose, planOpen, withoutGist } from "./gistPanel.js";
-import { gistHead, ONBOARDING_HEAD } from "./pageMeta.js";
+import { editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead } from "./pageMeta.js";
 import { failureReport, initialPrompt, promptReducer, shouldOpenPrompt } from "./newsletterPrompt.js";
 import { NEWSLETTER_PRIVACY, showSubscribeOptions } from "./subscribeOptions.js";
 import { extensionStatus, oneAtATime, reconcile } from "./extensionBridge.js";
@@ -664,8 +664,9 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const edition = useLoaded(loadEdition, ref, ref && ref.date);
 
   React.useEffect(() => {
-    document.title = ref ? `aiBytes_ · ${longDate(ref.date)}` : "aiBytes_";
-  }, [ref && ref.date]);
+    // The built page's title (pageMeta.js), so a crawler that runs the script sees the same one.
+    document.title = route.kind === "latest" ? HOME_HEAD.title : ref ? editionTitle(ref.date) : "aiBytes_";
+  }, [route.kind, ref && ref.date]);
 
   const older = ref && olderEdition(editions, ref.date);
   // Paging back or forward keeps the filters, as the edition bar does.
@@ -824,8 +825,8 @@ function SavedApp({ saves: store, location, navigate, theme, onToggleTheme }) {
 }
 
 // /privacy: what saving and signing in keep, and where (AIB-75v T11). Its facts
-// were checked against the built site: no cookies of the site's own, fonts from
-// Google Fonts, item images from the sites they belong to. Analytics is Umami
+// were checked against the built site: no cookies of the site's own, fonts served
+// by the site itself (AIB-171i), item images from the sites they belong to. Analytics is Umami
 // Cloud (AIB-145y T3); its fields were checked against Umami's "Metric
 // definitions" and privacy pages on 12 Nov 2026. Change them only with the
 // site; Google's sign-in consent screen links here.
@@ -846,19 +847,19 @@ function OnboardingApp({ navigate, theme, onToggleTheme }) {
 }
 
 function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
-  React.useEffect(() => { document.title = "aiBytes_ · Privacy"; }, []);
+  React.useEffect(() => { document.title = PRIVACY_HEAD.title; }, []);
   const contact = <a href={mailto(PRIVACY_EMAIL, "Privacy: aiBytes_")}>{PRIVACY_EMAIL}</a>;
   return (
     <FeedShell saves={saves} page="privacy" theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
       skipLabel="Skip to the privacy page" date={null} all={null}>
       {() => <article className="app-privacy">
         <h1 className="ldg-section-h">Privacy</h1>
-        <p>Last changed 27 November 2026.</p>
+        <p>Last changed 8 December 2026.</p>
 
         <h2 className="ldg-section-h">Reading</h2>
-        <p>aiBytes_ sets no cookies. The site is hosted on GitHub Pages; its fonts come from Google Fonts, and item
-          images from the sites they belong to, such as GitHub, TechCrunch and Product Hunt. Like any web request,
-          those services see your IP address and browser.</p>
+        <p>aiBytes_ sets no cookies. The site and its fonts are hosted on GitHub Pages, and item images come from
+          the sites they belong to, such as GitHub, TechCrunch and Product Hunt. Like any web request, those
+          services see your IP address and browser.</p>
 
         <h2 className="ldg-section-h">Analytics</h2>
         <p>To see which pages are read and where readers come from, aiBytes_ uses <a href="https://umami.is">Umami</a>,
@@ -909,7 +910,6 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
           <li><strong>GitHub</strong> (GitHub Pages): hosts the site, so it sees each request.</li>
           <li><strong>Google Cloud</strong> (Firebase Authentication, Cloud Firestore, Cloud Functions): signs you
             in, stores your saves and newsletter choice, and reports a failed newsletter sign-up.</li>
-          <li><strong>Google Fonts</strong>: serves the site&apos;s fonts.</li>
           <li><strong>Umami</strong>: analytics, as described above.</li>
           <li><strong>Substack</strong>: sends the newsletter, if you subscribe.</li>
           <li><strong>Slack</strong>: receives the alert when a newsletter sign-up fails, with your email, so you
@@ -984,7 +984,7 @@ function GistApp({ saves: store, route, location, navigate, theme, onToggleTheme
   // The reaction row is drawn after mount only: the server's markup has none.
   const gistReactions = useGistReactions(mounted ? route.slug : null);
   const ready = state.status === "ready" && state.gist.slug === route.slug;
-  React.useEffect(() => { if (ready) document.title = gistHead(state.gist).title; }, [ready, state.gist]);
+  React.useEffect(() => { if (ready) document.title = gistHead(state.gist, { titleSuffix: state.titleSuffix }).title; }, [ready, state.gist, state.titleSuffix]);
 
   if (state.status === "missing") {
     return <EditionApp saves={store} route={{ kind: "notfound" }} location={location} navigate={navigate} theme={theme} onToggleTheme={onToggleTheme} />;
@@ -1017,7 +1017,7 @@ function WeeklyArchive({ saves: store, theme, onToggleTheme, navigate }) {
   const { subscribed } = React.useContext(AccountContext);
   const { saves } = useSaves(store);
   const weekly = useLoaded(loadWeeklyIndex, ONCE, "weekly");
-  React.useEffect(() => { document.title = "aiBytes_ · Weekly"; }, []);
+  React.useEffect(() => { document.title = WEEKLY_ARCHIVE_HEAD.title; }, []);
   const issues = weekly.status === "ready" ? weekly.data.issues : [];
 
   let list;
@@ -1076,7 +1076,7 @@ function WeeklyIssueApp({ saves, route, location, navigate, theme, onToggleTheme
   const issue = useLoaded(loadWeeklyIssue, ref, ref && ref.slug);
 
   React.useEffect(() => {
-    document.title = ref ? `aiBytes_ · Issue #${ref.number}: ${ref.title}` : "aiBytes_ · Weekly";
+    document.title = ref ? weeklyIssueHead(ref).title : WEEKLY_ARCHIVE_HEAD.title;
   }, [ref && ref.slug]);
 
   const older = ref && olderWeeklyIssue(issues, ref.slug);

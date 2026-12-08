@@ -1,5 +1,17 @@
 import React from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
+// The fonts Ledger's styles.css asks Google Fonts for, served from this site
+// instead (AIB-171i): no render-blocking request to another origin, and no
+// request to Google for a reader's fonts. Each file covers its subsets by
+// unicode-range, so a browser downloads only the ones a page uses. The build
+// strips the Google @import (vite.config.js, selfHostedFonts).
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/700.css";
+import "@fontsource/bricolage-grotesque/500.css";
+import "@fontsource/bricolage-grotesque/700.css";
+import "@fontsource/bricolage-grotesque/800.css";
 import "@aibytes/design-system/styles.css";
 import { App } from "./App.jsx";
 import { issueRedirect, parseRoute } from "./route.js";

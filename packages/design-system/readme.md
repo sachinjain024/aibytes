@@ -102,7 +102,7 @@ Every option is off unless passed, so a page that passes none renders as before.
 
 ## Caveats / intentional notes
 
-- **Fonts:** no binaries provided; Inter and Bricolage Grotesque are loaded from Google Fonts in `styles.css`. The redesign uses Inter for metadata as well as UI; the historical mono specimens below are reference material.
+- **Fonts:** no binaries provided; Inter and Bricolage Grotesque are loaded from Google Fonts in `styles.css`. The site and the extension serve them themselves from `@fontsource` and strip that `@import` at build (AIB-171i, AIB-76n), so a reader's browser never asks Google for them. The redesign uses Inter for metadata as well as UI; the historical mono specimens below are reference material.
 - **Intentional additions:** `SourceMark`, `SaveStar`, `EndCard`, `EmptyState` as named components (the brief describes them inside other components; splitting keeps cards composable).
 - **`ItemImage`** (added in the app build, not the Claude Design export) is the image slot shared by `Card` and `ListRow`: it requests each image at the slot's size from hosts that support it, and falls back to the source mark when an image is missing or fails to load.
 - The newsletter's own system ("Bitmark") is *not* recreated here; Ledger is the app system, per the brief.

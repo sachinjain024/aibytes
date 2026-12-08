@@ -17,6 +17,15 @@ function SourceButton({ link, primary, className = "" }) {
 // The stats heading and its date share one line. A server cannot know the
 // reader's time zone, so it writes the UTC day and the browser swaps in the
 // local one after it mounts: the first client render matches the server's.
+// A section heading sits one level under the gist's title: h2 on the gist's own
+// page, whose title is the h1, and h3 in the panel, whose title is an h2. So
+// no page skips a level (AIB-171i).
+const SubLevel = React.createContext("h3");
+function Sub({ children }) {
+  const H = React.useContext(SubLevel);
+  return <H>{children}</H>;
+}
+
 function StatsAsOf({ iso }) {
   const [day, setDay] = React.useState(() => dayLabel(iso, "UTC"));
   React.useEffect(() => { setDay(dayLabel(iso)); }, [iso]);
@@ -28,7 +37,7 @@ function Stats({ gist }) {
   if (!cells.length) return null;
   return (
     <section className="gist-sec gist-stats">
-      <div className="gist-statshead"><h3>Stats</h3><StatsAsOf iso={gist.stats_as_of} /></div>
+      <div className="gist-statshead"><Sub>Stats</Sub><StatsAsOf iso={gist.stats_as_of} /></div>
       <dl className="gist-statgrid">{cells.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
     </section>);
 }
@@ -38,23 +47,23 @@ function Section({ section }) {
     case "key_points":
       return <section className="gist-sec"><ul>{section.points.map((p, i) => <li key={i}>{p}</li>)}</ul></section>;
     case "why_it_matters":
-      return <section className="gist-sec"><h3>Why it matters</h3><p>{section.text}</p></section>;
+      return <section className="gist-sec"><Sub>Why it matters</Sub><p>{section.text}</p></section>;
     case "who_its_for":
-      return <section className="gist-sec"><h3>Who it's for</h3><p>{section.text}</p></section>;
+      return <section className="gist-sec"><Sub>Who it's for</Sub><p>{section.text}</p></section>;
     case "pricing":
-      return <section className="gist-sec"><h3>Pricing</h3><p>{section.text}</p></section>;
+      return <section className="gist-sec"><Sub>Pricing</Sub><p>{section.text}</p></section>;
     case "try_it":
-      return <section className="gist-sec"><h3>Try it</h3><pre className="gist-code"><code>{section.command}</code></pre></section>;
+      return <section className="gist-sec"><Sub>Try it</Sub><pre className="gist-code"><code>{section.command}</code></pre></section>;
     case "discussion":
       return (
-        <section className="gist-sec"><h3>The discussion</h3>
+        <section className="gist-sec"><Sub>The discussion</Sub>
           <ul>{section.points.map((p, i) => (
             <li key={i}><span className="gist-tag">{stanceLabel(p.stance)}</span>{p.text}{" "}
               <a href={p.url} target="_blank" rel="noopener noreferrer">comment</a></li>))}</ul>
         </section>);
     case "whats_open":
       return (
-        <section className="gist-sec"><h3>What's open</h3>
+        <section className="gist-sec"><Sub>What's open</Sub>
           <ul>{section.points.map((p, i) => (
             <li key={i}>{p.text}{p.url && <>{" "}<a href={p.url} target="_blank" rel="noopener noreferrer">issue</a></>}</li>))}</ul>
         </section>);
@@ -79,7 +88,7 @@ function References({ links }) {
   if (!links.length) return null;
   return (
     <section className="gist-sec gist-refs">
-      <h3>References</h3>
+      <Sub>References</Sub>
       <ul>{links.map((link) => (
         <li key={link.url}><a href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a></li>))}</ul>
     </section>);
@@ -105,6 +114,7 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
   const hasImage = gist.kind !== "x_post";
   const sourceName = gist.source ? SOURCE_NAMES[gist.source] : "X";
   return (
+    <SubLevel.Provider value={as === "page" ? "h2" : "h3"}>
     <article className={"gist gist--" + as}>
       <header className="gist-head">
         <p className="gist-kicker">
@@ -131,12 +141,13 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
       </div>
       <References links={references} />
       <section className="gist-sec gist-seen">
-        <h3>Appeared in</h3>
+        <Sub>Appeared in</Sub>
         <p>{gist.appearances.map((a, i) => {
           const { href, label } = appearanceLink(a);
           return <span key={a.item_id}>{i > 0 && <i aria-hidden="true"> · </i>}<a href={appearanceHref ? appearanceHref(a) : href}>{label}</a></span>;
         })}</p>
       </section>
       {actions}
-    </article>);
+    </article>
+    </SubLevel.Provider>);
 }

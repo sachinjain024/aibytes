@@ -15,7 +15,7 @@ const { SavedNote } = mod.exports;
 
 test('the line is a status that links View here to /saved', () => {
   assert.equal(renderToStaticMarkup(React.createElement(SavedNote)),
-    '<p class="gist-saved" role="status">Added to your Saved items. <a href="/saved">View here</a></p>');
+    '<p class="gist-saved" role="status">Added to your Saved items. <a href="/saved/">View here</a></p>');
 });
 test('href can be changed', () => {
   assert.match(renderToStaticMarkup(React.createElement(SavedNote, { href: '/x/saved' })), /<a href="\/x\/saved">View here<\/a>/);

@@ -168,7 +168,7 @@
 .gist--page .gist-lede{font-size:18px}
 .gist-briefnote{margin:-8px 0 0;font-size:var(--text-13);color:var(--text-2)}
 .gist-sec{display:flex;flex-direction:column;gap:8px;min-width:0}
-.gist-sec h3{margin:0;font:600 var(--text-12) var(--font-body);letter-spacing:.07em;text-transform:uppercase;color:var(--text-2)}
+.gist-sec :is(h2,h3){margin:0;font:600 var(--text-12) var(--font-body);letter-spacing:.07em;text-transform:uppercase;color:var(--text-2)}
 .gist-sec p{margin:0;font-size:var(--text-14);line-height:1.6}
 .gist-sec ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:var(--text-14);line-height:1.55}
 .gist-sec a{color:var(--link);text-decoration:underline;text-underline-offset:2px}

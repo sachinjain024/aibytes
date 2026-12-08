@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { afterEach, test } from "node:test";
 import { track } from "./analytics.js";
@@ -73,7 +74,27 @@ test("the app never identifies a reader to the analytics tool", () => {
 
 test("/privacy lists every service that handles reader data", () => {
   const section = app.slice(app.indexOf("Services that handle your data"), app.indexOf(">Questions<"));
-  for (const name of ["GitHub", "Google Cloud", "Google Fonts", "Umami", "Substack", "Slack"]) {
+  for (const name of ["GitHub", "Google Cloud", "Umami", "Substack", "Slack"]) {
     assert.match(section, new RegExp(`<strong>${name}</strong>`), name);
   }
+});
+
+test("/privacy no longer names Google Fonts: the site serves its own fonts (AIB-171i)", () => {
+  const page = app.slice(app.indexOf(">Reading<"), app.indexOf(">Questions<"));
+  assert.doesNotMatch(page, /Google Fonts/);
+});
+
+// Google's sign-in consent screen links to /privacy, so its date must move with
+// its text (AIB-171i review). The policy's text, less its date line, is pinned
+// by a hash beside the date it was last changed. If this fails, the policy was
+// edited: bump "Last changed" in App.jsx to the day it ships, then record that
+// date and the new hash (the message prints it) here.
+const POLICY = { lastChanged: "8 December 2026", hash: "97e1bc65da2c6e2b" };
+
+test("/privacy's \"Last changed\" date moves with its text", () => {
+  const start = app.indexOf('<article className="app-privacy">');
+  const body = app.slice(start, app.indexOf("</article>", start));
+  assert.match(body, new RegExp(`<p>Last changed ${POLICY.lastChanged}\\.</p>`), "the page shows the recorded date");
+  const hash = createHash("sha256").update(body.replace(/<p>Last changed [^<]*<\/p>/, "")).digest("hex").slice(0, 16);
+  assert.equal(hash, POLICY.hash, `the policy text changed: bump "Last changed" in App.jsx and set POLICY to { lastChanged: "<that date>", hash: "${hash}" }`);
 });

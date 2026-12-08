@@ -71,15 +71,15 @@ test("the weekly archive route", () => {
   for (const path of ["/weekly", "/weekly/"]) {
     assert.deepEqual(parseRoute(path), { kind: "weekly_index" });
   }
-  assert.equal(weeklyPath(), "/weekly");
+  assert.equal(weeklyPath(), "/weekly/");
 });
 
 test("a weekly issue slug path", () => {
   for (const path of ["/weekly/issue-16", "/weekly/issue-16/"]) {
     assert.deepEqual(parseRoute(path), { kind: "weekly_issue", slug: "issue-16" });
   }
-  assert.equal(weeklyPath("issue-16"), "/weekly/issue-16");
-  assert.equal(weeklyUrl("issue-16"), "https://aibytes.io/weekly/issue-16");
+  assert.equal(weeklyPath("issue-16"), "/weekly/issue-16/");
+  assert.equal(weeklyUrl("issue-16"), "https://aibytes.io/weekly/issue-16/");
 });
 
 test("weekly issue paths do not steal edition dates or /p/ links", () => {
@@ -103,7 +103,7 @@ test("the Saved page route, with or without a trailing slash", () => {
   for (const path of ["/saved", "/saved/"]) {
     assert.deepEqual(parseRoute(path), { kind: "saved" });
   }
-  assert.equal(savedPath(), "/saved");
+  assert.equal(savedPath(), "/saved/");
   assert.deepEqual(parseRoute(savedPath()), { kind: "saved" });
   assert.deepEqual(parseRoute("/saved/2026-11-06"), { kind: "notfound" });
 });
@@ -112,7 +112,7 @@ test("the privacy page route, with or without a trailing slash", () => {
   for (const path of ["/privacy", "/privacy/"]) {
     assert.deepEqual(parseRoute(path), { kind: "privacy" });
   }
-  assert.equal(privacyPath(), "/privacy");
+  assert.equal(privacyPath(), "/privacy/");
   assert.deepEqual(parseRoute("/privacy/policy"), { kind: "notfound" });
 });
 
@@ -120,7 +120,7 @@ test("the extension's onboarding page route, with or without a trailing slash", 
   for (const path of ["/extension-onboarding", "/extension-onboarding/"]) {
     assert.deepEqual(parseRoute(path), { kind: "extension_onboarding" });
   }
-  assert.equal(onboardingPath(), "/extension-onboarding");
+  assert.equal(onboardingPath(), "/extension-onboarding/");
   assert.deepEqual(parseRoute("/extension-onboarding/step-2"), { kind: "notfound" });
 });
 
@@ -137,8 +137,8 @@ test("only a plain slug is a gist route", () => {
 });
 
 test("gist paths and URLs", () => {
-  assert.equal(gistPath("gh-officecli"), "/gists/gh-officecli");
-  assert.equal(gistUrl("gh-officecli"), "https://aibytes.io/gists/gh-officecli");
+  assert.equal(gistPath("gh-officecli"), "/gists/gh-officecli/");
+  assert.equal(gistUrl("gh-officecli"), "https://aibytes.io/gists/gh-officecli/");
 });
 
 test("?gist= names the gist the panel shows, and only a well-formed slug counts", () => {

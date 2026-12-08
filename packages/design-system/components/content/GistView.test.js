@@ -75,6 +75,16 @@ test('the title is an h2 in the panel and the one h1 on the page', () => {
   assert.match(render(hn, { as: 'page' }), /<h1 class="gist-title"[^>]*>Fixture HN story/);
   assert.match(render(hn, { as: 'page' }), /^<article class="gist gist--page"/);
 });
+test('section headings sit one level under the title, so neither the page nor the panel skips one (AIB-171i)', () => {
+  const page = render(hn, { as: 'page' });
+  assert.match(page, /<h2>Stats<\/h2>/);
+  assert.match(page, /<h2>Appeared in<\/h2>/);
+  assert.doesNotMatch(page, /<h3/);
+  const panel = render(hn);
+  assert.match(panel, /<h3>Stats<\/h3>/);
+  assert.match(panel, /<h3>Appeared in<\/h3>/);
+  assert.equal(panel.match(/<h2/g).length, 1);
+});
 test('the image sits just before the title: logo, circle avatar, thumbnail, and the Y mark for Hacker News', () => {
   const head = (gist) => { const html = render(gist); return html.slice(html.indexOf('class="gist-titlerow"'), html.indexOf('class="gist-title"')); };
   assert.match(head(launch), /<img[^>]*src="https:\/\/ph-files\.imgix\.net\/abc\.png[^"]*w=64/);
@@ -172,9 +182,9 @@ test('an X post draws the post and its counts, with no summary', () => {
 test('Appeared in lists each edition and issue as a link', () => {
   const html = render(hn);
   assert.match(html, /<h3>Appeared in<\/h3>/);
-  assert.match(html, /<a href="\/2026-11-05">5 Nov 2026<\/a>/);
-  assert.match(html, /<a href="\/weekly\/issue-9">Issue 9<\/a>/);
-  assert.deepEqual(appearanceLink({ item_id: 'a', edition_date: '2026-11-05' }), { href: '/2026-11-05', label: '5 Nov 2026' });
+  assert.match(html, /<a href="\/2026-11-05\/">5 Nov 2026<\/a>/);
+  assert.match(html, /<a href="\/weekly\/issue-9\/">Issue 9<\/a>/);
+  assert.deepEqual(appearanceLink({ item_id: 'a', edition_date: '2026-11-05' }), { href: '/2026-11-05/', label: '5 Nov 2026' });
   assert.match(render(hn, { appearanceHref: (a) => '/x/' + (a.edition_date || a.issue_slug) }), /<a href="\/x\/2026-11-05">/);
 });
 test('the actions slot comes last, and is absent when not given', () => {

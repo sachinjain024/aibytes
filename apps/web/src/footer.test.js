@@ -19,7 +19,7 @@ test("the extension links its store listing", () => {
 
 test("every link is https, mailto, or a page of the site", () => {
   for (const link of FOOTER_LINKS) assert.match(link.href, /^(https:\/\/|mailto:|\/[a-z])/, link.label);
-  assert.equal(FOOTER_LINKS.find((l) => l.label === "Privacy").href, "/privacy");
+  assert.equal(FOOTER_LINKS.find((l) => l.label === "Privacy").href, "/privacy/");
   assert.equal(GITHUB_URL, "https://github.com/sachinjain024/aibytes");
   assert.equal(FOOTER_LINKS.find((l) => l.label === "GitHub").href, GITHUB_URL);
   assert.equal(FOOTER_LINKS.some((l) => l.label === "X" || l.label === "Suggest a link"), false);
@@ -27,7 +27,7 @@ test("every link is https, mailto, or a page of the site", () => {
 
 test("the Weekly Archive is the site's own /weekly page, marked internal so it opens in the same tab", () => {
   const archive = FOOTER_LINKS.find((l) => l.label === "Weekly Archive");
-  assert.equal(archive.href, "/weekly");
+  assert.equal(archive.href, "/weekly/");
   assert.equal(archive.internal, true);
   assert.equal(FOOTER_LINKS.filter((l) => l.internal).length, 1);
 });
