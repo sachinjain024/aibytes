@@ -156,6 +156,9 @@ test("the home page and an edition page carry their own head; 404.html stays the
   assert.match(day, /<title>AI for developers, Aug 27, 2026 · aiBytes_<\/title>/);
   assert.match(day, /<link rel="canonical" href="https:\/\/aibytes\.io\/2026-08-27\/" \/>/);
   assert.doesNotMatch(read("404.html"), /rel="canonical"/);
+  // The default share image every one of these points at ships at the site root (AIB-171i).
+  assert.ok(existsSync(path.join(out, "og-image.png")));
+  for (const page of [home, day]) assert.match(page, /<meta property="og:image" content="https:\/\/aibytes\.io\/og-image\.png" \/>/);
   // The shell the gist pages were built from was bare: one canonical each.
   assert.equal(read("gists", "full-one", "index.html").match(/rel="canonical"/g).length, 1);
 });

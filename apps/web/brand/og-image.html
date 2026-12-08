@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- The default share image, apps/web/public/og-image.png (AIB-171i): the og:image
+     for every page without a large image of its own. Ledger's light palette, the
+     favicon's bolt tile and the typographic wordmark. Fonts and marks load from
+     the repo, so run `npm install` first. To re-render, from the repo root:
+       "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+         --hide-scrollbars --allow-file-access-from-files --force-device-scale-factor=1 \
+         --window-size=1200,900 --screenshot=/tmp/og-tall.png "file://$PWD/apps/web/brand/og-image.html"
+       sips --cropOffset 1 1 -c 630 1200 /tmp/og-tall.png --out apps/web/public/og-image.png
+     The window is taller than 630 because headless Chrome takes its UI out of the
+     viewport; the crop keeps the top 1200x630. --><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bricolage;font-weight:800;src:url(../../../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2)}
+@font-face{font-family:Bricolage;font-weight:700;src:url(../../../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(../../../node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(../../../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+html,body{width:1200px;height:630px}
+body{background:#f6f8fc;color:#17253d;font-family:Inter,sans-serif;padding:72px 80px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.rule{position:absolute;left:0;top:0;width:100%;height:10px;background:#285ed1}
+.brand{display:flex;align-items:center;gap:22px}
+.tile{width:84px;height:84px}
+.word{font-family:Bricolage;font-weight:800;font-size:76px;letter-spacing:-1.5px}
+.word span{color:#285ed1}
+h1{font-family:Bricolage;font-weight:700;font-size:60px;line-height:1.08;letter-spacing:-1px;max-width:900px}
+p{font-size:28px;font-weight:500;color:#52647e;margin-top:20px}
+.foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #17253d1f;padding-top:28px}
+.marks{display:flex;gap:14px}.marks img{width:48px;height:48px;border-radius:10px}
+.url{font-size:28px;font-weight:600;color:#285ed1;font-variant-numeric:tabular-nums}
+</style></head><body><div class="rule"></div>
+<div class="brand"><svg class="tile" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#285ed1"/><path d="M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z" fill="#fff"/></svg><div class="word">aiBytes<span>_</span></div></div>
+<div><h1>The latest in AI for developers, in one daily edition.</h1><p>Launches, trending repos, Hacker News threads and AI news.</p></div>
+<div class="foot"><div class="marks"><img src="../../../packages/design-system/assets/marks/producthunt.svg"><img src="../../../packages/design-system/assets/marks/github.svg"><img src="../../../packages/design-system/assets/marks/hackernews.svg"><img src="../../../packages/design-system/assets/marks/techcrunch.svg"></div><div class="url">aibytes.io</div></div>
+</body></html>

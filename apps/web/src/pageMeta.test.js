@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { editionHead, editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./pageMeta.js";
+import { DEFAULT_IMAGE, editionHead, editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, SAVED_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead, withHead } from "./pageMeta.js";
 
 const SHELL = `<!doctype html>
 <html lang="en">
@@ -92,7 +92,7 @@ test("a full gist page is titled, described, canonical and indexable", () => {
   const html = withHead(SHELL, head);
   assert.doesNotMatch(html, /name="robots"/);
   assert.match(html, /<link rel="canonical" href="https:\/\/aibytes\.io\/gists\/hn-show-hn-tinyeval\/" \/>/);
-  assert.match(html, /<meta name="twitter:card" content="summary" \/>/);
+  assert.match(html, /<meta name="twitter:card" content="summary_large_image" \/>/);
 });
 
 test("a short lede is used as it is, and cut only at a word boundary", () => {
@@ -134,10 +134,22 @@ test("an X preview with no lede is described from the post", () => {
   assert.equal(head.description, "Ada on X: Evals are the new unit tests, and nobody is writing them yet.");
 });
 
-test("an image URL becomes og:image, and none is invented", () => {
-  assert.doesNotMatch(withHead(SHELL, gistHead(GIST)), /og:image/);
-  const withImage = gistHead({ ...GIST, image: { type: "logo", url: "https://ph-files.imgix.net/a.png" } });
-  assert.match(withHead(SHELL, withImage), /<meta property="og:image" content="https:\/\/ph-files\.imgix\.net\/a\.png" \/>/);
+test("a gist with no picture of its own shares the site's card, with its size and alt text (AIB-171i)", () => {
+  const html = withHead(SHELL, gistHead(GIST));
+  assert.match(html, /<meta property="og:image" content="https:\/\/aibytes\.io\/og-image\.png" \/>/);
+  assert.match(html, /<meta property="og:image:width" content="1200" \/>/);
+  assert.match(html, /<meta property="og:image:height" content="630" \/>/);
+  assert.match(html, /<meta property="og:image:alt" content="aiBytes_: /);
+  assert.equal(DEFAULT_IMAGE.image, "https://aibytes.io/og-image.png");
+});
+
+test("every page without an image of its own gets the site's card as a large preview", () => {
+  for (const head of [HOME_HEAD, WEEKLY_ARCHIVE_HEAD, PRIVACY_HEAD, weeklyIssueHead(ENTRY), editionHead("2026-12-07", [])]) {
+    const html = withHead(SHELL, head);
+    assert.match(html, /<meta property="og:image" content="https:\/\/aibytes\.io\/og-image\.png" \/>/, head.url);
+    assert.match(html, /<meta name="twitter:card" content="summary_large_image" \/>/, head.url);
+    assert.equal(html.match(/og:image"/g).length, 1, head.url);
+  }
 });
 
 test("nothing from a gist can break out of the head", () => {
@@ -152,13 +164,15 @@ test("nothing from a gist can break out of the head", () => {
   assert.equal(JSON.parse(block).headline, nasty.title);
 });
 
-test("a thumbnail is a large share card; a logo or avatar stays the small one", () => {
+test("a thumbnail is a large share card; a logo or avatar gives way to the site's card (AIB-171i)", () => {
   const thumb = withHead(SHELL, gistHead({ ...GIST, image: { type: "thumbnail", url: "https://techcrunch.com/a.jpg" } }));
   assert.match(thumb, /<meta property="og:image" content="https:\/\/techcrunch\.com\/a\.jpg" \/>/);
   assert.match(thumb, /<meta name="twitter:card" content="summary_large_image" \/>/);
   for (const type of ["logo", "avatar"]) {
-    const small = withHead(SHELL, gistHead({ ...GIST, image: { type, url: "https://ph-files.imgix.net/a.png" } }));
-    assert.match(small, /<meta name="twitter:card" content="summary" \/>/, type);
+    const card = withHead(SHELL, gistHead({ ...GIST, image: { type, url: "https://ph-files.imgix.net/a.png" } }));
+    assert.match(card, /<meta property="og:image" content="https:\/\/aibytes\.io\/og-image\.png" \/>/, type);
+    assert.doesNotMatch(card, /ph-files/, type);
+    assert.match(card, /<meta name="twitter:card" content="summary_large_image" \/>/, type);
   }
 });
 

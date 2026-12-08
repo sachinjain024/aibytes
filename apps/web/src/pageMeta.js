@@ -13,11 +13,22 @@ const escape = (text) => String(text)
 // \u003c, so neither "</script" nor "<!--" can appear inside it.
 const jsonForScript = (value) => JSON.stringify(value).replace(/</g, "\\u003c");
 
+/** The share image for a page without a large one of its own (AIB-171i); its source is apps/web/brand/og-image.html. */
+export const DEFAULT_IMAGE = {
+  image: SITE_ORIGIN + "/og-image.png",
+  imageAlt: "aiBytes_: the latest in AI for developers, in one daily edition.",
+  imageWidth: 1200,
+  imageHeight: 630,
+  largeImage: true,
+};
+
 /**
  * `html` with its <title> and description replaced and canonical + OG tags added,
- * and a robots tag, an og:image and a JSON-LD block if given.
+ * and a robots tag and a JSON-LD block if given. The og:image is the head's own,
+ * else DEFAULT_IMAGE.
  */
-export function withHead(html, { title, description, url, robots, image, imageAlt, largeImage, jsonLd }) {
+export function withHead(html, head) {
+  const { title, description, url, robots, image, imageAlt, imageWidth, imageHeight, largeImage, jsonLd } = head.image ? head : { ...head, ...DEFAULT_IMAGE };
   const tags = [
     ...(robots ? [`<meta name="robots" content="${escape(robots)}" />`] : []),
     `<link rel="canonical" href="${escape(url)}" />`,
@@ -27,6 +38,7 @@ export function withHead(html, { title, description, url, robots, image, imageAl
     `<meta property="og:description" content="${escape(description)}" />`,
     `<meta property="og:url" content="${escape(url)}" />`,
     ...(image ? [`<meta property="og:image" content="${escape(image)}" />`] : []),
+    ...(image && imageWidth && imageHeight ? [`<meta property="og:image:width" content="${imageWidth}" />`, `<meta property="og:image:height" content="${imageHeight}" />`] : []),
     ...(image && imageAlt ? [`<meta property="og:image:alt" content="${escape(imageAlt)}" />`] : []),
     `<meta name="twitter:card" content="${image && largeImage ? "summary_large_image" : "summary"}" />`,
     ...(jsonLd ? [`<script type="application/ld+json">${jsonForScript(jsonLd)}</script>`] : []),
@@ -127,13 +139,13 @@ export function gistHead(gist) {
   const title = `${gist.title} · aiBytes_`;
   const description = cutAtWord(gist.lede ?? `${gist.preview?.author_name} on X: ${gist.preview?.text}`);
   const head = { title, description, url };
-  // The share preview: a figure first (AIB-167e), else the item's image. A figure
-  // or a thumbnail is a picture worth showing large; a logo or avatar stays the
-  // small square beside the text.
+  // The share preview: a figure first (AIB-167e), else the item's thumbnail, both
+  // shown large. A logo or avatar (often 80px) made a poor preview, so a gist
+  // without a picture of its own takes the site's card (withHead's default, AIB-171i).
   if (gist.figure?.url && gist.kind !== "x_post") {
     Object.assign(head, { image: gist.figure.url, imageAlt: gist.figure.alt, largeImage: true });
-  } else if (gist.image?.url) {
-    Object.assign(head, { image: gist.image.url, largeImage: gist.image.type === "thumbnail" });
+  } else if (gist.image?.url && gist.image.type === "thumbnail") {
+    Object.assign(head, { image: gist.image.url, largeImage: true });
   }
   if (gist.depth !== "full") return { ...head, robots: "noindex" };
   return {
