@@ -3,7 +3,7 @@
 // content tree written to a temp dir, so it takes several seconds.
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync, existsSync, writeFileSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, existsSync, writeFileSync, rmSync } from "node:fs";
 import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -190,6 +190,19 @@ test("the home page carries the latest edition's snapshot; 404 and saved stay em
     assert.match(page, /<div id="root"><\/div>/);
     assert.doesNotMatch(page, /content-preload/);
   }
+});
+
+test("every image on every built page has alt text, and no gist page skips a heading level (AIB-171i)", () => {
+  const pages = [];
+  const walk = (dir) => { for (const e of readdirSync(dir, { withFileTypes: true })) { const p = path.join(dir, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith(".html")) pages.push(p); } };
+  walk(out);
+  assert.ok(pages.length > 5);
+  for (const file of pages) {
+    for (const [img] of readFileSync(file, "utf8").matchAll(/<img\b[^>]*>/g)) assert.match(img, /\salt="/, path.relative(out, file) + ": " + img);
+  }
+  const gist = read("gists", "full-one", "index.html");
+  const levels = [...gist.matchAll(/<h([1-6])\b/g)].map((m) => Number(m[1]));
+  for (let i = 1; i < levels.length; i++) assert.ok(levels[i] <= levels[i - 1] + 1, `h${levels[i - 1]} then h${levels[i]}`);
 });
 
 test("the extension's onboarding page is a real page that says noindex, and is not in the sitemap", () => {

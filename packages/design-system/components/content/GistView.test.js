@@ -75,6 +75,16 @@ test('the title is an h2 in the panel and the one h1 on the page', () => {
   assert.match(render(hn, { as: 'page' }), /<h1 class="gist-title"[^>]*>Fixture HN story/);
   assert.match(render(hn, { as: 'page' }), /^<article class="gist gist--page"/);
 });
+test('section headings sit one level under the title, so neither the page nor the panel skips one (AIB-171i)', () => {
+  const page = render(hn, { as: 'page' });
+  assert.match(page, /<h2>Stats<\/h2>/);
+  assert.match(page, /<h2>Appeared in<\/h2>/);
+  assert.doesNotMatch(page, /<h3/);
+  const panel = render(hn);
+  assert.match(panel, /<h3>Stats<\/h3>/);
+  assert.match(panel, /<h3>Appeared in<\/h3>/);
+  assert.equal(panel.match(/<h2/g).length, 1);
+});
 test('the image sits just before the title: logo, circle avatar, thumbnail, and the Y mark for Hacker News', () => {
   const head = (gist) => { const html = render(gist); return html.slice(html.indexOf('class="gist-titlerow"'), html.indexOf('class="gist-title"')); };
   assert.match(head(launch), /<img[^>]*src="https:\/\/ph-files\.imgix\.net\/abc\.png[^"]*w=64/);
