@@ -12,17 +12,12 @@
 //
 // Pure string work, so `node --test` covers it; vite.config.js writes the pages.
 import { midDate } from "@aibytes/app-core/format.js";
-import { rankedItems } from "@aibytes/app-core/order.js";
-import { inFeed } from "@aibytes/app-core/visibility.js";
-import { CATEGORIES, SOURCES } from "./filters.js";
+import { CATEGORIES } from "./filters.js";
+import { ANY_GIST, escapeHtml as escape, SOURCE_LABEL, visibleItems } from "./siteText.js";
 import { editionPath, gistPath, weeklyPath } from "./route.js";
 
 export const PRELOAD_ID = "content-preload";
 
-const escape = (text) => String(text ?? "")
-  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
-const SOURCE_LABEL = Object.fromEntries(SOURCES.map((s) => [s.key, s.label]));
 const CATEGORY_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.key, c.label]));
 
 /** "Monday, December 7, 2026" for "2026-12-07", in any time zone. */
@@ -34,11 +29,8 @@ export const editionHeading = (date) => `aiBytes_ edition, ${fullDate(date)}`;
 /** A weekly issue page's H1, the same text as the app's (App.jsx WeeklyIssueApp). */
 export const weeklyHeading = (issue) => `aiBytes_ weekly issue #${issue.number}: ${issue.title}`;
 
-/** The items a reader sees, in rank order: hidden and X rows left out, as the feed does. */
-export const visibleItems = (items) => rankedItems(Array.isArray(items) ? items : []).filter(inFeed);
-
-/** Every gist slug counts as having a page, unless the caller knows better. */
-const ANY_GIST = () => true;
+// visibleItems lives in siteText.js; re-exported for the snapshot's callers and tests.
+export { visibleItems };
 
 /**
  * One item as a row. The row links to the item's gist page on this site when it

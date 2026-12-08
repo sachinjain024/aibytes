@@ -854,7 +854,7 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
       skipLabel="Skip to the privacy page" date={null} all={null}>
       {() => <article className="app-privacy">
         <h1 className="ldg-section-h">Privacy</h1>
-        <p>Last changed 27 November 2026.</p>
+        <p>Last changed 8 December 2026.</p>
 
         <h2 className="ldg-section-h">Reading</h2>
         <p>aiBytes_ sets no cookies. The site and its fonts are hosted on GitHub Pages, and item images come from

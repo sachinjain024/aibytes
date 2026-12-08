@@ -2,12 +2,9 @@
 // Graph tags, so a weekly issue is indexable and shares with a real preview
 // before any script runs. Pure string work, so `node --test` can check it;
 // vite.config.js applies it when it writes each page.
-import { rankedItems } from "@aibytes/app-core/order.js";
-import { inFeed } from "@aibytes/app-core/visibility.js";
+import { ANY_GIST, escapeHtml as escape, visibleItems } from "./siteText.js";
 import { editionPath, gistUrl, onboardingPath, privacyPath, savedPath, SITE_ORIGIN, weeklyUrl } from "./route.js";
 
-const escape = (text) => String(text)
-  .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 // JSON for a <script type="application/ld+json"> block: every "<" is written as
 // \u003c, so neither "</script" nor "<!--" can appear inside it.
@@ -105,15 +102,12 @@ export function breadcrumbList(crumbs) {
 const HOME_CRUMB = { name: "aiBytes_", url: HOME_URL };
 const ARCHIVE_CRUMB = { name: "Weekly archive", url: weeklyUrl() };
 
-/** Every gist slug counts as having a page, unless the caller knows better. */
-const ANY_GIST = () => true;
-
 /** Where a list entry for an item points: its gist page when it has one, else the item. */
 const itemUrl = (item, hasGist) => (item.gist && hasGist(item.gist) ? gistUrl(item.gist) : item.url);
 
 /** An ItemList of the items a reader sees, in rank order. */
 function itemList(items, hasGist) {
-  const shown = rankedItems(Array.isArray(items) ? items : []).filter(inFeed);
+  const shown = visibleItems(items);
   return {
     "@type": "ItemList",
     numberOfItems: shown.length,
@@ -168,16 +162,16 @@ export const HOME_HEAD = {
 /** "Dec 7, 2026" for "2026-12-07", the same in every time zone. */
 const longDate = (date) => new Date(date + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
+/** An edition page's title; the app sets the same one when it moves between days. */
+export const editionTitle = (date) => `AI for developers, ${longDate(date)} · aiBytes_`;
+
 /**
  * The head for /YYYY-MM-DD/, from that edition's items: a title naming the day
  * and a description naming its top items, so no two edition pages look alike
  * to a search engine (AIB-171i).
  */
-/** An edition page's title; the app sets the same one when it moves between days. */
-export const editionTitle = (date) => `AI for developers, ${longDate(date)} · aiBytes_`;
-
 export function editionHead(date, items, hasGist = ANY_GIST) {
-  const shown = rankedItems(Array.isArray(items) ? items : []).filter(inFeed);
+  const shown = visibleItems(items);
   const day = longDate(date);
   const top = shown.slice(0, 3).map((item) => String(item.title).trim());
   const rest = shown.length - top.length;

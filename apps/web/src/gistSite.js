@@ -7,7 +7,7 @@ import { gistIsShown } from "./gistShown.js";
 import { inFeed } from "@aibytes/app-core/visibility.js";
 import { rankedItems } from "@aibytes/app-core/order.js";
 import { editionPath, gistPath, SITE_ORIGIN, weeklyPath } from "./route.js";
-import { SOURCES } from "./filters.js";
+import { SOURCE_LABEL } from "./siteText.js";
 
 export const MORE_FROM = 4;
 export const SITEMAP_LIMIT = 45_000;
@@ -33,7 +33,6 @@ export function backLink(gist) {
   return { href: weeklyPath(first.issue_slug), label: number ? "Issue " + number[1] : first.issue_slug };
 }
 
-const SOURCE_LABEL = Object.fromEntries([...SOURCES.map((s) => [s.key, s.label]), ["x", "X"]]);
 const sourceOf = (gist) => SOURCE_LABEL[gist.source] ?? (gist.kind === "x_post" ? "X" : gist.source ?? "");
 const firstDay = (gist) => {
   const first = gist.appearances?.[0];
