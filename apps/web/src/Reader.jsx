@@ -48,6 +48,9 @@ export function useReaderTimer() {
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("pagehide", onPageHide);
       window.removeEventListener("pageshow", onPageShow);
+      // The daily edition is gone (another page of the site): a close. Crossing
+      // 760px never unmounts this; the reader's own cleanup handles that.
+      t.release({ crossing: false });
     };
   }, []);
   return timer.current;
@@ -260,8 +263,9 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
     if (el) scroller.current.scrollTo({ top: el.offsetTop, behavior: "instant" });
     timer.open(sequence.find((item) => item.id === start.id), { counts: start.counts });
     // Gone because the window crossed to desktop: hand the item to the desktop
-    // home on the page's shared timer, paused, rather than hold it here.
-    return () => { if (!window.matchMedia(READER_MEDIA).matches) timer.cross(); };
+    // home on the page's shared timer, paused. Gone any other way (Back,
+    // another page of the site): a close, so the item stops being timed.
+    return () => timer.release({ crossing: !window.matchMedia(READER_MEDIA).matches });
     // Once, on mount: the start is worked out once, and the reader moving on is
     // the observer's job, so this must not run again when its inputs change.
   }, []);

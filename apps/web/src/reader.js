@@ -65,6 +65,8 @@ export function startItem(sequence, { search = "", isRead } = {}) {
  * - `restored()`: the page came back from the back-forward cache; the item
  *   last on screen is shown again as it was.
  * - `hidden(yes)`: visibilitychange; hidden time does not count.
+ * - `release({ crossing })`: the reader unmounted. A crossing is `cross()`;
+ *   Back or another page is a close, `leave({ closed: true })`.
  * - `cross()`: the window crossed to desktop; the item is paused and kept on
  *   the page's shared timer (dwell.js) for the desktop home to carry on.
  * - `current()`: the id on screen, or null.
@@ -104,6 +106,16 @@ export function readerTimer({ onRead, now, ms, timer: shared } = {}) {
     cross() {
       shown = null;
       if (timer.cross) timer.cross();
+    },
+    /** The reader unmounted: a crossing hands the item over, anything else closes it. */
+    release({ crossing }) {
+      if (crossing) {
+        this.cross();
+        return;
+      }
+      shown = null;
+      last = null;
+      timer.leave({ closed: true });
     },
     current: () => (shown ? shown.item.id : null),
   };

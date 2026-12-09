@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { sharedDwell } from "./dwell.js";
+import { release, sharedDwell } from "./dwell.js";
 import { readerTimer } from "./reader.js";
 
 // A clock the test moves, and the reads the timer reports with their surface.
@@ -112,6 +112,62 @@ test("the phone reader's timer on the shared one: back from desktop on the same 
   desktop.cross(); // back to the phone
   reader.open(A, { counts: true });
   tick(600);
+  reader.leave();
+  assert.deepEqual(reads, ["a:phone"]);
+});
+
+test("the phone reader going without a crossing (Back, another page) closes: the next item shown does not read the one left", () => {
+  const { dwell, reads, tick } = setup();
+  const reader = readerTimer({ timer: dwell.surface("phone") });
+  const desktop = dwell.surface("desktop");
+  reader.open(A, { counts: true });
+  tick(1000);
+  reader.release({ crossing: false }); // unmounted at phone width
+  tick(5000); // the next page: A is not on screen
+  desktop.show(B, { counts: true });
+  assert.deepEqual(reads, [], "A was on screen for 1s");
+  assert.equal(desktop.elapsed(), 0);
+});
+
+test("the phone reader going without a crossing closes a default opening unread, and reads one the reader opened past 3s", () => {
+  const { dwell, reads, tick } = setup();
+  const reader = readerTimer({ timer: dwell.surface("phone") });
+  reader.open(A, { counts: false });
+  tick(4000);
+  reader.release({ crossing: false });
+  assert.deepEqual(reads, []);
+  reader.open(B, { counts: true });
+  tick(4000);
+  reader.release({ crossing: false });
+  assert.deepEqual(reads, ["b:phone"]);
+});
+
+test("the desktop home going without a crossing closes too", () => {
+  const { dwell, reads, tick } = setup();
+  const desktop = dwell.surface("desktop");
+  const phone = dwell.surface("phone");
+  desktop.show(A, { counts: true });
+  tick(1000);
+  release(desktop, { crossing: false }); // useGistHome's cleanup at desktop width
+  tick(5000);
+  phone.show(B, { counts: true });
+  assert.deepEqual(reads, []);
+});
+
+test("going because of a crossing still pauses and hands the item over, for both surfaces", () => {
+  const { dwell, reads, tick } = setup();
+  const desktop = dwell.surface("desktop");
+  const reader = readerTimer({ timer: dwell.surface("phone") });
+  reader.open(A, { counts: true });
+  tick(1500);
+  reader.release({ crossing: true });
+  tick(9000);
+  desktop.show(A, { counts: true });
+  tick(1000);
+  release(desktop, { crossing: true });
+  reader.open(A, { counts: true });
+  tick(600);
+  assert.deepEqual(reads, []);
   reader.leave();
   assert.deepEqual(reads, ["a:phone"]);
 });

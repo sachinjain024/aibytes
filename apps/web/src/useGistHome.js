@@ -13,6 +13,7 @@ import { track } from "./analytics.js";
 import { planOpen, withGist, withoutGist } from "./gistPanel.js";
 import { closeLink, dwellGate, gistAfterFilter, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
 import { gistParam, itemParam } from "./route.js";
+import { release } from "./dwell.js";
 import { pageDwell } from "./hooks.js";
 import { READER_MEDIA } from "./reader.js";
 
@@ -61,8 +62,8 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     const unwire = wireDwell(timer.current, { gate: gate.current });
     return () => {
       unwire();
-      if (window.matchMedia(READER_MEDIA).matches) timer.current.cross();
-      else timer.current.leave({ closed: true });
+      // At phone width the reader is taking over: hand the item over. Otherwise a close.
+      release(timer.current, { crossing: window.matchMedia(READER_MEDIA).matches });
       timed.current = null;
     };
   }, [home]);

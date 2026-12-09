@@ -12,6 +12,19 @@
 // the surface that showed it last.
 import { dwellTimer } from "@aibytes/app-core/readHistory.js";
 
+/**
+ * A surface going (its component unmounting), as the dwell timer sees it.
+ * Because the window crossed 760px: `cross()`, paused and kept for the other
+ * surface. Otherwise (Back, another page of the site) it is a close,
+ * `leave({ closed: true })`: a gist the reader opened is read if it was on
+ * screen 3 seconds, a default opening is not, and nothing keeps running for
+ * the next item shown to count.
+ */
+export function release(view, { crossing }) {
+  if (crossing) view.cross();
+  else view.leave({ closed: true });
+}
+
 export function sharedDwell({ onRead, now, ms } = {}) {
   let owner = null; // the surface on screen, or null between two surfaces
   let by = null; // the surface that showed the current item last
