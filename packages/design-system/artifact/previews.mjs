@@ -317,15 +317,23 @@ render(<div style={{ width: 400, display: "flex", flexDirection: "column", gap: 
   PopupFooter: { group: "Extension", height: 90, width: 440, jsx: `
 render(<div style={{ width: 400 }}><L.PopupFooter meta="Aug 27 · 28 items"><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupFooter></div>);` },
 
-  PopupGistBar: { group: "Extension", height: 90, width: 440, jsx: `
-render(<div style={{ width: 400 }}><L.PopupGistBar backLabel="← Today" onBack={noop} /></div>);` },
+  PopupGistBar: { group: "Extension", height: 170, width: 440, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(3);
+  return <div style={{ width: 400, display: "flex", flexDirection: "column", gap: 12 }}>
+    <L.PopupGistBar onAll={noop} pos={{ n, total: 33 }} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />
+    <Label>All items mode (AIB-173i): the popup opened on a gist by itself. Below, back mode, for a gist opened from Saved.</Label>
+    <L.PopupGistBar backLabel="← Saved" onBack={noop} />
+  </div>;
+}
+render(<Demo />);` },
 
   PopupActionBar: { group: "Extension", height: 150, width: 440, jsx: `
 function Demo() {
   const [saved, setSaved] = React.useState(false);
-  return <div style={{ width: 400 }}><L.PopupActionBar saved={saved} onToggleSave={() => setSaved(s => !s)}><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupActionBar></div>;
+  return <div style={{ width: 400 }}><L.PopupActionBar saved={saved} onToggleSave={() => setSaved(s => !s)} copyHref="https://aibytes.io/gists/ph-chatcut/"><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupActionBar></div>;
 }
-render(<><Demo /><Label>The star toggles Save and Saved.</Label></>);` },
+render(<><Demo /><Label>The star toggles Save and Saved; copyHref adds Copy link before View on Web.</Label></>);` },
 
   OnboardingStep: { group: "Extension", height: 420, width: 660, jsx: `
 render(<div className="pv-row" style={{ flexDirection: "column", alignItems: "stretch", width: 620 }}>

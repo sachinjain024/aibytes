@@ -69,6 +69,29 @@ test('the gist bar (D2) has one back button', () => {
   assert.match(h(PopupGistBar, { backLabel: '← Saved', onBack: noop }), />← Saved<\/button>/);
 });
 
+test('the gist bar in All items mode (AIB-173i, G1): All items at the left, then "3 of 33" and up and down', () => {
+  const html = h(PopupGistBar, { onAll: noop, pos: { n: 3, total: 33 }, onPrev: noop, onNext: noop });
+  assert.match(html, /^<div class="ldg-popup-gistbar ldg-popup-gistbar--all"><button type="button" class="ldg-popup-back ldg-popup-all"><svg/);
+  assert.match(html, /All items<\/button><span class="ldg-popup-gistbar__pos">3 of 33<\/span>/);
+  assert.match(html, /<button type="button" class="ldg-iconbtn ldg-popup-gistbar__nav" aria-label="Previous item" data-tip="Previous item">/);
+  assert.match(html, /<button type="button" class="ldg-iconbtn ldg-popup-gistbar__nav" aria-label="Next item" data-tip="Next item">/);
+  assert.doesNotMatch(html, /←/, 'no back button in this mode');
+});
+test('All items mode disables up on the first item and down on the last; its strings are props', () => {
+  assert.match(h(PopupGistBar, { onAll: noop, pos: { n: 1, total: 33 }, onPrev: noop, onNext: noop }), /aria-label="Previous item" data-tip="Previous item" disabled=""/);
+  assert.match(h(PopupGistBar, { onAll: noop, pos: { n: 33, total: 33 }, onPrev: noop, onNext: noop }), /aria-label="Next item" data-tip="Next item" disabled=""/);
+  const de = h(PopupGistBar, { onAll: noop, pos: { n: 3, total: 33 }, onPrev: noop, onNext: noop, labels: { all: 'Alle', pos: '{n}/{total}', prev: 'Zurück', next: 'Weiter' } });
+  assert.match(de, /Alle<\/button>/);assert.match(de, />3\/33</);assert.match(de, /aria-label="Zurück"/);assert.match(de, /aria-label="Weiter"/);
+});
+
+test('copyHref adds Copy link before the link; without it the bar is unchanged', () => {
+  const html = h(PopupActionBar, { onToggleSave: noop, copyHref: 'https://aibytes.io/gists/x/' }, React.createElement('a', { href: '#' }, 'View on Web'));
+  assert.match(html, /<span class="ldg-popup-actions__label">Save<\/span><span class="ldg-copylink"><button type="button" class="ldg-iconbtn ldg-copylink__btn" aria-label="Copy link"/);
+  assert.ok(html.indexOf('ldg-copylink') < html.indexOf('View on Web'));
+  assert.match(h(PopupActionBar, { onToggleSave: noop, copyHref: 'u', labels: { copy: 'Link kopieren', copied: 'Kopiert' } }), /aria-label="Link kopieren"/);
+  assert.doesNotMatch(h(PopupActionBar, { onToggleSave: noop }), /ldg-copylink|ldg-share/);
+});
+
 test('the action bar (D2) is the star, Save or Saved, and the link', () => {
   const off = h(PopupActionBar, { onToggleSave: noop }, React.createElement('a', { href: '#' }, 'View on Web'));
   assert.match(off, /^<div class="ldg-popup-actions"><button type="button" class="ldg-star" aria-label="Save" aria-pressed="false">/);

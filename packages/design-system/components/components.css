@@ -338,9 +338,10 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 /* A short label under a control, shown on hover and keyboard focus (data-tip). */
 .ldg-readtick[data-tip]:hover::after,.ldg-readtick[data-tip]:focus-visible::after,
 .ldg-gistnav__btn[data-tip]:hover::after,.ldg-gistnav__btn[data-tip]:focus-visible::after,
-.ldg-copylink__btn[data-tip]:hover::after,.ldg-copylink__btn[data-tip]:focus-visible::after,.ldg-share[data-tip]:hover::after,.ldg-share[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 6px);z-index:70;padding:4px 8px;border-radius:var(--radius-chip);background:var(--text);color:var(--bg);font:400 var(--text-12)/1.3 var(--font-body);letter-spacing:0;white-space:nowrap;pointer-events:none}
+.ldg-copylink__btn[data-tip]:hover::after,.ldg-copylink__btn[data-tip]:focus-visible::after,.ldg-share[data-tip]:hover::after,.ldg-share[data-tip]:focus-visible::after,
+.ldg-popup-gistbar__nav[data-tip]:hover::after,.ldg-popup-gistbar__nav[data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 6px);z-index:70;padding:4px 8px;border-radius:var(--radius-chip);background:var(--text);color:var(--bg);font:400 var(--text-12)/1.3 var(--font-body);letter-spacing:0;white-space:nowrap;pointer-events:none}
 /* Tips on controls in a top bar open below them, so the bar cannot clip them. */
-.ldg-gistnav__btn[data-tip]:hover::after,.ldg-gistnav__btn[data-tip]:focus-visible::after{bottom:auto;top:calc(100% + 6px)}
+.ldg-gistnav__btn[data-tip]:hover::after,.ldg-gistnav__btn[data-tip]:focus-visible::after,.ldg-popup-gistbar__nav[data-tip]:hover::after,.ldg-popup-gistbar__nav[data-tip]:focus-visible::after{bottom:auto;top:calc(100% + 6px)}
 /* The gist panel's nav (GistNav): the position, then up and down, parted from the close button by a hairline. */
 .ldg-gistnav{display:flex;align-items:center;gap:2px;padding-right:6px;margin-right:-4px;border-right:var(--border-w) solid var(--line)}
 .ldg-gistnav__pos{margin-right:6px;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -390,3 +391,12 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-reader-tab[aria-selected="true"]::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--link)}
 .ldg-reader-tab:focus-visible{outline-offset:calc(-1 * var(--focus-w))}
 @media (prefers-reduced-motion:reduce){.ldg-reader{scroll-behavior:auto}.ldg-reader-hint{animation:none}.ldg-reader-progress span{transition:none}}
+/* The popup's gist bar in All items mode (AIB-173i, G1): a light bar on the
+   gist's own ground. All items at the left, then the position and up and down. */
+.ldg-popup-gistbar--all{gap:2px;height:40px;padding:0 8px 0 6px;background:var(--bg);border-bottom-color:var(--line)}
+.ldg-popup-all{display:inline-flex;align-items:center;gap:6px;color:var(--text-2)}
+.ldg-popup-all:hover{color:var(--text)}
+.ldg-popup-gistbar__pos{margin-left:auto;margin-right:6px;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ldg-popup-gistbar__nav{position:relative;width:30px;height:30px}
+.ldg-popup-gistbar__nav:disabled:hover{background:transparent}
+.ldg-popup-actions .ldg-copylink{margin-left:4px}
