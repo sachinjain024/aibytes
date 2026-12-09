@@ -185,6 +185,16 @@ test("crossing 760px is not a move: opening the item already on screen keeps its
   assert.equal(timer.current(), null);
 });
 
+test("crossing 760px keeps the time on screen: 2s before and 1.5s after add up to a read", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: false });
+  c.tick(2000);
+  timer.open(A, { counts: true }); // the reader mounts again on the same item
+  c.tick(1500);
+  timer.leave();
+  assert.deepEqual(read, ["a"], "3.5s across the crossing");
+});
+
 test("leaving for All items or the end screen is a move", () => {
   const { c, read, timer } = timed();
   timer.open(A, { counts: false });
