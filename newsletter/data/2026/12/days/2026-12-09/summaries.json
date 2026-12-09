@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-09",
+  "items": {
+    "ph-buffy-by-freebuff-2026-12-09": {
+      "summary": "Free personal AI assistant on iOS, Android, web and desktop that connects to your tools, shops and schedules tasks, and hands coding work off to Freebuff.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-evals-by-agnost-ai-2026-12-09": {
+      "summary": "Builds evals from production traces: turns real conversations into golden datasets, writes LLM judges and Python checks from agent failures, and simulates tools to test the real agent.",
+      "tags": ["Dev Tool", "Eval", "Agents", "Launch"]
+    },
+    "ph-concourse-3-2026-12-09": {
+      "summary": "Finance agents that watch your accounting data, flag issues and do bank recs and collections, writing back within your approvals, with every number traced to its source.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-magicos-by-magic-patterns-2026-12-09": {
+      "summary": "Prototyping workspace pitched against Claude Design that connects to your agents and codebase so a team can plan, explore and prototype product ideas together.",
+      "tags": ["Dev Tool", "Launch"]
+    },
+    "ph-solid-10-2026-12-09": {
+      "summary": "No-code AI agents for small businesses that work inside your existing apps, with an option to have the Solid team build, secure and support custom agents for you.",
+      "tags": ["Agents", "Launch"]
+    },
+    "gh-magnitude-2026-12-09": {
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, Nvidia, AMD, Intel or CPU alone.",
+      "tags": ["Open Source", "Inference", "Local LLM"]
+    },
+    "gh-ruflo-2026-12-09": {
+      "summary": "TypeScript agent harness for multi-agent swarms and autonomous workflows, with adaptive memory, federation, vector RAG and integrations for Claude Code, Codex and Hermes.",
+      "tags": ["Framework", "Agents"]
+    },
+    "gh-locally-uncensored-2026-12-09": {
+      "summary": "Free desktop app for Windows and Linux bundling local chat, image and video generation and a coding agent, set up without Docker, a terminal or any cloud service.",
+      "tags": ["Open Source", "Local LLM"]
+    },
+    "gh-langbot-2026-12-09": {
+      "summary": "Python platform for agentic chat bots on Discord, Slack, Telegram, WeChat, Feishu, QQ and more, with knowledge bases, plugins and backends from GPT and Claude to Dify and Ollama.",
+      "tags": ["Framework", "Agents"]
+    },
+    "gh-unsloth-2026-12-09": {
+      "summary": "Local UI for running and training LLMs and diffusion models, with GGUF and MLX support covering Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4 and FLUX.",
+      "tags": ["Fine-tuning", "Local LLM", "Open Source"]
+    },
+    "gh-sellbird-2026-12-09": {
+      "summary": "Open-source cold outreach tool that runs on your Claude or ChatGPT plan: finds companies and decision makers, verifies emails, writes and sends messages, and handles replies.",
+      "tags": ["Open Source", "Agents"]
+    },
+    "gh-ai-money-maker-handbook-2026-12-09": {
+      "summary": "Chinese-language collection, with an English version, of AI side-hustle project ideas and guides for earning extra income.",
+      "tags": ["Tutorial"]
+    },
+    "gh-context-mode-2026-12-09": {
+      "summary": "Local plugin that sandboxes tool output and indexes it in SQLite FTS5 so coding agents like Claude Code, Codex and Gemini CLI pull in only what they search for.",
+      "tags": ["Dev Tool", "Agents", "Claude Code"]
+    },
+    "tc-ais-jevons-paradox-may-be-losing-steam-2026-12-09": {
+      "summary": "Citadel Securities and Ramp data suggest the idea that cheaper AI drives more total usage, which has justified the infrastructure buildout, is starting to crack.",
+      "tags": ["LLM"]
+    },
+    "tc-google-launches-gemini-minis-cute-assistants-2026-12-09": {
+      "summary": "Google's own line of small, characterful AI helpers, with named assistants like Dots and Muse aimed at everyday work tasks.",
+      "tags": ["Google", "Agents", "Launch"]
+    },
+    "tc-claudes-new-explore-page-will-let-you-find-2026-12-09": {
+      "summary": "Anthropic adds a page for browsing artifacts colleagues have built in Claude, alongside a curated gallery of public artifacts.",
+      "tags": ["Anthropic", "Launch"]
+    },
+    "tc-founder-who-sold-fig-to-amazon-raises-41m-to-2026-12-09": {
+      "summary": "The startup is Hercules, backed by General Catalyst and a16z, and it builds AI-generated custom apps meant to replace the off-the-shelf software businesses buy.",
+      "tags": ["Funding", "Code Gen"]
+    },
+    "tc-agentphone-raises-4-5m-to-give-ai-agents-their-2026-12-09": {
+      "summary": "The YC-backed startup lets agents sign themselves up for numbers and communicate across multiple messaging platforms.",
+      "tags": ["Funding", "Agents"]
+    },
+    "tc-this-tiny-pink-gadget-from-amazon-listened-to-2026-12-09": {
+      "summary": "A hands-on review of Amazon's Bee Eclipse, an always-on AI device that records the conversations around it, bystanders included.",
+      "tags": ["Privacy", "Voice / Speech"]
+    },
+    "tc-reflection-robotics-new-model-aims-to-one-shot-2026-12-09": {
+      "summary": "The physical AI startup closed a $12M seed round in July and has taken a quieter route than its peers, now pointing a new model at electronics manufacturing.",
+      "tags": ["Robotics", "Model Release"]
+    },
+    "tc-former-product-chief-at-x-launches-trust-2026-12-09": {
+      "summary": "Foil builds infrastructure to help companies tell legitimate bots and agents apart from malicious ones as agent traffic grows.",
+      "tags": ["Security", "Agents"]
+    },
+    "tc-ai-drug-discovery-startup-valkai-hits-1-5b-2026-12-09": {
+      "summary": "A Series B for the nearly two-year-old company run by 29-year-old Vignesh Rajendran, which applies AI to drug discovery.",
+      "tags": ["Funding"]
+    },
+    "tc-nvidia-has-reduced-ceo-jensen-huangs-salary-to-1-2026-12-09": {
+      "summary": "Disclosed in an 8-K filed after Wednesday's close, the $1 salary runs through the end of Nvidia's fiscal year.",
+      "tags": ["Nvidia"]
+    },
+    "hn-on-donald-knuths-lecture-claude-and-the-art-of-2026-12-09": {
+      "summary": "LessWrong essay reflecting on Donald Knuth's lecture about Claude and computer programming, framed around Knuth near the end of his career.",
+      "tags": ["Anthropic", "Code Gen"]
+    },
+    "hn-why-are-we-taking-ai-executives-seriously-2026-12-09": {
+      "summary": "Text post on Hacker News questioning why public claims by AI company executives get treated as credible.",
+      "tags": ["LLM"]
+    },
+    "hn-state-of-ai-2026-2026-12-09": {
+      "summary": "OpenRouter's State of AI report for 2026, published on the model router's own site.",
+      "tags": ["LLM", "Deep Dive"]
+    },
+    "hn-senators-at-jensen-huang-s-hearing-got-1-2m-in-2026-12-09": {
+      "summary": "IBTimes UK report on Anthropic-linked contributions to members of the Senate Banking Committee that held the hearing with Nvidia's Jensen Huang.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-local-llm-development-is-here-2026-12-09": {
+      "summary": "Blog post from Klabbet asking whether running LLMs locally is now good enough for day-to-day software development.",
+      "tags": ["Local LLM", "Code Gen"]
+    },
+    "hn-un-cri-de-cur-chiffre-restricting-llm-usage-for-2026-12-09": {
+      "summary": "Essay hosted at the University of Michigan arguing against restricting LLM use in cryptography research.",
+      "tags": ["Policy", "Security", "LLM"]
+    },
+    "hn-i-am-curious-about-the-anti-ai-motivations-2026-12-09": {
+      "summary": "John Carmack post on X asking what motivates opposition to AI.",
+      "tags": ["LLM"]
+    },
+    "hn-theta-a-foundation-model-trained-on-neural-2026-12-09": {
+      "summary": "Weight Space Labs model that takes neural network weights as its training data rather than text or images.",
+      "tags": ["Model Release"]
+    },
+    "hn-anthropic-ceo-approved-torrenting-pirated-books-2026-12-09": {
+      "summary": "Trending story on X alleging Dario Amodei signed off on downloading pirated books via torrent to train Anthropic's models.",
+      "tags": ["Anthropic", "Legal"]
+    },
+    "hn-kimi-k3-1-pro-performs-comparably-to-claude-2026-12-09": {
+      "summary": "UK AI Security Institute blog post on its new cyber range evaluations, where Moonshot's Kimi K3.1 Pro matched Anthropic's Claude Mythos 5.",
+      "tags": ["Benchmark", "Security", "LLM"]
+    }
+  }
+}

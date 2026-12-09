@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-langbot",
+  "kind": "repo",
+  "title": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "source_url": "https://github.com/langbot-app/LangBot",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Framework",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/langbot-app.png?size=80"
+  },
+  "depth": "full",
+  "lede": "LangBot is an Apache-licensed Python platform for running LLM-powered bots across chat apps from Discord and Slack to WeChat, QQ and Lark, configured from a web panel.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "One codebase serves Discord, Telegram, Slack, LINE, QQ, WeChat, WeCom, Lark, DingTalk, KOOK and Matrix bridges.",
+        "Backends include OpenAI, Anthropic, DeepSeek, Gemini and local Ollama or LM Studio, plus Dify, Coze, n8n and Langflow agents.",
+        "Built-in knowledge bases, a plugin system with MCP support, and a beta visual canvas for fixed-step workflows.",
+        "Coding agents can operate it through a built-in MCP endpoint at /mcp, the lbctl CLI and skills kept in the repo.",
+        "Access control, rate limiting and sensitive-word filtering come included."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL https://langbot.app/install.sh | bash"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Intermittent session errors on WeCom that maintainers have not yet reproduced.",
+          "url": "https://github.com/langbot-app/LangBot/issues/1909"
+        },
+        {
+          "text": "A Dify knowledge base connected through DingTalk not picking up updated content.",
+          "url": "https://github.com/langbot-app/LangBot/issues/2030"
+        },
+        {
+          "text": "The plugin system losing its connection some time after startup.",
+          "url": "https://github.com/langbot-app/LangBot/issues/2346"
+        },
+        {
+          "text": "Requests for platform-specific features, such as user identity on QQ bots and Telegram improvements.",
+          "url": "https://github.com/langbot-app/LangBot/issues/700"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-langbot-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z",
+  "stats": {
+    "stars": 20579,
+    "forks": 1942,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2022-12-07",
+    "contributors": 135,
+    "last_release": {
+      "tag": "v4.12.1",
+      "published_on": "2026-12-08"
+    },
+    "open_issues": 54,
+    "stars_gained": 387
+  },
+  "stats_as_of": "2026-12-09T23:23:02Z"
+}

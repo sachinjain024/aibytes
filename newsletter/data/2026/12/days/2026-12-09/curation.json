@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:21:49Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-buffy-by-freebuff-2026-12-09",
+      "title": "Buffy by Freebuff",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/freebuff-2",
+      "source_url": "https://www.producthunt.com/products/freebuff-2",
+      "source_text": "Buffy by Freebuff Your 100% free, unlimited personal AI assistant Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done. Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more. Buffy is available on iOS/Android, web, and desktop. Check out Buffy at freebuff.com Productivity Artificial Intelligence Vibe coding",
+      "signals": {
+        "upvotes": 479,
+        "comments": 142
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "ph-evals-by-agnost-ai-2026-12-09",
+      "title": "Evals by Agnost AI",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/agnost-ai",
+      "source_url": "https://www.producthunt.com/products/agnost-ai",
+      "source_text": "Evals by Agnost AI Self-maintaining evals for your AI agents Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves. Analytics Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 373,
+        "comments": 39
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "ph-concourse-3-2026-12-09",
+      "title": "Concourse",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/concourse-2",
+      "source_url": "https://www.producthunt.com/products/concourse-2",
+      "source_text": "Concourse Build proactive finance AI agents on your data Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source. Artificial Intelligence Finance Accounting",
+      "signals": {
+        "upvotes": 323,
+        "comments": 54
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "ph-magicos-by-magic-patterns-2026-12-09",
+      "title": "MagicOS by Magic Patterns",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/magicpatterns",
+      "source_url": "https://www.producthunt.com/products/magicpatterns",
+      "source_text": "MagicOS by Magic Patterns Claude Design alternative Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team. Design Tools Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 272,
+        "comments": 44
+      },
+      "published_at": "2026-12-08T08:01:00Z"
+    },
+    {
+      "id": "ph-solid-10-2026-12-09",
+      "title": "Solid",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "source_url": "https://www.producthunt.com/products/solid-3",
+      "source_text": "Solid Autonomymaxxing your business. Start autonomymaxxing your business with AI agents. Solid is AI automation for small businesses and teams. Hand Solid the jobs that keep sucking away your time, for a fraction of a human employee's salary. Its autonomous AI agents work in your apps with high agency. They fix what breaks and take the work as far as it can go without supervision. Build your own AI agents with no code. Or book a free call: our team builds your custom AI agents, sets them up securely, and stays on to support you. YouTube",
+      "signals": {
+        "upvotes": 272,
+        "comments": 29
+      },
+      "published_at": "2026-12-09T08:01:00Z"
+    },
+    {
+      "id": "gh-magnitude-2026-12-09",
+      "title": "magnitudedev/magnitude",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "source_text": "magnitudedev/magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. Rust",
+      "signals": {
+        "stars": 14727,
+        "stars_gained": 1585,
+        "forks": 1242
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-ruflo-2026-12-09",
+      "title": "ruvnet/ruflo",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source_url": "https://github.com/ruvnet/ruflo",
+      "source_text": "ruvnet/ruflo 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated TypeScript",
+      "signals": {
+        "stars": 83787,
+        "stars_gained": 470,
+        "forks": 9886
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-locally-uncensored-2026-12-09",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source_text": "PurpleDoubleD/locally-uncensored The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. TypeScript",
+      "signals": {
+        "stars": 6284,
+        "stars_gained": 463,
+        "forks": 946
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-langbot-2026-12-09",
+      "title": "langbot-app/LangBot",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "source_text": "langbot-app/LangBot Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow Python",
+      "signals": {
+        "stars": 20579,
+        "stars_gained": 387,
+        "forks": 1942
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-unsloth-2026-12-09",
+      "title": "unslothai/unsloth",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_text": "unslothai/unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Python",
+      "signals": {
+        "stars": 82847,
+        "stars_gained": 344,
+        "forks": 7967
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-sellbird-2026-12-09",
+      "title": "ethanplusai/sellbird",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "source_url": "https://github.com/ethanplusai/sellbird",
+      "source_text": "ethanplusai/sellbird Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies. Python",
+      "signals": {
+        "stars": 9757,
+        "stars_gained": 241,
+        "forks": 2006
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-ai-money-maker-handbook-2026-12-09",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source_text": "XiaomingX/ai-money-maker-handbook ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. CSS",
+      "signals": {
+        "stars": 9660,
+        "stars_gained": 217,
+        "forks": 896
+      },
+      "meta": {
+        "language": "CSS"
+      }
+    },
+    {
+      "id": "gh-context-mode-2026-12-09",
+      "title": "mksglu/context-mode",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mksglu/context-mode",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "source_text": "mksglu/context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. JavaScript",
+      "signals": {
+        "stars": 35370,
+        "stars_gained": 175,
+        "forks": 2439
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "tc-ais-jevons-paradox-may-be-losing-steam-2026-12-09",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source_text": "AI’s Jevons paradox may be losing steam New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks. ",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-09T20:04:30Z"
+    },
+    {
+      "id": "tc-google-launches-gemini-minis-cute-assistants-2026-12-09",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source_text": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work Google has launched its own breed of cute little AI helpers.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-09T14:30:00Z"
+    },
+    {
+      "id": "tc-claudes-new-explore-page-will-let-you-find-2026-12-09",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source_text": "Claude’s new explore page will let you find artifacts created by your colleagues Anthropic is also releasing a curated page of public artifacts.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "tc-founder-who-sold-fig-to-amazon-raises-41m-to-2026-12-09",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source_text": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-09T17:00:00Z"
+    },
+    {
+      "id": "tc-agentphone-raises-4-5m-to-give-ai-agents-their-2026-12-09",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source_text": "AgentPhone raises $4.5M to give AI agents their own phone numbers The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-09T15:25:26Z"
+    },
+    {
+      "id": "tc-this-tiny-pink-gadget-from-amazon-listened-to-2026-12-09",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source_text": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-09T14:00:00Z"
+    },
+    {
+      "id": "tc-reflection-robotics-new-model-aims-to-one-shot-2026-12-09",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source_text": "Reflection Robotics’ new model aims to one-shot electronics manufacturing It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-09T12:00:00Z"
+    },
+    {
+      "id": "tc-former-product-chief-at-x-launches-trust-2026-12-09",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source_text": "Former product chief at X launches trust infrastructure startup called Foil A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-09T22:26:39Z"
+    },
+    {
+      "id": "tc-ai-drug-discovery-startup-valkai-hits-1-5b-2026-12-09",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source_text": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-09T22:19:32Z"
+    },
+    {
+      "id": "tc-nvidia-has-reduced-ceo-jensen-huangs-salary-to-1-2026-12-09",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source_text": "Nvidia has reduced CEO Jensen Huang’s salary to $1 In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-09T21:48:56Z"
+    },
+    {
+      "id": "hn-on-donald-knuths-lecture-claude-and-the-art-of-2026-12-09",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source_url": "https://news.ycombinator.com/item?id=50809071",
+      "source_text": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "signals": {
+        "points": 1077,
+        "comments": 665
+      },
+      "meta": {
+        "author": "encyclopedism"
+      },
+      "published_at": "2026-12-08T14:48:53Z"
+    },
+    {
+      "id": "hn-why-are-we-taking-ai-executives-seriously-2026-12-09",
+      "title": "Why are we taking AI executives seriously?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source_url": "https://news.ycombinator.com/item?id=50822944",
+      "source_text": "Why are we taking AI executives seriously?",
+      "signals": {
+        "points": 702,
+        "comments": 669
+      },
+      "meta": {
+        "author": "blackcatsec"
+      },
+      "published_at": "2026-12-09T14:23:33Z"
+    },
+    {
+      "id": "hn-state-of-ai-2026-2026-12-09",
+      "title": "State of AI, 2026",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source_url": "https://news.ycombinator.com/item?id=50810899",
+      "source_text": "State of AI, 2026",
+      "signals": {
+        "points": 608,
+        "comments": 195
+      },
+      "meta": {
+        "author": "vinhnx"
+      },
+      "published_at": "2026-12-08T17:00:16Z"
+    },
+    {
+      "id": "hn-senators-at-jensen-huang-s-hearing-got-1-2m-in-2026-12-09",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source_url": "https://news.ycombinator.com/item?id=50812001",
+      "source_text": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "signals": {
+        "points": 587,
+        "comments": 343
+      },
+      "meta": {
+        "author": "yogthos"
+      },
+      "published_at": "2026-12-08T18:09:27Z"
+    },
+    {
+      "id": "hn-local-llm-development-is-here-2026-12-09",
+      "title": "Local LLM development is here?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source_url": "https://news.ycombinator.com/item?id=50806994",
+      "source_text": "Local LLM development is here?",
+      "signals": {
+        "points": 494,
+        "comments": 418
+      },
+      "meta": {
+        "author": "mpweiher"
+      },
+      "published_at": "2026-12-08T11:43:29Z"
+    },
+    {
+      "id": "hn-un-cri-de-cur-chiffre-restricting-llm-usage-for-2026-12-09",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source_url": "https://news.ycombinator.com/item?id=50813672",
+      "source_text": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "signals": {
+        "points": 491,
+        "comments": 193
+      },
+      "meta": {
+        "author": "tptacek"
+      },
+      "published_at": "2026-12-08T19:57:30Z"
+    },
+    {
+      "id": "hn-i-am-curious-about-the-anti-ai-motivations-2026-12-09",
+      "title": "I am curious about the anti-AI motivations",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "source_url": "https://news.ycombinator.com/item?id=50812260",
+      "source_text": "I am curious about the anti-AI motivations",
+      "signals": {
+        "points": 484,
+        "comments": 1240
+      },
+      "meta": {
+        "author": "tosh"
+      },
+      "published_at": "2026-12-08T18:25:27Z"
+    },
+    {
+      "id": "hn-theta-a-foundation-model-trained-on-neural-2026-12-09",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source_url": "https://news.ycombinator.com/item?id=50823377",
+      "source_text": "Theta – A foundation model trained on neural network weights directly",
+      "signals": {
+        "points": 453,
+        "comments": 155
+      },
+      "meta": {
+        "author": "goatley"
+      },
+      "published_at": "2026-12-09T14:59:58Z"
+    },
+    {
+      "id": "hn-anthropic-ceo-approved-torrenting-pirated-books-2026-12-09",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source_url": "https://news.ycombinator.com/item?id=50826766",
+      "source_text": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "signals": {
+        "points": 443,
+        "comments": 210
+      },
+      "meta": {
+        "author": "bigwheels"
+      },
+      "published_at": "2026-12-09T18:43:50Z"
+    },
+    {
+      "id": "hn-kimi-k3-1-pro-performs-comparably-to-claude-2026-12-09",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source_url": "https://news.ycombinator.com/item?id=50826435",
+      "source_text": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "signals": {
+        "points": 246,
+        "comments": 89
+      },
+      "meta": {
+        "author": "giuliomagnifico"
+      },
+      "published_at": "2026-12-09T18:24:12Z"
+    }
+  ]
+}

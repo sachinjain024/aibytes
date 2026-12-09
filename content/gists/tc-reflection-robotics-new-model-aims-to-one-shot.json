@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-reflection-robotics-new-model-aims-to-one-shot",
+  "kind": "news",
+  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+  "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "source_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Robotics",
+    "Model Release"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874"
+  },
+  "depth": "full",
+  "lede": "Reflection Robotics unveiled RM-1, a robot foundation model meant to learn precise factory tasks such as placing and screwing down circuit boards from a short demonstration, on arms factories already own.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The startup raised a $12M seed in July, co-led by Cota Capital and Fusion Fund, and stayed quiet until now.",
+        "Co-founders Arsalan Mousavian and Clemens Eppner did manipulation research at Nvidia; Christopher Xie worked on computer vision at Meta.",
+        "RM-1 is transformer-based and trained on tens of thousands of hours of video; the company says it is neither a vision-language-action nor a world-action model.",
+        "It avoids heavy simulation and big data collection, betting on more data-efficient training from real footage.",
+        "A custom arm-mounted camera system gives the model sub-millimeter precision."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "If a line can be retaught from a demonstration, factory automation that now takes six to twelve months and millions of dollars to install could be reconfigured far faster."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-reflection-robotics-new-model-aims-to-one-shot-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z"
+}

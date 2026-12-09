@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-09",
+  "window": {
+    "after": "2026-12-08",
+    "before": "2026-12-10"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 24,
+  "poolCount": 90,
+  "stories": [
+    {
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "type": "story",
+      "points": 1077,
+      "num_comments": 665,
+      "author": "encyclopedism",
+      "created_at": "2026-12-08T14:48:53Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50809071",
+      "front_page": false
+    },
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "type": "ask_hn",
+      "points": 702,
+      "num_comments": 669,
+      "author": "blackcatsec",
+      "created_at": "2026-12-09T14:23:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50822944",
+      "front_page": false
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "type": "story",
+      "points": 608,
+      "num_comments": 195,
+      "author": "vinhnx",
+      "created_at": "2026-12-08T17:00:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50810899",
+      "front_page": false
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "type": "story",
+      "points": 587,
+      "num_comments": 343,
+      "author": "yogthos",
+      "created_at": "2026-12-08T18:09:27Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50812001",
+      "front_page": false
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "type": "story",
+      "points": 494,
+      "num_comments": 418,
+      "author": "mpweiher",
+      "created_at": "2026-12-08T11:43:29Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50806994",
+      "front_page": false
+    },
+    {
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "type": "story",
+      "points": 491,
+      "num_comments": 193,
+      "author": "tptacek",
+      "created_at": "2026-12-08T19:57:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50813672",
+      "front_page": false
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "type": "story",
+      "points": 484,
+      "num_comments": 1240,
+      "author": "tosh",
+      "created_at": "2026-12-08T18:25:27Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50812260",
+      "front_page": false
+    },
+    {
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "type": "story",
+      "points": 453,
+      "num_comments": 155,
+      "author": "goatley",
+      "created_at": "2026-12-09T14:59:58Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50823377",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "type": "story",
+      "points": 443,
+      "num_comments": 210,
+      "author": "bigwheels",
+      "created_at": "2026-12-09T18:43:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50826766",
+      "front_page": true
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "type": "story",
+      "points": 246,
+      "num_comments": 89,
+      "author": "giuliomagnifico",
+      "created_at": "2026-12-09T18:24:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50826435",
+      "front_page": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-sellbird",
+  "kind": "repo",
+  "title": "ethanplusai/sellbird",
+  "url": "https://github.com/ethanplusai/sellbird",
+  "source_url": "https://github.com/ethanplusai/sellbird",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/ethanplusai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Sellbird is an AGPL outbound sales agent that runs on your own machine through a Claude or ChatGPT subscription, from finding prospects to answering replies, with every send held for approval by default.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Finds businesses for free via OpenStreetMap or a paid source, reads their sites for buying signals and picks up to two decision makers per company.",
+        "Infers each company's email pattern and only sends to addresses an outside checker marks deliverable.",
+        "Model work goes through the Claude Code CLI or Codex on an existing plan, so there is no API key or per-token bill.",
+        "Version 0.5 plugs into Claude Code, Claude desktop and Codex, which can read and draft but never approve or send.",
+        "A rule-based pre-send check blocks unfilled merge tags, banned phrases, extra links and bad addresses. The project was formerly Harvey."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "python3.13 -m venv .venv && source .venv/bin/activate && pip install -e ."
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Requests for more prospect data sources, such as ImportYeti.",
+          "url": "https://github.com/ethanplusai/sellbird/issues/314"
+        },
+        {
+          "text": "Requests to run on other agent providers, including Antigravity and OpenCode.",
+          "url": "https://github.com/ethanplusai/sellbird/issues/263"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-sellbird-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z",
+  "stats": {
+    "stars": 9758,
+    "forks": 2006,
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "created_on": "2026-03-12",
+    "contributors": 32,
+    "last_release": {
+      "tag": "v0.5.0",
+      "published_on": "2026-11-25"
+    },
+    "open_issues": 17,
+    "stars_gained": 241
+  },
+  "stats_as_of": "2026-12-09T23:23:02Z"
+}

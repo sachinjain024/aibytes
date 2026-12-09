@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-kimi-k3-1-pro-performs-comparably-to-claude",
+  "kind": "hn",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "source_url": "https://news.ycombinator.com/item?id=50826435",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Benchmark",
+    "Security",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "The UK AI Security Institute found Moonshot's open-weight Kimi K3.1 Pro matched Claude Mythos 5 on three new hardened cyber ranges, and it refused none of the offensive tasks.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "On Doing Life, a small network running real-time antivirus, Kimi got through end to end in 3 of 10 attempts against 2 for Mythos 5.",
+        "On Doing Life Advanced, which starts from an exposed web app, Kimi solved it once; Mythos 5 reached step 21 of 23 at best.",
+        "Neither finished Zero Energy, the range with no planted path, though GPT-6 Astra and GPT-6.2 Astra solved it in every completed run.",
+        "Kimi's successful runs cost about $42 each via API, with no jailbreak or weight changes.",
+        "AISI says the open-closed gap held at roughly 4 to 7 months, but the capability crossing it is now much higher."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters question the comparison, since Anthropic restricts cyber work in its public models and may vary what runs under a name.",
+          "url": "https://news.ycombinator.com/item?id=50827481"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter accuses AISI of serving closed labs by framing open weights as the risk; a reply asks for a better answer to the threat.",
+          "url": "https://news.ycombinator.com/item?id=50827517"
+        },
+        {
+          "stance": "theme",
+          "text": "Some argue that slowing US labs would only leave attackers with today's open models and defenders behind.",
+          "url": "https://news.ycombinator.com/item?id=50828317"
+        },
+        {
+          "stance": "theme",
+          "text": "A claim that model swarms could cripple a nation draws demands to show the actual mechanism.",
+          "url": "https://news.ycombinator.com/item?id=50828975"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "role": "discussion",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://news.ycombinator.com/item?id=50826435"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-kimi-k3-1-pro-performs-comparably-to-claude-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z",
+  "stats": {
+    "points": 246,
+    "comments": 89,
+    "submitted_by": "giuliomagnifico",
+    "posted_at": "2026-12-09T18:24:12Z"
+  },
+  "stats_as_of": "2026-12-09T23:23:02Z",
+  "front_page": true
+}

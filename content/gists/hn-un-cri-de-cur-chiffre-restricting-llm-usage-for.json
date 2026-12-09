@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-un-cri-de-cur-chiffre-restricting-llm-usage-for",
+  "kind": "hn",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "source_url": "https://news.ycombinator.com/item?id=50813672",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Policy",
+    "Security",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Cryptographer Paul Grubbs argues that fresh limits on using frontier LLMs for cryptography research, from Anthropic and under NSA pressure, could hollow out public and academic cryptography.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The essay traces a fast timeline: on December 2 the NSA urged immediate post-quantum migration, citing AI-assisted findings against deployed crypto.",
+        "Within days labs restricted access to findings and methods, and Reuters reported the NSA weighing clearances and limits on commercial users.",
+        "Anthropic's usage policy now bars using Claude to find new ways to break widely used cryptography, for all customers, and concedes it may block legitimate math work.",
+        "Grubbs warns startups and academics would lose tools large firms can negotiate around, slowing the very migration the findings demand.",
+        "Over a generation, he argues, cryptographers would look less productive, hiring would fall, and US public cryptography could wither."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Many expect the strongest capabilities to stay with labs and governments, concentrating power away from ordinary users.",
+          "url": "https://news.ycombinator.com/item?id=50821749"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on feasibility: open models lag by months and GPUs are rentable, but a reply predicts hardware restrictions next.",
+          "url": "https://news.ycombinator.com/item?id=50816123"
+        },
+        {
+          "stance": "theme",
+          "text": "The limits could spill into pure math, from number theory to lattices, because so much of it touches cryptography.",
+          "url": "https://news.ycombinator.com/item?id=50823772"
+        },
+        {
+          "stance": "agreed",
+          "text": "Several back the essay, calling research limits brittle and urging a push on defensive security work instead.",
+          "url": "https://news.ycombinator.com/item?id=50816487"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter prefers open restrictions to quiet sabotage, saying it shifts effort toward running strong models at home.",
+          "url": "https://news.ycombinator.com/item?id=50815187"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "role": "discussion",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://news.ycombinator.com/item?id=50813672"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-un-cri-de-cur-chiffre-restricting-llm-usage-for-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z",
+  "stats": {
+    "points": 491,
+    "comments": 193,
+    "submitted_by": "tptacek",
+    "posted_at": "2026-12-08T19:57:30Z"
+  },
+  "stats_as_of": "2026-12-09T23:23:02Z"
+}

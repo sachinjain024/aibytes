@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-locally-uncensored",
+  "kind": "repo",
+  "title": "PurpleDoubleD/locally-uncensored",
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "source_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/PurpleDoubleD.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Locally Uncensored is an AGPL desktop app that puts local chat, image and video generation, a coding agent and a tool-using agent behind one installer, with no terminal or Docker setup.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A first-run wizard finds or installs a local model engine and ComfyUI, and the model manager marks which models fit your hardware.",
+        "Works with Ollama, LM Studio and similar engines, and can link the models they already store instead of copying them.",
+        "The coding agent maps the repo, shows a diff before applying edits, runs your tests and reads per-project rules from a .lurules file.",
+        "Chat offers refusal-free models next to mainstream ones; an optional paid LU Cloud runs larger models on hosted GPUs.",
+        "Builds ship for Windows and Linux, with a beta for Apple Silicon Macs and an Android app."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Model files landing in the wrong ComfyUI folder, with safetensors going to checkpoints instead of diffusion_models.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored/issues/234"
+        },
+        {
+          "text": "Setup failures in the bundled Python stack, such as a PyTorch install reporting no disk space despite plenty free.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored/issues/266"
+        },
+        {
+          "text": "Prompt and memory handling bugs, including the date and time leaking into prompts.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored/issues/257"
+        },
+        {
+          "text": "Antivirus engines flagging the installer as a trojan.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored/issues/84"
+        },
+        {
+          "text": "macOS gaps, such as 3D generation being killed by a silence watchdog.",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored/issues/261"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-locally-uncensored-2026-12-09",
+      "edition_date": "2026-12-09"
+    }
+  ],
+  "created_at": "2026-12-09T23:26:46Z",
+  "updated_at": "2026-12-09T23:26:46Z",
+  "stats": {
+    "stars": 6285,
+    "forks": 946,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "created_on": "2026-03-24",
+    "contributors": 11,
+    "last_release": {
+      "tag": "v3.1.6",
+      "published_on": "2026-12-08"
+    },
+    "open_issues": 30,
+    "stars_gained": 463
+  },
+  "stats_as_of": "2026-12-09T23:23:02Z"
+}
