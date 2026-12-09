@@ -1,6 +1,7 @@
 # Spec: AIB-173i, module 2 `ledger-gist-first-ui`
 
-Status: **approved 9 Dec 2026.** Module 2 of 6 in
+Status: **approved 9 Dec 2026.** Amended 9 Dec 2026 after review: `aria-disabled`
+at the ends of up/down, and the position announced. Module 2 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on nothing. Design:
 `docs/decisions/product/AIB-173i-gist-first-home-design.md` (A3 B2 C3 D1 E2 F2
 G1 H2). The prototype, `docs/ux/prototypes/AIB-173i-gist-first/`, is the
@@ -55,7 +56,10 @@ Who: modules 4, 5 and 6, and anyone building on Ledger after them.
 - **`nav`**: a node rendered in the panel bar after the page link and before
   ×. Ledger provides **`GistNav`** for it: "{n} of {total}" (`web.pos`) and
   two 28px icon buttons, up and down, named "Previous item" and "Next item"
-  (`web.prev`, `web.next.label`), each with `disabled` at the ends.
+  (`web.prev`, `web.next.label`), each `aria-disabled="true"` at the ends
+  (not `disabled`, so keyboard focus is never dropped), with no action. The
+  position is a polite live region. The same holds for `ReaderBar` and
+  `PopupGistBar`.
 - **`autoFocus`** (default `true`, today's behaviour): `false` mounts the
   panel without moving focus into it and without the return-focus-on-close
   (there is no opener).
