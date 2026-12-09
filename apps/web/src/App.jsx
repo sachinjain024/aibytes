@@ -19,7 +19,6 @@ import { inFeed } from "@aibytes/app-core/visibility.js";
 import { FOOTER_LINKS, GITHUB_URL, mailto, SUBSCRIBE_HREF } from "./footer.js";
 import { longDate, midDate, shortDate } from "@aibytes/app-core/format.js";
 import { useChoice, useDismiss, useGridColumns, useMedia, useReactions, useReadHistory, useReturnFocus, useSaves, useTheme } from "./hooks.js";
-import { localReadHistory } from "@aibytes/app-core/readHistory.js";
 import { useGistHome } from "./useGistHome.js";
 import { screenOrder } from "./home.js";
 import { HOME_TEXT } from "./siteText.js";
@@ -45,6 +44,8 @@ import { dismissPromo, EXTENSION_LIVE, isDesktopChromium, promoDismissed, STORE_
 import { ExtensionPromo } from "@aibytes/design-system/components/extension/ExtensionPromo.jsx";
 import { t as extensionCopy } from "./copy/extension.js";
 import { ExtensionOnboarding, useOnboarding, useOnboardingEffects } from "./ExtensionOnboarding.jsx";
+import { ReaderListContext, usePhoneReader } from "./Reader.jsx";
+import { keepReader } from "./reader.js";
 import { editionPath, gistParam, gistPath, gistUrl, olderEdition, olderWeeklyIssue, parseRoute, pickEdition, pickWeeklyIssue, savedPath, weeklyPath } from "./route.js";
 
 // The sidebar's links: live ones first, then those not live yet. GitHub is
@@ -447,10 +448,6 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
   );
 }
 
-// This browser's read items (AIB-173i read-history), one store for the session.
-let readStore = null;
-const reads = () => (readStore ||= localReadHistory());
-
 // `home` marks the daily edition's gist-first home (spec AIB-173i app-desktop-home):
 // framed, and one column of Cards with no List | Grid switch. The stored
 // `aibytes-view` is left as it is, for /saved. `fromOf(item)` names the file an
@@ -530,12 +527,9 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
   const items = listFor(filters);
   // The gist panel (spec AIB-145y-app-gist-panel; on the daily edition, the
   // gist-first home of AIB-173i): useGistHome.js decides which gist shows.
-  const { isRead } = useReadHistory(reads());
-  const onRead = React.useCallback((item) => {
-    reads().markRead(item);
-    track("gist-read", { surface: "desktop" });
-  }, []);
-  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf, onRead });
+  // A gist read on screen for 3 seconds is marked read by the page's one dwell timer (hooks.js pageDwell).
+  const { isRead } = useReadHistory();
+  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf });
   const panelSlug = gist.visible ? gist.shown.slug : null;
   const gistReactions = useGistReactions(panelSlug);
   const gistState = { slug: panelSlug, opened: gist.mark, open: gist.open };
@@ -554,7 +548,7 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
   const setFilters = (next) => {
     const search = filtersToSearch(next, tagGroups);
     const kept = home ? gist.afterFilter(listFor(next)) : gistParam(location.search);
-    navigate(location.pathname + (kept ? keepGist("?gist=" + kept, search) : search), { replace: true });
+    navigate(location.pathname + keepReader(location.search, kept ? keepGist("?gist=" + kept, search) : search), { replace: true });
   };
   const setCategory = (key) => setFilters({ ...filters, category: key });
   const setQuery = (query) => setFilters({ ...filters, query });
@@ -639,8 +633,9 @@ function ItemSections({ items, view, mode, saves, from }) {
 function ItemList({ items, view, saves: store, from }) {
   const { has, toggle } = useSaves(store);
   // Read items fade, with the tick that marks them unread (AIB-173i read-history).
-  const { isRead, markUnread } = useReadHistory(reads());
+  const { isRead, markUnread } = useReadHistory();
   const gist = React.useContext(GistContext);
+  const phoneList = React.useContext(ReaderListContext);
   const fromOf = typeof from === "function" ? from : () => from;
   // A card with a gist opens the panel; one without behaves as before.
   const props = (item) => ({
@@ -648,6 +643,8 @@ function ItemList({ items, view, saves: store, from }) {
     front: item.front_page === true,
     ...(isRead(item) ? { read: true, onMarkUnread: () => markUnread(item) } : {}),
     ...(item.gist && gist ? { gistHref: gistPath(item.gist), onOpenGist: () => gist.open(item, fromOf(item)), open: isOpenCard(gist.opened, gist.slug, item) } : {}),
+    // The phone's All items tab: read rows fade and tick, a row opens the reader (AIB-173i).
+    ...(phoneList ? phoneList.rowProps(item) : {}),
   });
   return view === "list"
     ? <RowList>{items.map((item) => <ListRow key={item.id} item={item} {...props(item)} />)}</RowList>
@@ -691,14 +688,18 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   // Paging back or forward keeps the filters, as the edition bar does.
   const goTo = (date) => navigate(editionPath(date) + withoutGist({ pathname: "", search: location.search }));
 
-  return (
+  // The phone reader (AIB-173i module 5): Reader.jsx and reader.js.
+  const phone = usePhoneReader({ saves, route, location, navigate, index, editionRef: ref, edition });
+  if (phone.reader) return phone.reader;
+
+  return phone.wrap(
     <FeedShell saves={saves} home fromOf={ref ? () => ({ edition_date: ref.date }) : undefined} theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
       skipLabel="Skip to the edition"
       heading={ref ? `aiBytes_ edition, ${new Date(ref.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}` : "aiBytes_"}
       date={ref ? <Bar refAt={ref} editions={editions} search={withoutGist({ pathname: "", search: location.search })} navigate={navigate} /> : null}
       all={edition.status === "ready" ? edition.data.items : null}>
       {(feed) => <EditionFeed saves={saves} route={route} index={index} editionRef={ref} edition={edition} older={older} goTo={goTo} {...feed} />}
-    </FeedShell>
+    </FeedShell>,
   );
 }
 

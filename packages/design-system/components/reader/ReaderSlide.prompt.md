@@ -13,3 +13,5 @@ One screen of the phone reader (AIB-173i, E2: the whole gist, scrolled). Put the
 ```
 
 The action row sticks to the bottom of the screen while its slide is showing, on `--bg` with a `--control-border` line above it: the save star and its label, Share, Copy link, then "Open {source}" (a `--link` text link with an arrow, new tab, `ref=aiBytes_` as on cards). Which item is on screen, what counts as read and where the reader starts are the app's.
+
+Every slide is on the page at once, so each gist's title takes its own id, `gist-title-<item id>` (GistView's `titleId`), never the panel's single `gist-title`.

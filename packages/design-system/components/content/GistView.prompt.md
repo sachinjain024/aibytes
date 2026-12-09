@@ -14,5 +14,6 @@ Top to bottom: the kicker (source name, "First covered 5 Nov 2026", the "HN fron
 - **References.** Links with role `source` are listed under "References", each by its own title, after the closing buttons. A gist with none shows no heading.
 - **An X post** has no sections: the post (author, handle, date, text) and its counts, with no written summary.
 - **`appearanceHref`** overrides where "Appeared in" links go.
+- **`titleId`** is the title's id, `gist-title` by default, which `GistPanel` names with `aria-labelledby`. Where several gists share a page (the phone reader's slides) each needs its own; `ReaderSlide` passes `gist-title-<item id>`.
 
 Tokens only; both themes. The stats, buttons and sections are styled by `.gist-*` classes in `components.css`.

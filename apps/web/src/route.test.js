@@ -17,6 +17,7 @@ import {
   weeklyPath,
   weeklyUrl,
 } from "./route.js";
+import { itemParam, tabParam } from "./route.js";
 
 const EDITIONS = [
   { date: "2026-10-07", path: "editions/2026-10-07.json" },
@@ -148,4 +149,23 @@ test("?gist= names the gist the panel shows, and only a well-formed slug counts"
   for (const bad of ["", "?", "?gist=", "?gist=Tiny", "?gist=../x", "?gist=a/b", "?gist=-x", "?gist=a b", "?gist=a&gist=b", "?gist=" + "a".repeat(200) + "%00", "?gist=" + "a".repeat(81), "?gist=a-", "?gist=a--b", "?other=x"]) {
     assert.equal(gistParam(bad), null, bad);
   }
+});
+
+// AIB-173i app-phone-reader: where the phone reader is lives in the URL.
+test("itemParam reads ?item= beside the filters; absent, repeated or empty is null", () => {
+  assert.equal(itemParam("?c=repos&item=gh-x-2026-12-08&t=agents,open-source"), "gh-x-2026-12-08");
+  assert.equal(itemParam("?gist=gist-a&item=a"), "a");
+  for (const bad of ["", "?item=", "?item=a&item=b", "?other=x"]) assert.equal(itemParam(bad), null, bad);
+});
+
+test("itemParam: only a well-formed id; anything else opens the page as if it were absent", () => {
+  assert.equal(itemParam("?c=repos&item=ph-chatcut-2026-08-27&gist=a"), "ph-chatcut-2026-08-27");
+  assert.equal(itemParam("?item=" + "a".repeat(201)), null);
+  assert.equal(itemParam("?item=%3Cscript%3E"), null);
+});
+
+test("tabParam is \"all\" only for ?tab=all, beside the filters; anything else is the reader", () => {
+  assert.equal(tabParam("?c=news&tab=all&item=a"), "all");
+  assert.equal(tabParam(""), "read");
+  assert.equal(tabParam("?tab=list"), "read");
 });
