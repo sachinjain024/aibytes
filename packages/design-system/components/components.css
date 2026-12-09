@@ -18,7 +18,7 @@
 .ldg-iconbtn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:var(--border-w) solid transparent;border-radius:var(--radius-chip);background:transparent;color:var(--text-2);cursor:pointer;transition:background var(--transition),color var(--transition),border-color var(--transition)}
 .ldg-iconbtn:hover{background:var(--surface-2);color:var(--text)}
 .ldg-iconbtn[aria-pressed="true"]{color:var(--link);background:var(--accent-tint)}
-.ldg-iconbtn:disabled{color:var(--disabled);background:transparent;cursor:not-allowed}
+.ldg-iconbtn:disabled,.ldg-iconbtn[aria-disabled="true"]{color:var(--disabled);background:transparent;cursor:not-allowed}
 /* — input — */
 .ldg-input{height:32px;padding:0 10px;background:var(--surface-2);border:var(--border-w) solid var(--border);border-radius:var(--radius-chip);font-family:var(--font-body);font-size:var(--text-13);color:var(--text);transition:border-color var(--transition)}
 .ldg-input::placeholder{color:var(--text-2)}
@@ -348,7 +348,7 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-gistnav{display:flex;align-items:center;gap:2px;padding-right:6px;margin-right:-4px;border-right:var(--border-w) solid var(--line)}
 .ldg-gistnav__pos{margin-right:6px;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ldg-gistnav__btn{position:relative;width:28px;height:28px}
-.ldg-gistnav__btn:disabled:hover{background:transparent}
+.ldg-gistnav__btn:disabled:hover,.ldg-gistnav__btn[aria-disabled="true"]:hover{background:transparent;color:var(--disabled)}
 /* Copy link and Share (CopyLinkButton, ShareButton). The tip centres over the button. */
 .ldg-copylink{position:relative;display:inline-flex;align-items:center;gap:6px;min-width:0}
 .ldg-copylink__btn,.ldg-share{position:relative;flex:none}
@@ -365,6 +365,7 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-reader-bar__brand .logo-mark{width:16px;height:20px;margin-right:4px}
 .ldg-reader-bar__pos{margin-left:auto;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ldg-reader-bar__nav{display:inline-flex;gap:2px}
+.ldg-reader-bar__nav .ldg-iconbtn[aria-disabled="true"]:hover{background:transparent;color:var(--disabled)}
 .ldg-reader-progress{height:2px;background:var(--surface-2)}
 .ldg-reader-progress span{display:block;height:100%;background:var(--link);transition:width 200ms cubic-bezier(.2,.8,.2,1)}
 .ldg-reader{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y proximity;scroll-behavior:smooth}
@@ -380,7 +381,7 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-reader-acts__save{display:inline-flex;align-items:center;gap:2px}
 .ldg-reader-acts__source{margin-left:auto;display:inline-flex;align-items:center;gap:4px;color:var(--link);font-weight:500;text-decoration:none;white-space:nowrap}
 .ldg-reader-acts__source:hover{text-decoration:underline;text-underline-offset:3px}
-.ldg-reader-hint{flex-basis:100%;order:-1;margin:0 0 2px;display:flex;justify-content:center;align-items:center;gap:6px;color:var(--text-2);font-size:var(--text-12);pointer-events:none;animation:ldg-reader-nudge 1.8s cubic-bezier(.2,.8,.2,1) infinite}
+.ldg-reader-hint{flex-basis:100%;order:-1;margin:0 0 2px;display:flex;justify-content:center;align-items:center;gap:6px;color:var(--text-2);font-size:var(--text-12);pointer-events:none;animation:ldg-reader-nudge 1.8s cubic-bezier(.2,.8,.2,1) 3}
 @keyframes ldg-reader-nudge{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
 .ldg-reader-end{justify-content:center;align-items:flex-start;gap:10px;padding-bottom:24px;border-bottom:0}
 .ldg-reader-end__title{margin:0;font:700 24px/1.2 var(--font-display);letter-spacing:var(--tracking-heading)}
@@ -399,5 +400,5 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-popup-all:hover{color:var(--text)}
 .ldg-popup-gistbar__pos{margin-left:auto;margin-right:6px;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ldg-popup-gistbar__nav{position:relative;width:30px;height:30px}
-.ldg-popup-gistbar__nav:disabled:hover{background:transparent}
+.ldg-popup-gistbar__nav:disabled:hover,.ldg-popup-gistbar__nav[aria-disabled="true"]:hover{background:transparent;color:var(--disabled)}
 .ldg-popup-actions .ldg-copylink{margin-left:4px}

@@ -1,4 +1,4 @@
-/** The phone reader's top bar (AIB-173i, E2): the logo (the current bolt mark until BrandIcon lands), "3 of 33", up and down icon buttons named "Previous item" and "Next item", and a 2px progress line under it (n / total). Up is disabled on the first item and down on the last unless `canPrev` / `canNext` say otherwise. The app owns the position and what moving does.
+/** The phone reader's top bar (AIB-173i, E2): the logo (the current bolt mark until BrandIcon lands), "3 of 33", up and down icon buttons named "Previous item" and "Next item", and a 2px progress line under it (n / total). Up is aria-disabled (and does nothing) on the first item and down on the last, never `disabled`, so focus stays; unless `canPrev` / `canNext` say otherwise. The position is a polite live region. The app owns the position and what moving does.
  * @startingPoint section="Components" subtitle="Phone reader bar" viewport="390x60"
  */
 export interface ReaderBarProps {

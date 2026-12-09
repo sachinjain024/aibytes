@@ -7,7 +7,7 @@ The bar above a gist in the popup. It has two modes.
   labels={{ all: t("pop.all"), pos: t("pop.pos"), prev: t("pop.prev"), next: t("pop.nextlabel") }} />
 ```
 
-Up is disabled on the first item and down on the last. Up and down, not left and right: the edition is a vertical list.
+Up is marked `aria-disabled="true"` (not `disabled`, which would drop keyboard focus to the page) and does nothing when pressed on the first item, and so is down on the last. The position is a polite live region, so a move is announced. Up and down, not left and right: the edition is a vertical list.
 
 **Back (AIB-76n, pick D2).** For a gist opened from a list, such as Saved: one back button to that list. This mode is unchanged.
 

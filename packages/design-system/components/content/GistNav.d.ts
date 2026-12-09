@@ -1,4 +1,4 @@
-/** Where the open gist sits in the list, then up and down to the item before and after it (AIB-173i): "4 of 33" and two 28px icon buttons, named "Previous item" and "Next item", each disabled at its end of the list. Made for GistPanel's `nav`. The app owns the list and what moving does.
+/** Where the open gist sits in the list, then up and down to the item before and after it (AIB-173i): "4 of 33" and two 28px icon buttons, named "Previous item" and "Next item", each aria-disabled and inert at its end of the list (never `disabled`, so focus stays); the position is a polite live region. Made for GistPanel's `nav`. The app owns the list and what moving does.
  * @startingPoint section="Components" subtitle="Gist nav" viewport="520x120"
  */
 export interface GistNavProps {

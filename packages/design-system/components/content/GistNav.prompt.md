@@ -8,4 +8,4 @@ The position of the open gist and up and down to the next item (AIB-173i), for t
 </GistPanel>
 ```
 
-Up is disabled on the first item and down on the last. Each button's name is also its tooltip (`data-tip`). The app owns the list, the order and the `j` / `k` keys; GistNav only draws the position and calls back. `posLabel` is a template with `{n}` and `{total}`.
+Up is marked `aria-disabled="true"` (not `disabled`, which would drop keyboard focus to the page) and does nothing when pressed on the first item, and so is down on the last. The position is a polite live region (`aria-atomic`), so a screen reader hears "5 of 33" after a move. Each button's name is also its tooltip (`data-tip`). The app owns the list, the order and the `j` / `k` keys; GistNav only draws the position and calls back. `posLabel` is a template with `{n}` and `{total}`.

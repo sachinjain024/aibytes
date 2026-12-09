@@ -1,4 +1,4 @@
-/** The top of a gist in the Chrome extension popup. With `onAll` (AIB-173i, G1): a 40px bar on --bg with a --line under it: "All items" at the left (it replaces the ×), then "3 of 33" and up and down icon buttons named "Previous item" and "Next item", disabled at the ends. Without it (AIB-76n, D2): one back button, to the list the gist was opened from. */
+/** The top of a gist in the Chrome extension popup. With `onAll` (AIB-173i, G1): a 40px bar on --bg with a --line under it: "All items" at the left (it replaces the ×), then "3 of 33" and up and down icon buttons named "Previous item" and "Next item", aria-disabled and inert at the ends (never `disabled`, so focus stays); the position is a polite live region. Without it (AIB-76n, D2): one back button, to the list the gist was opened from. */
 export interface PopupGistBarProps {
   /** Back mode: "← Today" (pop.back.today) or "← Saved" (pop.back.saved): the list the gist was opened from */
   backLabel?: string;

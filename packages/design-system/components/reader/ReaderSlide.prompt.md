@@ -1,4 +1,4 @@
-One screen of the phone reader (AIB-173i, E2: the whole gist, scrolled). Put the slides in a `.ldg-reader` scroller; the next item snaps in when its top reaches the screen (`scroll-snap-type: y proximity`, so a long gist still scrolls freely). Smooth scrolling is off under reduced motion, and so is the hint's nudge.
+One screen of the phone reader (AIB-173i, E2: the whole gist, scrolled). Put the slides in a `.ldg-reader` scroller; the next item snaps in when its top reaches the screen (`scroll-snap-type: y proximity`, so a long gist still scrolls freely). Smooth scrolling is off under reduced motion, and so is the hint's nudge; otherwise it nudges three times and rests (WCAG 2.2.2).
 
 ```jsx
 <div className="ldg-reader" ref={scroller} onScroll={track}>

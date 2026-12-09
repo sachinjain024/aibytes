@@ -15,19 +15,22 @@ export function PopupGistBar({ backLabel = "← Today", onBack, onAll, pos, onPr
   if (onAll) {
     const l = { ...LABELS, ...labels };
     const at = pos && typeof pos === "object" ? pos : null;
+    // At an end: aria-disabled and no handler, not disabled, so focus stays.
+    const atFirst = Boolean(at && at.n <= 1);
+    const atLast = Boolean(at && at.n >= at.total);
     return (
       <div className="ldg-popup-gistbar ldg-popup-gistbar--all">
         <button type="button" className="ldg-popup-back ldg-popup-all" onClick={onAll}>
           <Icon name="list" width="16" height="16" aria-hidden="true" />{l.all}
         </button>
-        {pos != null && <span className="ldg-popup-gistbar__pos">{at ? fill(l.pos, at) : pos}</span>}
+        {pos != null && <span className="ldg-popup-gistbar__pos" aria-live="polite" aria-atomic="true">{at ? fill(l.pos, at) : pos}</span>}
         {onPrev && (
           <button type="button" className="ldg-iconbtn ldg-popup-gistbar__nav" aria-label={l.prev} data-tip={l.prev}
-            disabled={at ? at.n <= 1 : undefined} onClick={onPrev}><Chevron dir="up" /></button>
+            aria-disabled={atFirst ? "true" : undefined} onClick={atFirst ? undefined : onPrev}><Chevron dir="up" /></button>
         )}
         {onNext && (
           <button type="button" className="ldg-iconbtn ldg-popup-gistbar__nav" aria-label={l.next} data-tip={l.next}
-            disabled={at ? at.n >= at.total : undefined} onClick={onNext}><Chevron dir="down" /></button>
+            aria-disabled={atLast ? "true" : undefined} onClick={atLast ? undefined : onNext}><Chevron dir="down" /></button>
         )}
       </div>
     );
