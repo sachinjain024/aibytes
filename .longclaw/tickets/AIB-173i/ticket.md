@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T10:50:55.422Z
+updated_at: 2026-12-09T12:20:11.233Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -50,15 +50,233 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 
 ## Checklist
 
-- [ ] Designs: desktop split view (single-column cards, selected-card marker, right-hand gist panel with close, read cards faded) <!-- longclaw:item=ck_636f536a -->
-- [ ] Designs: sidebar visually separated from the feed background; review with the impeccable design skill <!-- longclaw:item=ck_3249516a -->
-- [ ] Designs: mobile gist-first swipe-up reader, with a way back to the list <!-- longclaw:item=ck_059f8c93 -->
-- [ ] Designs: extension popup opens on a gist, a different item on each open, close to see all items <!-- longclaw:item=ck_20dfff5b -->
-- [ ] Designs approved by the publisher <!-- longclaw:item=ck_ce3ae4d9 -->
+- [x] Designs: desktop split view (single-column cards, selected-card marker, right-hand gist panel with close, read cards faded) <!-- longclaw:item=ck_636f536a -->
+- [x] Designs: sidebar visually separated from the feed background; review with the impeccable design skill <!-- longclaw:item=ck_3249516a -->
+- [x] Designs: mobile gist-first swipe-up reader, with a way back to the list <!-- longclaw:item=ck_059f8c93 -->
+- [x] Designs: extension popup opens on a gist, a different item on each open, close to see all items <!-- longclaw:item=ck_20dfff5b -->
+- [x] Designs approved by the publisher <!-- longclaw:item=ck_ce3ae4d9 -->
 - [ ] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
 - [ ] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
 - [ ] Implementation plan and build <!-- longclaw:item=ck_a272a488 -->
 - [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
+
+## Ticket References
+
+<!-- longclaw:reference
+id: ref_1ec0ed22
+path: docs/ux/prototypes/AIB-173i-gist-first/aib-173i-gist-first.html
+added_at: 2026-12-09T11:00:22.116Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[aib-173i-gist-first.html](../../../docs/ux/prototypes/AIB-173i-gist-first/aib-173i-gist-first.html)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_61e97665
+path: docs/decisions/product/AIB-173i-gist-first-home-design.md
+added_at: 2026-12-09T12:11:23.392Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-gist-first-home-design.md](../../../docs/decisions/product/AIB-173i-gist-first-home-design.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_85f2bc30
+path: docs/ux/prototypes/AIB-173i-gist-first/App.jsx
+added_at: 2026-12-09T12:20:10.428Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[App.jsx](../../../docs/ux/prototypes/AIB-173i-gist-first/App.jsx)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_68c3bbba
+path: docs/ux/prototypes/AIB-173i-gist-first/copy.js
+added_at: 2026-12-09T12:20:10.470Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[copy.js](../../../docs/ux/prototypes/AIB-173i-gist-first/copy.js)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_a9a37dbf
+path: docs/ux/prototypes/AIB-173i-gist-first/proto.css
+added_at: 2026-12-09T12:20:10.508Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[proto.css](../../../docs/ux/prototypes/AIB-173i-gist-first/proto.css)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_e891b29d
+path: docs/ux/prototypes/AIB-173i-gist-first/build.mjs
+added_at: 2026-12-09T12:20:10.543Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[build.mjs](../../../docs/ux/prototypes/AIB-173i-gist-first/build.mjs)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_78bb9b81
+path: docs/specs/AIB-145y-app-gist-panel.md
+added_at: 2026-12-09T12:20:10.612Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-145y-app-gist-panel.md](../../../docs/specs/AIB-145y-app-gist-panel.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_9a851206
+path: docs/specs/AIB-145y-ledger-gist-ui.md
+added_at: 2026-12-09T12:20:10.695Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-145y-ledger-gist-ui.md](../../../docs/specs/AIB-145y-ledger-gist-ui.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_17696500
+path: docs/specs/AIB-83x-single-column-view.md
+added_at: 2026-12-09T12:20:10.730Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-83x-single-column-view.md](../../../docs/specs/AIB-83x-single-column-view.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_ec038835
+path: docs/specs/AIB-76n-extension-popup.md
+added_at: 2026-12-09T12:20:10.808Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-76n-extension-popup.md](../../../docs/specs/AIB-76n-extension-popup.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_d61d4601
+path: docs/specs/AIB-76n-ledger-extension-ui.md
+added_at: 2026-12-09T12:20:10.846Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-76n-ledger-extension-ui.md](../../../docs/specs/AIB-76n-ledger-extension-ui.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_6375c191
+path: docs/specs/AIB-76n-app-core.md
+added_at: 2026-12-09T12:20:10.883Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-76n-app-core.md](../../../docs/specs/AIB-76n-app-core.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_04912988
+path: docs/specs/AIB-75v-app-local-saves.md
+added_at: 2026-12-09T12:20:10.922Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-75v-app-local-saves.md](../../../docs/specs/AIB-75v-app-local-saves.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_9aeb7e6d
+path: docs/specs/AIB-77u-app-side-nav.md
+added_at: 2026-12-09T12:20:10.969Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-77u-app-side-nav.md](../../../docs/specs/AIB-77u-app-side-nav.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_02608303
+path: docs/specs/AIB-77u-app-feed-order.md
+added_at: 2026-12-09T12:20:11.094Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-77u-app-feed-order.md](../../../docs/specs/AIB-77u-app-feed-order.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_ae3b4d41
+path: docs/aibytes-design-system-brief.md
+added_at: 2026-12-09T12:20:11.141Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[aibytes-design-system-brief.md](../../../docs/aibytes-design-system-brief.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_2da9a2b7
+path: docs/aibytes-app-product-spec.md
+added_at: 2026-12-09T12:20:11.192Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[aibytes-app-product-spec.md](../../../docs/aibytes-app-product-spec.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_a8a7ea00
+path: packages/design-system/readme.md
+added_at: 2026-12-09T12:20:11.233Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[readme.md](../../../packages/design-system/readme.md)
+<!-- /longclaw:reference -->
 
 ## Activity
 
@@ -90,4 +308,360 @@ changes:
 ### Claude Code updated this ticket
 
 Started: designs for desktop, mobile and extension popup on branch AIB-173i-gist-first-home.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_0faf034b
+kind: update
+occurred_at: 2026-12-09T11:00:22.116Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_1ec0ed22.added
+    to: aib-173i-gist-first.html
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_76ec158a
+kind: comment
+occurred_at: 2026-12-09T11:00:22.149Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Review prototype published: https://claude.ai/artifact/PKqk3mNX5yjtKrU8gCm5n7 (source docs/ux/prototypes/AIB-173i-gist-first/). Eight open choices A–H across desktop, phone and popup; awaiting the publisher's picks.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9e315d32
+kind: comment
+occurred_at: 2026-12-09T11:01:00.307Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Prototype is a local file only: docs/ux/prototypes/AIB-173i-gist-first/aib-173i-gist-first.html (build: node docs/ux/prototypes/AIB-173i-gist-first/build.mjs). Ignore the earlier claude.ai link.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_bc3d2c94
+kind: comment
+occurred_at: 2026-12-09T11:48:15.177Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Desktop decided 2026-12-09: A3 (border + pointer), B2 (header and rail as one frame; feed and gist as two rounded sheets), C3 (faded + circled tick, hover 'Mark as unread', click undoes), D1 (one column stays; List/Grid toggle removed). Also: gist panel opens at 560px, up to 760 on wide screens (column capped at 760, centred); Prev/Next + position in the gist panel bar before ×; toolbar wraps to two rows in a narrow column; logo and favicon use the raised store icon (overlaps AIB-162b).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_0440a895
+kind: comment
+occurred_at: 2026-12-09T12:03:36.779Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Decided 2026-12-09: E2 (phone: whole gist scrolls) F2 (Read | All items tabs) G1 (popup: next unread by rank) H2 (popup: whole gist). Desktop: feed and gist are one sheet with a hairline; category change keeps the open gist if it is in the category, else moves to that category's first unread; prev/next are up/down everywhere; Share + Copy link on phone and popup (Copy link on desktop); popup's × became 'All items'.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6d4b66b8
+kind: update
+occurred_at: 2026-12-09T12:11:23.392Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_61e97665.added
+    to: AIB-173i-gist-first-home-design.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8c68b710
+kind: update
+occurred_at: 2026-12-09T12:11:23.414Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_636f536a.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_3249516a.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_059f8c93.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_20dfff5b.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_ce3ae4d9.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Design approved by the publisher 2026-12-09. Decision record: docs/decisions/product/AIB-173i-gist-first-home-design.md. Next: spec.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3f975424
+kind: update
+occurred_at: 2026-12-09T12:20:10.428Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_85f2bc30.added
+    to: App.jsx
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_814972c9
+kind: update
+occurred_at: 2026-12-09T12:20:10.470Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_68c3bbba.added
+    to: copy.js
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_17443e85
+kind: update
+occurred_at: 2026-12-09T12:20:10.508Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_a9a37dbf.added
+    to: proto.css
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ac2e82d4
+kind: update
+occurred_at: 2026-12-09T12:20:10.543Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_e891b29d.added
+    to: build.mjs
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_edb7b289
+kind: update
+occurred_at: 2026-12-09T12:20:10.612Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_78bb9b81.added
+    to: AIB-145y-app-gist-panel.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_7e111d3d
+kind: update
+occurred_at: 2026-12-09T12:20:10.695Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_9a851206.added
+    to: AIB-145y-ledger-gist-ui.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8eb2fec0
+kind: update
+occurred_at: 2026-12-09T12:20:10.730Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_17696500.added
+    to: AIB-83x-single-column-view.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_38eacffb
+kind: update
+occurred_at: 2026-12-09T12:20:10.808Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_ec038835.added
+    to: AIB-76n-extension-popup.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_7868c51a
+kind: update
+occurred_at: 2026-12-09T12:20:10.846Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_d61d4601.added
+    to: AIB-76n-ledger-extension-ui.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_182bb494
+kind: update
+occurred_at: 2026-12-09T12:20:10.883Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_6375c191.added
+    to: AIB-76n-app-core.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_27fb2037
+kind: update
+occurred_at: 2026-12-09T12:20:10.922Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_04912988.added
+    to: AIB-75v-app-local-saves.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5dc5cc5b
+kind: update
+occurred_at: 2026-12-09T12:20:10.969Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_9aeb7e6d.added
+    to: AIB-77u-app-side-nav.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3f11ce3c
+kind: update
+occurred_at: 2026-12-09T12:20:11.094Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_02608303.added
+    to: AIB-77u-app-feed-order.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_c9e93a03
+kind: update
+occurred_at: 2026-12-09T12:20:11.141Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_ae3b4d41.added
+    to: aibytes-design-system-brief.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b4253f17
+kind: update
+occurred_at: 2026-12-09T12:20:11.192Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_2da9a2b7.added
+    to: aibytes-app-product-spec.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_da9c16b0
+kind: update
+occurred_at: 2026-12-09T12:20:11.233Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_a8a7ea00.added
+    to: readme.md
+-->
+### Claude Code updated this ticket
 <!-- /longclaw:event -->
