@@ -173,6 +173,18 @@ function Demo() {
 }
 render(<Demo />);` },
 
+  CopyLinkButton: { group: "Content", height: 110, width: 520, jsx: `
+render(<>
+  <div className="pv-row"><L.CopyLinkButton href="https://aibytes.io/gists/ph-chatcut/" /></div>
+  <Label>Copies the link; "Link copied" shows for two seconds in a polite live region. If the clipboard is refused, the link shows in a read-only field, selected.</Label>
+</>);` },
+
+  ShareButton: { group: "Content", height: 110, width: 520, jsx: `
+render(<>
+  <div className="pv-row"><L.ShareButton title="ChatCut" url="https://aibytes.io/gists/ph-chatcut/" /><L.CopyLinkButton href="https://aibytes.io/gists/ph-chatcut/" /></div>
+  <Label>Opens the device's share sheet. Where the browser has none (most desktop browsers) nothing is drawn, so only Copy link shows here.</Label>
+</>);` },
+
   ReactionBar: { group: "Content", height: 120, width: 520, jsx: `
 function Demo() {
   const [mine, setMine] = React.useState(["🎉"]);
