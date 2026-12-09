@@ -17,6 +17,15 @@
         ],
         "createdAt": "2026-12-09T12:04:04.386Z",
         "reason": "user confirmed: asked for 'a very thin vertical border' between the feed and the gist in one box (AIB-173i, 2026-12-09); 1px neutral divider, not an accent tab"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "docs/ux/prototypes/AIB-173i-brand-icon/aib-173i-brand-icon.html"
+        ],
+        "createdAt": "2026-12-09T12:47:52.108Z",
+        "reason": "agent: Ledger's light --shadow token (#14284a19), inlined from tokens/token.css, unused by any rendered element on this page (the options panel shadow is neutral in proto.css); not a glow"
       }
     ]
   }

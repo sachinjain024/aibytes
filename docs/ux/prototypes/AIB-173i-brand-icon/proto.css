@@ -1,0 +1,97 @@
+/* AIB-173i brand-icon prototype-only styles. The page uses Ledger tokens; the
+   mock browser and phone use fixed colours, Chrome's and iOS's own, in a light
+   and a dark set side by side, whatever the page theme. */
+
+html, body { margin: 0; }
+.proto-root { min-height: 100dvh; background: var(--bg); color: var(--text); font-family: var(--font-body); }
+
+.bi-page { padding: 32px 32px 64px; max-width: 1180px; box-sizing: border-box; }
+@media (min-width: 1000px) { .bi-page { margin-left: 312px; max-width: min(1180px, calc(100% - 312px)); } }
+.bi-pair > *, .bi-place > * { min-width: 0; }
+.bi-head h1 { margin: 0 0 6px; font: 800 28px/1.15 var(--font-display); letter-spacing: var(--tracking-heading); }
+.bi-head p { margin: 0 0 24px; max-width: 720px; color: var(--text-2); font-size: 14px; line-height: 1.5; }
+
+/* ---------- Sizes ---------- */
+
+.bi-cand { margin-bottom: 20px; padding: 16px; border: 1px solid var(--control-border); border-radius: var(--radius-card); background: var(--surface); }
+.bi-cand.is-sel { border: 2px solid var(--accent); padding: 15px; }
+.bi-cand-pick { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 0; color: var(--text); font: 700 17px var(--font-display); cursor: pointer; }
+.bi-cand-name { display: inline-grid; place-items: center; min-width: 26px; height: 22px; padding: 0 4px; border-radius: 5px; background: var(--surface-2); font: 600 12px var(--font-body); }
+.bi-cand.is-sel .bi-cand-name { background: var(--accent); color: var(--accent-fg); }
+.bi-cand-note { margin: 6px 0 14px; max-width: 760px; font-size: 13px; line-height: 1.5; color: var(--text-2); }
+
+.bi-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+@media (max-width: 1100px) { .bi-pair { grid-template-columns: 1fr; } }
+
+.bi-tone-light { background: #ffffff; color: #3c4043; }
+.bi-tone-dark { background: #202124; color: #bdc1c6; }
+.bi-strip, .bi-zoomstrip { display: flex; align-items: flex-end; gap: 16px; padding: 14px; border-radius: 8px; border: 1px solid var(--control-border); overflow-x: auto; }
+.bi-cell { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.bi-cell-art { display: grid; place-items: end center; }
+.bi-cell figcaption, .bi-zcell figcaption { font-size: 11px; white-space: nowrap; }
+.bi-img { display: block; }
+.bi-cell figcaption { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.bi-variant { opacity: .7; }
+/* The 180px apple-touch file is an opaque white square: outline it so it shows on white. */
+.bi-cell-art .bi-img[width="180"] { outline: 1px solid #0000001f; }
+
+.bi-zoomstrip { align-items: flex-start; gap: 22px; }
+.bi-zcell { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.bi-zcell figcaption { display: flex; align-items: center; gap: 8px; white-space: normal; max-width: 200px; line-height: 1.35; }
+.bi-zoom, .bi-px { display: block; image-rendering: pixelated; }
+.bi-zoom { outline: 1px dashed color-mix(in srgb, currentColor 30%, transparent); }
+.bi-true { flex: none; display: grid; place-items: center; }
+
+.bi-uses { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 8px 0 0; font-size: 12px; color: var(--text-2); }
+.bi-uses div { display: flex; gap: 6px; }
+.bi-uses dt { font-weight: 600; color: var(--text); }
+.bi-uses dd { margin: 0; }
+
+/* ---------- In place ---------- */
+
+.bi-place { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .bi-place { grid-template-columns: 1fr; } }
+.bi-col { padding: 16px 18px 20px; border-radius: var(--radius-card); border: 1px solid var(--control-border); }
+.bi-col h2 { margin: 0 0 4px; font: 700 18px var(--font-display); }
+.bi-col h3 { margin: 18px 0 8px; font-size: 12px; font-weight: 600; opacity: .75; }
+
+/* Chrome's own colours, light and dark. */
+.mock-light { --m-bg: #f6f7f9; --m-fg: #1f1f1f; --m-strip: #dee1e6; --m-tab: #ffffff; --m-tab-fg: #1f1f1f; --m-dim: #5f6368; --m-omni: #f1f3f4; --m-tip: #3c4043; --m-tip-fg: #fff; --m-hover: #0000000f;
+  background: var(--m-bg); color: var(--m-fg); }
+.mock-dark { --m-bg: #18191b; --m-fg: #e8eaed; --m-strip: #202124; --m-tab: #35363a; --m-tab-fg: #e8eaed; --m-dim: #9aa0a6; --m-omni: #202124; --m-tip: #e8eaed; --m-tip-fg: #202124; --m-hover: #ffffff1a;
+  background: var(--m-bg); color: var(--m-fg); }
+
+.mock-browser { position: relative; border-radius: 10px; overflow: hidden; font: 12px system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 1px 3px #0000002e; }
+.mock-tabs { display: flex; align-items: flex-end; gap: 2px; padding: 8px 8px 0 76px; background: var(--m-strip); }
+.mock-tab { display: flex; align-items: center; gap: 8px; width: 176px; min-width: 0; height: 34px; padding: 0 10px 0 12px; border-radius: 8px 8px 0 0; color: var(--m-dim); box-sizing: border-box; }
+.mock-tab.is-active { background: var(--m-tab); color: var(--m-tab-fg); }
+.mock-tab-title { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mock-x { color: var(--m-dim); font-size: 14px; }
+.mock-plus { align-self: center; padding: 0 8px 6px; color: var(--m-dim); font-size: 18px; }
+.mock-fav { flex: none; display: grid; place-items: center; width: 16px; height: 16px; border-radius: 3px; font: 700 11px system-ui, sans-serif; }
+.mock-fav--hn { background: #ff6600; color: #fff; border-radius: 0; }
+.mock-fav--gh { background: var(--m-dim); border-radius: 50%; }
+.mock-bar { display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 8px; background: var(--m-tab); }
+.mock-nav { color: var(--m-dim); font-size: 14px; white-space: pre; padding: 0 6px; }
+.mock-omni { flex: 1; min-width: 0; height: 28px; display: flex; align-items: center; padding: 0 14px; border-radius: 14px; background: var(--m-omni); color: var(--m-fg); }
+.mock-ext { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--m-dim); }
+.mock-ext.is-hover { background: var(--m-hover); }
+.mock-ext--other::before { content: ""; width: 16px; height: 16px; border-radius: 4px; background: #34a853; }
+.mock-avatar { flex: none; display: grid; place-items: center; width: 22px; height: 22px; margin: 0 4px; border-radius: 50%; background: #8e6cef; color: #fff; font-size: 11px; font-weight: 600; }
+.mock-tip { position: absolute; right: 56px; top: 44px; padding: 3px 7px; border-radius: 4px; background: var(--m-tip); color: var(--m-tip-fg); font-size: 11px; }
+.mock-browser:has(.mock-tip) { padding-bottom: 28px; background: var(--m-tab); }
+
+/* An iPhone home screen. */
+.mock-phone { width: 300px; max-width: 100%; padding: 10px 18px 26px; border-radius: 28px; box-sizing: border-box; font: 12px -apple-system, system-ui, sans-serif; color: #fff; }
+.mock-light .mock-phone { background: linear-gradient(160deg, #4f7fc9, #b9785a); }
+.mock-dark .mock-phone { background: linear-gradient(160deg, #0e1a33, #2a1a2e); }
+.mock-status { display: flex; justify-content: space-between; padding: 2px 8px 18px; font-weight: 600; font-size: 13px; }
+.mock-grid { display: grid; grid-template-columns: repeat(4, 60px); justify-content: space-between; row-gap: 18px; }
+.mock-app { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.mock-app-icon { display: block; width: 60px; height: 60px; border-radius: 13.4px; overflow: hidden; }
+.mock-dark .mock-app-icon:not(.mock-app-icon--ours) { filter: brightness(.8); }
+.mock-app-label { font-size: 11px; text-shadow: 0 1px 2px #0006; }
+
+/* The options panel's elevation: neutral, not Ledger's navy-tinted light --shadow. */
+.kit-review { box-shadow: 0 10px 30px #0000001f; }
+[data-theme="dark"] .kit-review { box-shadow: 0 10px 30px #00000066; }
