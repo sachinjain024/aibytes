@@ -182,13 +182,36 @@ test('with onMarkUnread a read card draws the tick: a button named and tipped Ma
   assert.match(renderRow({read:true,onMarkUnread:()=>{},unreadLabel:'Als ungelesen'}),/class="ldg-readtick" aria-label="Als ungelesen" data-tip="Als ungelesen"/);
   assert.doesNotMatch(render({onMarkUnread:()=>{}}),/ldg-readtick/,'an unread card has no tick');
 });
-test('the open card keeps its class and aria-current; the A3 look is the accent border and a notch, not the inset edge',()=>{
+test('the open card keeps its class and aria-current; the A3 look on a grid card is the accent border, not the inset edge',()=>{
   const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');
   const open=css.slice(css.indexOf('/* The card whose gist is open'),css.indexOf('.app-grid {'));
-  assert.doesNotMatch(open,/inset 3px/);
-  assert.match(open,/border-color: var\(--accent\)/);
-  assert.match(open,/\.story--open::after/);
+  const a3=open.match(/([^{}]*\.story--grid\.story--open[^{]*)\{([^}]*)\}/);
+  assert.ok(a3,'a grid-only A3 rule');
+  assert.match(a3[2],/border-color: var\(--accent\)/);
+  assert.match(a3[2],/box-shadow: none/);
   assert.match(open,/rotate\(45deg\)/);
+});
+// PR #93 review, 1 and 6: a list row is a .story with only a bottom border and
+// no fill, so the A3 border and notch must not reach it. It keeps the 3px inset
+// accent edge it has on main. The notch shows only in the framed one-column
+// feed, where it points at the panel; in today's multi-column grid it would
+// point at the neighbouring card.
+test('an open list row keeps the inset accent edge, and the notch is only on a grid card in the framed shell',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8').replace(/\/\*[\s\S]*?\*\//g,'');
+  const rules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(m=>[m[1].trim(),m[2]]);
+  const row=rules.find(([sel])=>sel.split(',').some(s=>s.trim()==='.story--open:not(.story--grid)'));
+  assert.ok(row,'a row-only open rule');
+  assert.match(row[1],/box-shadow: inset 3px 0 0 var\(--accent\)/);
+  for(const [sel,body] of rules){
+    if(!/story--open/.test(sel))continue;
+    for(const part of sel.split(',').map(s=>s.trim())){
+      if(/::after|::before/.test(part)){
+        assert.match(part,/^\.redesign\.is-framed /,`notch outside the framed shell: ${part}`);
+        assert.match(part,/\.story--grid/,`notch on a list row: ${part}`);
+      }
+      if(/border-color/.test(body)&&!/:not\(\.story--grid\)/.test(part))assert.match(part,/\.story--grid/,`full border on a list row: ${part}`);
+    }
+  }
 });
 test('a read card fades to 55% and comes back on hover, focus and open',()=>{
   const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');

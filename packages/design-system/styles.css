@@ -2079,29 +2079,42 @@ html[data-theme=light] .calendar-days button:disabled {
   cursor: pointer;
 }
 
-/* The card whose gist is open in the panel (AIB-145y; A3 in AIB-173i). A full
-   accent border and a notch on the right edge pointing at the panel: a 10px
-   square turned 45deg, bordered on its two outer sides, in the card's own fill.
-   It sits with the TOP edge, which stays on the left. */
-.story.story--open,
-html[data-theme] .story.story--grid.story--open {
-  position: relative;
+/* The card whose gist is open in the panel (AIB-145y; A3 in AIB-173i).
+   A list row is a .story with only a bottom border and no fill: it keeps the
+   3px inset accent edge it has always had, so the list view is unchanged. */
+.story--open:not(.story--grid) {
+  box-shadow: inset 3px 0 0 var(--accent);
   border-color: var(--accent);
 }
-.story--open::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  right: -6px;
-  width: 10px;
-  height: 10px;
-  margin-top: -5px;
-  box-sizing: border-box;
-  background: inherit;
-  border-top: var(--border-w) solid var(--accent);
-  border-right: var(--border-w) solid var(--accent);
-  transform: rotate(45deg);
-  pointer-events: none;
+/* A grid card (A3): a full accent border, no inset edge.
+   The html[data-theme] prefix lifts this to tie with
+   html[data-theme=light] .story.story--grid(:hover) above, and it wins only
+   because it comes later in the file: keep it below those rules. */
+.story.story--grid.story--open,
+html[data-theme] .story.story--grid.story--open {
+  box-shadow: none;
+  border-color: var(--accent);
+}
+/* The notch: a 10px square turned 45deg on the card's right edge, bordered on
+   its two outer sides, in the card's own fill, pointing at the gist panel.
+   Only in the framed shell, whose feed is one column; in a multi-column grid
+   it would point at the neighbouring card. */
+@media (min-width: 761px) {
+  .redesign.is-framed .story--grid.story--open::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -6px;
+    width: 10px;
+    height: 10px;
+    margin-top: -5px;
+    box-sizing: border-box;
+    background: inherit;
+    border-top: var(--border-w) solid var(--accent);
+    border-right: var(--border-w) solid var(--accent);
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
 }
 
 /* A read card (AIB-173i, C3) fades to 55% and comes back on hover, focus and
