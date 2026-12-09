@@ -2,6 +2,9 @@ import React from "react";
 import { gridColumns } from "./layout.js";
 import { readChoice, THEME, writeChoice } from "./prefs.js";
 import { planPress, pressed, zeroTotals } from "./reactionKeys.js";
+import { localReadHistory } from "@aibytes/app-core/readHistory.js";
+import { track } from "./analytics.js";
+import { sharedDwell } from "./dwell.js";
 
 // The theme on screen, and a toggle. Light unless the reader picked dark: the
 // OS setting is not followed. The theme is always pinned on <html>, so Ledger's
@@ -109,12 +112,30 @@ export function useSaves(store) {
   return { saves, has: (id) => ids.has(id), toggle: store.toggle };
 }
 
+// This browser's read items (AIB-173i read-history): one store for the page,
+// shared by the desktop home, the phone reader and the All items rows, so a
+// read on one is seen by the others at once and none overwrites another.
+let readStore = null;
+export const readHistory = () => (readStore ||= localReadHistory());
+
+// The page's one dwell timer (dwell.js), shared by the desktop home and the
+// phone reader, so one dwell is one `gist-read` whichever side of 760px it
+// ends on. Its `surface` is the one that showed the item last.
+let pageTimer = null;
+export const pageDwell = () => (pageTimer ||= sharedDwell({
+  onRead(item, surface) {
+    readHistory().markRead(item);
+    track("gist-read", { surface });
+  },
+}));
+
 /**
  * A read store (app-core readHistory.js) as render state, as useSaves: `entries`
  * newest first, `isRead(item)`, and the store's `markRead` / `markUnread`.
- * Re-renders on every change, in this tab or another.
+ * Re-renders on every change, in this tab or another. The page's store unless
+ * another is given.
  */
-export function useReadHistory(store) {
+export function useReadHistory(store = readHistory()) {
   const entries = React.useSyncExternalStore(store.subscribe, store.list, store.list);
   return { entries, isRead: store.isRead, markRead: store.markRead, markUnread: store.markUnread };
 }

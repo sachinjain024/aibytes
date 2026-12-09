@@ -65,10 +65,15 @@ export function startItem(sequence, { search = "", isRead } = {}) {
  * - `restored()`: the page came back from the back-forward cache; the item
  *   last on screen is shown again as it was.
  * - `hidden(yes)`: visibilitychange; hidden time does not count.
+ * - `cross()`: the window crossed to desktop; the item is paused and kept on
+ *   the page's shared timer (dwell.js) for the desktop home to carry on.
  * - `current()`: the id on screen, or null.
+ *
+ * `timer` is the phone's view of the page's shared timer (dwell.js); without
+ * one, a timer of its own (the tests).
  */
-export function readerTimer({ onRead, now, ms } = {}) {
-  const timer = dwellTimer({ onRead, ...(now ? { now } : {}), ...(ms ? { ms } : {}) });
+export function readerTimer({ onRead, now, ms, timer: shared } = {}) {
+  const timer = shared || dwellTimer({ onRead, ...(now ? { now } : {}), ...(ms ? { ms } : {}) });
   let shown = null; // { item, counts } on screen
   let last = null; // the one on screen before a close
   return {
@@ -95,6 +100,10 @@ export function readerTimer({ onRead, now, ms } = {}) {
     hidden(yes) {
       if (yes) timer.hide();
       else timer.resume();
+    },
+    cross() {
+      shown = null;
+      if (timer.cross) timer.cross();
     },
     current: () => (shown ? shown.item.id : null),
   };

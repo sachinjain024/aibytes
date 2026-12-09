@@ -65,10 +65,17 @@ export function gistParam(search) {
 // the URL: `?item=<id>` names the item on screen, `?tab=all` the All items tab.
 // Both ride alongside the filters; reader.js writes them.
 
-/** The item the phone reader shows: `?item=<id>`, or null when absent, empty or repeated. */
+// An item id as the contract writes them (`ph-chatcut-2026-08-27`), with room to spare.
+const ITEM_ID = /^[a-z0-9][a-z0-9-]{0,199}$/;
+
+/**
+ * The item `?item=<id>` names, for the phone reader and the desktop home: one
+ * well-formed id, else null (absent, empty, repeated, or a hand-edited link,
+ * which opens the page as if it were absent).
+ */
 export function itemParam(search) {
   const all = new URLSearchParams(search).getAll("item");
-  return all.length === 1 && all[0] ? all[0] : null;
+  return all.length === 1 && ITEM_ID.test(all[0]) ? all[0] : null;
 }
 
 /** The phone's tab: "all" for `?tab=all`, otherwise "read" (the reader). */

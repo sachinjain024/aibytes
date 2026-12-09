@@ -4,13 +4,11 @@ import { ReaderSlide } from "@aibytes/design-system/components/reader/ReaderSlid
 import { ReaderTabs } from "@aibytes/design-system/components/reader/ReaderTabs.jsx";
 import { ReaderEnd } from "@aibytes/design-system/components/reader/ReaderEnd.jsx";
 import { StatusMessage } from "@aibytes/design-system/components/content/Feed.jsx";
-import { localReadHistory } from "@aibytes/app-core/readHistory.js";
 import { midDate, shortDate } from "@aibytes/app-core/format.js";
 import { CONTENT_URL } from "./content.js";
-import { track } from "./analytics.js";
 import { editionHeading } from "./feedSnapshot.js";
 import { parseFilters } from "./filters.js";
-import { useMedia, useSaves } from "./hooks.js";
+import { pageDwell, useMedia, useReadHistory, useSaves } from "./hooks.js";
 import { gistUrl, tabParam } from "./route.js";
 import { anchorShift, endCounts, gistWindow, observedCurrent, planAll, planRead, READER_MEDIA, readerSequence, readerTimer, startItem, withItem } from "./reader.js";
 import { READER_TEXT } from "./siteText.js";
@@ -23,37 +21,18 @@ import "./reader.css";
 // URLs) are reader.js's; this wires the scroller, the observer, the URL and the
 // dwell timer to them.
 
-// This browser's read history, one store for the page.
-let readStore = null;
-const readHistory = () => (readStore ||= localReadHistory());
-
 /**
- * The read history as render state: `[store, entries]`, re-rendering on every
- * change here or in another tab. `entries` is a new array on each change, so
- * it is what memos over read state depend on.
- */
-export function useReadHistory() {
-  const store = readHistory();
-  const entries = React.useSyncExternalStore(store.subscribe, store.list, store.list);
-  return [store, entries];
-}
-
-/**
- * The page's one dwell timer for the phone (reader.js readerTimer). It lives
- * above the reader, so a resize across 760px, which unmounts the reader, is
- * not a move. Hidden time stops it; pagehide closes it, so a default opening
- * is never read by closing the tab; a page restored from the back-forward cache
- * shows its item again. onRead marks the item read and sends `gist-read`.
+ * The phone's side of the page's one dwell timer (reader.js readerTimer over
+ * hooks.js pageDwell, shared with the desktop home), so a resize across 760px
+ * is not a move and one dwell is one `gist-read`. Hidden time stops it;
+ * pagehide closes it, so a default opening is never read by closing the tab; a
+ * page restored from the back-forward cache shows its item again. A read marks
+ * the item read and sends `gist-read` with the surface it ended on.
  */
 export function useReaderTimer() {
   const timer = React.useRef(null);
   if (!timer.current) {
-    timer.current = readerTimer({
-      onRead(item) {
-        readHistory().markRead(item);
-        track("gist-read", { surface: "phone" });
-      },
-    });
+    timer.current = readerTimer({ timer: pageDwell().surface("phone") });
   }
   React.useEffect(() => {
     const t = timer.current;
@@ -139,7 +118,7 @@ export const ReaderListContext = React.createContext(null);
 export function usePhoneReader({ saves, route, location, navigate, index, editionRef, edition }) {
   const phone = useMedia(READER_MEDIA);
   const timer = useReaderTimer();
-  const [reads, readEntries] = useReadHistory();
+  const { entries: readEntries, isRead, markUnread } = useReadHistory();
   const daily = route.kind === "latest" || route.kind === "edition";
   const on = phone && daily;
   const tab = tabParam(location.search);
@@ -172,12 +151,12 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
   }, [navigate]);
   const list = React.useMemo(() => ({
     rowProps: (item) => ({
-      read: reads.isRead(item),
-      onMarkUnread: () => reads.markUnread(item),
+      read: isRead(item),
+      onMarkUnread: () => markUnread(item),
       unreadLabel: READER_TEXT.unread,
       ...(item.gist ? { onOpenGist: () => openReader(item.id) } : {}),
     }),
-  }), [reads, readEntries, openReader]); // readEntries: new rows' read state after each change
+  }), [isRead, markUnread, readEntries, openReader]); // readEntries: new rows' read state after each change
 
   const off = { reader: null, wrap: (feed) => feed };
   if (!on) return off;
@@ -205,7 +184,7 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
       <PhoneReader key={date + " " + category} sequence={sequence} date={date} saves={saves}
         location={location} navigate={navigate} timer={timer} heading={editionHeading(date)}
         end={({ toTop }) => (
-          <ReaderEnd date={shortDate(date)} {...endCounts(sequence, reads.isRead)} labels={READER_TEXT.end}
+          <ReaderEnd date={shortDate(date)} {...endCounts(sequence, isRead)} labels={READER_TEXT.end}
             onList={openAll} onTop={toTop} />)}>
         {tabs("read")}
       </PhoneReader>),
@@ -256,10 +235,10 @@ export function ReaderFrame({ message, children }) {
  * screen; `children` renders below the scroller: the tabs.
  */
 export function PhoneReader({ sequence, date, saves: store, location, navigate, timer, end, heading, children }) {
-  const [reads] = useReadHistory();
+  const { isRead } = useReadHistory();
   const { has, toggle } = useSaves(store);
   // Where it starts, worked out once: the URL (a link, a row in All items), or the next unread.
-  const [start] = React.useState(() => startItem(sequence, { search: location.search, isRead: reads.isRead }));
+  const [start] = React.useState(() => startItem(sequence, { search: location.search, isRead }));
   const [current, setCurrent] = React.useState(start ? start.id : null);
   const [hint] = React.useState(() => !movedBefore());
   const scroller = React.useRef(null);
@@ -280,6 +259,9 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
     const el = slideOf(scroller.current, start.id);
     if (el) scroller.current.scrollTo({ top: el.offsetTop, behavior: "instant" });
     timer.open(sequence.find((item) => item.id === start.id), { counts: start.counts });
+    // Gone because the window crossed to desktop: hand the item to the desktop
+    // home on the page's shared timer, paused, rather than hold it here.
+    return () => { if (!window.matchMedia(READER_MEDIA).matches) timer.cross(); };
     // Once, on mount: the start is worked out once, and the reader moving on is
     // the observer's job, so this must not run again when its inputs change.
   }, []);

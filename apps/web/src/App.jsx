@@ -19,7 +19,6 @@ import { inFeed } from "@aibytes/app-core/visibility.js";
 import { FOOTER_LINKS, GITHUB_URL, mailto, SUBSCRIBE_HREF } from "./footer.js";
 import { longDate, midDate, shortDate } from "@aibytes/app-core/format.js";
 import { useChoice, useDismiss, useGridColumns, useMedia, useReactions, useReadHistory, useReturnFocus, useSaves, useTheme } from "./hooks.js";
-import { localReadHistory } from "@aibytes/app-core/readHistory.js";
 import { useGistHome } from "./useGistHome.js";
 import { screenOrder } from "./home.js";
 import { HOME_TEXT } from "./siteText.js";
@@ -449,10 +448,6 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
   );
 }
 
-// This browser's read items (AIB-173i read-history), one store for the session.
-let readStore = null;
-const reads = () => (readStore ||= localReadHistory());
-
 // `home` marks the daily edition's gist-first home (spec AIB-173i app-desktop-home):
 // framed, and one column of Cards with no List | Grid switch. The stored
 // `aibytes-view` is left as it is, for /saved. `fromOf(item)` names the file an
@@ -532,12 +527,9 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
   const items = listFor(filters);
   // The gist panel (spec AIB-145y-app-gist-panel; on the daily edition, the
   // gist-first home of AIB-173i): useGistHome.js decides which gist shows.
-  const { isRead } = useReadHistory(reads());
-  const onRead = React.useCallback((item) => {
-    reads().markRead(item);
-    track("gist-read", { surface: "desktop" });
-  }, []);
-  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf, onRead });
+  // A gist read on screen for 3 seconds is marked read by the page's one dwell timer (hooks.js pageDwell).
+  const { isRead } = useReadHistory();
+  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf });
   const panelSlug = gist.visible ? gist.shown.slug : null;
   const gistReactions = useGistReactions(panelSlug);
   const gistState = { slug: panelSlug, opened: gist.mark, open: gist.open };
@@ -641,7 +633,7 @@ function ItemSections({ items, view, mode, saves, from }) {
 function ItemList({ items, view, saves: store, from }) {
   const { has, toggle } = useSaves(store);
   // Read items fade, with the tick that marks them unread (AIB-173i read-history).
-  const { isRead, markUnread } = useReadHistory(reads());
+  const { isRead, markUnread } = useReadHistory();
   const gist = React.useContext(GistContext);
   const phoneList = React.useContext(ReaderListContext);
   const fromOf = typeof from === "function" ? from : () => from;

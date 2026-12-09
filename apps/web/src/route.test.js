@@ -158,6 +158,12 @@ test("itemParam reads ?item= beside the filters; absent, repeated or empty is nu
   for (const bad of ["", "?item=", "?item=a&item=b", "?other=x"]) assert.equal(itemParam(bad), null, bad);
 });
 
+test("itemParam: only a well-formed id; anything else opens the page as if it were absent", () => {
+  assert.equal(itemParam("?c=repos&item=ph-chatcut-2026-08-27&gist=a"), "ph-chatcut-2026-08-27");
+  assert.equal(itemParam("?item=" + "a".repeat(201)), null);
+  assert.equal(itemParam("?item=%3Cscript%3E"), null);
+});
+
 test("tabParam is \"all\" only for ?tab=all, beside the filters; anything else is the reader", () => {
   assert.equal(tabParam("?c=news&tab=all&item=a"), "all");
   assert.equal(tabParam(""), "read");

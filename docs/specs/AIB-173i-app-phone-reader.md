@@ -52,7 +52,11 @@ drops `?gist=`.
 desktop to the phone starts the reader on the open gist's item; going from the
 phone to desktop opens the current item's gist (module 4). Crossing is not a
 move: the dwell timer is not left, and the item keeps its `counts` and its time
-on screen.
+on screen. The page has one read store and one dwell timer, shared by the
+desktop home and the reader (`hooks.js` `readHistory` and `pageDwell`; the
+timer is `dwell.js`): the surface on screen drives it, the one going pauses it,
+and the one coming carries on with the same item, so one dwell sends at most
+one `gist-read`, with the `surface` it ended on.
 
 **The reader.** A vertical scroll container with `scroll-snap-type: y
 proximity` (Ledger's `.ldg-reader`); each `ReaderSlide` is at least the
