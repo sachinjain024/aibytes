@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T15:59:11.504Z
+updated_at: 2026-12-09T16:29:32.169Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -80,11 +80,11 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] 4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist (merged: #97) <!-- longclaw:item=ck_9ac250e1 -->
 - [x] 4.5 Desktop: category and search rule, panel width, Copy link (merged: #97) <!-- longclaw:item=ck_04695fc9 -->
 - [ ] 4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark <!-- longclaw:item=ck_81057f9c -->
-- [ ] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests <!-- longclaw:item=ck_545db019 -->
-- [ ] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read <!-- longclaw:item=ck_7367dbdb -->
-- [ ] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen <!-- longclaw:item=ck_b051cfef -->
-- [ ] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts <!-- longclaw:item=ck_3464db8f -->
-- [ ] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark <!-- longclaw:item=ck_24cab2ab -->
+- [x] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests (merged: #96) <!-- longclaw:item=ck_545db019 -->
+- [x] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read (merged: #96) <!-- longclaw:item=ck_7367dbdb -->
+- [x] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen (merged: #96) <!-- longclaw:item=ck_b051cfef -->
+- [x] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts (merged: #96) <!-- longclaw:item=ck_3464db8f -->
+- [ ] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending) <!-- longclaw:item=ck_24cab2ab -->
 - [x] 6.1 Extension: next.js (item to open, last-shown record) with tests (merged: #95) <!-- longclaw:item=ck_93a26fd3 -->
 - [x] 6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state (merged: #95) <!-- longclaw:item=ck_e91f9d5f -->
 - [x] 6.3 Extension: read wiring at 3 seconds; read rows in the list (merged: #95) <!-- longclaw:item=ck_14684c9c -->
@@ -1917,4 +1917,162 @@ actor:
 ### Claude Code commented
 
 Progress: desktop home (4.1–4.5) merged in #97 and the extension popup (6.1–6.3) in #95; main's tests and Pages passed for both. The phone reader (5.1–5.4) is PR #96, in its review-fix round and being merged with main so desktop and phone share one read store and one dwell timer. Still open: 4.6 (desktop check at 1280/1440/1920, light and dark), 5.5 (iOS Safari and Android Chrome), 6.4's popup check in Chrome, and the overall check item.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_22c8aded
+kind: update
+occurred_at: 2026-12-09T16:29:31.899Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_545db019.text
+    from: "5.1 Phone: reader.js (sequence, start item, URL helpers) with tests"
+    to: "5.1 Phone: reader.js (sequence, start item, URL helpers) with tests (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_24fee4c0
+kind: update
+occurred_at: 2026-12-09T16:29:31.933Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7367dbdb.text
+    from: "5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read"
+    to: "5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f929b54a
+kind: update
+occurred_at: 2026-12-09T16:29:31.968Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b051cfef.text
+    from: "5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen"
+    to: "5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_aca0f93c
+kind: update
+occurred_at: 2026-12-09T16:29:31.998Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3464db8f.text
+    from: "5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts"
+    to: "5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6b0cb264
+kind: update
+occurred_at: 2026-12-09T16:29:32.030Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.text
+    from: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark"
+    to: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5d93d1ed
+kind: update
+occurred_at: 2026-12-09T16:29:32.065Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_545db019.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_fab5aa9c
+kind: update
+occurred_at: 2026-12-09T16:29:32.100Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7367dbdb.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ce5df94d
+kind: update
+occurred_at: 2026-12-09T16:29:32.136Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b051cfef.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8a5e5c22
+kind: update
+occurred_at: 2026-12-09T16:29:32.169Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3464db8f.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5c880e23
+kind: comment
+occurred_at: 2026-12-09T16:29:32.201Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Phone reader (5.1–5.4) merged in #96 as 87e60bf after three reviews (final verdict Approve at 2db9cc6). Desktop and phone share one read store and one dwell timer: crossing 760px hands the item over, leaving the page closes it. Still open: 4.6 desktop check, 5.5 iOS Safari and Android Chrome check, 6.4 popup check in Chrome, and the overall check item.
 <!-- /longclaw:event -->
