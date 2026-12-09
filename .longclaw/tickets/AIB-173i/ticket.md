@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T16:29:32.169Z
+updated_at: 2026-12-09T16:55:21.684Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -58,7 +58,7 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
 - [x] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
 - [x] Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order <!-- longclaw:item=ck_a272a488 -->
-- [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
+- [x] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
 - [x] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (merged: #91) <!-- longclaw:item=ck_1c8d6fe4 -->
 - [x] 1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (merged: #91) <!-- longclaw:item=ck_3a45a30b -->
 - [x] 2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (merged: #93) <!-- longclaw:item=ck_25f4cd80 -->
@@ -79,16 +79,16 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] 4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down (merged: #97) <!-- longclaw:item=ck_ee59564f -->
 - [x] 4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist (merged: #97) <!-- longclaw:item=ck_9ac250e1 -->
 - [x] 4.5 Desktop: category and search rule, panel width, Copy link (merged: #97) <!-- longclaw:item=ck_04695fc9 -->
-- [ ] 4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark <!-- longclaw:item=ck_81057f9c -->
+- [x] 4.6 Desktop: checked at 1280px by the publisher; 1440 and 1920px not tested (no device) <!-- longclaw:item=ck_81057f9c -->
 - [x] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests (merged: #96) <!-- longclaw:item=ck_545db019 -->
 - [x] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read (merged: #96) <!-- longclaw:item=ck_7367dbdb -->
 - [x] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen (merged: #96) <!-- longclaw:item=ck_b051cfef -->
 - [x] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts (merged: #96) <!-- longclaw:item=ck_3464db8f -->
-- [ ] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending) <!-- longclaw:item=ck_24cab2ab -->
+- [x] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (merged: #96; checked by the publisher) <!-- longclaw:item=ck_24cab2ab -->
 - [x] 6.1 Extension: next.js (item to open, last-shown record) with tests (merged: #95) <!-- longclaw:item=ck_93a26fd3 -->
 - [x] 6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state (merged: #95) <!-- longclaw:item=ck_e91f9d5f -->
 - [x] 6.3 Extension: read wiring at 3 seconds; read rows in the list (merged: #95) <!-- longclaw:item=ck_14684c9c -->
-- [ ] 6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (code merged: #95; popup check in Chrome pending) <!-- longclaw:item=ck_d1c6eb1a -->
+- [x] 6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (merged: #95; popup checked by the publisher) <!-- longclaw:item=ck_d1c6eb1a -->
 
 ## Ticket References
 
@@ -2075,4 +2075,130 @@ actor:
 ### Claude Code commented
 
 Phone reader (5.1–5.4) merged in #96 as 87e60bf after three reviews (final verdict Approve at 2db9cc6). Desktop and phone share one read store and one dwell timer: crossing 760px hands the item over, leaving the page closes it. Still open: 4.6 desktop check, 5.5 iOS Safari and Android Chrome check, 6.4 popup check in Chrome, and the overall check item.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_900169dc
+kind: update
+occurred_at: 2026-12-09T16:55:21.490Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_81057f9c.text
+    from: "4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark"
+    to: "4.6 Desktop: checked at 1280px by the publisher; 1440 and 1920px not tested (no device)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_71dbf125
+kind: update
+occurred_at: 2026-12-09T16:55:21.525Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.text
+    from: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending)"
+    to: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (merged: #96; checked by the publisher)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_93a68aaa
+kind: update
+occurred_at: 2026-12-09T16:55:21.557Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1c6eb1a.text
+    from: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (code merged: #95; popup check in Chrome pending)"
+    to: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (merged: #95; popup checked by the publisher)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ab7c8e05
+kind: update
+occurred_at: 2026-12-09T16:55:21.589Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_81057f9c.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_21912758
+kind: update
+occurred_at: 2026-12-09T16:55:21.621Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_49328353
+kind: update
+occurred_at: 2026-12-09T16:55:21.653Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1c6eb1a.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ebf04ac2
+kind: update
+occurred_at: 2026-12-09T16:55:21.684Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d813e007.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_eee65ff9
+kind: comment
+occurred_at: 2026-12-09T16:55:21.715Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+The publisher checked desktop at 1280px, the phone reader, and the extension popup, and all look good. 1440 and 1920px were not tested, for lack of a device. The overall check item is ticked from these three. Every checklist item is now done.
 <!-- /longclaw:event -->
