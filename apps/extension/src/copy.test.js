@@ -37,3 +37,13 @@ test("t fills {name} and leaves an unknown one as written", () => {
   assert.equal(t("pop.end", {}), "That's the {date} edition.");
   assert.throws(() => t("pop.nope"), /no copy/);
 });
+
+// Gist-first (AIB-173i): the popup's new strings, and the Copy link and
+// Mark as unread names it shares with the site, from that prototype's copy.
+test("every gist-first string the popup uses is the AIB-173i prototype's, word for word", () => {
+  const source = readFileSync(new URL("../../../docs/ux/prototypes/AIB-173i-gist-first/copy.js", import.meta.url), "utf8");
+  const gistFirst = Object.fromEntries([...source.matchAll(/key: "([\w.]+)"[^}]*?text: "((?:[^"\\]|\\.)*)"/g)].map(([, key, text]) => [key, JSON.parse(`"${text}"`)]));
+  const used = ["pop.all", "pop.pos", "pop.prev", "pop.nextlabel", "pop.list.head", "pop.done", "pop.done.body",
+    "pop.site", "pop.foot.meta", "share.copy", "share.copied", "web.unmark"];
+  for (const key of used) assert.equal(t(key), gistFirst[key], key);
+});

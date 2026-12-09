@@ -31,6 +31,17 @@ const POP = {
   "pop.saved.error": "Couldn't load your saves.",
   "pop.saved.edition.error": "Couldn't load the {label} edition.",
   "pop.saved.issue.error": "Couldn't load {label}.",
+  // Gist-first (AIB-173i), from docs/ux/prototypes/AIB-173i-gist-first/copy.js.
+  "pop.all": "All items",
+  "pop.pos": "{n} of {total}",
+  "pop.prev": "Previous item",
+  "pop.nextlabel": "Next item",
+  "pop.list.head": "Today · {count} unread",
+  "pop.done": "You've read the {date} edition.",
+  "pop.done.body": "The next edition is published at 13:30 IST.",
+  "share.copy": "Copy link",
+  "share.copied": "Link copied",
+  "web.unmark": "Mark as unread",
 };
 
 /** The string for `key`, with each {name} filled from `vars`. An unknown key throws. */
