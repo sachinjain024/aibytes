@@ -4,6 +4,9 @@ Status: **approved 9 Dec 2026.** Module 5 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on 1 `read-history` and 2
 `ledger-gist-first-ui`. Design: `docs/decisions/product/AIB-173i-gist-first-home-design.md`
 (E2 F2); prototype `docs/ux/prototypes/AIB-173i-gist-first/` (`#view=phone`).
+Amended 9 Dec 2026 after review: which slides count as the reader's own
+opening, `visibilitychange` and `pagehide`; `?gist=` links from desktop;
+crossing 760px keeps the current item.
 
 ## Objective
 
@@ -33,7 +36,15 @@ in the sequence. Items without a gist are included: their slide shows the
 summary and "Open {source}".
 
 **Where it starts.** `?item=<id>` if it names an item in the sequence;
-otherwise `nextUnread(sequence, isRead)`; otherwise the first item.
+otherwise `?gist=<slug>` (desktop's parameter) if an item in the sequence has
+that gist, the reader starting on that item; otherwise
+`nextUnread(sequence, isRead)`; otherwise the first item. The phone reads both
+parameters and writes only `?item=` (`replaceState`); the first slide change
+drops `?gist=`.
+
+**Crossing 760px.** A resize or rotation keeps the current item. Going from
+desktop to the phone starts the reader on the open gist's item; going from the
+phone to desktop opens the current item's gist (module 4).
 
 **The reader.** A vertical scroll container with `scroll-snap-type: y
 mandatory`; each `ReaderSlide` is at least the container's height and longer
@@ -45,9 +56,17 @@ has moved once (kept in `sessionStorage`).
 
 An `IntersectionObserver` (threshold 0.6) decides which slide is current.
 On change: `replaceState` to `?item=<id>` (on top of the existing route and
-filters), the dwell timer `show`s the new item, and the previous one is
-`leave`d. `onRead` calls `markRead` and sends `gist-read` with `{ surface:
+filters), the previous item is `leave()`d, and the dwell timer `show`s the new
+one. `onRead` calls `markRead` and sends `gist-read` with `{ surface:
 "phone" }`.
+
+Which slides count (decision 3): the start item the reader lands on without
+choosing it (from `nextUnread` or the first item) is shown with `counts:
+false`. An item reached by a swipe, the up/down buttons or a row in All items
+is `counts: true`, and so is the start item of a `?item=` or `?gist=` link,
+which counts as the reader opening it. `hide`/`resume` on `visibilitychange`;
+`leave({ closed: true })` on `pagehide`, so closing the tab marks the
+reader's own openings read after 3 seconds but never the default start.
 
 **Actions.** Save; Share (the device's share sheet, with the gist's title and
 `https://aibytes.io/gists/<slug>/`); Copy link (the same URL); Open {source}
@@ -98,7 +117,10 @@ observer and the timer.
 ## Testing strategy
 
 - `reader.test.js`: the sequence with and without a category, hidden items
-  dropped; the start for `?item=` valid, invalid, and absent; all read; the
+  dropped; the start for `?item=` valid, invalid, and absent; the start for
+  `?gist=` matching an item, matching none, and beside `?item=` (`?item=`
+  wins); whether the start counts (`?item=`/`?gist=` yes, `nextUnread` or the
+  first item no); the item carried across 760px from desktop; all read; the
   end counts.
 - `route.test.js`: `?item=` and `?tab=all` alongside existing filters.
 - Snapshot test unchanged.

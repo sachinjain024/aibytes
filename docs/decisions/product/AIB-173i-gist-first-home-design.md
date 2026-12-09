@@ -1,6 +1,9 @@
 # Gist-first home: aibytes.io on desktop and phone, and the extension popup
 
-- **Status:** approved 9 Dec 2026, spec and build not started
+- **Status:** approved 9 Dec 2026; specs approved 9 Dec 2026; build in PRs
+  #91–#93. Where this record and the specs differ, the specs
+  (`docs/specs/AIB-173i-*.md`) supersede it; the differences are noted inline.
+  Amended 9 Dec 2026 after review.
 - **Decided:** 9 Dec 2026, from a clickable prototype with eight open choices
   over three rounds of feedback
 - **Ticket:** AIB-173i (related: AIB-165y reading mode, AIB-162b the raised
@@ -27,8 +30,10 @@
 
 **Read state.** An item counts as read when the reader moves on from its gist
 (the next or previous item, another card, a category that does not hold it) or
-closes the gist. It is kept per browser, `{ id: when }`, in `packages/app-core`
-beside saves, so the site and the extension share the code but not the data
+closes the gist. (Superseded by `docs/specs/AIB-173i-read-history.md`: read
+after 3 seconds on screen and a move on; closing the page counts only for a
+gist the reader opened.) It is kept per browser, as `aibytes-read` entries
+`{ item_id, gist?, read_at }`, in `packages/app-core` beside saves, so the site and the extension share the code but not the data
 unless sync is added (open below). A read card fades to about 55% and comes
 back on hover, focus or selection. At its bottom right a 16px circled tick, in
 line with the source and counts, stays at full strength: hovering or focusing
@@ -42,11 +47,13 @@ it says "Mark as unread", and pressing it brings the card back.
   `#e9edf5` light, `#0a0a0c` dark). The feed and the gist sit on one sheet
   inside it, rounded at both top corners and 12px in from the right, with a
   hairline between them. The rail's selected category takes the sheet's tone.
-- The selected card has a full accent border and a notch on its right edge
-  pointing at the gist; no bar down one side.
-- The gist panel opens at 560px, and on a wide screen at whatever the 760px
-  column leaves, up to 760px. Past about 1900px the column stays centred with
-  margins. The reader can still drag its edge.
+- The selected card (Ledger's `open` state) has a full accent border and a
+  notch on its right edge pointing at the gist; no bar down one side.
+- The gist panel opens at the reader's stored width if there is one,
+  otherwise at `clamp(560, innerWidth − 250 − 760 − 48, 760)`: 560px, and on
+  a wide screen whatever the rail and a 760px column leave, up to 760px. The
+  app passes that width; Ledger's own default stays 460px. Past about 1900px
+  the column stays centred with margins. The reader can still drag its edge.
 - The panel's bar holds the gist's link, then "4 of 33" with up and down
   buttons (Previous item, Next item; `k` and `j`), then ×. Up and down, not
   left and right: the feed is a vertical list, and left and right would read
@@ -85,24 +92,31 @@ it says "Mark as unread", and pressing it brings the card back.
 **The icon.** The logo and the favicon take the raised store icon (blue bolt
 tile, white outline, orange offset shadow) in place of the flat bolt and the
 ⚡, on the site, the phone and the popup. This is AIB-162b's change; its open
-question about a simpler 16 and 32px version still stands.
+question about a simpler 16 and 32px version is answered below (S2).
 
 ## Ledger changes the build needs
 
 - `--chrome` token in both themes, and the frame and sheet in `styles.css`.
-- `Card` / `ListRow`: the A3 selected state (replacing today's inset edge for
-  the open card) and a read state with the tick control.
-- `GistPanel`: a slot in its bar for position and up/down, a wider default,
-  no focus grab when opened by default.
+- `Card`: the A3 look for its existing `open` state (replacing today's inset
+  edge). `Card` / `ListRow`: a read state with the tick control.
+- `GistPanel`: a slot in its bar for position and up/down, and no focus grab
+  when opened by default. Its width default is unchanged; the app passes the
+  width.
 - `Toolbar`: the two-row wrap in a narrow column.
 - `Wordmark` and `AppHeader`: the raised icon.
 - Popup: the gist bar with All items and up/down; Copy link in
   `PopupActionBar`.
 
-## Open for the spec
+## Open for the spec (all answered 9 Dec 2026)
 
 - AIB-165y (reading mode, daily counter, hide read for 30 days) overlaps the
-  phone reader and read state: absorb it here or build on it.
+  phone reader and read state: absorb it here or build on it. **Answered:**
+  absorbed; read items stay in the sequence, faded (map decision 1).
 - Whether read state syncs for signed-in readers, so the site and the
-  extension agree.
-- How long read state is kept (AIB-165y proposes 30 days).
+  extension agree. **Answered:** not in this version; local only, sync
+  deferred (map Out of scope).
+- How long read state is kept (AIB-165y proposes 30 days). **Answered:** 30
+  days, at most 2,000 entries (`docs/specs/AIB-173i-read-history.md`).
+- The icon's 16 and 32px version (AIB-162b's open question, above).
+  **Answered:** S2, below 48px the tile and shadow without the outline,
+  picked in PR #92.
