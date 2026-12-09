@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T13:34:30.814Z
+updated_at: 2026-12-09T14:00:00.963Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -59,19 +59,19 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
 - [x] Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order <!-- longclaw:item=ck_a272a488 -->
 - [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
-- [x] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (built, in review: #91) <!-- longclaw:item=ck_1c8d6fe4 -->
-- [x] 1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (built, in review: #91) <!-- longclaw:item=ck_3a45a30b -->
-- [x] 2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (built, in review: #93) <!-- longclaw:item=ck_25f4cd80 -->
-- [x] 2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow (built, in review: #93) <!-- longclaw:item=ck_7bbf6e07 -->
-- [x] 2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav (built, in review: #93) <!-- longclaw:item=ck_521e421d -->
-- [x] 2.4 Ledger: Toolbar two-row wrap in a narrow column (built, in review: #93) <!-- longclaw:item=ck_8b6c976f -->
-- [x] 2.5 Ledger: CopyLinkButton and ShareButton (built, in review: #93) <!-- longclaw:item=ck_d5ec19b4 -->
-- [x] 2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd) (built, in review: #93) <!-- longclaw:item=ck_a1c02dc7 -->
-- [x] 2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref (built, in review: #93) <!-- longclaw:item=ck_4eec51ba -->
-- [x] 2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests (built, in review: #93) <!-- longclaw:item=ck_52151139 -->
-- [x] 3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one (built, in review: #92) <!-- longclaw:item=ck_d864041d -->
-- [x] 3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon (built, in review: #92) <!-- longclaw:item=ck_595357be -->
-- [x] 3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (built, in review: #92) <!-- longclaw:item=ck_8546a135 -->
+- [x] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (merged: #91) <!-- longclaw:item=ck_1c8d6fe4 -->
+- [x] 1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (merged: #91) <!-- longclaw:item=ck_3a45a30b -->
+- [x] 2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (merged: #93) <!-- longclaw:item=ck_25f4cd80 -->
+- [x] 2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow (merged: #93) <!-- longclaw:item=ck_7bbf6e07 -->
+- [x] 2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav (merged: #93) <!-- longclaw:item=ck_521e421d -->
+- [x] 2.4 Ledger: Toolbar two-row wrap in a narrow column (merged: #93) <!-- longclaw:item=ck_8b6c976f -->
+- [x] 2.5 Ledger: CopyLinkButton and ShareButton (merged: #93) <!-- longclaw:item=ck_d5ec19b4 -->
+- [x] 2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd) (merged: #93) <!-- longclaw:item=ck_a1c02dc7 -->
+- [x] 2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref (merged: #93) <!-- longclaw:item=ck_4eec51ba -->
+- [x] 2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests (merged: #93) <!-- longclaw:item=ck_52151139 -->
+- [x] 3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one (merged: #92) <!-- longclaw:item=ck_d864041d -->
+- [x] 3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon (merged: #92) <!-- longclaw:item=ck_595357be -->
+- [x] 3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (merged: #92) <!-- longclaw:item=ck_8546a135 -->
 - [ ] 3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark <!-- longclaw:item=ck_622e0d07 -->
 - [ ] 3.5 Publisher: update the Substack publication icon (and X, LinkedIn if wanted) <!-- longclaw:item=ck_0d7b1a3f -->
 - [ ] 4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests <!-- longclaw:item=ck_4c5a5ec3 -->
@@ -1359,4 +1359,226 @@ changes:
     to: "true"
 -->
 ### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_465a5ba5
+kind: update
+occurred_at: 2026-12-09T14:00:00.134Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_1c8d6fe4.text
+    from: "1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (built, in review: #91)"
+    to: "1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (merged: #91)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_86a50a5d
+kind: update
+occurred_at: 2026-12-09T14:00:00.190Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3a45a30b.text
+    from: "1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (built, in review: #91)"
+    to: "1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (merged: #91)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_d8a32301
+kind: update
+occurred_at: 2026-12-09T14:00:00.238Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_25f4cd80.text
+    from: "2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (built, in review: #93)"
+    to: "2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_11527670
+kind: update
+occurred_at: 2026-12-09T14:00:00.292Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7bbf6e07.text
+    from: "2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow (built, in review: #93)"
+    to: "2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_672c0009
+kind: update
+occurred_at: 2026-12-09T14:00:00.357Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_521e421d.text
+    from: "2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav (built, in review: #93)"
+    to: "2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_7933b89c
+kind: update
+occurred_at: 2026-12-09T14:00:00.406Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_8b6c976f.text
+    from: "2.4 Ledger: Toolbar two-row wrap in a narrow column (built, in review: #93)"
+    to: "2.4 Ledger: Toolbar two-row wrap in a narrow column (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6ae291ad
+kind: update
+occurred_at: 2026-12-09T14:00:00.456Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d5ec19b4.text
+    from: "2.5 Ledger: CopyLinkButton and ShareButton (built, in review: #93)"
+    to: "2.5 Ledger: CopyLinkButton and ShareButton (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_761f0f40
+kind: update
+occurred_at: 2026-12-09T14:00:00.670Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_a1c02dc7.text
+    from: "2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd) (built, in review: #93)"
+    to: "2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd) (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f5d9e6f3
+kind: update
+occurred_at: 2026-12-09T14:00:00.736Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_4eec51ba.text
+    from: "2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref (built, in review: #93)"
+    to: "2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_43bf3cec
+kind: update
+occurred_at: 2026-12-09T14:00:00.793Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_52151139.text
+    from: "2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests (built, in review: #93)"
+    to: "2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests (merged: #93)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ad2edba1
+kind: update
+occurred_at: 2026-12-09T14:00:00.846Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d864041d.text
+    from: "3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one (built, in review: #92)"
+    to: "3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one (merged: #92)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6a373339
+kind: update
+occurred_at: 2026-12-09T14:00:00.900Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_595357be.text
+    from: "3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon (built, in review: #92)"
+    to: "3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon (merged: #92)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9bce2ddf
+kind: update
+occurred_at: 2026-12-09T14:00:00.963Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_8546a135.text
+    from: "3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (built, in review: #92)"
+    to: "3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (merged: #92)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_d89e7e50
+kind: comment
+occurred_at: 2026-12-09T14:00:01.045Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Merged 9 Dec 2026: #90 (docs), then #91 (A read-history), #93 (B Ledger), #92 (C brand icon). Next: D, E, F from main.
 <!-- /longclaw:event -->
