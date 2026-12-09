@@ -45,7 +45,7 @@ import { dismissPromo, EXTENSION_LIVE, isDesktopChromium, promoDismissed, STORE_
 import { ExtensionPromo } from "@aibytes/design-system/components/extension/ExtensionPromo.jsx";
 import { t as extensionCopy } from "./copy/extension.js";
 import { ExtensionOnboarding, useOnboarding, useOnboardingEffects } from "./ExtensionOnboarding.jsx";
-import { editionPath, gistParam, gistPath, olderEdition, olderWeeklyIssue, parseRoute, pickEdition, pickWeeklyIssue, savedPath, weeklyPath } from "./route.js";
+import { editionPath, gistParam, gistPath, gistUrl, olderEdition, olderWeeklyIssue, parseRoute, pickEdition, pickWeeklyIssue, savedPath, weeklyPath } from "./route.js";
 
 // The sidebar's links: live ones first, then those not live yet. GitHub is
 // left out because the masthead already carries it.
@@ -602,8 +602,10 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
       </main>
       {panelSlug && (
         <FeedGistPanel slug={panelSlug} opened={gist.mark} store={store} reactions={gistReactions} onClose={gist.close} onMissing={gist.missing}
-          width={panelWidth} onWidthChange={keepWidth} autoFocus={gist.autoFocus}
-          nav={gist.pos && gist.pos.total ? <GistNav n={gist.pos.n} total={gist.pos.total} onPrev={() => gist.move(-1)} onNext={() => gist.move(1)} /> : undefined} />)}
+          width={home ? gist.width(panelWidth) : panelWidth} onWidthChange={keepWidth} autoFocus={gist.autoFocus}
+          nav={gist.pos && gist.pos.total ? <GistNav n={gist.pos.n} total={gist.pos.total} onPrev={() => gist.move(-1)} onNext={() => gist.move(1)} /> : undefined}
+          copyHref={home ? gistUrl(panelSlug) : undefined}
+          onNext={gist.pos && gist.pos.n < gist.pos.total ? () => gist.move(1) : undefined} />)}
     </div>
   );
 }

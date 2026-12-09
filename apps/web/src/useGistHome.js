@@ -11,7 +11,7 @@
 import React from "react";
 import { track } from "./analytics.js";
 import { planClose, planOpen, withGist, withoutGist } from "./gistPanel.js";
-import { gistAfterFilter, itemParam, moveKey, position, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
+import { gistAfterFilter, itemParam, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
 import { gistParam } from "./route.js";
 import { dwellTimer } from "@aibytes/app-core/readHistory.js";
 
@@ -160,9 +160,20 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     navigate(withGist(location, shown.slug), { replace: true, scroll: false });
   }, [mobile]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // The window's width, for the panel's default width on the home.
+  const [viewport, setViewport] = React.useState(() => window.innerWidth);
+  React.useEffect(() => {
+    if (!home) return undefined;
+    const read = () => setViewport(window.innerWidth);
+    window.addEventListener("resize", read);
+    return () => window.removeEventListener("resize", read);
+  }, [home]);
+
   return {
     shown,
     visible,
+    /** The panel's width on the home: the reader's stored width, else what the rail and a 760px column leave. */
+    width: (stored) => panelWidth(viewport, stored),
     /** For GistPanel, which reads it when the panel mounts. */
     autoFocus: !home || acted,
     selected,

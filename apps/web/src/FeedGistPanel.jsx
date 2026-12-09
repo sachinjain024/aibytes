@@ -18,7 +18,8 @@ import { gistPath } from "./route.js";
 // `nav` goes in the panel's bar (the home's GistNav). `autoFocus={false}` is for a
 // gist the home opened by itself: focus stays where it was. GistPanel reads it
 // once, on mount, so it stays mounted (and the bar with it) from item to item.
-export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissing, width, onWidthChange, nav, autoFocus = true }) {
+// `copyHref` and `onNext` go to the actions under the gist (GistActions).
+export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissing, width, onWidthChange, nav, autoFocus = true, copyHref, onNext }) {
   const [state, setState] = React.useState({ status: "loading", slug });
   const missing = React.useRef(onMissing);
   missing.current = onMissing;
@@ -36,7 +37,8 @@ export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissi
   let body;
   if (ready) {
     const own = targetFor(opened, slug, state.gist);
-    body = <GistView gist={state.gist} as="panel" actions={<GistActions saved={has(own.id)} onToggle={() => toggle({ id: own.id }, own.from)} reactions={reactions} />} />;
+    body = <GistView gist={state.gist} as="panel" actions={<GistActions saved={has(own.id)} onToggle={() => toggle({ id: own.id }, own.from)} reactions={reactions}
+      copyHref={copyHref} onNext={onNext} />} />;
   } else {
     body = (
       <div className="gist-panel-status"><StatusMessage role={state.status === "failed" ? "alert" : "status"}>
