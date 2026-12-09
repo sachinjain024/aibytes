@@ -34,7 +34,8 @@ test('the bar: the logo, "3 of 33", then up and down named Previous item and Nex
   const html = h(ReaderBar, { n: 3, total: 33, onPrev: noop, onNext: noop });
   assert.match(html, /^<div class="ldg-reader-top"><header class="ldg-reader-bar">/);
   assert.match(html, /class="ldg-reader-bar__brand"[^>]*href="\/"/);
-  assert.match(html, /<svg class="logo-mark"/, 'the current mark until BrandIcon lands');
+  assert.match(html, /<svg[^>]*class="logo-mark"/, 'the raised BrandIcon, as in AppHeader');
+  assert.doesNotMatch(html, /M14 2 3 17h8/, 'not the old flat bolt');
   assert.match(html, /<span class="ldg-reader-bar__pos"[^>]*>3 of 33<\/span>/);
   assert.match(html, /aria-label="Previous item"/);assert.match(html, /aria-label="Next item"/);
   assert.match(html, /<div class="ldg-reader-progress" aria-hidden="true"><span style="width:9\.\d+%"><\/span><\/div>/);

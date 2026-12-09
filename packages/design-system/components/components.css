@@ -362,7 +362,7 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-reader-top{flex:none}
 .ldg-reader-bar{display:flex;align-items:center;gap:10px;height:52px;padding:0 12px 0 16px;background:var(--surface);border-bottom:var(--border-w) solid var(--control-border)}
 .ldg-reader-bar__brand{display:inline-flex;align-items:center;color:var(--text);font:800 var(--text-20)/1 var(--font-display);letter-spacing:-.5px;text-decoration:none;white-space:nowrap}
-.ldg-reader-bar__brand .logo-mark{width:16px;height:20px;margin-right:4px}
+.ldg-reader-bar__brand .logo-mark{flex:none;width:24px;height:24px;margin-right:5px}
 .ldg-reader-bar__pos{margin-left:auto;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
 .ldg-reader-bar__nav{display:inline-flex;gap:2px}
 .ldg-reader-bar__nav .ldg-iconbtn[aria-disabled="true"]:hover{background:transparent;color:var(--disabled)}
