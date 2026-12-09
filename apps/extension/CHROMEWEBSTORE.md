@@ -140,7 +140,11 @@ plus the ids of the items they star.
 
 On the device and nowhere else, the popup also keeps the last edition it
 showed (to open instantly), the light or dark theme, and whether the save
-banner was dismissed. The extension sends no analytics events.
+banner was dismissed. From the next release (AIB-173i) it also keeps, in
+`chrome.storage.local`, which items the reader has read (each item's id, its
+gist's name and when, for 30 days) and which item the popup last opened on,
+so each press opens on the next unread one; these never leave the device and
+are not shared with aibytes.io. The extension sends no analytics events.
 
 ### Certification
 
@@ -158,7 +162,7 @@ above.
 
 | Version | Date | Changes | Status |
 |---|---|---|---|
-| next | with AIB-173i module 6 | The brand icon in the toolbar and on chrome://extensions: S2 at 16 and 32, raised at 48 and 128 (AIB-173i T3.3). Icon files only; the manifest, its paths and its permissions do not change | Not released |
+| next | with AIB-173i module 6 | The brand icon in the toolbar and on chrome://extensions: S2 at 16 and 32, raised at 48 and 128 (AIB-173i T3.3). Icon files only; the manifest, its paths and its permissions do not change. **Gist-first popup (AIB-173i module 6):** each press of the toolbar icon opens the popup on a gist, the next unread item of today's edition by rank, a different one each time. The bar above it has All items, "3 of 33" and up and down; the bottom has Save, Copy link and View on Web. An item counts as read once its gist has been on screen for 3 seconds; All items shows today's list headed "Today · {n} unread", read rows faded with a tick that marks them unread, and once every item is read the popup opens on that list with "You've read the {date} edition." What has been read, and which item the popup last opened on, stay in this browser's extension storage and are never sent anywhere. No new permission, host permission or network call; the manifest is unchanged | Not released |
 | 26.1.15 | existing listing | Placeholder "AI Bytes" | Published |
 | 26.11.27 | 2026-11-27 | The first full release (T23): this listing, version `YY.M.D`, `/privacy`'s extension section. Includes everything under 0.1.0 | Submitted for review, 27 Nov 2026 |
 | 0.1.0 | 2026-11-25 | Scaffold: popup placeholder, `storage` only, onboarding on install. Then today's edition (T9), stars and Saved signed out, kept in `chrome.storage.local` (T10), and gists in the popup (T11). Store zip: 19 files, 422 KB unpacked (T12). Popup review (27 Nov): 550px wide, stacked rows, a light/dark toggle (light by default) and the signed-out save banner; the theme and the banner's dismissal stay in the popup's own localStorage, on the device, and no permission changes | Draft |
