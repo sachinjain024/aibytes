@@ -2,6 +2,7 @@
 // (spec AIB-145y-app-gist-pages, T25). It runs a real `vite build` against a
 // content tree written to a temp dir, so it takes several seconds.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, existsSync, writeFileSync, rmSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -280,10 +281,12 @@ test("every built page links the favicon, and the icon files ship at the site ro
   for (const file of ["favicon.svg", "favicon.ico", "apple-touch-icon.png"]) assert.ok(existsSync(path.join(out, file)), file + " is not in dist/");
   // The brand icon's small form (S2): the blue tile on its orange shadow, the white bolt.
   for (const fill of ["#285ed1", "#ff7a00", "#fff"]) assert.match(read("favicon.svg"), new RegExp(`fill="${fill}"`));
+  // The links carry a version from the icons' bytes, so a browser that cached the old icon fetches the new one.
+  const v = createHash("sha256").update(Buffer.concat(["favicon.svg", "favicon.ico", "apple-touch-icon.png"].map((f) => readFileSync(path.join(out, f))))).digest("hex").slice(0, 8);
   for (const page of [["index.html"], ["2026-08-27", "index.html"], ["404.html"], ["saved", "index.html"], ["gists", "full-one", "index.html"]]) {
     const html = read(...page);
-    assert.match(html, /<link rel="icon" href="\/favicon\.svg" type="image\/svg\+xml" \/>/, page.join("/"));
-    assert.match(html, /<link rel="icon" href="\/favicon\.ico" sizes="any" \/>/, page.join("/"));
-    assert.match(html, /<link rel="apple-touch-icon" href="\/apple-touch-icon\.png" \/>/, page.join("/"));
+    assert.ok(html.includes(`<link rel="icon" href="/favicon.svg?v=${v}" type="image/svg+xml" />`), page.join("/") + ": favicon.svg?v= should be " + v);
+    assert.ok(html.includes(`<link rel="icon" href="/favicon.ico?v=${v}" sizes="any" />`), page.join("/") + ": favicon.ico?v= should be " + v);
+    assert.ok(html.includes(`<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=${v}" />`), page.join("/") + ": apple-touch-icon.png?v= should be " + v);
   }
 });
