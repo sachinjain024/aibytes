@@ -167,3 +167,32 @@ test('a starred weekly X item (on /saved) names its source X and carries the X m
   assert.match(html,/class="discussion" href="https:\/\/x\.com\/lab\/status\/1[^"]*"[^>]*>X<\/a>/);
   assert.match(html,/aria-label="X"/);
 });
+
+// AIB-173i: read state and the tick that undoes it (C3); the open card (A3).
+test('read adds the class on cards and rows, and nothing else without onMarkUnread',()=>{
+  assert.match(render({read:true}),/class="story story--grid[^"]*story--read/);
+  assert.match(renderRow({read:true}),/class="story[^"]*story--read/);
+  assert.doesNotMatch(render({read:true}),/ldg-readtick/);
+  assert.doesNotMatch(render({}),/story--read|ldg-readtick/);
+});
+test('with onMarkUnread a read card draws the tick: a button named and tipped Mark as unread, on the source row',()=>{
+  const html=render({read:true,onMarkUnread:()=>{}});
+  const meta=html.slice(html.indexOf('class="metadata"'));
+  assert.match(meta,/<button type="button" class="ldg-readtick" aria-label="Mark as unread" data-tip="Mark as unread">/);
+  assert.match(renderRow({read:true,onMarkUnread:()=>{},unreadLabel:'Als ungelesen'}),/class="ldg-readtick" aria-label="Als ungelesen" data-tip="Als ungelesen"/);
+  assert.doesNotMatch(render({onMarkUnread:()=>{}}),/ldg-readtick/,'an unread card has no tick');
+});
+test('the open card keeps its class and aria-current; the A3 look is the accent border and a notch, not the inset edge',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');
+  const open=css.slice(css.indexOf('/* The card whose gist is open'),css.indexOf('.app-grid {'));
+  assert.doesNotMatch(open,/inset 3px/);
+  assert.match(open,/border-color: var\(--accent\)/);
+  assert.match(open,/\.story--open::after/);
+  assert.match(open,/rotate\(45deg\)/);
+});
+test('a read card fades to 55% and comes back on hover, focus and open',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');
+  const read=css.slice(css.indexOf('/* A read card (AIB-173i'));
+  assert.match(read,/\.story--read:not\(\.story--open\):not\(:hover\):not\(:focus-within\)/);
+  assert.match(read,/opacity: \.55/);
+});

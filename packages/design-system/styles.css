@@ -2077,11 +2077,39 @@ html[data-theme=light] .calendar-days button:disabled {
   cursor: pointer;
 }
 
-/* The card whose gist is open in the panel (AIB-145y). An inset edge, so it
-   sits with the TOP edge instead of replacing it. */
-.story--open {
-  box-shadow: inset 3px 0 0 var(--accent);
+/* The card whose gist is open in the panel (AIB-145y; A3 in AIB-173i). A full
+   accent border and a notch on the right edge pointing at the panel: a 10px
+   square turned 45deg, bordered on its two outer sides, in the card's own fill.
+   It sits with the TOP edge, which stays on the left. */
+.story.story--open,
+html[data-theme] .story.story--grid.story--open {
+  position: relative;
   border-color: var(--accent);
+}
+.story--open::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -6px;
+  width: 10px;
+  height: 10px;
+  margin-top: -5px;
+  box-sizing: border-box;
+  background: inherit;
+  border-top: var(--border-w) solid var(--accent);
+  border-right: var(--border-w) solid var(--accent);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+/* A read card (AIB-173i, C3) fades to 55% and comes back on hover, focus and
+   when its gist is open. The ReadTick on its source row stays at full strength. */
+.story--read > *,
+.story--read .metadata > * {
+  transition: opacity var(--transition);
+}
+.story--read:not(.story--open):not(:hover):not(:focus-within) :is(.story-visual, .story-top, .summary, .story-tags, .story-signals, .metadata > :not(.ldg-readtick)) {
+  opacity: .55;
 }
 
 .app-grid {

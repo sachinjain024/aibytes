@@ -25,8 +25,14 @@ export interface CardProps {
   gistHref?: string;
   /** called on a plain click on the title or anywhere else on the card except its own links, buttons and menu, and not while text is selected (never a modified click, which follows `gistHref`). The app opens its panel here. */
   onOpenGist?: (item: EditionItem) => void;
-  /** this card's gist is the one open in the panel: an accent edge and `aria-current`. Needs `gistHref`. */
+  /** this card's gist is the one open in the panel: a full accent border with a notch on its right edge pointing at the panel (A3, AIB-173i), and `aria-current`. Needs `gistHref`. */
   open?: boolean;
+  /** the reader has read this item (AIB-173i): it fades to 55% and comes back on hover, focus and `open`. Default off. The app decides what is read. */
+  read?: boolean;
+  /** with `read`, draws a ReadTick on the source row; pressing it calls this with the item's id */
+  onMarkUnread?: (id: string) => void;
+  /** the tick's name and tooltip; copy key web.unmark, default "Mark as unread" */
+  unreadLabel?: string;
   saved?: boolean;
   /** the save star renders only when this is passed */
   onToggleSave?: (id: string) => void;

@@ -97,6 +97,20 @@ function Demo() {
 }
 render(<Demo />);` },
 
+  ReadTick: { group: "Content", height: 260, width: 900, jsx: `
+function Demo() {
+  const [read, setRead] = React.useState({ [officecli.id]: 1 });
+  const unread = (id) => setRead(r => { const n = { ...r }; delete n[id]; return n; });
+  return <>
+    <L.CardGrid>
+      <L.Card item={chatcut} gistHref="#" onOpenGist={noop} open />
+      <L.Card item={officecli} read={!!read[officecli.id]} onMarkUnread={unread} />
+    </L.CardGrid>
+    <Label>Left: the open card (A3), an accent border and a notch pointing at the gist. Right: a read card, faded, with the tick; press it to mark the card unread.</Label>
+  </>;
+}
+render(<Demo />);` },
+
   SaveBanner: { group: "Content", height: 170, width: 1000, jsx: `
 render(<div className="pv-static">
   <L.SaveBanner onSignIn={noop} />
