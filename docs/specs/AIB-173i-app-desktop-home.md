@@ -5,6 +5,9 @@ Status: **approved 9 Dec 2026.** Module 4 of 6 in
 `ledger-gist-first-ui`. Design: `docs/decisions/product/AIB-173i-gist-first-home-design.md`
 (A3 B2 C3 D1); prototype `docs/ux/prototypes/AIB-173i-gist-first/` (`#view=web`).
 Builds on the gist panel of `docs/specs/AIB-145y-app-gist-panel.md`.
+Amended 9 Dec 2026 after review: closing the tab does not mark the default
+gist read (`leave({ closed: true })`); `?item=` links from the phone; crossing
+760px keeps the current item.
 
 ## Objective
 
@@ -35,7 +38,13 @@ column of `Card`s, at most 760px. The List | Grid switch is removed (`Toolbar`
 gets no `onView`); the stored `aibytes-view` value is left in storage and
 ignored on the feed. (The Saved page keeps its switch and the pref.)
 
-**Which gist opens.** On a feed page with no `?gist=` in the URL and the panel
+**Shared links.** Desktop reads both parameters and writes only `?gist=`.
+`?item=<id>` (the phone's parameter) opens that item's gist exactly as
+`?gist=<its slug>` would. If the item has no gist or is not in the list,
+`?item=` is ignored and the default opening applies. When both are present,
+`?gist=` wins. The first move replaces the URL with `?gist=` alone.
+
+**Which gist opens.** On a feed page with no `?gist=` or usable `?item=` in the URL and the panel
 not closed in this page view, the app shows the gist of `nextUnread(items,
 isRead)` from `read-history`, where `items` is the visible list (the current
 category and search applied) in the order on screen. If every item with a gist
@@ -46,7 +55,9 @@ is read, the first item with a gist opens. If there is none, no panel.
   and Back still leaves the site. The panel renders `?gist=` when there is
   one, otherwise the default.
 - It mounts with `autoFocus={false}` and sends no `gist-panel-open`.
-- It is shown to the dwell timer with `counts: false` (decision 3).
+- It is shown to the dwell timer with `counts: false` (decision 3), so
+  closing the tab never marks it read; moving on from it after 3 seconds
+  does.
 
 **Moving.** Down / `j` and up / `k` move to the next and previous item with a
 gist in the visible list. A move writes `?gist=<slug>` with `replace`, so
@@ -57,9 +68,11 @@ modifier key is held. The selected card scrolls into view (`block:
 "nearest"`, no smooth scroll under reduced motion). The position reads
 "{n} of {total}" over items with a gist in the visible list.
 
-**Read.** The dwell timer from `read-history`: `show` on each gist shown,
-`hide`/`resume` on `visibilitychange`, `leave` on a move, a card click, ×, a
-category that does not hold the item, and `pagehide`. `onRead` calls
+**Read.** The dwell timer from `read-history`: `show` on each gist shown
+(`counts: false` for the default opening, `counts: true` for a gist from the
+URL, a move or a click), `hide`/`resume` on `visibilitychange`, `leave()` on a
+move, a card click, ×, and a category or search that drops the item, and
+`leave({ closed: true })` on `pagehide`. `onRead` calls
 `markRead(item)` and sends `gist-read` with `{ surface: "desktop" }`. Cards
 and rows take `read` and `onMarkUnread` from the store on the feed, the Saved
 page and weekly issue pages.
@@ -73,6 +86,12 @@ column, centred. A new page view opens the panel again.
 item is in the new list; otherwise the panel moves to that list's
 `nextUnread`, and the old item is left (so it can become read). A closed panel
 stays closed. Search behaves the same way.
+
+**Crossing 760px.** A resize or rotation keeps the current item. Going from
+the phone reader to desktop opens that item's gist in the panel, written as
+`?gist=<slug>` with `replace`; going from desktop to the phone starts the
+reader on the open gist's item (module 5). Crossing is not a move: the
+dwell timer is not left, and the item keeps its `counts` and its time on screen.
 
 **Width.** The panel opens at the reader's stored width
 (`aibytes-gist-panel-w`) if there is one; otherwise at 560px, or, on a wider
@@ -115,9 +134,11 @@ Logic that decides goes in a pure module beside `gistPanel.js` and is tested
 there; `App.jsx` wires it.
 
 ```js
-/** The gist the panel shows: the URL's, else the default unless closed. */
-export function shownGist({ urlSlug, closed, items, isRead }) {
+/** The gist the panel shows: the URL's (?gist=, or ?item= naming an item with a gist), else the default unless closed. */
+export function shownGist({ urlSlug, urlItem, closed, items, isRead }) {
   if (urlSlug) return { slug: urlSlug, byDefault: false };
+  const linked = urlItem && items.find((i) => i.id === urlItem && i.gist);
+  if (linked) return { slug: linked.gist, byDefault: false };
   if (closed) return null;
   const item = nextUnread(items, isRead) ?? items.find((i) => i.gist);
   return item ? { slug: item.gist, byDefault: true } : null;
@@ -127,9 +148,15 @@ export function shownGist({ urlSlug, closed, items, isRead }) {
 ## Testing strategy
 
 - `home.test.js`: `shownGist` for URL, closed, all read, none with a gist;
+  `?item=` for an item with a gist (opens it, not by default), an item without
+  one and an unknown id (both ignored), and `?gist=` beside `?item=`; the item
+  carried across 760px from the phone;
   next/prev at the ends and across a category change; panel width at 1280,
   1440, 1920 and with a stored width.
-- `route.test.js` / `gistPanel.test.js`: the replace-on-move URL.
+- `route.test.js` / `gistPanel.test.js`: the replace-on-move URL, which drops
+  `?item=`.
+- Read wiring: `pagehide` on the default opening after 3s marks nothing;
+  `pagehide` on a gist from the URL or a click after 3s marks it read.
 - The feed snapshot test still matches (no default gist in the prerender).
 - By eye at 1280 and 1920px, light and dark: against the prototype.
 

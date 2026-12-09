@@ -11,7 +11,9 @@ checklist numbers (T1.1 is checklist 1.1).
 
 Six modules, seven PRs. PR #90 (`AIB-173i-gist-first-home`) carries the
 prototype, the decision record, the map, the specs and this plan. It merges
-first, so every build PR starts from a `main` that has the specs.
+first. The first build PRs, #91 (A), #93 (B) and #92 (C), are stacked on
+#90's branch and retarget to `main` when it merges; D, E and F branch from
+`main` once A and B are in.
 
 | PR | Branch | Tasks | What a reader sees after merge |
 |---|---|---|---|
@@ -53,7 +55,7 @@ C brand-icon: T3.1 (pick) ─► T3.2–T3.3 ─► site now, extension PNGs in 
   surfaces changing. The site and the extension do not share data.
 - **The rules are pure and shared**: `nextUnread` and `dwellTimer` live in
   `readHistory.js`. Each surface wires the timer to its own events.
-- **Ledger stays dumb.** Components take `selected`/`open`, `read`, `nav`,
+- **Ledger stays dumb.** Components take `open`, `read`, `nav`,
   `autoFocus` and labels as props. Read state, ranking and URLs stay in the
   apps.
 - **Desktop default gist is client-only and not in the URL**, so the

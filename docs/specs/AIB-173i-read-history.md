@@ -4,6 +4,9 @@ Status: **approved 9 Dec 2026.** Module 1 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on nothing. Design:
 `docs/decisions/product/AIB-173i-gist-first-home-design.md`. Absorbs the
 `readHistory` part of AIB-165y (map decision 1).
+Amended 9 Dec 2026 after review: `leave(opts)` and what `counts: false`
+changes (closing does not mark a default opening read); `nextUnread` with an
+`afterId` that is no longer in the list.
 
 ## Objective
 
@@ -80,15 +83,17 @@ export function localReadHistory(storage = browserStorage(), events = globalThis
   return {
     list,            // () => entries; the same array until something changes
     isRead,          // (item) => boolean, by id or gist slug
-    markRead,        // (item) => { kept }; a no-op if already read
+    markRead,        // (item) => { kept }; a no-op if already read, except that an entry read by id alone gains the item's gist
     markUnread,      // (item) => { kept }; removes every entry matching by id or gist
     subscribe,       // (listener) => unsubscribe; own writes and other tabs' `storage` events
   };
 }
 
 /** The item a gist-first surface opens on: the first unread item with a gist
- *  after `afterId` in `items` (already in rank order), wrapping to the top;
- *  null when every item with a gist is read. */
+ *  after `afterId` in `items` (already in rank order), wrapping to the top and
+ *  round to `afterId` itself;
+ *  from the top when `afterId` is null or not in `items`; null when every
+ *  item with a gist is read. */
 export function nextUnread(items, isRead, afterId = null) {}
 
 /** The 3-second rule (map decision 3). One timer per surface. */
@@ -97,20 +102,31 @@ export function dwellTimer({ ms = DWELL_MS, now = () => Date.now(), onRead }) {
     show(item, { counts = true } = {}),  // an item's gist is now on screen; `counts: false` for a default opening
     hide(),                              // the page or popup is hidden: time stops
     resume(),                            // visible again: time runs
-    leave(),                             // the reader moved on or closed: onRead(item) if it was on screen ≥ ms and counts
+    leave({ closed = false } = {}),      // the reader moved on (or, closed: true, closed the page): onRead(item)
+                                         // if it was on screen ≥ ms, unless closed and shown with counts: false
     elapsed(),                           // ms the current item has been on screen
   };
 }
 ```
 
 `dwellTimer` is pure: the surface calls `show` when a gist comes on screen,
-`hide`/`resume` on `visibilitychange`, and `leave` when the reader moves on or
-closes. A `show` while another item is current is a `leave` of that one first.
-A default opening is shown with `counts: false`; when the reader then moves on
-from it, `leave` marks it read if the 3 seconds passed (decision 3: it counts
-once the reader moves on). The timer never calls `onRead` on its own; module 6
-calls `leave` itself at the 3-second mark, because a closing popup cannot be
-relied on to finish a write (see its spec).
+`hide`/`resume` on `visibilitychange`, `leave()` when the reader moves on, and
+`leave({ closed: true })` on `pagehide`. A `show` while another item is current
+is a `leave()` of that one first.
+
+The rule (map decision 3): an item becomes read when its gist was on screen
+for at least 3 seconds of visible time and the reader then moves on: up/down,
+j/k, a swipe, a card click, ×, All items, or a category or search that drops
+it. Closing or leaving the page counts only for a gist the reader opened.
+
+- `leave()`: `onRead(item)` if visible time ≥ `ms`, whatever `counts` was.
+- `leave({ closed: true })`: the same, except that an item shown with
+  `counts: false` (a gist the surface opened by default, not the reader) is
+  never marked read.
+
+The timer never calls `onRead` on its own. Module 6 calls `leave()` itself
+when `elapsed()` reaches 3 seconds, because a closing popup cannot be relied
+on to finish a write (see its spec).
 
 ## Tech stack
 
@@ -162,9 +178,12 @@ export function asEntry(entry) {
 - A `storage` event for the key, and for `null` (cleared), notifies
   subscribers; other keys do not.
 - `nextUnread`: from the top, after an id, wrapping, skipping items without a
-  gist, null when all are read, null on an empty list.
+  gist, from the top when `afterId` is not in `items` (an item hidden by
+  `hide.py`, or filtered out), null when all are read, null on an empty list.
 - `dwellTimer`: under 3s no call; at 3s a call; hidden time not counted;
-  `counts: false` then `leave` after 3s calls; `show` of a second item leaves
+  `counts: false` then `leave()` after 3s calls; `counts: false` then
+  `leave({ closed: true })` after 3s does not call; `counts: true` then
+  `leave({ closed: true })` after 3s calls; `show` of a second item leaves
   the first.
 
 ## Boundaries

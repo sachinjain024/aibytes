@@ -5,6 +5,9 @@ Status: **approved 9 Dec 2026.** Module 6 of 6 in
 `ledger-gist-first-ui`. Design: `docs/decisions/product/AIB-173i-gist-first-home-design.md`
 (G1 H2); prototype `docs/ux/prototypes/AIB-173i-gist-first/` (`#view=ext`).
 Builds on `docs/specs/AIB-76n-extension-popup.md`.
+Amended 9 Dec 2026 after review: the popup marks read by calling the timer's
+`leave()` at 3 seconds, not `markRead` directly; every gist the popup shows
+counts as the reader's own opening.
 
 ## Objective
 
@@ -52,12 +55,14 @@ aibytes.io URL), View on Web. While the gist file loads, the bar and a
 loading `GistView` show; if it fails, the popup opens on the list (as a failed
 gist does today).
 
-**Read.** The dwell timer from module 1. A move (up/down, All items) after 3
-seconds marks the item read via `leave`. Closing the popup gives no reliable
-moment to write, so the popup also calls `markRead` itself when the timer
-reaches 3 seconds on a gist the reader opened by pressing the icon: the
-outcome is the decision's rule (read once it has been on screen 3 seconds and
-the reader has left), written early. No analytics.
+**Read.** The dwell timer from module 1. A gist the popup opens on an icon
+press counts as the reader's own act, and so does a gist opened from a row:
+both are shown with `counts: true`. A move (up/down, All items) calls
+`leave()`, which marks the item read after 3 seconds. Closing the popup gives
+no reliable moment to write, so the popup also calls `leave()` itself, on a
+timeout, when `elapsed()` reaches 3 seconds; it never calls `markRead`
+directly. The outcome is the decision's rule (read once it has been on screen
+3 seconds and the reader has left), written early. No analytics.
 
 **The list.** All items is today's list as now, with `read` and
 `onMarkUnread` on each row and the heading "Today · {count} unread"
@@ -91,6 +96,9 @@ apps/extension/CHROMEWEBSTORE.md          release note
 
 - `next.test.js`: first open, the next open, wrapping, a stale `date`, all
   read, an edition with no gists, a missing or corrupt `aibytes-popup-last`.
+- Read wiring, with a fake clock: the 3-second timeout calls `leave()` once
+  and marks the item read; a move before 3 seconds marks nothing; a gist
+  opened from a row is shown with `counts: true`.
 - `extension.test.js`: the production manifest's permissions unchanged.
 - `extensionStorage.test.js`: `READ_KEY` round trip (module 1).
 - By hand in Chrome: five presses give five items in rank order; mark one

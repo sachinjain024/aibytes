@@ -150,6 +150,8 @@ user will call that out explicitly — do not infer the connection yourself.
   `tests/test_skill_scripts.py` plus offline unit tests. Other skill scripts:
   their own `tests/test_<skill>.py`, with the external-tool test skipped when
   the tool is missing (see `tests/test_create_substack_draft.py`).
+  Third-party skills vendored unmodified under `.claude/skills/` (listed in
+  `.claude/skills/THIRD_PARTY.md`) are exempt; that file names their scripts.
 - Fetch logic belongs in `packages/fetchers`, not in a skill script. See
   `.claude/rules/fetchers.md`. Curation logic belongs in `packages/curate` the
   same way; its skill carries the voice rules, not the code. See
