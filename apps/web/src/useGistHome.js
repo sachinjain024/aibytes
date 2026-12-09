@@ -7,17 +7,18 @@
 // `home` is true on the daily edition only. Elsewhere (a weekly issue, /saved)
 // the URL alone says which gist is open, as before. `items` is the visible list
 // in screen order, or null while it loads; `fromOf(item)` names the file an item
-// lives in, for the save row.
+// lives in, for the save row; `onRead(item)` is called when an item becomes read.
 import React from "react";
 import { track } from "./analytics.js";
 import { planClose, planOpen, withGist, withoutGist } from "./gistPanel.js";
-import { gistAfterFilter, itemParam, moveKey, position, selectedItem, shownGist, stepItem } from "./home.js";
+import { gistAfterFilter, itemParam, moveKey, position, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
 import { gistParam } from "./route.js";
+import { dwellTimer } from "@aibytes/app-core/readHistory.js";
 
 const dialogOpen = () => Boolean(document.querySelector('[aria-modal="true"], dialog[open]'));
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-export function useGistHome({ home, filtering, mobile, items, isRead, location, navigate, fromOf }) {
+export function useGistHome({ home, filtering, mobile, items, isRead, location, navigate, fromOf, onRead }) {
   const urlSlug = filtering ? gistParam(location.search) : null;
   const urlItem = home ? itemParam(location.search) : null;
   // Set by ×, for this page view: no default opens until something opens a gist again.
@@ -37,6 +38,31 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   const visible = Boolean(shown) && !(shown.byDefault && mobile);
   // The slug the URL holds for the panel (?gist=, or the item ?item= names): a click replaces it.
   const linked = shown && !shown.byDefault ? shown.slug : null;
+
+  // The 3-second rule (read-history): the home's selected item is shown to one
+  // dwell timer per page view, `counts: false` when the home opened it by
+  // itself. A different item (a move, a click, a category or search that drops
+  // it) leaves the last one; × leaves it; closing the page is a close. Crossing
+  // 760px changes nothing here, so it is not a move.
+  const onReadRef = React.useRef(onRead);
+  onReadRef.current = onRead;
+  const timer = React.useRef(null);
+  if (!timer.current) timer.current = dwellTimer({ onRead: (item) => onReadRef.current && onReadRef.current(item) });
+  React.useEffect(() => {
+    if (!home) return undefined;
+    const unwire = wireDwell(timer.current);
+    return () => { unwire(); timer.current.leave(); };
+  }, [home]);
+  const reading = home && shown && selected ? selected : null;
+  React.useEffect(() => {
+    if (!home) return;
+    if (reading) timer.current.show({ id: reading.id, gist: reading.gist }, { counts: !shown.byDefault });
+    else timer.current.leave();
+  }, [home, reading && reading.id]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // The item "Show gist" brings back: the last one shown, while it is still in the list.
+  const last = React.useRef(null);
+  if (reading) last.current = reading;
 
   // Whether the reader has opened or moved a gist in this page view. On the
   // home, a panel that is there on load (the default, or a link) leaves focus
@@ -62,6 +88,19 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     setOpened({ slug: target.gist, id: target.id, from: fromOf ? fromOf(target) : undefined });
     scrollTo.current = target.id;
     navigate(withGist(location, target.gist), { replace: true, scroll: false });
+  };
+
+  // "Show gist" after ×: the last item shown, else the list's default, opened as a
+  // link (?gist=, replaced) with focus, as a click would but with no event.
+  const reopenItem = home && !shown && Array.isArray(items)
+    ? (last.current && items.find((item) => item.id === last.current.id && item.gist)) || selectedItem(items, shownGist({ urlSlug: null, urlItem: null, closed: false, items, isRead }), null)
+    : null;
+  const reopen = () => {
+    if (!reopenItem) return;
+    setActed(true);
+    setClosed(false);
+    setOpened({ slug: reopenItem.gist, id: reopenItem.id, from: fromOf ? fromOf(reopenItem) : undefined });
+    navigate(withGist(location, reopenItem.gist), { replace: true, scroll: false });
   };
 
   const close = () => {
@@ -133,6 +172,9 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     open,
     move,
     close,
+    /** The item "Show gist" reopens, or null when there is nothing to show (or the panel is open). */
+    reopenItem,
+    reopen,
     missing,
     /** The ?gist= to keep when a category or search makes the list `nextItems`. */
     afterFilter: (nextItems) => gistAfterFilter({ shown, selectedId: selectedId, nextItems }),

@@ -97,6 +97,25 @@ export function panelWidth(innerWidth, stored) {
   return Math.min(760, Math.max(560, innerWidth - RAIL - COLUMN - GAPS));
 }
 
+/**
+ * The page's side of a dwell timer (read-history's dwellTimer): time stops
+ * while the page is hidden, and leaving the page is a close, never a move.
+ * `pagehide` calls `timer.leave({ closed: true })`, so a default opening is
+ * not marked read by closing the tab. Returns the unwire.
+ */
+export function wireDwell(timer, { doc = globalThis.document, win = globalThis } = {}) {
+  const onVisibility = () => (doc.visibilityState === "hidden" ? timer.hide() : timer.resume());
+  // Never pass timer.leave itself: the Event would arrive as its options.
+  const onPageHide = () => timer.leave({ closed: true });
+  if (doc.visibilityState === "hidden") timer.hide();
+  doc.addEventListener("visibilitychange", onVisibility);
+  win.addEventListener("pagehide", onPageHide);
+  return () => {
+    doc.removeEventListener("visibilitychange", onVisibility);
+    win.removeEventListener("pagehide", onPageHide);
+  };
+}
+
 const TEXT_FIELD = "input, textarea, select, [contenteditable]:not([contenteditable='false'])";
 
 /**

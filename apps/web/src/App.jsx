@@ -22,6 +22,7 @@ import { useChoice, useDismiss, useGridColumns, useMedia, useReactions, useReadH
 import { localReadHistory } from "@aibytes/app-core/readHistory.js";
 import { useGistHome } from "./useGistHome.js";
 import { screenOrder } from "./home.js";
+import { HOME_TEXT } from "./siteText.js";
 import { GistNav } from "@aibytes/design-system/components/content/GistNav.jsx";
 import { shownView } from "./layout.js";
 import { groupedItems } from "./order.js";
@@ -530,7 +531,11 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
   // The gist panel (spec AIB-145y-app-gist-panel; on the daily edition, the
   // gist-first home of AIB-173i): useGistHome.js decides which gist shows.
   const { isRead } = useReadHistory(reads());
-  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf });
+  const onRead = React.useCallback((item) => {
+    reads().markRead(item);
+    track("gist-read", { surface: "desktop" });
+  }, []);
+  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf, onRead });
   const panelSlug = gist.visible ? gist.shown.slug : null;
   const gistReactions = useGistReactions(panelSlug);
   const gistState = { slug: panelSlug, opened: gist.mark, open: gist.open };
@@ -583,6 +588,12 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
           </>}
           <div className="app-main" ref={setMainEl}>
             <SignInFailed />
+            {/* × leaves the column as it is, with the way back to the gist above it. */}
+            {gist.reopenItem && !mobile && (
+              <p className="home-reopen">
+                <button type="button" className="ldg-btn ldg-btn--secondary" onClick={gist.reopen}>{HOME_TEXT.reopen}</button>
+                <span className="home-reopen__title">{gist.reopenItem.title}</span>
+              </p>)}
             <GistContext.Provider value={gistState}>
               {children({ items, filters, view: shown, mode, clearQuery: () => setQuery(""), clearFilters: () => setFilters(NO_FILTERS) })}
             </GistContext.Provider>
@@ -625,12 +636,15 @@ function ItemSections({ items, view, mode, saves, from }) {
 // in, or is a function of the item when they come from several (/saved).
 function ItemList({ items, view, saves: store, from }) {
   const { has, toggle } = useSaves(store);
+  // Read items fade, with the tick that marks them unread (AIB-173i read-history).
+  const { isRead, markUnread } = useReadHistory(reads());
   const gist = React.useContext(GistContext);
   const fromOf = typeof from === "function" ? from : () => from;
   // A card with a gist opens the panel; one without behaves as before.
   const props = (item) => ({
     saved: has(item.id), onToggleSave: () => toggle(item, fromOf(item)), starPos: "visual",
     front: item.front_page === true,
+    ...(isRead(item) ? { read: true, onMarkUnread: () => markUnread(item) } : {}),
     ...(item.gist && gist ? { gistHref: gistPath(item.gist), onOpenGist: () => gist.open(item, fromOf(item)), open: isOpenCard(gist.opened, gist.slug, item) } : {}),
   });
   return view === "list"

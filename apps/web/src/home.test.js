@@ -1,6 +1,80 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { gistAfterFilter, itemParam, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem } from "./home.js";
+import { gistAfterFilter, itemParam, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
+import { dwellTimer } from "@aibytes/app-core/readHistory.js";
+
+// A page for wireDwell: a document with a visibility state and a window, both event targets.
+function page(visibilityState = "visible") {
+  const doc = new EventTarget();
+  doc.visibilityState = visibilityState;
+  const win = new EventTarget();
+  return { doc, win };
+}
+function clockedTimer() {
+  let t = 0;
+  const read = [];
+  const timer = dwellTimer({ now: () => t, onRead: (item) => read.push(item.id) });
+  return { timer, read, advance: (ms) => { t += ms; } };
+}
+
+test("wireDwell: pagehide on the default opening after 3s marks nothing", () => {
+  const { doc, win } = page();
+  const { timer, read, advance } = clockedTimer();
+  wireDwell(timer, { doc, win });
+  timer.show({ id: "a", gist: "gist-a" }, { counts: false });
+  advance(3500);
+  win.dispatchEvent(new Event("pagehide"));
+  assert.deepEqual(read, []);
+});
+
+test("wireDwell: pagehide on a gist from the URL or a click after 3s marks it read", () => {
+  const { doc, win } = page();
+  const { timer, read, advance } = clockedTimer();
+  wireDwell(timer, { doc, win });
+  timer.show({ id: "b", gist: "gist-b" }, { counts: true });
+  advance(3000);
+  win.dispatchEvent(new Event("pagehide"));
+  assert.deepEqual(read, ["b"]);
+});
+
+test("wireDwell: moving on from the default after 3s marks it read; before 3s it does not", () => {
+  const { doc, win } = page();
+  const { timer, read, advance } = clockedTimer();
+  wireDwell(timer, { doc, win });
+  timer.show({ id: "a", gist: "gist-a" }, { counts: false });
+  advance(2900);
+  timer.show({ id: "b", gist: "gist-b" });
+  advance(3100);
+  timer.leave();
+  assert.deepEqual(read, ["b"]);
+});
+
+test("wireDwell: time stops while the page is hidden, and a hidden load starts stopped", () => {
+  const { doc, win } = page("hidden");
+  const { timer, read, advance } = clockedTimer();
+  wireDwell(timer, { doc, win });
+  timer.show({ id: "a", gist: "gist-a" });
+  advance(10000);
+  doc.visibilityState = "visible";
+  doc.dispatchEvent(new Event("visibilitychange"));
+  advance(2000);
+  doc.visibilityState = "hidden";
+  doc.dispatchEvent(new Event("visibilitychange"));
+  advance(10000);
+  timer.leave();
+  assert.deepEqual(read, []);
+});
+
+test("wireDwell: the unwire removes both listeners", () => {
+  const { doc, win } = page();
+  const { timer, read, advance } = clockedTimer();
+  const unwire = wireDwell(timer, { doc, win });
+  timer.show({ id: "b", gist: "gist-b" });
+  advance(3000);
+  unwire();
+  win.dispatchEvent(new Event("pagehide"));
+  assert.deepEqual(read, []);
+});
 
 // An edition in screen order: c has no gist, d shares b's gist.
 const ITEMS = [
