@@ -67,6 +67,8 @@
 :root,[data-theme="light"] {
   color-scheme: light;
   --paper: #f6f8fc;
+  /* The frame round the one sheet (AIB-173i): header and rail when .is-framed. */
+  --chrome: #e9edf5;
   --surface: #ffffff;
   --ink: #17253d;
   --muted: #52647e;
@@ -92,6 +94,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
   --paper: #101012;
+  --chrome: #0a0a0c;
   --surface: #18181b;
   --ink: #eeeeef;
   --muted: #a1a1aa;
@@ -118,6 +121,7 @@
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --paper: #101012;
+    --chrome: #0a0a0c;
     --surface: #18181b;
     --ink: #eeeeef;
     --muted: #a1a1aa;

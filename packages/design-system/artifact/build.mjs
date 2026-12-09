@@ -87,6 +87,7 @@ const alias = (v) => { const m = /^var\(--([\w-]+)\)$/.exec(v); return m ? `{${m
 // Where each token is used. Values come from token.css; only these words are ours.
 const USAGE = {
   paper: "The page ground: `bg` resolves to it.", surface: "Raised fills: cards' popovers, menus, inputs.",
+  chrome: "The frame round the one sheet: the header and the rail when the shell is `.redesign.is-framed`.",
   ink: "Body text on `paper` and `surface`; `text` resolves to it.", muted: "Secondary text (summaries, meta, labels) on `paper` and `surface`; `text-2` resolves to it.",
   line: "The 1px hairline between rows and around cards; `border` resolves to it.", blue: "Links in running text and the focus ring (`link`, `focus-ring`). Near-white in dark, so links read as text with an underline.",
   accent: "Filled actions (primary Button); text on it is `accent-fg`. Neutral grey in dark.", "accent-hover": "Hover on `accent` fills.", "accent-active": "Pressed `accent` fills.",

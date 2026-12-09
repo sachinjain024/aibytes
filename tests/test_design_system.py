@@ -59,6 +59,86 @@ class ColorTokenTests(unittest.TestCase):
         self.assertIn(':root,[data-theme="light"]', self.css)
 
 
+def _luminance(hex_colour):
+    rgb = [int(hex_colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    lin = [c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4 for c in rgb]
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
+def contrast(a, b):
+    hi, lo = sorted((_luminance(a), _luminance(b)), reverse=True)
+    return (hi + 0.05) / (lo + 0.05)
+
+
+class ChromeTokenTests(unittest.TestCase):
+    """--chrome is the frame round the one sheet (AIB-173i, B2): the header and
+    the rail sit on it. It is in all three palette blocks, and text on it reads
+    as well as on the page."""
+
+    def setUp(self):
+        self.css = COLORS.read_text()
+        media = self.css[self.css.index("@media (prefers-color-scheme: dark)"):]
+        self.blocks = {
+            "light": declarations(block_after(self.css, ':root,[data-theme="light"]')),
+            "dark": declarations(block_after(self.css, '[data-theme="dark"]')),
+            "os-dark": declarations(block_after(media, ':root:not([data-theme="light"])')),
+        }
+
+    def test_it_is_in_the_light_dark_and_os_dark_blocks(self):
+        self.assertEqual(self.blocks["light"]["--chrome"], "#e9edf5")
+        self.assertEqual(self.blocks["dark"]["--chrome"], "#0a0a0c")
+        self.assertEqual(self.blocks["os-dark"]["--chrome"], "#0a0a0c")
+
+    def test_text_and_secondary_text_on_it_meet_aa(self):
+        for theme in ("light", "dark"):
+            block = self.blocks[theme]
+            for name in ("--ink", "--muted"):  # --text and --text-2 resolve to these
+                with self.subTest(theme=theme, colour=name):
+                    ratio = contrast(block[name], block["--chrome"])
+                    self.assertGreaterEqual(ratio, 4.5, f"{theme}: {name} on --chrome is {ratio:.2f}:1")
+
+
+class FramedShellTests(unittest.TestCase):
+    """.redesign.is-framed (AIB-173i, B2): the header and rail on --chrome, the
+    feed and the panel on one --bg sheet. Every rule is scoped to the class, so
+    a shell without it is unchanged."""
+
+    def setUp(self):
+        css = re.sub(r"/\*.*?\*/", "", STYLES.read_text(), flags=re.S)
+        self.framed = [(sel.strip(), declarations(body)) for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css) if "is-framed" in sel]
+
+    def rule(self, selector):
+        found = [d for sel, d in self.framed if selector in (s.strip() for s in sel.split(","))]
+        self.assertTrue(found, selector)
+        return {k: v for d in found for k, v in d.items()}
+
+    def test_every_framed_selector_needs_the_class(self):
+        self.assertTrue(self.framed)
+        for sel, _ in self.framed:
+            for part in sel.split(","):
+                self.assertIn(".redesign.is-framed", part, part)
+
+    def test_the_header_and_rail_take_the_chrome(self):
+        self.assertEqual(self.rule(".redesign.is-framed")["background"], "var(--chrome)")
+        self.assertEqual(self.rule(".redesign.is-framed .masthead")["background"], "var(--chrome)")
+
+    def test_the_sheet_is_the_page_tone_with_rounded_top_corners_12px_in(self):
+        sheet = self.rule(".redesign.is-framed::before")
+        self.assertEqual(sheet["background"], "var(--bg)")
+        self.assertEqual(sheet["border-radius"], "14px 14px 0 0")
+        self.assertEqual(self.rule(".redesign.is-framed")["--frame-gap"], "12px")
+        self.assertEqual(sheet["right"], "var(--frame-gap)")
+
+    def test_a_hairline_parts_the_feed_and_the_panel(self):
+        self.assertIn("var(--line)", self.rule(".redesign.is-framed .gist-panel")["border-left"])
+
+    def test_the_feed_column_is_at_most_760px(self):
+        self.assertEqual(self.rule(".redesign.is-framed .feed")["max-width"], "760px")
+
+    def test_the_active_category_takes_the_sheet_tone(self):
+        self.assertEqual(self.rule(".redesign.is-framed .sidebar .category.active")["background"], "var(--bg)")
+
+
 class SegmentedControlTests(unittest.TestCase):
     """Ranked | Grouped and grid | list sit in .ldg-seg, which clips its children."""
 

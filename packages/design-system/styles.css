@@ -2781,3 +2781,68 @@ html:not([data-input-modality="keyboard"]) .app-shell :focus,.app-shell :focus:n
   width: 12px;
   height: 12px;
 }
+
+/* The framed shell (AIB-173i, B2). The app sets .is-framed on its .redesign
+   root: the header and the rail take --chrome, and the feed and the gist panel
+   sit on one --bg sheet that starts at the rail, stops --frame-gap short of the
+   right edge, and has rounded top corners. A hairline parts the feed from the
+   panel. The workspace is laid out from the rail and the panel, not centred on
+   the viewport, and the feed column is at most 760px, centred in what is left.
+   Every rule needs the class, so a shell without it is unchanged. */
+@media (min-width: 761px) {
+  .redesign.is-framed {
+    --frame-gap: 12px;
+    min-height: 100dvh;
+    background: var(--chrome);
+  }
+  .redesign.is-framed .masthead {
+    background: var(--chrome);
+    border-bottom-color: transparent;
+  }
+  .redesign.is-framed .sidebar {
+    background: var(--chrome);
+    border-right: 0;
+  }
+  .redesign.is-framed::before {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    top: var(--redesign-top);
+    left: var(--redesign-rail);
+    right: var(--frame-gap);
+    bottom: 0;
+    background: var(--bg);
+    border: var(--border-w) solid var(--line);
+    border-bottom: 0;
+    border-radius: 14px 14px 0 0;
+  }
+  .redesign.is-framed .redesign-main {
+    position: relative;
+    z-index: 1;
+    padding-right: calc(var(--gist-panel-w, 0px) + var(--frame-gap));
+  }
+  .redesign.is-framed .workspace {
+    width: auto;
+    max-width: none;
+    margin-left: calc(var(--redesign-rail) + var(--space-8));
+    margin-right: var(--space-8);
+  }
+  .redesign.is-framed .feed {
+    max-width: 760px;
+    margin-inline: auto;
+  }
+  .redesign.is-framed .toolbar-slot {
+    background: var(--bg);
+  }
+  .redesign.is-framed .gist-panel {
+    top: calc(var(--redesign-top) + var(--border-w));
+    right: calc(var(--frame-gap) + var(--border-w));
+    background: var(--bg);
+    border-left: var(--border-w) solid var(--line);
+    border-top-right-radius: 13px;
+    overflow: hidden;
+  }
+  .redesign.is-framed .sidebar .category.active {
+    background: var(--bg);
+  }
+}
