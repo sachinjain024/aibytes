@@ -185,7 +185,7 @@ function ReadMark({ opts, id, markUnread }) {
   const label = t("web.unmark");
   return (
     <button type="button" className="proto-readtick" aria-label={label} data-tip={label} onClick={e => { e.stopPropagation(); markUnread(id); }}>
-      <svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.3l2 2L8 3" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
+      <svg width="8" height="8" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.3l2 2L8 3" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/></svg>
     </button>
   );
 }
@@ -521,7 +521,7 @@ function Popup({ opts, theme, setTheme, startAt, read, markRead, markUnread, sav
             </>
           )}
         </div>
-        <PopupActionBar saved={saves.includes(item.id)} onToggleSave={() => toggleSave(item.id)} labels={{ save: t("pop.save"), saved: t("pop.saved") }}><ShareButtons item={item} setNote={setNote} />{site}</PopupActionBar>
+        <PopupActionBar saved={saves.includes(item.id)} onToggleSave={() => toggleSave(item.id)} labels={{ save: t("pop.save"), saved: t("pop.saved") }}><ShareButtons item={item} setNote={setNote} share={false} />{site}</PopupActionBar>
         <Note note={note} />
       </div>
     );

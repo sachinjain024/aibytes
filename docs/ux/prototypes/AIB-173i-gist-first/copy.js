@@ -20,7 +20,7 @@ export const COPY = makeCopy([
   { key: "web.end", where: "Desktop › End of the feed", text: "That's the {date} edition." },
 
   // Share, on every surface
-  { key: "share.share", where: "Gist actions › Share button, label (phone and popup)", text: "Share" },
+  { key: "share.share", where: "Gist actions › Share button, label (phone only)", text: "Share" },
   { key: "share.copy", where: "Gist actions › Copy link button, label", text: "Copy link" },
   { key: "share.copied", where: "Gist actions › After Copy link, a short notice", text: "Link copied" },
 
