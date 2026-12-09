@@ -1,7 +1,96 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { gistAfterFilter, itemParam, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
+import { closeLink, dwellGate, gistAfterFilter, itemParam, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
 import { dwellTimer } from "@aibytes/app-core/readHistory.js";
+
+test("closeLink: after a move from the default, × or Escape drops the ?gist= the move wrote", () => {
+  // The review's steps: load / (the default, nothing in the URL), press j (?gist=b), press Escape.
+  assert.equal(closeLink({ linked: null, historyState: null, location: { pathname: "/", search: "" } }), null);
+  assert.deepEqual(closeLink({ linked: "gist-b", historyState: null, location: { pathname: "/", search: "?gist=gist-b" } }), { to: "/" });
+});
+
+test("closeLink: the filters of the page as it is now are kept, not as it was when the panel opened", () => {
+  assert.deepEqual(closeLink({ linked: "gist-b", historyState: null, location: { pathname: "/", search: "?c=repos&gist=gist-b" } }), { to: "/?c=repos" });
+});
+
+test("closeLink: Back when this page view pushed the panel open on the same list", () => {
+  const location = { pathname: "/", search: "?gist=gist-b" };
+  assert.deepEqual(closeLink({ linked: "gist-b", historyState: { gist: true, base: "/" }, location }), { back: true });
+  assert.deepEqual(closeLink({ linked: "gist-b", historyState: { gist: true, base: "/?c=news" }, location }), { to: "/" });
+});
+
+// The home's timer as FeedShell drives it: syncDwell on every render's item, desktop or not.
+function homeTimer() {
+  let t = 0;
+  const read = [];
+  const tracked = [];
+  const timer = dwellTimer({ now: () => t, onRead: (item) => { read.push(item.id); tracked.push(["gist-read", { surface: "desktop" }]); } });
+  const gate = dwellGate(timer);
+  let current = null;
+  const at = (desktop, item, counts = false) => { current = syncDwell(timer, gate, current, { desktop, item, counts }); };
+  return { timer, read, tracked, at, advance: (ms) => { t += ms; } };
+}
+const A = { id: "a", gist: "gist-a" };
+const B = { id: "b", gist: "gist-b" };
+
+test("syncDwell: a phone-width session never reads or tracks the desktop default, whatever the reader taps", () => {
+  const home = homeTimer();
+  home.at(false, A); // the default the phone never shows
+  home.advance(3500);
+  home.at(false, B, true); // a tap on another card: a ?gist= sheet on the phone
+  home.advance(5000);
+  home.at(false, null); // the sheet closed
+  home.advance(5000);
+  home.timer.leave({ closed: true }); // the tab closes
+  assert.deepEqual(home.read, []);
+  assert.deepEqual(home.tracked, []);
+});
+
+test("syncDwell: on desktop the default counts from when it shows; a move after 3s reads it", () => {
+  const home = homeTimer();
+  home.at(true, A);
+  home.advance(3000);
+  home.at(true, B, true);
+  assert.deepEqual(home.read, ["a"]);
+});
+
+test("syncDwell: crossing 760px pauses and resumes the same item: not a move, and phone time does not count", () => {
+  const home = homeTimer();
+  home.at(true, A);
+  home.advance(2000);
+  home.at(false, A); // to the phone: paused
+  home.advance(10000);
+  home.at(true, A); // back: resumed, the same item
+  assert.deepEqual(home.read, []);
+  home.advance(500);
+  home.at(true, B, true); // 2.5s on screen in all: not read
+  assert.deepEqual(home.read, []);
+  home.advance(3000);
+  home.at(true, A); // 3s on B
+  assert.deepEqual(home.read, ["b"]);
+});
+
+test("syncDwell: × on desktop leaves the item", () => {
+  const home = homeTimer();
+  home.at(true, B, true);
+  home.advance(3000);
+  home.at(true, null);
+  assert.deepEqual(home.read, ["b"]);
+});
+
+test("dwellGate: time runs only while the page is visible and the panel is on screen", () => {
+  let t = 0;
+  const read = [];
+  const timer = dwellTimer({ now: () => t, onRead: (item) => read.push(item.id) });
+  const gate = dwellGate(timer);
+  timer.show(A);
+  gate.page(true); t += 5000;
+  gate.offScreen(true); t += 5000;
+  gate.page(false); t += 5000; // still off screen
+  gate.offScreen(false); t += 2000;
+  timer.leave();
+  assert.deepEqual(read, []);
+});
 
 // A page for wireDwell: a document with a visibility state and a window, both event targets.
 function page(visibilityState = "visible") {
@@ -184,7 +273,13 @@ test("position: n of total over the items with a gist in the list", () => {
   assert.deepEqual(position(ITEMS, "a"), { n: 1, total: 4 });
   assert.deepEqual(position(ITEMS, "d"), { n: 3, total: 4 });
   assert.deepEqual(position(ITEMS.slice(3), "d"), { n: 1, total: 2 });
-  assert.deepEqual(position(ITEMS, "c"), { n: 0, total: 4 });
+});
+
+test("position: null when the open gist has no card with a gist in the list, so there is never a \"0 of N\"", () => {
+  assert.equal(position(ITEMS, "c"), null);
+  assert.equal(position(ITEMS, null), null);
+  assert.equal(position(ITEMS.slice(3), "a"), null);
+  assert.equal(position(null, "a"), null);
 });
 
 test("gistAfterFilter: a gist from the URL is kept when its item is in the new list", () => {

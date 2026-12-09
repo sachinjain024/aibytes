@@ -8,6 +8,7 @@
 // order on screen. Moves and the position count only items with a gist.
 import { nextUnread } from "@aibytes/app-core/readHistory.js";
 import { groupedItems } from "./order.js";
+import { planClose, withoutGist } from "./gistPanel.js";
 
 /** The visible list in the order on screen: Grouped reads category by category, Ranked as ranked. */
 export function screenOrder(items, mode) {
@@ -65,10 +66,22 @@ export function stepItem(items, id, dir) {
   return list[at + dir] || null;
 }
 
-/** "{n} of {total}" over the items with a gist; n is 0 when `id` is not among them. */
+/** "{n} of {total}" over the items with a gist; null when `id` is not among them (no "0 of N"). */
 export function position(items, id) {
   const list = gistItems(items);
-  return { n: list.findIndex((item) => item.id === id) + 1, total: list.length };
+  const n = list.findIndex((item) => item.id === id) + 1;
+  return n ? { n, total: list.length } : null;
+}
+
+/**
+ * What × or Escape does to the URL: null when it holds no gist (a default
+ * opening: only the page-view flag changes); Back when this page view pushed
+ * the panel open on this same list; else replace it without ?gist=. Called
+ * with the page as it is at the press, never as it was when the panel opened.
+ */
+export function closeLink({ linked, historyState, location }) {
+  if (!linked) return null;
+  return planClose(historyState, location) === "back" ? { back: true } : { to: withoutGist(location) };
 }
 
 /**
@@ -98,16 +111,68 @@ export function panelWidth(innerWidth, stored) {
 }
 
 /**
+ * The two reasons a gist is not on screen, as one pause for the dwell timer:
+ * the page is hidden (`page`), or the panel is (`offScreen`: the window is at
+ * phone width). Time runs only while neither holds.
+ */
+export function dwellGate(timer) {
+  let page = false;
+  let off = false;
+  const set = (next) => {
+    const was = page || off;
+    next();
+    const now = page || off;
+    if (now && !was) timer.hide();
+    else if (!now && was) timer.resume();
+  };
+  return {
+    page(hidden) { set(() => { page = Boolean(hidden); }); },
+    offScreen(hidden) { set(() => { off = Boolean(hidden); }); },
+  };
+}
+
+/**
+ * The home's item for the dwell timer, once per render. `current` is what the
+ * timer holds ({ id } or null); `next` is { desktop, item, counts }: whether the
+ * window is wider than 760px, the selected item with its gist shown (or null),
+ * and false for a default opening. Returns the new `current`.
+ *
+ * Only a gist on screen is timed: at phone width the timer is paused and is
+ * never shown a new item, so a phone never reads the desktop default. Crossing
+ * 760px pauses and resumes the same item; it is not a move. On desktop a
+ * different item is a move (show leaves the last one), and no item (×, or a
+ * list without gists) leaves it.
+ */
+export function syncDwell(timer, gate, current, { desktop, item, counts }) {
+  gate.offScreen(!desktop);
+  const id = item ? item.id : null;
+  const held = current ? current.id : null;
+  if (id === held) return current;
+  if (!desktop) {
+    // Moved on while at phone width: the item it held is left, nothing new is shown.
+    if (held !== null) timer.leave();
+    return null;
+  }
+  if (id === null) {
+    timer.leave();
+    return null;
+  }
+  timer.show({ id: item.id, gist: item.gist }, { counts });
+  return { id };
+}
+
+/**
  * The page's side of a dwell timer (read-history's dwellTimer): time stops
  * while the page is hidden, and leaving the page is a close, never a move.
  * `pagehide` calls `timer.leave({ closed: true })`, so a default opening is
- * not marked read by closing the tab. Returns the unwire.
+ * not marked read by closing the tab. `gate` is the timer's dwellGate when the
+ * caller also pauses it for another reason. Returns the unwire.
  */
-export function wireDwell(timer, { doc = globalThis.document, win = globalThis } = {}) {
-  const onVisibility = () => (doc.visibilityState === "hidden" ? timer.hide() : timer.resume());
+export function wireDwell(timer, { doc = globalThis.document, win = globalThis, gate = dwellGate(timer) } = {}) {
+  const onVisibility = () => gate.page(doc.visibilityState === "hidden");
   // Never pass timer.leave itself: the Event would arrive as its options.
   const onPageHide = () => timer.leave({ closed: true });
-  if (doc.visibilityState === "hidden") timer.hide();
+  onVisibility();
   doc.addEventListener("visibilitychange", onVisibility);
   win.addEventListener("pagehide", onPageHide);
   return () => {

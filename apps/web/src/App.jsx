@@ -604,7 +604,7 @@ function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, o
         <FeedGistPanel slug={panelSlug} opened={gist.mark} store={store} reactions={gistReactions} onClose={gist.close} onMissing={gist.missing}
           width={home ? gist.width(panelWidth) : panelWidth} onWidthChange={keepWidth} autoFocus={gist.autoFocus}
           nav={gist.pos && gist.pos.total ? <GistNav n={gist.pos.n} total={gist.pos.total} onPrev={() => gist.move(-1)} onNext={() => gist.move(1)} /> : undefined}
-          copyHref={home ? gistUrl(panelSlug) : undefined}
+          copyHref={home && !mobile ? gistUrl(panelSlug) : undefined}
           onNext={gist.pos && gist.pos.n < gist.pos.total ? () => gist.move(1) : undefined} />)}
     </div>
   );

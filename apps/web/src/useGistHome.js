@@ -10,8 +10,8 @@
 // lives in, for the save row; `onRead(item)` is called when an item becomes read.
 import React from "react";
 import { track } from "./analytics.js";
-import { planClose, planOpen, withGist, withoutGist } from "./gistPanel.js";
-import { gistAfterFilter, itemParam, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, wireDwell } from "./home.js";
+import { planOpen, withGist, withoutGist } from "./gistPanel.js";
+import { closeLink, dwellGate, gistAfterFilter, itemParam, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
 import { gistParam } from "./route.js";
 import { dwellTimer } from "@aibytes/app-core/readHistory.js";
 
@@ -30,7 +30,6 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   const shown = home
     ? shownGist({ urlSlug, urlItem, closed, items, isRead, current: pinned.current })
     : (urlSlug ? { slug: urlSlug, byDefault: false } : null);
-  pinned.current = shown && shown.byDefault ? shown.id : null;
   const selected = home ? selectedItem(items, shown, opened) : null;
   // On the home the marker and the save row follow the selected card; elsewhere the clicked one.
   const mark = selected ? { slug: shown.slug, id: selected.id, from: fromOf ? fromOf(selected) : undefined } : opened;
@@ -40,30 +39,39 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   // The slug the URL holds for the panel (?gist=, or the item ?item= names): a click replaces it.
   const linked = shown && !shown.byDefault ? shown.slug : null;
 
-  // The 3-second rule (read-history): the home's selected item is shown to one
-  // dwell timer per page view, `counts: false` when the home opened it by
-  // itself. A different item (a move, a click, a category or search that drops
-  // it) leaves the last one; × leaves it; closing the page is a close. Crossing
-  // 760px changes nothing here, so it is not a move.
+  // The 3-second rule (read-history): one dwell timer per page view, timing the
+  // home's selected item only while its gist is on screen, at desktop width
+  // (syncDwell in home.js). `counts: false` when the home opened it by itself.
+  // A different item (a move, a click, a category or search that drops it)
+  // leaves the last one, and × leaves it. Crossing 760px pauses and resumes; a
+  // phone is never shown the default. Closing the page, or going to another
+  // page of the site, is a close.
   const onReadRef = React.useRef(onRead);
-  onReadRef.current = onRead;
   const timer = React.useRef(null);
-  if (!timer.current) timer.current = dwellTimer({ onRead: (item) => onReadRef.current && onReadRef.current(item) });
+  const gate = React.useRef(null);
+  if (!timer.current) {
+    timer.current = dwellTimer({ onRead: (item) => onReadRef.current && onReadRef.current(item) });
+    gate.current = dwellGate(timer.current);
+  }
+  const timed = React.useRef(null);
   React.useEffect(() => {
     if (!home) return undefined;
-    const unwire = wireDwell(timer.current);
-    return () => { unwire(); timer.current.leave(); };
+    const unwire = wireDwell(timer.current, { gate: gate.current });
+    return () => {
+      unwire();
+      timer.current.leave({ closed: true });
+      timed.current = null;
+    };
   }, [home]);
   const reading = home && shown && selected ? selected : null;
+  const counts = Boolean(shown) && !shown.byDefault;
   React.useEffect(() => {
     if (!home) return;
-    if (reading) timer.current.show({ id: reading.id, gist: reading.gist }, { counts: !shown.byDefault });
-    else timer.current.leave();
-  }, [home, reading && reading.id]); // eslint-disable-line react-hooks/exhaustive-deps
+    timed.current = syncDwell(timer.current, gate.current, timed.current, { desktop: !mobile, item: reading, counts });
+  }, [home, mobile, reading && reading.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // The item "Show gist" brings back: the last one shown, while it is still in the list.
   const last = React.useRef(null);
-  if (reading) last.current = reading;
 
   // Whether the reader has opened or moved a gist in this page view. On the
   // home, a panel that is there on load (the default, or a link) leaves focus
@@ -104,14 +112,14 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     navigate(withGist(location, reopenItem.gist), { replace: true, scroll: false });
   };
 
+  // × and Escape. GistPanel calls the latest render's `close`, so `linked` and
+  // `location` are the page as it is at the press (closeLink in home.js).
   const close = () => {
     setClosed(true);
-    if (!linked) return;
-    // Back, when this page view pushed the panel open on this same list, so no
-    // history entry is left behind; otherwise (a reload, a shared link, a filter
-    // changed meanwhile) replace the URL without ?gist=.
-    if (planClose(window.history.state, location) === "back") window.history.back();
-    else navigate(withoutGist(location), { replace: true });
+    const plan = closeLink({ linked, historyState: window.history.state, location });
+    if (!plan) return;
+    if (plan.back) window.history.back();
+    else navigate(plan.to, { replace: true });
   };
 
   // A gist with no file: drop it from the URL, or leave a default opening closed.
@@ -122,7 +130,13 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
 
   // j and k, while the home's panel shows on desktop.
   const moveRef = React.useRef(move);
-  moveRef.current = move;
+  // Refs the next render or a listener reads, written after the commit, not during render.
+  React.useLayoutEffect(() => {
+    pinned.current = shown && shown.byDefault ? shown.id : null;
+    if (reading) last.current = reading;
+    onReadRef.current = onRead;
+    moveRef.current = move;
+  });
   const keys = home && !mobile && visible;
   React.useEffect(() => {
     if (!keys) return undefined;
@@ -179,8 +193,10 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     autoFocus: !home || acted,
     selected,
     mark,
-    // GistNav's "{n} of {total}", over the items with a gist in the visible list.
-    pos: home && items ? position(items, selectedId) : null,
+    // GistNav's "{n} of {total}", over the items with a gist in the visible list:
+    // desktop only (a phone's ?gist= sheet is as before), and none when the open
+    // gist has no card in the list.
+    pos: home && !mobile && items ? position(items, selectedId) : null,
     open,
     move,
     close,
