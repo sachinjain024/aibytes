@@ -5,12 +5,11 @@
    On a phone-sized daily edition, index.html's head script marks the page
    reader-pending, and the snapshot's list stays hidden until the app has put
    the reader up (is-reading), so the list never flashes before the reader.
-   If the app never comes, the list shows after 4 seconds. */
+   If the app never comes, the head script's timer drops reader-pending after
+   4 seconds and the list shows; no animation, which reduced motion would stop. */
 .reader-pending:not(.is-reading) #root > [data-snapshot] {
   visibility: hidden;
-  animation: phone-reader-reveal 0s 4s forwards;
 }
-@keyframes phone-reader-reveal { to { visibility: visible; } }
 
 /* Each slide's wrapper carries its id and nothing else: the Ledger slide stays
    the scroller's own child, for snapping and its min-height. */

@@ -112,12 +112,17 @@ test("the head script marks daily editions on a phone as reader-pending, and not
   const shell = readFileSync(new URL("../index.html", import.meta.url), "utf8");
   const script = shell.match(/<script>\s*\/\/ The phone reader[\s\S]*?<\/script>/);
   assert.ok(script, "no reader guard in index.html");
-  const marked = (pathname, search = "", narrow = true) => {
+  // Runs the script against a fake page; `timers` collects its setTimeout calls.
+  const load = (pathname, search = "", narrow = true) => {
     const classes = new Set();
-    const run = new Function("location", "matchMedia", "document", script[0].replace(/<\/?script>/g, ""));
-    run({ pathname, search }, () => ({ matches: narrow }), { documentElement: { classList: { add: (c) => classes.add(c) } } });
-    return classes.has("reader-pending");
+    const timers = [];
+    const run = new Function("location", "matchMedia", "document", "setTimeout", script[0].replace(/<\/?script>/g, ""));
+    run({ pathname, search }, () => ({ matches: narrow }),
+      { documentElement: { classList: { add: (c) => classes.add(c), remove: (c) => classes.delete(c) } } },
+      (fn, ms) => timers.push({ fn, ms }));
+    return { classes, timers };
   };
+  const marked = (...args) => load(...args).classes.has("reader-pending");
   for (const page of ["/", "/2026-12-08", "/2026-12-08/"]) assert.equal(marked(page), true, page);
   assert.equal(marked("/", "?c=news&item=a"), true);
   assert.equal(marked("/", "?tab=all"), false);
@@ -125,9 +130,28 @@ test("the head script marks daily editions on a phone as reader-pending, and not
   for (const page of ["/weekly/", "/weekly/issue-19/", "/saved/", "/gists/x/", "/privacy/"]) assert.equal(marked(page), false, page);
 });
 
-test("reader.css hides the snapshot only until the reader is up, and shows it anyway after a while", () => {
+test("if the app never comes, the head script unmarks the page after 4s, with a timer, not a CSS animation", () => {
+  const shell = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const script = shell.match(/<script>\s*\/\/ The phone reader[\s\S]*?<\/script>/)[0].replace(/<\/?script>/g, "");
+  const classes = new Set();
+  const timers = [];
+  new Function("location", "matchMedia", "document", "setTimeout", script)(
+    { pathname: "/", search: "" }, () => ({ matches: true }),
+    { documentElement: { classList: { add: (c) => classes.add(c), remove: (c) => classes.delete(c) } } },
+    (fn, ms) => timers.push({ fn, ms }));
+  assert.ok(classes.has("reader-pending"));
+  assert.equal(timers.length, 1);
+  assert.equal(timers[0].ms, 4000);
+  timers[0].fn();
+  assert.equal(classes.has("reader-pending"), false, "the list shows");
+});
+
+test("reader.css hides the snapshot only until the reader is up, and uses no animation (reduced motion turns them all off)", () => {
   const css = readFileSync(new URL("./reader.css", import.meta.url), "utf8");
-  assert.match(css, /\.reader-pending:not\(\.is-reading\) #root > \[data-snapshot\] \{[^}]*visibility: hidden;[^}]*animation: phone-reader-reveal 0s 4s forwards;/);
+  const rule = css.match(/\.reader-pending:not\(\.is-reading\) #root > \[data-snapshot\] \{([^}]*)\}/);
+  assert.ok(rule, "no guard rule");
+  assert.match(rule[1], /visibility: hidden;/);
+  assert.doesNotMatch(css, /animation\s*:|@keyframes/);
 });
 
 // The page's one dwell timer, as the reader drives it.

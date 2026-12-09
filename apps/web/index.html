@@ -23,10 +23,15 @@
     <script>
       // The phone reader (AIB-173i): at 760px and under a daily edition opens as the reader, so
       // its built list stays hidden until the app takes over (src/reader.css) and never flashes.
-      // Without the script nothing is hidden: crawlers and no-JS readers get the list.
+      // Without the script nothing is hidden: crawlers and no-JS readers get the list. If the app
+      // never comes, a timer (not a CSS animation, which reduced motion turns off) unmarks the page
+      // after 4 seconds and the list shows.
       try {
         if (/^\/(\d{4}-\d{2}-\d{2}\/?)?$/.test(location.pathname) && !/[?&]tab=all(&|$)/.test(location.search)
-          && matchMedia("(max-width: 760px)").matches) document.documentElement.classList.add("reader-pending");
+          && matchMedia("(max-width: 760px)").matches) {
+          document.documentElement.classList.add("reader-pending");
+          setTimeout(function () { document.documentElement.classList.remove("reader-pending"); }, 4000);
+        }
       } catch (e) {}
     </script>
     <!-- Umami Cloud analytics: no cookies, nothing stored in the browser (AIB-145y,
