@@ -85,17 +85,28 @@ export function localReadHistory(storage = browserStorage(), events = globalThis
     list: () => entries,
     /** True when an entry has the item's id, or the item has a gist and an entry has the same gist. */
     isRead,
-    /** Mark `item` ({ id, gist? }) read now. A no-op returning { kept: true } if it is already read. */
+    /**
+     * Mark `item` ({ id, gist? }) read now. If an entry has its id but no gist
+     * and the item now has one, the gist is added to that entry, which keeps
+     * its read_at and place. Otherwise a no-op returning { kept: true } if it
+     * is already read.
+     */
     markRead(item) {
       if (!isItem(item)) throw new Error("A read entry needs an id");
+      const hasGist = typeof item.gist === "string" && item.gist !== "";
+      const at = entries.findIndex((entry) => entry.item_id === item.id);
+      if (at !== -1 && hasGist && !entries[at].gist) {
+        return write(entries.map((entry, i) => (i === at ? { item_id: entry.item_id, gist: item.gist, read_at: entry.read_at } : entry)));
+      }
       if (isRead(item)) return { kept: true };
       const read_at = new Date(now()).toISOString();
       const entry = typeof item.gist === "string" && item.gist ? { item_id: item.id, gist: item.gist, read_at } : { item_id: item.id, read_at };
       return write([entry, ...entries]);
     },
-    /** Mark `item` unread: removes every entry matching it by id or gist. */
+    /** Mark `item` unread: removes every entry matching it by id or gist. A no-op returning { kept: true } if none does. */
     markUnread(item) {
       if (!isItem(item)) throw new Error("A read entry needs an id");
+      if (!isRead(item)) return { kept: true };
       return write(entries.filter((entry) => !matches(entry, item)));
     },
     /** Call `listener` on every change, here or in another tab. Returns the unsubscribe. */
@@ -127,42 +138,54 @@ export function nextUnread(items, isRead, afterId = null) {
 }
 
 /**
- * The 3-second rule (map decision 3). One timer per surface. The surface calls
- * `show` when a gist comes on screen, `hide`/`resume` on `visibilitychange`,
- * and `leave` when the reader moves on or closes. The timer never calls
- * `onRead` on its own: `leave` calls `onRead(item)` when the item was on
- * screen for at least `ms` of visible time.
+ * The 3-second rule (map decision 3, as the publisher settled it). One timer
+ * per surface. The surface calls `show` when a gist comes on screen,
+ * `hide`/`resume` on `visibilitychange`, and `leave` when the reader moves on
+ * or closes. The timer never calls `onRead` on its own.
  *
- * `show(item, { counts: false })` marks a default opening (a gist the surface
- * opened, not the reader). Under decision 3 every gist, a default opening
- * included, becomes read only when the reader moves on after `ms`, so `leave`
- * treats both the same; the flag is accepted so surfaces say which kind of
- * opening it was, and so a surface that writes early (the popup, which calls
- * `leave` itself at the 3-second mark) can tell the two apart.
+ * An item becomes read when its gist was on screen for at least `ms` of
+ * visible time and the reader then moves on. Closing or leaving the page
+ * counts only for a gist the reader opened, not for one the surface opened by
+ * default:
+ *
+ * - `show(item, { counts })`: `counts` is true (the default) for a gist the
+ *   reader opened, false for one the surface opened by default.
+ * - `leave({ closed })`: `closed` is true when the reader closed or left the
+ *   page (pagehide, popup closing), false (the default) when they moved on.
+ *   If `closed` is true and the current item was shown with `counts: false`,
+ *   `onRead` is not called. Otherwise `onRead(item)` is called when the item
+ *   was on screen for at least `ms`.
+ * - A `show` while another item is current leaves that one as a move on, not
+ *   a close.
+ *
+ * A surface that writes early (the popup) calls `leave()` itself at the
+ * 3-second mark for a gist the reader opened.
  */
 export function dwellTimer({ ms = DWELL_MS, now = () => Date.now(), onRead }) {
   let item = null;
+  let counts = true; // false for a default opening: a close does not read it
   let counted = 0; // visible ms banked before the last hide
   let since = null; // when the current visible stretch began, or null while hidden
   let hidden = false;
 
   const elapsed = () => (item === null ? 0 : counted + (since === null ? 0 : now() - since));
-  const leave = () => {
+  const leave = ({ closed = false } = {}) => {
     if (item === null) return;
     const left = item;
-    const read = elapsed() >= ms;
+    const read = elapsed() >= ms && !(closed && !counts);
     item = null;
+    counts = true;
     counted = 0;
     since = null;
     if (read && onRead) onRead(left);
   };
 
   return {
-    /** An item's gist is now on screen. A `show` while another item is current leaves that one first. */
-    // eslint-disable-next-line no-unused-vars -- `counts` is accepted, not acted on: see the JSDoc above
-    show(next, { counts = true } = {}) {
+    /** An item's gist is now on screen; `counts: false` for a default opening. A `show` while another item is current leaves that one first, as a move on. */
+    show(next, { counts: reader = true } = {}) {
       leave();
       item = next;
+      counts = reader !== false;
       counted = 0;
       since = hidden ? null : now();
     },
@@ -177,7 +200,7 @@ export function dwellTimer({ ms = DWELL_MS, now = () => Date.now(), onRead }) {
       hidden = false;
       if (item !== null && since === null) since = now();
     },
-    /** The reader moved on or closed: onRead(item) if it was on screen at least `ms`. */
+    /** The reader moved on, or closed with `{ closed: true }`: onRead(item) if it was on screen at least `ms`, except a closed default opening. */
     leave,
     /** Visible ms the current item has been on screen; 0 when there is none. */
     elapsed,

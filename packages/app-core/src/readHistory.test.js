@@ -85,6 +85,40 @@ test("markRead is a no-op when the item is already read, by id or by gist", () =
   assert.equal(stored(storage).length, 1);
 });
 
+test("markRead adds a gist to an entry read before the item had one, keeping read_at and position", () => {
+  const storage = memory({ [READ_KEY]: JSON.stringify([
+    { item_id: "other", gist: "g-other", read_at: ago(HOUR) },
+    { item_id: MONDAY.id, read_at: ago(DAY) },
+  ]) });
+  const now = clock();
+  const history = localReadHistory(storage, new EventTarget(), now);
+  let calls = 0;
+  history.subscribe(() => { calls += 1; });
+  now.advance(MINUTE);
+  assert.deepEqual(history.markRead(MONDAY), { kept: true });
+  assert.deepEqual(stored(storage), [
+    { item_id: "other", gist: "g-other", read_at: ago(HOUR) },
+    { item_id: MONDAY.id, gist: MONDAY.gist, read_at: ago(DAY) },
+  ]);
+  assert.equal(calls, 1);
+  assert.equal(history.isRead(WEEKLY), true, "the weekly copy, with the same gist, now reads as read");
+});
+
+test("markUnread on an item that is not read neither writes nor notifies", () => {
+  const storage = memory({ [READ_KEY]: JSON.stringify([{ item_id: "other", read_at: ago(HOUR) }]) });
+  const history = localReadHistory(storage, new EventTarget(), clock());
+  const before = history.list();
+  let calls = 0;
+  history.subscribe(() => { calls += 1; });
+  let writes = 0;
+  const setItem = storage.setItem;
+  storage.setItem = (...args) => { writes += 1; setItem(...args); };
+  assert.deepEqual(history.markUnread(MONDAY), { kept: true });
+  assert.equal(writes, 0);
+  assert.equal(calls, 0);
+  assert.equal(history.list(), before);
+});
+
 test("markUnread removes every entry matching by id or gist; isRead is then false for both", () => {
   const storage = memory({ [READ_KEY]: JSON.stringify([
     { item_id: WEEKLY.id, gist: WEEKLY.gist, read_at: ago(HOUR) },
@@ -308,6 +342,47 @@ test("dwellTimer: a default opening (counts: false) is read once the reader leav
   now.advance(DWELL_MS);
   assert.deepEqual(reads, []);
   dwell.leave();
+  assert.deepEqual(reads, [MONDAY.id]);
+});
+
+test("dwellTimer: closing a default opening (counts: false) after 3s does not read it", () => {
+  const { now, reads, dwell } = timer();
+  dwell.show(MONDAY, { counts: false });
+  now.advance(DWELL_MS);
+  dwell.leave({ closed: true });
+  assert.deepEqual(reads, []);
+  assert.equal(dwell.elapsed(), 0, "nothing current after the close");
+});
+
+test("dwellTimer: closing a gist the reader opened (counts: true) after 3s reads it", () => {
+  const { now, reads, dwell } = timer();
+  dwell.show(MONDAY, { counts: true });
+  now.advance(DWELL_MS);
+  dwell.leave({ closed: true });
+  assert.deepEqual(reads, [MONDAY.id]);
+
+  dwell.show(WEEKLY);
+  now.advance(DWELL_MS);
+  dwell.leave({ closed: true });
+  assert.deepEqual(reads, [MONDAY.id, WEEKLY.id], "counts defaults to true");
+});
+
+test("dwellTimer: closing under 3s reads nothing, whichever kind of opening", () => {
+  const { now, reads, dwell } = timer();
+  dwell.show(MONDAY);
+  now.advance(DWELL_MS - 1);
+  dwell.leave({ closed: true });
+  dwell.show(WEEKLY, { counts: false });
+  now.advance(DWELL_MS - 1);
+  dwell.leave({ closed: true });
+  assert.deepEqual(reads, []);
+});
+
+test("dwellTimer: a show of a new item leaves a default opening as a move, not a close", () => {
+  const { now, reads, dwell } = timer();
+  dwell.show(MONDAY, { counts: false });
+  now.advance(DWELL_MS);
+  dwell.show(NO_GIST);
   assert.deepEqual(reads, [MONDAY.id]);
 });
 
