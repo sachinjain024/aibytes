@@ -181,6 +181,15 @@ test("reader.css hides the snapshot only until the reader is up, and uses no ani
   assert.doesNotMatch(css, /animation\s*:|@keyframes/);
 });
 
+test("All items keeps room for the tabs at their measured height, which grows with the text size", () => {
+  const css = readFileSync(new URL("./reader.css", import.meta.url), "utf8");
+  assert.match(css, /\.phone-tabs-space \{ height: var\(--phone-tabs-h,/);
+  assert.match(css, /scroll-padding-bottom: var\(--phone-tabs-h,/);
+  const ledger = readFileSync(new URL("../../../packages/design-system/components/components.css", import.meta.url), "utf8");
+  assert.match(ledger, /\.ldg-reader-tabs__list\{[^}]*min-height:56px/, "the tabs grow with their text");
+  assert.doesNotMatch(ledger, /\.ldg-reader-tabs__list\{[^}]*[^-]height:56px/);
+});
+
 // The page's one dwell timer, as the reader drives it.
 function clock() {
   let t = 0;

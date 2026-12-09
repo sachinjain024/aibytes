@@ -23,7 +23,9 @@
 /* All items: the feed as before, with the Read / All items tabs fixed at the
    bottom. Over the sticky toolbar (30), under the drawer and its backdrop
    (34, 35). The page keeps room for them, and the browser scrolls a focused
-   row clear of them. */
+   row clear of them, at their measured height (--phone-tabs-h, set by
+   Reader.jsx FixedTabs), which grows with the device's text size; 56px and
+   the safe area until it is measured. */
 .phone-tabs { position: fixed; inset-inline: 0; bottom: 0; z-index: 33; }
-.phone-tabs-space { height: calc(56px + env(safe-area-inset-bottom, 0px)); }
-html:has(.phone-tabs) { scroll-padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
+.phone-tabs-space { height: var(--phone-tabs-h, calc(56px + env(safe-area-inset-bottom, 0px))); }
+html:has(.phone-tabs) { scroll-padding-bottom: var(--phone-tabs-h, calc(56px + env(safe-area-inset-bottom, 0px))); }

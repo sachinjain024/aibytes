@@ -188,8 +188,7 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
       wrap: (feed) => (
         <ReaderListContext.Provider value={list}>
           {feed}
-          <div className="phone-tabs-space" aria-hidden="true" />
-          <div className="phone-tabs">{tabs("all")}</div>
+          <FixedTabs>{tabs("all")}</FixedTabs>
         </ReaderListContext.Provider>),
     };
   }
@@ -206,6 +205,32 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
         {tabs("read")}
       </PhoneReader>),
   };
+}
+
+/**
+ * The tabs fixed under the All items feed, and the room the page keeps for
+ * them. Their height, which grows with the device's text size and includes the
+ * safe area, is measured into --phone-tabs-h for reader.css.
+ */
+function FixedTabs({ children }) {
+  const bar = React.useRef(null);
+  React.useLayoutEffect(() => {
+    const el = bar.current;
+    const root = document.documentElement;
+    const measure = () => root.style.setProperty("--phone-tabs-h", el.offsetHeight + "px");
+    measure();
+    const observer = typeof ResizeObserver === "function" ? new ResizeObserver(measure) : null;
+    if (observer) observer.observe(el);
+    return () => {
+      if (observer) observer.disconnect();
+      root.style.removeProperty("--phone-tabs-h");
+    };
+  }, []);
+  return (
+    <>
+      <div className="phone-tabs-space" aria-hidden="true" />
+      <div className="phone-tabs" ref={bar}>{children}</div>
+    </>);
 }
 
 /** The reader's frame with a line in place of the slides: while the edition loads. */
