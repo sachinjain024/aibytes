@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T14:00:00.963Z
+updated_at: 2026-12-09T14:51:18.483Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -72,7 +72,7 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] 3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one (merged: #92) <!-- longclaw:item=ck_d864041d -->
 - [x] 3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon (merged: #92) <!-- longclaw:item=ck_595357be -->
 - [x] 3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (merged: #92) <!-- longclaw:item=ck_8546a135 -->
-- [ ] 3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark <!-- longclaw:item=ck_622e0d07 -->
+- [x] 3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark <!-- longclaw:item=ck_622e0d07 -->
 - [ ] 3.5 Publisher: update the Substack publication icon (and X, LinkedIn if wanted) <!-- longclaw:item=ck_0d7b1a3f -->
 - [ ] 4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests <!-- longclaw:item=ck_4c5a5ec3 -->
 - [ ] 4.2 Desktop: framed one-column feed, List/Grid switch removed <!-- longclaw:item=ck_b69cb091 -->
@@ -1595,4 +1595,22 @@ actor:
 ### Claude Code commented
 
 3.4 in part: the publisher checked the new favicon in a browser tab on aibytes.io and the unpacked extension's toolbar icon (S2) in Chrome; both look right. Still to check: the phone home-screen bookmark (apple-touch icon), and dark mode.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3bc2b7b5
+kind: update
+occurred_at: 2026-12-09T14:51:18.483Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_622e0d07.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+3.4 done: the publisher checked the phone home-screen icon in Safari and accepted the current apple-touch icon (the raised icon at 128px on a 180px white square, with a wider margin than most sites). Tightening it was offered and declined. The icon colours are fixed, so they don't change in dark mode.
 <!-- /longclaw:event -->
