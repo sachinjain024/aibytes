@@ -2904,6 +2904,10 @@ html:not([data-input-modality="keyboard"]) .app-shell :focus,.app-shell :focus:n
     max-width: 760px;
     margin-inline: auto;
   }
+  /* One column of cards: the framed home has one layout (D1). */
+  .redesign.is-framed .app-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .redesign.is-framed .toolbar-slot {
     background: var(--bg);
   }

@@ -23,7 +23,7 @@ export function ReaderSlide({ item, gist, shareUrl, saved = false, onToggleSave,
   const source = SOURCE_NAMES[item.source] || item.source;
   return (
     <article className="ldg-reader-slide" aria-label={item.title}>
-      <div className="ldg-reader-body ldg-prose">
+      <div className="ldg-reader-body">
         {gist ? <GistView gist={gist} as="panel" /> : (
           <>
             <div className="ldg-reader-src">

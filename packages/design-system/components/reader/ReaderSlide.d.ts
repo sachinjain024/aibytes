@@ -1,6 +1,6 @@
 import type { EditionItem } from "../content/Card";
 import type { Gist } from "../content/GistView";
-/** One item in the phone reader (AIB-173i, E2): at least the reader's height, snapping to its top (`scroll-snap-align: start`). With a gist, the whole GistView; without, the source row, the title and the summary. An action row is pinned to the slide's bottom (`position: sticky`): Save (with `onToggleSave`), ShareButton (where the device has a share sheet), CopyLinkButton, then "Open {source}" to the item in a new tab. `hint` adds "Swipe up for the next item" above the action row, for the first slide.
+/** One item in the phone reader (AIB-173i, E2): at least the reader's height, snapping to its top (`scroll-snap-align: start`). With a gist, the whole GistView; without, the source row, the title and the summary. An action row is pinned to the slide's bottom (`position: sticky`): Save (with `onToggleSave`), ShareButton (where the device has a share sheet), CopyLinkButton, then "Open {source}" to the item in a new tab. `hint` adds "Swipe up for the next item" as the first line of the action row, for the first slide.
  * @startingPoint section="Components" subtitle="Phone reader slide" viewport="390x700"
  */
 export interface ReaderSlideProps {

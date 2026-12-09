@@ -396,6 +396,49 @@ class GistKitTests(unittest.TestCase):
         self.assertNotRegex(gist, r"box-shadow", "no shadows at rest")
 
 
+class GistFirstKitTests(unittest.TestCase):
+    """Screen 22 shows the gist-first home (AIB-173i): the framed desktop, the phone reader, the popup."""
+
+    KIT = DESIGN_SYSTEM / "ui_kits" / "aibytes-app"
+    COMPONENTS = {
+        "content": ("ReadTick", "GistNav", "CopyLinkButton", "ShareButton"),
+        "reader": ("ReaderBar", "ReaderSlide", "ReaderTabs", "ReaderEnd"),
+    }
+
+    def test_the_screen_is_a_seeded_kit_page(self):
+        html = (self.KIT / "22-gist-first.html").read_text()
+        self.assertTrue(html.startswith("<!-- @dsCard "), "the card marker must be the first line")
+        for needle in ('src="GistFirst.jsx"', 'src="gists.js"', "AiBytesGistFirst"):
+            self.assertIn(needle, html)
+
+    def test_the_kit_uses_the_new_pieces(self):
+        kit = (self.KIT / "GistFirst.jsx").read_text()
+        for needle in ("is-framed", "read={!!read[i.id]}", "onMarkUnread=", "nav={<GistNav", "autoFocus={false}", "CopyLinkButton",
+                       "ReaderBar", "ReaderSlide", "ReaderTabs", "ReaderEnd", "PopupGistBar onAll=", "copyHref="):
+            self.assertIn(needle, kit)
+
+    def test_the_readmes_list_them(self):
+        self.assertIn("22-gist-first.html", (self.KIT / "README.md").read_text())
+        ledger = (DESIGN_SYSTEM / "readme.md").read_text()
+        self.assertIn("### Gist-first (AIB-173i)", ledger)
+        for names in self.COMPONENTS.values():
+            for name in names:
+                self.assertIn(name, ledger)
+        for needle in ("--chrome", ".redesign.is-framed", "The open card (A3)", "The toolbar in a narrow feed"):
+            self.assertIn(needle, ledger)
+
+    def test_each_new_component_ships_its_contract(self):
+        for folder, names in self.COMPONENTS.items():
+            for name in names:
+                for ext in ("jsx", "d.ts", "prompt.md"):
+                    with self.subTest(f"{name}.{ext}"):
+                        self.assertTrue((DESIGN_SYSTEM / "components" / folder / f"{name}.{ext}").exists())
+
+    def test_the_preview_and_the_artifact_bundle_the_reader_folder(self):
+        self.assertIn('"reader"', (DESIGN_SYSTEM / "scripts" / "preview.mjs").read_text())
+        self.assertIn('"reader"', (DESIGN_SYSTEM / "artifact" / "build.mjs").read_text())
+
+
 class ExtensionKitTests(unittest.TestCase):
     """Screen 19 shows the Chrome extension popup (AIB-76n ledger-extension-ui)."""
 
