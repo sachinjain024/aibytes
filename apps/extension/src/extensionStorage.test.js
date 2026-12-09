@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { SAVES_KEY, localSaves } from "@aibytes/app-core/saves.js";
+import { READ_KEY, localReadHistory } from "@aibytes/app-core/readHistory.js";
 import { extensionStorage } from "./extensionStorage.js";
 
 // chrome.storage.local and chrome.storage.onChanged, as far as the adapter uses
@@ -114,4 +115,17 @@ test("a write that chrome rejects is not thrown, and the copy keeps it for this 
   assert.doesNotThrow(() => storage.setItem(SAVES_KEY, "[]"));
   await tick();
   assert.equal(storage.getItem(SAVES_KEY), "[]");
+});
+
+test("the read key round-trips through the same adapter, and only that key is copied", async () => {
+  const read = { item_id: "a", gist: "g-a", read_at: new Date().toISOString() };
+  const chrome = fakeChrome({ [READ_KEY]: JSON.stringify([read]), [SAVES_KEY]: JSON.stringify([save("s")]) });
+  const first = await extensionStorage(chrome, READ_KEY);
+  assert.equal(first.storage.getItem(SAVES_KEY), null);
+  const history = localReadHistory(first.storage, first.events);
+  assert.ok(history.isRead({ id: "other", gist: "g-a" }));
+  history.markRead({ id: "b" });
+  assert.deepEqual(JSON.parse(chrome.data[READ_KEY]).map((e) => e.item_id), ["b", "a"]);
+  const reopened = await extensionStorage(chrome, READ_KEY);
+  assert.ok(localReadHistory(reopened.storage, null).isRead({ id: "b" }));
 });
