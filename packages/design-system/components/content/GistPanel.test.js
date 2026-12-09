@@ -6,7 +6,7 @@ import Module from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { build } from 'esbuild';
-import { PANEL, clampWidth, closeOnEscape, enterPanel, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from './gistPanel.js';
+import { PANEL, clampWidth, closeOnEscape, enterPanel, escapeListener, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from './gistPanel.js';
 
 const result = await build({entryPoints:[new URL('./GistPanel.jsx',import.meta.url).pathname],
   bundle:true,platform:'node',format:'cjs',external:['react'],write:false});
@@ -71,6 +71,19 @@ test('Escape calls onClose and nothing else does', () => {
   assert.equal(closeOnEscape({ key: 'Enter' }, () => closed++), false);
   assert.equal(closeOnEscape({ key: 'a' }, () => closed++), false);
   assert.equal(closed, 1);
+});
+test('the Escape listener bound on mount calls the onClose of the latest render, not the first', () => {
+  // The panel stays mounted while the app moves from item to item, and the app's
+  // onClose changes with what it closes (AIB-173i review): the listener reads it through a ref.
+  const latest = { current: () => calls.push('first') };
+  const calls = [];
+  const onKey = escapeListener(latest);
+  latest.current = () => calls.push('after a move');
+  onKey({ key: 'Escape' });
+  onKey({ key: 'j' });
+  assert.deepEqual(calls, ['after a move']);
+  latest.current = undefined;
+  assert.doesNotThrow(() => onKey({ key: 'Escape' }));
 });
 test('at 760px and under the panel is a sheet with no resize edge', () => {
   assert.equal(isNarrow(760), true);

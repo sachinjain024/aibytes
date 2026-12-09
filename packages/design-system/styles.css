@@ -2944,3 +2944,35 @@ html:not([data-input-modality="keyboard"]) .app-shell :focus,.app-shell :focus:n
     background: var(--bg);
   }
 }
+
+/* The framed home with its gist closed (AIB-173i, D1): "Show gist" and the
+   selected item's title above the column, which stays one column. */
+.home-reopen {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+  color: var(--text-2);
+  font-size: var(--text-13);
+}
+.home-reopen .ldg-btn {
+  flex: none;
+}
+.home-reopen__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Next, at the end of the actions under the gist, with its key. */
+.gist-next {
+  margin-left: auto;
+  gap: var(--space-2);
+}
+.gist-next kbd {
+  padding: 1px 5px;
+  border: var(--border-w) solid var(--control-border);
+  border-radius: 4px;
+  color: var(--text-2);
+  font: 500 var(--text-12) var(--font-body);
+}

@@ -61,3 +61,25 @@ test("an error line shows when nothing is saved, and it is the only line", () =>
   assert.match(html, /Could not save your reaction/);
   assert.equal(lines(html), 1);
 });
+
+test("the gist page draws no Copy link and no Next", () => {
+  const html = render({ reactions: reactions() });
+  assert.equal(button(html, "Copy link"), undefined);
+  assert.doesNotMatch(html, /gist-next/);
+});
+
+test("on the desktop home, Copy link (the gist's page) and Next sit in the row with Save, Next last", () => {
+  const html = render({ reactions: reactions(), copyHref: "https://aibytes.io/gists/gh-caveman/", onNext() {} });
+  assert.ok(button(html, "Copy link"));
+  assert.match(html, /<button type="button" class="ldg-btn ldg-btn--secondary gist-next"[^>]*>Next/);
+  const row = html.slice(html.indexOf("gist-actions-row"), html.indexOf("</div>", html.indexOf("gist-next")));
+  assert.ok(row.indexOf("gist-save") < row.indexOf("ldg-copylink") && row.indexOf("ldg-copylink") < row.indexOf("gist-next"));
+  // Copy link's notice is a live region of its own, empty until a copy.
+  assert.equal(lines(html), 1);
+});
+
+test("the last item has no Next", () => {
+  const html = render({ copyHref: "https://aibytes.io/gists/gh-caveman/" });
+  assert.ok(button(html, "Copy link"));
+  assert.doesNotMatch(html, /gist-next/);
+});

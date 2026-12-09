@@ -51,5 +51,8 @@ calendar, the filter panel, the card menu - which float over the feed and may
 carry a soft drop shadow so they read as a layer. The other exception is the
 selected category in the desktop Sidebar (`.sidebar .category.active`), which
 keeps its faint horizontal gradient and soft shadow so the current section
-reads as raised; nothing else may copy it. Same layout in both themes —
+reads as raised; nothing else may copy it. In the framed layout
+(`.redesign.is-framed`, the daily edition on desktop since AIB-173i) the
+gradient goes: the selected category takes the sheet's flat `--bg`, so it
+reads as part of the sheet. Same layout in both themes —
 only the palette flips. AA contrast and a visible 2px focus ring everywhere.
