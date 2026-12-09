@@ -7,4 +7,4 @@ The aiBytes_ Chrome extension's icon, as the toolbar shows it: `BrandIcon` (AIB-
 
 It is a logo, not a themed mark: the colours are fixed and the same in light and dark, and it is never recoloured with tokens. Without `title` it is `aria-hidden`, because the text beside it names it. It is not the Wordmark's `icon` variant.
 
-Chrome's toolbar and the store take PNGs, not SVG: `assets/extension/icon-{16,32,48,128}.png`, made from the favicon by `node scripts/extension-icons.mjs`. Rerun that only if the favicon changes.
+Chrome's toolbar and the store take PNGs, not SVG: `assets/extension/icon-{16,32,48,128}.png` (small at 16 and 32, raised at 48 and 128), made with the site's favicons from `components/brand/brandIcon.js` by `node scripts/brand-icons.mjs`. Rerun that only if the icon changes.
