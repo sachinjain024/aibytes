@@ -89,7 +89,7 @@ test("/privacy no longer names Google Fonts: the site serves its own fonts (AIB-
 // by a hash beside the date it was last changed. If this fails, the policy was
 // edited: bump "Last changed" in App.jsx to the day it ships, then record that
 // date and the new hash (the message prints it) here.
-const POLICY = { lastChanged: "8 December 2026", hash: "97e1bc65da2c6e2b" };
+const POLICY = { lastChanged: "9 December 2026", hash: "8999640ed926f21e" };
 
 test("/privacy's \"Last changed\" date moves with its text", () => {
   const start = app.indexOf('<article className="app-privacy">');

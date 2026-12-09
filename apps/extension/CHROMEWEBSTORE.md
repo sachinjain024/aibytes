@@ -61,7 +61,7 @@ ALSO FROM aiBytes_
 • The aiBytes_ newsletter: the week in AI for developers, every Monday.
 
 PRIVACY
-The extension asks for one permission, storage, to keep your stars on this device while you are signed out. It reads nothing from the pages you visit and sends no analytics events. When you sign in, your stars are stored in your aibytes.io account. Details: https://aibytes.io/privacy
+The extension asks for one permission, storage, to keep your stars on this device while you are signed out, and to remember, on this device only, which items you have read and which item the popup last opened on, so each press opens the next unread one. It reads nothing from the pages you visit and sends no analytics events. When you sign in, your stars are stored in your aibytes.io account. Details: https://aibytes.io/privacy
 ```
 <!-- description:end -->
 
@@ -76,7 +76,7 @@ not add another without the publisher's yes.
 
 | Permission | Type | Warning | Why |
 |---|---|---|---|
-| `storage` | permissions | none | Stars the reader sets while signed out are kept in `chrome.storage.local` so they survive closing the popup and restarting Chrome, and so the background can merge them into the aibytes.io account on the first sign-in. |
+| `storage` | permissions | none | Stars the reader sets while signed out are kept in `chrome.storage.local` so they survive closing the popup and restarting Chrome, and so the background can merge them into the aibytes.io account on the first sign-in. It also remembers, on this device only, which items the reader has read (each item's id and gist slug with the time, kept 30 days) and which item the popup last opened on, so each press opens the next unread one; neither leaves the device. |
 
 No `host_permissions`. Today's edition is fetched from
 `https://aibytes.io/content/*`, which is public CORS. Opening a tab
@@ -117,7 +117,10 @@ reader save items, synced with their aibytes.io account.
 **Permission justification, `storage`:** Keeps the stars a reader sets while
 signed out on this device, so they survive closing the popup and restarting
 Chrome, and so they can be added to the reader's aibytes.io account when they
-sign in.
+sign in. It also remembers, on this device only, which items the reader has
+read (each item's id and gist slug with the time, kept 30 days) and which item
+the popup last opened on, so each press opens the next unread one. Neither
+leaves the device.
 
 **Remote code:** No. Every script is in the package; the extension fetches
 only the public edition JSON from aibytes.io and talks to Firebase through its
