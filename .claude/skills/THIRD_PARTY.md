@@ -4,6 +4,11 @@ These skill folders are vendored, unchanged, from [addyosmani/agent-skills](http
 
 This repo's own conventions win over their defaults: specs go in `docs/specs/`, plans and task lists in `docs/plans/` (not `SPEC.md` or `tasks/`), and decision records in `docs/decisions/`. See CLAUDE.md.
 
+Because they are vendored unmodified, their scripts are exempt from CLAUDE.md's rule that every skill script is covered by the test suite. None runs automatically; each runs only when invoked by hand. The three untested scripts:
+- `accessibility-engineering/scripts/audit-a11y.sh`: fetches npm packages (`@axe-core/cli`, `pa11y`, pinned versions) with `npx --yes` each time it is invoked.
+- `constraint-driven-development/scripts/quality-gate.mjs`
+- `idea-refine/scripts/idea-refine.sh`: writes `docs/ideas/`, a location CLAUDE.md does not otherwise list.
+
 Skills:
 - accessibility-engineering
 - api-and-interface-design
