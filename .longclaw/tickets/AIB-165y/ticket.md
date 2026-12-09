@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: 6f111860-e510-4651-8048-e007c7d053ea
 key: AIB-165y
 title: "Reading mode on mobile and in the extension: one gist at a time, daily counter, hide read for 30 days"
-status: todo
+status: canceled
 priority: p2
 labels:
   - app
 type: feature
 created_at: 2026-12-01T00:21:21.198Z
-updated_at: 2026-12-01T00:21:21.198Z
+updated_at: 2026-12-09T12:32:09.301Z
 ---
 
 Turn the mobile view and the extension popup into a **reading mode**: one gist at a time, a counter of what's left today, a simple way to move to the next one, and nothing shown again once read. The full list stays one tap away. Logged 2026-12-01.
@@ -68,4 +68,22 @@ actor:
   name: Claude Code
 -->
 ### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b199a3c4
+kind: update
+occurred_at: 2026-12-09T12:32:09.301Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: canceled
+-->
+### Claude Code updated this ticket
+
+Superseded by AIB-173i (decided 9 Dec 2026): its readHistory (30-day prune, id-or-slug match) is AIB-173i module 1 read-history, and its reading mode is the phone reader and popup there. Read items stay in the sequence, faded, rather than hidden. See docs/specs/AIB-173i-capability-map.md.
 <!-- /longclaw:event -->

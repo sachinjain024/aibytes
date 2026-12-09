@@ -8,6 +8,15 @@
         "value": "inter",
         "createdAt": "2026-12-08T16:01:31.143Z",
         "reason": "Ledger design system mandates Inter for UI/metadata (packages/design-system/tokens/token.css --font-body, aibytes-design skill non-negotiables); the share card matches the site's brand fonts"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "docs/ux/prototypes/AIB-173i-gist-first/proto.css"
+        ],
+        "createdAt": "2026-12-09T12:04:04.386Z",
+        "reason": "user confirmed: asked for 'a very thin vertical border' between the feed and the gist in one box (AIB-173i, 2026-12-09); 1px neutral divider, not an accent tab"
       }
     ]
   }
