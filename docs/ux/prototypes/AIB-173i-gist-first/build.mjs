@@ -46,7 +46,7 @@ const html = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>aiBytes_ gist-first home</title>
 <meta name="claude:search" content="A clickable design prototype for the aiBytes_ news app: a desktop home with one column of cards and the selected item's summary open beside it, a phone reader that swipes up one item at a time, and a Chrome extension popup that opens on a new item each time. Lettered design options switch between alternatives, and a Copy screen lists every string for editing.">
-<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='24' height='24' rx='7' fill='%23ff7a00'/%3E%3Crect x='2' y='2' width='24' height='24' rx='7' fill='%23fff'/%3E%3Crect x='3.5' y='3.5' width='21' height='21' rx='5.5' fill='%23285ed1'/%3E%3Cpath transform='translate(3.5 3.5) scale(.656)' d='M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z' fill='%23fff'/%3E%3C/svg%3E">
 <meta name="description" content="AIB-173i: a gist-first home for aibytes.io on desktop and phone, and for the Chrome extension popup, on Ledger">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>${css}</style>

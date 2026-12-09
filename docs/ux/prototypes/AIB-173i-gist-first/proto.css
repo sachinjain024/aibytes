@@ -3,6 +3,7 @@
    frames. Ledger tokens throughout; the two --proto-* values are the new tones
    the rail options propose, and would land in tokens/token.css as --chrome. */
 
+:root { --proto-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='24' height='24' rx='7' fill='%23ff7a00'/%3E%3Crect x='2' y='2' width='24' height='24' rx='7' fill='%23fff'/%3E%3Crect x='3.5' y='3.5' width='21' height='21' rx='5.5' fill='%23285ed1'/%3E%3Cpath transform='translate(3.5 3.5) scale(.656)' d='M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z' fill='%23fff'/%3E%3C/svg%3E"); }
 :root, [data-theme="light"] { --proto-chrome: #e9edf5; --proto-divider: #17253d24; }
 [data-theme="dark"] { --proto-chrome: #0a0a0c; --proto-divider: #ffffff1f; }
 
@@ -14,11 +15,13 @@ html, body { margin: 0; }
 
 /* ---------- desktop: one column, the gist beside it ---------- */
 
-.proto-onecol .app-grid { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
-.proto-onecol:not(.proto-panel-open) .app-grid,
-.proto-onecol:not(.proto-panel-open) .proto-end,
-.proto-onecol:not(.proto-panel-open) .proto-keys,
-.proto-onecol:not(.proto-panel-open) .proto-reopen { margin-left: auto; margin-right: auto; max-width: 760px; }
+/* One column of at most 760px, centred in whatever the rail and the panel leave.
+   Ledger centres the workspace on the viewport, which ignores the panel. */
+.proto-onecol .app-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 761px) {
+  .proto-web.proto-onecol .workspace { width: auto; max-width: none; margin-left: calc(var(--proto-rail-w, 250px) + 32px); margin-right: 32px; }
+  .proto-web.proto-onecol .feed { max-width: 760px; margin-inline: auto; }
+}
 .proto-item { position: relative; min-width: 0; }
 .proto-item > .story { height: 100%; }
 
@@ -30,9 +33,17 @@ html, body { margin: 0; }
 .proto-sel-3 .proto-item.is-sel::after { content: ""; position: absolute; top: 50%; right: -7px; width: 12px; height: 12px; margin-top: -6px; background: var(--surface); border-top: 1px solid var(--accent); border-right: 1px solid var(--accent); transform: rotate(45deg); }
 
 /* Read: C1 fades the card; C2 dims the title and adds a Read mark. */
-.proto-read-1 .proto-item.is-read:not(.is-sel) > .story { opacity: .55; transition: opacity 120ms ease; }
-.proto-read-1 .proto-item.is-read:not(.is-sel):hover > .story,
-.proto-read-1 .proto-item.is-read:not(.is-sel):focus-within > .story { opacity: 1; }
+.proto-read-1 .proto-item.is-read:not(.is-sel) > .story, .proto-read-3 .proto-item.is-read:not(.is-sel) > .story { opacity: .55; transition: opacity 120ms ease; }
+.proto-read-1 .proto-item.is-read:not(.is-sel):hover > .story, .proto-read-3 .proto-item.is-read:not(.is-sel):hover > .story,
+.proto-read-1 .proto-item.is-read:not(.is-sel):focus-within > .story, .proto-read-3 .proto-item.is-read:not(.is-sel):focus-within > .story { opacity: 1; }
+/* C3: a circled tick, full strength on the faded card; it undoes the read. */
+.proto-readtick { position: absolute; right: 12px; bottom: 10px; z-index: 2; display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 1px solid var(--control-border); border-radius: 50%; background: var(--surface); color: var(--text-2); cursor: pointer; transition: color 120ms ease, border-color 120ms ease; }
+.proto-readtick:hover, .proto-readtick:focus-visible { color: var(--text); border-color: var(--text-2); }
+.proto-readtick:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.ldg-row-list .proto-readtick, .app-rows .proto-readtick { bottom: 50%; transform: translateY(50%); right: 44px; }
+.proto-panelnav .ldg-iconbtn { position: relative; }
+[data-tip]:hover::after, [data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; right: 0; bottom: calc(100% + 6px); z-index: 70; padding: 4px 8px; border-radius: 6px; background: var(--text); color: var(--bg); font: 500 12px/1.3 var(--font-body); white-space: nowrap; pointer-events: none; box-shadow: 0 4px 12px var(--shadow); }
+.gist-panel-bar [data-tip]:hover::after, .gist-panel-bar [data-tip]:focus-visible::after { bottom: auto; top: calc(100% + 6px); }
 .proto-read-2 .proto-item.is-read:not(.is-sel) h3, .proto-read-2 .proto-item.is-read:not(.is-sel) h3 a { color: var(--text-2); }
 .proto-readmark { position: absolute; right: 14px; bottom: 12px; display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-size: 12px; font-weight: 500; pointer-events: none; }
 
@@ -43,6 +54,30 @@ html, body { margin: 0; }
 .proto-panel-acts { display: flex; align-items: center; gap: 6px; padding-top: 16px; margin-top: 8px; border-top: 1px solid var(--control-border); font-size: 13px; }
 .proto-next { margin-left: auto; height: 32px; gap: 8px; }
 .proto-next kbd, .proto-keys kbd { font: 500 11px var(--font-mono); padding: 1px 5px; border: 1px solid var(--control-border); border-radius: 4px; color: var(--text-2); }
+
+/* Prev and Next in the gist panel's bar, before the close button. */
+.proto-panelnav { display: flex; align-items: center; gap: 2px; padding-right: 6px; margin-right: 2px; border-right: 1px solid var(--line); }
+.proto-panelnav-pos { margin-right: 6px; color: var(--text-2); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.proto-panelnav .ldg-iconbtn:disabled { color: var(--disabled); cursor: default; }
+
+/* The toolbar in a narrow feed column: two rows, never clipped. Count, order and
+   date on the first; the search across the second. No List | Grid at one column. */
+.proto-web .toolbar-slot { container-type: inline-size; }
+@container (max-width: 640px) {
+  .proto-web .toolbar { flex-wrap: wrap; height: auto; row-gap: 4px; column-gap: 12px; }
+  .proto-web .toolbar .search { order: 3; flex: 1 1 100%; border-top: 1px solid var(--line); }
+  .proto-web .toolbar .date-wrap { margin-left: auto; }
+}
+
+/* The logo: the raised icon (AIB-162b), blue bolt tile, white outline, orange
+   offset shadow, in place of the flat bolt and the ⚡. */
+.proto-web .masthead .logo-mark { display: none; }
+.proto-web .masthead .brand { align-items: center; }
+.proto-web .masthead .brand::before { content: ""; flex: none; width: 28px; height: 28px; margin-right: 8px; background: var(--proto-icon) center / contain no-repeat; }
+.ldg-wordmark--compact { font-size: 0; align-items: center; gap: 0; }
+.ldg-wordmark--compact::before { content: ""; width: 22px; height: 22px; margin-right: 7px; background: var(--proto-icon) center / contain no-repeat; }
+.ldg-wordmark--compact::after { content: "aiBytes"; order: 1; font-size: var(--text-20); line-height: var(--lh-20); }
+.ldg-wordmark--compact em { order: 2; font-size: var(--text-20); line-height: var(--lh-20); }
 
 /* The rail against the feed. --proto-rail-w is the rail's right edge, measured. */
 @media (min-width: 761px) {
@@ -55,8 +90,13 @@ html, body { margin: 0; }
   /* B2: header and rail as one frame round a sheet */
   .proto-rail-2, .proto-rail-2 .masthead { background: var(--proto-chrome); }
   .proto-rail-2 .masthead { border-bottom-color: transparent; }
-  .proto-rail-2::before { content: ""; position: fixed; z-index: 0; left: var(--proto-rail-w, 250px); right: 0; top: var(--redesign-top, 52px); bottom: 0; background: var(--bg); border-top: 1px solid var(--proto-divider); border-left: 1px solid var(--proto-divider); border-top-left-radius: 14px; }
-  .proto-rail-2 .redesign-main { position: relative; z-index: 1; }
+  /* The feed and the gist are two sheets in the frame, each rounded at the top, 12px apart and 12px in from the right. */
+  .proto-rail-2 { --proto-gap: 12px; }
+  .proto-rail-2::before { content: ""; position: fixed; z-index: 0; left: var(--proto-rail-w, 250px); right: var(--proto-gap); top: var(--redesign-top, 52px); bottom: 0; background: var(--bg); border: 1px solid var(--proto-divider); border-bottom: 0; border-radius: 14px 14px 0 0; }
+  .proto-rail-2.proto-panel-open::before { right: calc(var(--gist-panel-w, 460px) + var(--proto-gap) * 2); }
+  .proto-rail-2 .redesign-main { position: relative; z-index: 1; padding-right: var(--proto-gap); }
+  .proto-rail-2.proto-panel-open .redesign-main { padding-right: calc(var(--gist-panel-w, 460px) + var(--proto-gap) * 2); }
+  .proto-rail-2 .gist-panel { right: var(--proto-gap); border: 1px solid var(--proto-divider); border-bottom: 0; border-radius: 14px 14px 0 0; overflow: hidden; }
   .proto-rail-1 .sidebar .category.active, .proto-rail-2 .sidebar .category.active { background: var(--bg); }
 }
 

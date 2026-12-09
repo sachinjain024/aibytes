@@ -65,10 +65,11 @@ const OPTIONS = {
   },
   read: {
     label: "Read items",
-    choices: { 1: "Faded", 2: "Dimmed title and a Read mark" },
+    choices: { 1: "Faded", 2: "Dimmed title and a Read mark", 3: "Faded, with a tick to undo" },
     notes: {
       1: "A read card drops to about 55% opacity and comes back on hover or when selected. Quietest; its summary falls below AA contrast while faded.",
       2: "A read card keeps full contrast: its title turns secondary grey and a small Read mark sits at the bottom right. Easier to read again; less of a fade.",
+      3: "A read card fades as in C1, and a small circled tick sits at its bottom right at full strength. Hover or focus it and it says Mark as unread; press it and the card comes back.",
     },
   },
   close: {
@@ -113,8 +114,9 @@ const OPTIONS = {
   },
 };
 
-// Choices the publisher has confirmed: shown as "A1 ✓" and fixed. None yet.
-const DECIDED = {};
+// Choices the publisher has confirmed: shown as "A1 ✓" and fixed. A3 B2 C3 D1
+// confirmed 9 Dec 2026 (C3 was added at the publisher's request: both the fade and a tick).
+const DECIDED = { sel: "3", rail: "2", read: "3", close: "1" };
 const DEFAULTS = { ...Object.fromEntries(Object.keys(OPTIONS).map(k => [k, "1"])), ...DECIDED };
 const GROUPS = { desktop: ["sel", "rail", "read", "close"], phone: ["mcard", "mlist", "read"], popup: ["pnext", "pdepth", "read"], copy: Object.keys(OPTIONS) };
 
@@ -175,14 +177,52 @@ function Cross() {
   return <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>;
 }
 
+/** How a read item says so: C2 a plain Read mark; C3 a circled tick that undoes it. */
+function ReadMark({ opts, id, markUnread }) {
+  if (opts.read === "2") return <span className="proto-readmark"><Tick /> {t("web.read")}</span>;
+  if (opts.read !== "3") return null;
+  const label = t("web.unmark");
+  return (
+    <button type="button" className="proto-readtick" aria-label={label} data-tip={label} onClick={e => { e.stopPropagation(); markUnread(id); }}>
+      <Tick />
+    </button>
+  );
+}
+
+/** Previous and Next in the gist panel's bar, before its close button. The
+ *  real GistPanel has no slot for this; the build adds one (an optional prop). */
+function PanelNav({ sel, select }) {
+  const [box, setBox] = React.useState(null);
+  React.useLayoutEffect(() => {
+    const bar = document.querySelector(".gist-panel-bar");
+    if (!bar) return;
+    const el = document.createElement("div");
+    el.className = "proto-panelnav";
+    bar.insertBefore(el, bar.lastElementChild);
+    setBox(el);
+    return () => el.remove();
+  }, []);
+  if (!box) return null;
+  return createPortal(
+    <>
+      <span className="proto-panelnav-pos">{t("web.pos", { n: sel + 1, total: ITEMS.length })}</span>
+      <button type="button" className="ldg-iconbtn" aria-label={t("web.prev")} data-tip={t("web.prev") + " (k)"} disabled={sel === 0} onClick={() => select(sel - 1)}><Chevron dir="up" /></button>
+      <button type="button" className="ldg-iconbtn" aria-label={t("web.next.label")} data-tip={t("web.next.label") + " (j)"} disabled={sel === ITEMS.length - 1} onClick={() => select(sel + 1)}><Chevron dir="down" /></button>
+    </>, box);
+}
+
+/** The panel's opening width: wider than Ledger's 460 default, and on a big
+ *  screen whatever the 760px column leaves, up to the 760px ceiling. */
+const panelStart = () => Math.max(560, Math.min(760, innerWidth - 250 - 760 - 48));
+
 // ---------- desktop ----------
 
-function Desktop({ opts, theme, setTheme, read, markRead, saves, toggleSave, user, setUser }) {
+function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, toggleSave, user, setUser }) {
   const [sel, setSel] = React.useState(() => Math.max(0, HASH.fresh === "1" ? 0 : firstUnread(read)));
   const [panel, setPanel] = React.useState(HASH.closed !== "1");
   const [mode, setMode] = React.useState("ranked");
   const [layout, setLayout] = React.useState("grid");
-  const [width, setWidth] = React.useState(460);
+  const [width, setWidth] = React.useState(panelStart);
   const [note, , capture] = useNote();
   const item = ITEMS[sel];
   const gist = GISTS[item.id];
@@ -223,7 +263,7 @@ function Desktop({ opts, theme, setTheme, read, markRead, saves, toggleSave, use
     return (
       <div key={i.id} data-item={i.id} className={"proto-item" + (read[i.id] ? " is-read" : "") + (panel && isSel ? " is-sel" : "")}>
         <Card {...props} />
-        {read[i.id] && opts.read === "2" && <span className="proto-readmark"><Tick /> {t("web.read")}</span>}
+        {read[i.id] && <ReadMark opts={opts} id={i.id} markUnread={markUnread} />}
       </div>
     );
   };
@@ -264,6 +304,7 @@ function Desktop({ opts, theme, setTheme, read, markRead, saves, toggleSave, use
       </main>
       {panel && gist && (
         <GistPanel gist={gist} pageHref={"#gist"} width={width} onWidthChange={setWidth} openerKey={item.id} onClose={() => { markRead(item.id); setPanel(false); }}>
+          <PanelNav sel={sel} select={select} />
           <GistView gist={gist} as="panel" actions={actions} />
         </GistPanel>
       )}
@@ -316,7 +357,7 @@ function Short({ item, pts, lede }) {
   );
 }
 
-function Phone({ opts, theme, read, markRead, saves, toggleSave }) {
+function Phone({ opts, theme, read, markRead, markUnread, saves, toggleSave }) {
   const [screen, setScreen] = React.useState(HASH.screen || "reader");
   const [cur, setCur] = React.useState(() => Math.max(0, HASH.fresh === "1" ? 0 : firstUnread(read)));
   const [sheet, setSheet] = React.useState(null);
@@ -360,7 +401,7 @@ function Phone({ opts, theme, read, markRead, saves, toggleSave }) {
             <div key={i.id} className={"proto-item" + (read[i.id] ? " is-read" : "")}>
               <ListRow item={i} saved={saves.includes(i.id)} onToggleSave={() => toggleSave(i.id)} starPos="visual"
                 gistHref="#gist" onOpenGist={() => go(n)} />
-              {read[i.id] && opts.read === "2" && <span className="proto-readmark"><Tick /> {t("web.read")}</span>}
+              {read[i.id] && <ReadMark opts={opts} id={i.id} markUnread={markUnread} />}
             </div>))}</RowList>
         </div>
         {tabs}
@@ -404,12 +445,13 @@ function Phone({ opts, theme, read, markRead, saves, toggleSave }) {
 function ExtIcon({ size = 18 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="7" fill="#285ed1" /><path d="M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z" fill="#fff" />
+      <rect x="6" y="6" width="24" height="24" rx="7" fill="#ff7a00" /><rect x="2" y="2" width="24" height="24" rx="7" fill="#fff" />
+      <rect x="3.5" y="3.5" width="21" height="21" rx="5.5" fill="#285ed1" /><path transform="translate(3.5 3.5) scale(.656)" d="M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z" fill="#fff" />
     </svg>
   );
 }
 
-function Popup({ opts, theme, setTheme, startAt, read, markRead, saves, toggleSave, user, setUser }) {
+function Popup({ opts, theme, setTheme, startAt, read, markRead, markUnread, saves, toggleSave, user, setUser }) {
   const [at, setAt] = React.useState(startAt);
   const [list, setList] = React.useState(startAt < 0);
   const [more, setMore] = React.useState(false);
@@ -465,7 +507,7 @@ function Popup({ opts, theme, setTheme, startAt, read, markRead, saves, toggleSa
           <div key={i.id} className={"proto-item" + (read[i.id] ? " is-read" : "")}>
             <ListRow item={i} stacked saved={saves.includes(i.id)} onToggleSave={() => toggleSave(i.id)} starPos="visual"
               {...(GISTS[i.id] ? { gistHref: "#gist", onOpenGist: () => show(n) } : {})} />
-            {read[i.id] && opts.read === "2" && <span className="proto-readmark"><Tick /> {t("web.read")}</span>}
+            {read[i.id] && <ReadMark opts={opts} id={i.id} markUnread={markUnread} />}
           </div>))}</RowList>
       </div>
       <PopupFooter meta={t("pop.foot.meta", { date: DATE.short, count: ITEMS.length })}>{site}</PopupFooter>
@@ -483,7 +525,7 @@ function pickNext(opts, read, last) {
   return IDX[(after || unread[0]).id];
 }
 
-function Extension({ opts, theme, setTheme, read, markRead, saves, toggleSave, user, setUser }) {
+function Extension({ opts, theme, setTheme, read, markRead, markUnread, saves, toggleSave, user, setUser }) {
   const [open, setOpen] = React.useState(true);
   const [opens, setOpens] = React.useState(1);
   const last = React.useRef(-1);
@@ -510,7 +552,7 @@ function Extension({ opts, theme, setTheme, read, markRead, saves, toggleSave, u
       {open && (
         <div className="proto-popup-anchor">
           <Frame theme={theme} className="proto-popup-frame" title="aiBytes_ popup">
-            <Popup key={opens} opts={opts} theme={theme} setTheme={setTheme} startAt={startAt} read={read} markRead={markRead} saves={saves} toggleSave={toggleSave} user={user} setUser={setUser} />
+            <Popup key={opens} opts={opts} theme={theme} setTheme={setTheme} startAt={startAt} read={read} markRead={markRead} markUnread={markUnread} saves={saves} toggleSave={toggleSave} user={user} setUser={setUser} />
           </Frame>
         </div>
       )}
@@ -532,13 +574,14 @@ function Proto() {
     if (HASH.readn) return Object.fromEntries(ITEMS.slice(0, +HASH.readn).map(i => [i.id, 1]));
     if (HASH.fresh === "1") return {}; try { return JSON.parse(localStorage.getItem(READ_KEY)) || {}; } catch { return {}; } });
   const markRead = id => setRead(r => { if (r[id]) return r; const next = { ...r, [id]: Date.now() }; try { localStorage.setItem(READ_KEY, JSON.stringify(next)); } catch {} return next; });
+  const markUnread = id => setRead(r => { const next = { ...r }; delete next[id]; try { localStorage.setItem(READ_KEY, JSON.stringify(next)); } catch {} return next; });
   const resetRead = () => { setRead({}); try { localStorage.removeItem(READ_KEY); } catch {} };
   const [drafts, setDraftsState] = React.useState(() => { try { return JSON.parse(localStorage.getItem(DRAFTS_KEY)) || {}; } catch { return {}; } });
   const setDrafts = d => { setDraftsState(d); try { localStorage.setItem(DRAFTS_KEY, JSON.stringify(d)); } catch {} };
   COPY.setDrafts(drafts);
   React.useEffect(() => { document.documentElement.setAttribute("data-theme", theme); }, [theme]);
   const [resetKey, setResetKey] = React.useState(0);
-  const shared = { opts, theme, setTheme, read, markRead, saves, toggleSave, user, setUser };
+  const shared = { opts, theme, setTheme, read, markRead, markUnread, saves, toggleSave, user, setUser };
 
   return (
     <div className={"proto-root proto-view-" + view} data-theme={theme}>
