@@ -1582,3 +1582,17 @@ actor:
 
 Merged 9 Dec 2026: #90 (docs), then #91 (A read-history), #93 (B Ledger), #92 (C brand icon). Next: D, E, F from main.
 <!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_378ea3b3
+kind: comment
+occurred_at: 2026-12-09T14:39:14.020Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+3.4 in part: the publisher checked the new favicon in a browser tab on aibytes.io and the unpacked extension's toolbar icon (S2) in Chrome; both look right. Still to check: the phone home-screen bookmark (apple-touch icon), and dark mode.
+<!-- /longclaw:event -->
