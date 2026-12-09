@@ -83,3 +83,10 @@ test('the wordmark leads with the raised icon in place of the ⚡', () => {
     assert.match(html, /aiBytes<em>_<\/em>/);
   }
 });
+
+test('BrandIcon.jsx exports the helpers its .d.ts declares', async () => {
+  const mod = await load('./BrandIcon.jsx');
+  assert.equal(typeof mod.brandIconSvg, 'function');
+  assert.equal(mod.brandIconSvg({ size: 16 }), brandIconSvg({ size: 16 }));
+  assert.equal(mod.brandIconVariant(16), brandIconVariant(16));
+});

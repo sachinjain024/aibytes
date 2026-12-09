@@ -89,7 +89,7 @@ against the rules, and the code is unchanged apart from import paths.
 ## T3 [3.3]: Ledger's `ExtensionIcon` and the Chrome PNGs
 
 **Description:** Add `components/extension/ExtensionIcon` (`.jsx`, `.d.ts`,
-`.prompt.md` and a test). `scripts/extension-icons.mjs` renders
+`.prompt.md` and a test). `scripts/extension-icons.mjs` (now `scripts/brand-icons.mjs`, AIB-173i) renders
 `apps/web/public/favicon.svg` with headless Chrome to
 `assets/extension/icon-{16,32,48,128}.png`, which are committed.
 
@@ -99,7 +99,7 @@ against the rules, and the code is unchanged apart from import paths.
 
 **Verification:** (A), and view the PNGs at 1× and 2×.
 
-**Dependencies:** None. **Files:** `packages/design-system/components/extension/ExtensionIcon.*`, `scripts/extension-icons.mjs`, `assets/extension/*.png`. **Scope:** S
+**Dependencies:** None. **Files:** `packages/design-system/components/extension/ExtensionIcon.*`, `scripts/brand-icons.mjs` (was `extension-icons.mjs`), `assets/extension/*.png`. **Scope:** S
 
 **Done 22 Nov 2026.** `ExtensionIcon.test.js`: seven tests. The markup
 (`aria-hidden` without a title, a named image with one, the favicon's tile, bolt

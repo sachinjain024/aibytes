@@ -78,6 +78,7 @@ title (B1). `GistView` is used unchanged inside the popup.
 `assets/extension/icon-16.png`, `-32`, `-48`, `-128`: the favicon rasterised,
 transparent outside the tile. Chrome takes no SVG for `action` icons, and the
 store needs the 128px PNG. Generated once by `scripts/extension-icons.mjs`
+(since AIB-173i: `scripts/brand-icons.mjs`, which writes these and the favicons from `components/brand/brandIcon.js`)
 (headless Chrome screenshots of the SVG at each size, the same way the
 prototype was checked; no new dependency), and committed. The script is rerun
 only if the favicon changes.
@@ -109,7 +110,7 @@ existing dev dependency) for the tests. Nothing new.
 npm test -w @aibytes/design-system          # node --test: components, including the new ones
 npm run preview:design-system               # then open http://localhost:4300/ui_kits/aibytes-app/
 python3 -m unittest tests.test_design_system -v   # dark/light blocks, focus ring, kit pages
-node packages/design-system/scripts/extension-icons.mjs   # regenerate the PNGs (only if the favicon changes)
+node packages/design-system/scripts/brand-icons.mjs   # regenerate the favicons and PNGs (only if components/brand/brandIcon.js changes; AIB-173i)
 ```
 
 ## Project structure
@@ -123,7 +124,7 @@ packages/design-system/
   components/forms/Button.*         + size
   components/components.css         the new classes (ldg-popup-*, ldg-onb-*, ldg-promo)
   assets/extension/icon-{16,32,48,128}.png
-  scripts/extension-icons.mjs
+  scripts/brand-icons.mjs           (was extension-icons.mjs; AIB-173i)
   ui_kits/aibytes-app/19-21-*.html, App.jsx, README.md
   guidelines/extending-ledger.md, readme.md
 ```

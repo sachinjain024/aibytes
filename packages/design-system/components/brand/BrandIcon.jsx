@@ -4,6 +4,10 @@
 import React from "react";
 import { BRAND_ICON_SHAPES, brandIconVariant } from "./brandIcon.js";
 
+// Re-exported so BrandIcon.d.ts can declare them here (a brandIcon.d.ts would
+// clash with BrandIcon.d.ts on a case-insensitive file system).
+export { brandIconSvg, brandIconVariant } from "./brandIcon.js";
+
 export function BrandIcon({ size = 32, variant, title, className = "", style }) {
   const shapes = BRAND_ICON_SHAPES[variant || brandIconVariant(size)];
   const label = title ? { role: "img", "aria-label": title } : { "aria-hidden": "true" };

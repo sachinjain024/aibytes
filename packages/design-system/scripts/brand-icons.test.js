@@ -4,16 +4,17 @@
 // temp dir when Chrome is installed (it rasterises with headless Chrome).
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { mkdtemp, rm } from 'node:fs/promises';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { inflateSync } from 'node:zlib';
 import { brandIconSvg } from '../components/brand/brandIcon.js';
 
-const ROOT = new URL('../../../', import.meta.url).pathname;
-const SCRIPT = new URL('./brand-icons.mjs', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('../../../', import.meta.url));
+const SCRIPT = fileURLToPath(new URL('./brand-icons.mjs', import.meta.url));
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const WEB = join(ROOT, 'apps/web/public');
 const EXT = join(ROOT, 'packages/design-system/assets/extension');
@@ -83,7 +84,46 @@ test('the script writes every file at its size from the one source', { skip: !ex
     // Deterministic: a second run writes the same bytes.
     execFileSync(process.execPath, [SCRIPT, '--out', out], { stdio: 'pipe', timeout: 60000 });
     files.forEach((f, i) => assert.ok(readFileSync(join(out, f)).equals(first[i]), `${f} is the same on a second run`));
+    // And the same as the committed files, so they cannot have drifted from brandIcon.js.
+    // (A different Chrome version may rasterise differently; then rerun the script and commit.)
+    const committed = { web: WEB, extension: EXT };
+    files.forEach((f, i) => {
+      const [dir, name] = f.split('/');
+      assert.ok(readFileSync(join(committed[dir], name)).equals(first[i]), `${f} matches the committed file; rerun brand-icons.mjs`);
+    });
   } finally {
     await rm(out, { recursive: true, force: true });
   }
+});
+
+/** Runs the script with CHROME pointed at a browser that cannot start, into temp dirs; returns its result and any profile it left. */
+async function runWithBrokenChrome(chrome) {
+  const tmp = await mkdtemp(join(tmpdir(), 'aibytes-brand-icons-test-'));
+  try {
+    const result = spawnSync(process.execPath, [SCRIPT, '--out', join(tmp, 'out')], {
+      env: { ...process.env, CHROME: chrome, TMPDIR: tmp }, encoding: 'utf8', timeout: 30000,
+    });
+    const leftovers = readdirSync(tmp).filter((f) => f.startsWith('aibytes-brand-icons-'));
+    return { ...result, leftovers };
+  } finally {
+    await rm(tmp, { recursive: true, force: true });
+  }
+}
+
+test('with no Chrome at CHROME it exits non-zero, says to set CHROME, and leaves no profile', async () => {
+  const run = await runWithBrokenChrome('/nonexistent/chrome');
+  assert.equal(run.error, undefined, 'the script finishes (no hang)');
+  assert.notEqual(run.status, 0);
+  assert.notEqual(run.status, 13, 'not an unsettled top-level await');
+  assert.match(run.stderr, /Is Chrome at \/nonexistent\/chrome\? Set CHROME\./);
+  assert.deepEqual(run.leftovers, [], 'the temp profile is removed');
+});
+
+test('when Chrome exits at once it exits non-zero, says to set CHROME, and leaves no profile', { skip: !existsSync('/usr/bin/false') && 'no /usr/bin/false' }, async () => {
+  const run = await runWithBrokenChrome('/usr/bin/false');
+  assert.equal(run.error, undefined, 'the script finishes (no hang)');
+  assert.notEqual(run.status, 0);
+  assert.notEqual(run.status, 13, 'not an unsettled top-level await');
+  assert.match(run.stderr, /Is Chrome at \/usr\/bin\/false\? Set CHROME\./);
+  assert.deepEqual(run.leftovers, [], 'the temp profile is removed');
 });

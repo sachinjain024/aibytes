@@ -15,13 +15,14 @@
 // dependency. CHROME overrides the browser's path. The files are committed;
 // rerun this only when brandIcon.js changes.
 import { spawn } from "node:child_process";
-import { mkdtemp, rm, writeFile, mkdir } from "node:fs/promises";
+import { mkdtemp, readFile, rm, writeFile, mkdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { brandIconSvg } from "../components/brand/brandIcon.js";
 
-const ROOT = new URL("../../../", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("../../../", import.meta.url));
 const { values: args } = parseArgs({ options: { out: { type: "string" } } });
 const WEB = args.out ? join(args.out, "web") : join(ROOT, "apps/web/public");
 const EXT = args.out ? join(args.out, "extension") : join(ROOT, "packages/design-system/assets/extension");
@@ -53,14 +54,17 @@ function icoFrom(frames) {
 }
 
 const profile = await mkdtemp(join(tmpdir(), "aibytes-brand-icons-"));
-const port = 9400 + Math.floor(Math.random() * 400);
-const chrome = spawn(CHROME, [
-  "--headless=new", `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
-  "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--force-device-scale-factor=1", "about:blank",
-], { stdio: "ignore" });
-
+let chrome;
+let exited = Promise.resolve();
 try {
-  const raster = await rasteriser(port);
+  // Port 0: Chrome picks a free port and writes it to <profile>/DevToolsActivePort.
+  chrome = spawn(CHROME, [
+    "--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`,
+    "--no-first-run", "--no-default-browser-check", "--hide-scrollbars", "--force-device-scale-factor=1", "about:blank",
+  ], { stdio: "ignore" });
+  // Settles once Chrome is gone: it exited, or it never started (spawn's "error", e.g. ENOENT).
+  exited = new Promise((resolve) => { chrome.once("exit", resolve); chrome.once("error", resolve); });
+  const raster = await rasteriser(chrome, exited);
   await mkdir(WEB, { recursive: true });
   await mkdir(EXT, { recursive: true });
   const wrote = async (file, data) => { await writeFile(file, data); console.log(`wrote ${file.replace(ROOT, "")} (${data.length} bytes)`); };
@@ -72,19 +76,26 @@ try {
   await wrote(join(WEB, "apple-touch-icon.png"), await raster(appleTouchSvg(), 180));
   for (const size of [16, 32, 48, 128]) await wrote(join(EXT, `icon-${size}.png`), await raster(brandIconSvg({ size }), size));
   raster.close();
+} catch (error) {
+  console.error(`brand-icons: ${error.message}`);
+  process.exitCode = 1;
 } finally {
   // Chrome keeps writing its profile until it exits, so wait before removing it.
-  const exited = new Promise((resolve) => chrome.once("exit", resolve));
-  chrome.kill();
+  // If it already exited (or never started), `exited` has settled and this does not wait.
+  if (chrome && chrome.exitCode === null && chrome.signalCode === null) chrome.kill();
   await exited;
   await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
 }
 
 /** Attaches to Chrome's first page; returns raster(svg, size) → PNG bytes, transparent where the SVG is. */
-async function rasteriser(port) {
+async function rasteriser(chrome, exited) {
+  const notUp = () => new Error(`Chrome's DevTools endpoint did not come up. Is Chrome at ${CHROME}? Set CHROME.`);
+  let gone = false;
+  exited.then(() => { gone = true; });
   let ws;
-  for (let attempt = 0; attempt < 50 && !ws; attempt++) {
+  for (let attempt = 0; attempt < 50 && !ws && !gone; attempt++) {
     try {
+      const port = (await readFile(join(profile, "DevToolsActivePort"), "utf8")).split("\n")[0];
       const pages = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
       const page = pages.find((p) => p.type === "page");
       if (page) {
@@ -94,28 +105,35 @@ async function rasteriser(port) {
     } catch { ws = undefined; }
     if (!ws) await new Promise((r) => setTimeout(r, 200));
   }
-  if (!ws) throw new Error(`Chrome's DevTools endpoint did not come up on port ${port}. Is Chrome at ${CHROME}? Set CHROME.`);
+  if (!ws) throw notUp();
   let id = 0;
   const pending = new Map();
+  const waiting = new Map(); // event method → resolve
   ws.addEventListener("message", (event) => {
     const msg = JSON.parse(event.data);
     if (msg.id && pending.has(msg.id)) {
       const { resolve, reject } = pending.get(msg.id);
       pending.delete(msg.id);
       msg.error ? reject(new Error(msg.error.message)) : resolve(msg.result);
+    } else if (msg.method && waiting.has(msg.method)) {
+      waiting.get(msg.method)();
+      waiting.delete(msg.method);
     }
   });
   const send = (method, params = {}) => new Promise((resolve, reject) => {
     pending.set(++id, { resolve, reject });
     ws.send(JSON.stringify({ id, method, params }));
   });
+  const next = (method) => new Promise((resolve) => waiting.set(method, resolve));
+  await send("Page.enable");
   await send("Emulation.setDefaultBackgroundColorOverride", { color: { r: 0, g: 0, b: 0, a: 0 } });
 
   const raster = async (svg, size) => {
     // The SVG at its exact pixel size in the top-left corner, nothing else on the page.
     const html = `<!doctype html><html><head><style>html,body{margin:0;background:transparent}svg{display:block;width:${size}px;height:${size}px}</style></head><body>${svg}</body></html>`;
+    const loaded = next("Page.loadEventFired");
     await send("Page.navigate", { url: "data:text/html;base64," + Buffer.from(html).toString("base64") });
-    await new Promise((r) => setTimeout(r, 300));
+    await loaded;
     const { data } = await send("Page.captureScreenshot", {
       format: "png", captureBeyondViewport: false, clip: { x: 0, y: 0, width: size, height: size, scale: 1 },
     });

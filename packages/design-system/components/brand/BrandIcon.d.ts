@@ -11,6 +11,6 @@ export interface BrandIconProps {
 }
 export declare function BrandIcon(props: BrandIconProps): JSX.Element;
 
-/** The same icon as a standalone SVG file's text (components/brand/brandIcon.js), for favicons and PNGs. */
+/** The same icon as a standalone SVG file's text, for favicons and PNGs. Defined in brandIcon.js; BrandIcon.jsx re-exports both helpers. */
 export declare function brandIconSvg(options: { size: number; variant?: "raised" | "small" }): string;
 export declare function brandIconVariant(size: number): "raised" | "small";
