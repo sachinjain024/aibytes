@@ -152,11 +152,23 @@ const gist = { schema_version: 1, slug: "ph-chatcut", kind: "launch", source: "p
   created_at: asOf, updated_at: asOf };
 function Demo() {
   const [width, setWidth] = React.useState(460);
+  const [n, setN] = React.useState(4);
   return <>
-    <L.GistPanel gist={gist} pageHref="#" width={width} onWidthChange={setWidth} onClose={noop}>
+    <L.GistPanel gist={gist} pageHref="#" width={width} onWidthChange={setWidth} onClose={noop} autoFocus={false}
+      nav={<L.GistNav n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />}>
       <L.GistView gist={gist} as="panel" />
     </L.GistPanel>
-    <Label>Fixed to the right edge: drag its left edge, or focus it and use the arrow keys. Escape closes it. Width: {width}px.</Label>
+    <Label>Fixed to the right edge: drag its left edge, or focus it and use the arrow keys. Escape closes it. The bar's nav (GistNav) sits between the page link and the close button. Width: {width}px.</Label>
+  </>;
+}
+render(<Demo />);` },
+
+  GistNav: { group: "Content", height: 120, width: 520, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(1);
+  return <>
+    <div className="pv-row"><L.GistNav n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} /><L.GistNav n={33} total={33} onPrev={noop} onNext={noop} /></div>
+    <Label>The position and up and down, for GistPanel's nav. Up is disabled on the first item, down on the last.</Label>
   </>;
 }
 render(<Demo />);` },

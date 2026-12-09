@@ -54,6 +54,22 @@ export function nextOpener(current, active, panelEl, body) {
   return active;
 }
 
+/**
+ * On mount: with autoFocus, focus moves into the panel and the element that
+ * had it is the opener to return to; without, focus stays put and there is no
+ * opener (the panel opened by itself, not from a card).
+ */
+export function enterPanel(autoFocus, active, panelEl) {
+  if (!autoFocus) return null;
+  panelEl.focus();
+  return active;
+}
+
+/** On close: focus goes back to the opener, if there is one still on the page. */
+export function leavePanel(opener) {
+  if (opener && opener.isConnected) opener.focus();
+}
+
 /** The effect dependencies for retaking the opener: the gist AND the card that opened it, so a second card of the same gist counts. */
 export function openerKeys(slug, openerKey) {
   return [slug, openerKey ?? null];

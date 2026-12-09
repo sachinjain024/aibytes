@@ -6,7 +6,7 @@ import Module from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { build } from 'esbuild';
-import { PANEL, clampWidth, closeOnEscape, isNarrow, nextOpener, openerKeys, panelMax, widthForKey } from './gistPanel.js';
+import { PANEL, clampWidth, closeOnEscape, enterPanel, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from './gistPanel.js';
 
 const result = await build({entryPoints:[new URL('./GistPanel.jsx',import.meta.url).pathname],
   bundle:true,platform:'node',format:'cjs',external:['react'],write:false});
@@ -101,4 +101,35 @@ test('the opener is retaken when another card opens the same gist, not only when
 test('the panel retakes its opener on the card as well as the gist (a guard: effects cannot run in these tests)', () => {
   const source = readFileSync(new URL('./GistPanel.jsx', import.meta.url), 'utf8');
   assert.match(source, /nextOpener\([^)]*\);\s*\}, openerKeys\(gist\.slug, openerKey\)\);/);
+});
+
+// AIB-173i: the nav slot in the bar, and opening without taking focus.
+test('nav renders in the bar after the page link and before the close button', () => {
+  const html = render({ nav: React.createElement('span', { className: 'nav-probe' }, '4 of 33') });
+  const bar = html.slice(html.indexOf('gist-panel-bar'), html.indexOf('gist-panel-scroll'));
+  assert.ok(bar.indexOf('gist-url') < bar.indexOf('nav-probe'), 'after the link');
+  assert.ok(bar.indexOf('nav-probe') < bar.indexOf('Close the gist'), 'before ×');
+  assert.doesNotMatch(render({}), /nav-probe/);
+});
+test('autoFocus (the default) moves focus into the panel and remembers the opener; false leaves focus where it is', () => {
+  const calls = [];
+  const panelEl = { focus: () => calls.push('panel') };
+  const card = { id: 'card' };
+  assert.equal(enterPanel(true, card, panelEl), card);
+  assert.deepEqual(calls, ['panel']);
+  assert.equal(enterPanel(false, card, panelEl), null, 'no opener to return to');
+  assert.deepEqual(calls, ['panel'], 'focus not moved');
+});
+test('closing returns focus only to an opener still on the page', () => {
+  const calls = [];
+  leavePanel({ isConnected: true, focus: () => calls.push('back') });
+  leavePanel({ isConnected: false, focus: () => calls.push('gone') });
+  leavePanel(null);
+  assert.deepEqual(calls, ['back']);
+});
+test('the panel goes through enterPanel with its autoFocus prop, and only tracks an opener when it took one', () => {
+  const source = readFileSync(new URL('./GistPanel.jsx', import.meta.url), 'utf8');
+  assert.match(source, /autoFocus = true/);
+  assert.match(source, /enterPanel\(autoFocus, document\.activeElement, panel\.current\)/);
+  assert.match(source, /leavePanel\(opener\.current\)/);
 });

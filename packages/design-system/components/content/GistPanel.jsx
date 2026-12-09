@@ -1,6 +1,6 @@
 import React from "react";
 import { Out } from "./gistIcons.jsx";
-import { PANEL, clampWidth, closeOnEscape, isNarrow, nextOpener, openerKeys, panelMax, widthForKey } from "./gistPanel.js";
+import { PANEL, clampWidth, closeOnEscape, enterPanel, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from "./gistPanel.js";
 
 // The panel beside the feed (and, on a phone, a full-screen sheet). It holds
 // the width, the focus and the keys; what goes in it is the caller's, usually a
@@ -48,7 +48,7 @@ function ResizeEdge({ width, viewport, onResize }) {
       onDoubleClick={() => onResize(PANEL.def)} />);
 }
 
-export function GistPanel({ gist, pageHref, onClose, width = PANEL.def, onWidthChange, openerKey, children }) {
+export function GistPanel({ gist, pageHref, onClose, width = PANEL.def, onWidthChange, openerKey, nav, autoFocus = true, children }) {
   const viewport = useViewportWidth();
   const narrow = isNarrow(viewport);
   const [held, setHeld] = React.useState(width);
@@ -65,20 +65,20 @@ export function GistPanel({ gist, pageHref, onClose, width = PANEL.def, onWidthC
 
   // Focus moves in on open and back to the card that opened it on close; Escape closes.
   // The opener is the card last clicked, so switching from one card to another
-  // and closing returns to the second.
+  // and closing returns to the second. With autoFocus={false} (the panel opened
+  // by itself) focus stays where it is and there is no opener to return to.
   const opener = React.useRef(null);
   React.useEffect(() => {
-    opener.current = document.activeElement;
-    panel.current.focus();
+    opener.current = enterPanel(autoFocus, document.activeElement, panel.current);
     const onKey = (event) => closeOnEscape(event, onClose);
     document.addEventListener("keydown", onKey);
     return () => {
       document.removeEventListener("keydown", onKey);
-      const el = opener.current;
-      if (el && el.isConnected) el.focus();
+      leavePanel(opener.current);
     };
   }, []);
   React.useEffect(() => {
+    if (!autoFocus) return;
     opener.current = nextOpener(opener.current, document.activeElement, panel.current, document.body);
   }, openerKeys(gist.slug, openerKey));
 
@@ -100,6 +100,7 @@ export function GistPanel({ gist, pageHref, onClose, width = PANEL.def, onWidthC
       {!narrow && <ResizeEdge width={shown} viewport={viewport} onResize={resize} />}
       <div className="gist-panel-bar">
         <a className="gist-url" href={pageHref} title="Open the gist as its own page">aibytes.io/gists/{gist.slug}<Out /></a>
+        {nav}
         <button type="button" className="ldg-iconbtn" aria-label="Close the gist" onClick={onClose}>
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" strokeWidth="1.5"/></svg>
         </button>
