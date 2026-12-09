@@ -59,6 +59,8 @@ If ProductHunt credentials are unavailable, run only the public sources:
 python3 .claude/skills/fetch-weekly-items/scripts/fetch_weekly_items.py --skip producthunt
 ```
 
+`--skip` is repeatable and takes `producthunt`, `hackernews`, `techcrunch` or `github`.
+
 ## Data
 
 Snapshots land under `newsletter/data/<year>/<month>/weeks/week-<NN>/`, one
