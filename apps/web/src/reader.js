@@ -100,6 +100,38 @@ export function readerTimer({ onRead, now, ms } = {}) {
   };
 }
 
+/**
+ * The item the observer's report makes current, or null to keep the current
+ * one. Until the reader's own first touch, wheel, key, focus or button the start item
+ * is pinned: a slide drifting across the line because gists above it loaded
+ * is not a move, so it never becomes current, counts, or reaches the URL.
+ */
+export function observedCurrent({ current, interacted }, seen) {
+  return interacted && seen !== current ? seen : null;
+}
+
+/**
+ * How far to move the scroller so the slide at `currentIndex` stays where it
+ * is when slides change size: the growth (`delta`, px) of the slides above it.
+ * The reader does its own scroll anchoring, since iOS Safari has none.
+ */
+export function anchorShift(changes, currentIndex) {
+  return changes.reduce((sum, { index, delta }) => (index < currentIndex ? sum + delta : sum), 0);
+}
+
+/**
+ * The gist slugs to load around index `at` (the end screen is
+ * `sequence.length`): the item itself, then the two after and the two before
+ * it, nearest first and below before above, since a slide growing below the
+ * one on screen never moves it. Items without a gist are skipped.
+ */
+export function gistWindow(sequence, at, reach = 2) {
+  if (at < 0) return [];
+  const order = [at];
+  for (let step = 1; step <= reach; step += 1) order.push(at + step, at - step);
+  return order.map((i) => sequence[i]).filter((item) => item && item.gist).map((item) => item.gist);
+}
+
 /** The end screen's "{read} of {total} read." over the sequence. */
 export function endCounts(sequence, isRead) {
   return { read: sequence.filter((item) => isRead(item)).length, total: sequence.length };

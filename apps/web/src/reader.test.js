@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { endCounts, keepReader, planAll, planRead, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
+import { anchorShift, endCounts, gistWindow, keepReader, observedCurrent, planAll, planRead, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
 
 // AIB-173i module 5, app-phone-reader: docs/specs/AIB-173i-app-phone-reader.md
 
@@ -104,6 +104,33 @@ test("back to the reader pops the All items entry when this page pushed it, so B
 test("back to the reader replaces the URL when All items was a link or a reload", () => {
   assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&tab=all" }, "b"), { to: "/?c=news&item=b", replace: true });
   assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&item=a&tab=all" }, null), { to: "/?c=news&item=a", replace: true });
+});
+
+// Late-loading gists must not move the reader off its start (review finding 2).
+test("until the reader's first own interaction, the observer never changes the current item", () => {
+  assert.equal(observedCurrent({ current: "c", interacted: false }, "a"), null);
+  assert.equal(observedCurrent({ current: "c", interacted: false }, "end"), null);
+});
+
+test("after it, a slide reaching the line becomes current; the same slide is no change", () => {
+  assert.equal(observedCurrent({ current: "c", interacted: true }, "b"), "b");
+  assert.equal(observedCurrent({ current: "c", interacted: true }, "c"), null);
+});
+
+test("growth above the current slide is added to the scroll, so it stays put; growth at or below it is not", () => {
+  const changes = [{ index: 0, delta: 300 }, { index: 1, delta: -40 }, { index: 2, delta: 900 }, { index: 3, delta: 50 }];
+  assert.equal(anchorShift(changes, 2), 260);
+  assert.equal(anchorShift(changes, 0), 0);
+  assert.equal(anchorShift([], 5), 0);
+});
+
+test("gists load for the item on screen and two either side, nearest first and below first, items without a gist skipped", () => {
+  const seq = ["a", "b", null, "d", "e", "f", "g"].map((gist, i) => ({ id: "i" + i, ...(gist ? { gist } : {}) }));
+  assert.deepEqual(gistWindow(seq, 3), ["d", "e", "f", "b"], "below before above: a load below never moves the slide on screen");
+  assert.deepEqual(gistWindow(seq, 0), ["a", "b"]);
+  assert.deepEqual(gistWindow(seq, 6), ["g", "f", "e"]);
+  assert.deepEqual(gistWindow(seq, 7), ["g", "f"], "the end screen: the last items");
+  assert.deepEqual(gistWindow(seq, -1), []);
 });
 
 // The no-flash guard (T5.4): index.html's head script marks only a daily

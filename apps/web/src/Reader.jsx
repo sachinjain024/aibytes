@@ -12,7 +12,7 @@ import { editionHeading } from "./feedSnapshot.js";
 import { parseFilters } from "./filters.js";
 import { useMedia, useSaves } from "./hooks.js";
 import { gistUrl, tabParam } from "./route.js";
-import { endCounts, planAll, planRead, READER_MEDIA, readerSequence, readerTimer, startItem, withItem } from "./reader.js";
+import { anchorShift, endCounts, gistWindow, observedCurrent, planAll, planRead, READER_MEDIA, readerSequence, readerTimer, startItem, withItem } from "./reader.js";
 import { READER_TEXT } from "./siteText.js";
 import "./reader.css";
 
@@ -70,34 +70,40 @@ export function useReaderTimer() {
   return timer.current;
 }
 
-// The gist files the slides show, loaded around the item on screen first, then
-// the rest, a few at a time, so the scroller's heights settle early. A gist
-// that fails to load leaves its slide on the summary.
+// The gist files the slides show: only the item on screen and two either side
+// (reader.js gistWindow), the window moving with the reader. Each window lands
+// in one state update, and a slide whose props did not change does not render
+// again. A gist that fails to load leaves its slide on the summary.
 const gistFile = (slug) => fetch(new URL(`gists/${slug}.json`, CONTENT_URL))
   .then((res) => (res.ok ? res.json() : null))
+  .then((gist) => (gist && gist.slug === slug ? gist : null))
   .catch(() => null);
 
 function useGists(sequence, at) {
   const [gists, setGists] = React.useState({});
   const asked = React.useRef(new Set());
-  const load = React.useCallback((slugs) => Promise.all(slugs.filter((slug) => !asked.current.has(slug)).map((slug) => {
-    asked.current.add(slug);
-    return gistFile(slug).then((gist) => {
-      if (gist && gist.slug === slug) setGists((all) => ({ ...all, [slug]: gist }));
-    });
-  })), []);
   React.useEffect(() => {
-    if (at < 0) return undefined;
-    const near = sequence.slice(Math.max(0, at - 1), at + 3).map((item) => item.gist).filter(Boolean);
-    let live = true;
-    load(near).then(async () => {
-      const rest = sequence.map((item) => item.gist).filter(Boolean);
-      for (let i = 0; live && i < rest.length; i += 4) await load(rest.slice(i, i + 4));
+    const slugs = gistWindow(sequence, at).filter((slug) => !asked.current.has(slug));
+    if (!slugs.length) return;
+    slugs.forEach((slug) => asked.current.add(slug));
+    // No cleanup: a window that lands after the reader moved on is still worth keeping.
+    Promise.all(slugs.map(gistFile)).then((loaded) => {
+      const got = Object.fromEntries(loaded.filter(Boolean).map((gist) => [gist.slug, gist]));
+      if (Object.keys(got).length) setGists((all) => ({ ...all, ...got }));
     });
-    return () => { live = false; };
-  }, [sequence, at, load]);
+  }, [sequence, at]);
   return gists;
 }
+
+// One slide. Memoised, so a gist landing for one slide, or the current item
+// changing, does not render the other thirty again.
+const Slide = React.memo(function Slide({ item, gist, saved, hint, onSave }) {
+  return (
+    <div data-slide={item.id} className="phone-reader__slide">
+      <ReaderSlide item={item} gist={gist} shareUrl={item.gist ? gistUrl(item.gist) : item.url}
+        saved={saved} onToggleSave={() => onSave(item)} hint={hint} labels={READER_TEXT.slide} />
+    </div>);
+});
 
 const END = "end";
 const here = () => ({ pathname: window.location.pathname, search: window.location.search });
@@ -227,7 +233,6 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
   const scroller = React.useRef(null);
   const at = current === END ? sequence.length : sequence.findIndex((item) => item.id === current);
   const gists = useGists(sequence, at);
-  const from = { edition_date: date };
 
   // The snapshot's guard (reader.css) lifts once the reader is on screen.
   React.useEffect(() => {
@@ -245,20 +250,74 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
     timer.open(sequence.find((item) => item.id === start.id), { counts: start.counts });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // What the listeners below need from the latest render, without re-subscribing.
+  const latest = React.useRef({ location, current });
+  latest.current = { location, current };
+  const indexOf = React.useCallback((id) => (id === END ? sequence.length : sequence.findIndex((item) => item.id === id)), [sequence]);
+
+  // The reader's own first touch, wheel, key, focus or button press. Until then the
+  // start slide is pinned (reader.js observedCurrent): gists loading above it
+  // can neither move it off screen nor make another item current.
+  const interacted = React.useRef(false);
+  const interact = React.useCallback(() => { interacted.current = true; }, []);
+  React.useEffect(() => {
+    const root = scroller.current;
+    if (!root) return undefined;
+    const events = ["touchstart", "wheel", "pointerdown", "keydown", "focusin"];
+    events.forEach((name) => root.addEventListener(name, interact, { passive: true }));
+    return () => events.forEach((name) => root.removeEventListener(name, interact));
+  }, [interact]);
+  const pinStart = React.useCallback(() => {
+    const el = slideOf(scroller.current, latest.current.current);
+    if (el) scroller.current.scrollTo({ top: el.offsetTop, behavior: "instant" });
+  }, []);
+
+  // Keep the current slide where it is when slides change size (a gist
+  // replacing a summary): pinned exactly before the first interaction, and
+  // after it moved by the growth above it (reader.js anchorShift). The browser's
+  // own anchoring is off (reader.css): iOS Safari has none, and Chrome's would
+  // add to ours.
+  React.useEffect(() => {
+    const root = scroller.current;
+    if (!root || typeof ResizeObserver !== "function") return undefined;
+    const heights = new Map();
+    const observer = new ResizeObserver((entries) => {
+      const changes = [];
+      for (const entry of entries) {
+        const el = entry.target;
+        const height = el.offsetHeight;
+        if (heights.has(el) && heights.get(el) !== height) {
+          changes.push({ index: indexOf(el.parentElement.getAttribute("data-slide")), delta: height - heights.get(el) });
+        }
+        heights.set(el, height);
+      }
+      if (!changes.length) return;
+      if (!interacted.current) { pinStart(); return; }
+      const shift = anchorShift(changes, indexOf(latest.current.current));
+      if (shift) root.scrollBy({ top: shift, behavior: "instant" });
+    });
+    root.querySelectorAll("[data-slide] > .ldg-reader-slide").forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, [indexOf, pinStart]);
+
   // Which slide is current: the one across the line 40% down the scroller, so
   // a slide is current once it fills 60% of the screen (the spec's threshold
   // 0.6, measured against the screen, not the slide: a long gist is many
-  // screens tall and never 60% visible).
-  const latest = React.useRef({ location, current });
-  latest.current = { location, current };
+  // screens tall and never 60% visible). Before the first interaction a slide
+  // reaching the line is drift, not a move: the start is pinned back.
   React.useEffect(() => {
     const root = scroller.current;
     if (!root) return undefined;
     const observer = new IntersectionObserver((entries) => {
       const hit = entries.filter((entry) => entry.isIntersecting).pop();
       if (!hit) return;
-      const id = hit.target.closest("[data-slide]").getAttribute("data-slide");
-      if (id === latest.current.current) return;
+      const seen = hit.target.closest("[data-slide]").getAttribute("data-slide");
+      const id = observedCurrent({ current: latest.current.current, interacted: interacted.current }, seen);
+      if (id === null) {
+        if (seen !== latest.current.current) pinStart();
+        return;
+      }
+      latest.current.current = id;
       setCurrent(id);
       noteMoved();
       if (id === END) { timer.leave(); return; }
@@ -267,14 +326,16 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
     }, { root, rootMargin: "-40% 0px -59% 0px", threshold: 0 });
     root.querySelectorAll("[data-slide] > .ldg-reader-slide").forEach((el) => observer.observe(el));
     return () => observer.disconnect();
-  }, [sequence, timer, navigate]);
+  }, [sequence, timer, navigate, pinStart]);
 
   const scrollTo = (index) => {
+    interact();
     const id = index >= sequence.length ? END : sequence[index] && sequence[index].id;
     const el = id && slideOf(scroller.current, id);
     // Smooth unless the reader asked for reduced motion (Ledger's .ldg-reader).
     if (el) scroller.current.scrollTo({ top: el.offsetTop });
   };
+  const onSave = React.useCallback((item) => toggle(item, { edition_date: date }), [toggle, date]);
 
   if (!sequence.length || !start) return <ReaderFrame message="No items to read.">{children}</ReaderFrame>;
 
@@ -288,12 +349,8 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
       <main id="main" className="ldg-reader" ref={scroller} tabIndex={-1}>
         <h1 className="app-sr">{heading}</h1>
         {sequence.map((item) => (
-          <div key={item.id} data-slide={item.id} className="phone-reader__slide">
-            <ReaderSlide item={item} gist={item.gist ? gists[item.gist] : undefined}
-              shareUrl={item.gist ? gistUrl(item.gist) : item.url}
-              saved={has(item.id)} onToggleSave={() => toggle(item, from)}
-              hint={hint && item.id === start.id} labels={READER_TEXT.slide} />
-          </div>))}
+          <Slide key={item.id} item={item} gist={item.gist ? gists[item.gist] : undefined}
+            saved={has(item.id)} hint={hint && item.id === start.id} onSave={onSave} />))}
         <div data-slide={END} className="phone-reader__slide">
           {end({ toTop: () => scrollTo(0) })}
         </div>

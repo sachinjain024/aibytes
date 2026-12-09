@@ -15,6 +15,11 @@
    the scroller's own child, for snapping and its min-height. */
 .phone-reader__slide { display: contents; }
 
+/* The reader keeps the slide on screen in place itself when gists load above
+   it (Reader.jsx): iOS Safari has no scroll anchoring, and Chrome's would add
+   to the reader's own. */
+.phone-reader .ldg-reader { overflow-anchor: none; }
+
 /* All items: the feed as before, with the Read / All items tabs fixed at the
    bottom. Over the sticky toolbar (30), under the drawer and its backdrop
    (34, 35). The page keeps room for them, and the browser scrolls a focused
