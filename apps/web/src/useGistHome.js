@@ -34,8 +34,9 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   const selected = home ? selectedItem(items, shown, opened) : null;
   // On the home the marker and the save row follow the selected card; elsewhere the clicked one.
   const mark = selected ? { slug: shown.slug, id: selected.id, from: fromOf ? fromOf(selected) : undefined } : opened;
-  // The default opening is desktop only: a phone keeps its list until module 5's reader.
-  const visible = Boolean(shown) && !(shown.byDefault && mobile);
+  // The default opening and ?item= are desktop only here: on a phone the page is
+  // as before (a ?gist= link opens the sheet), and ?item= is the phone reader's.
+  const visible = Boolean(shown) && !(mobile && (shown.byDefault || !urlSlug));
   // The slug the URL holds for the panel (?gist=, or the item ?item= names): a click replaces it.
   const linked = shown && !shown.byDefault ? shown.slug : null;
 
