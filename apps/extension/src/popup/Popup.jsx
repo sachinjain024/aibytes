@@ -210,7 +210,11 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
   React.useEffect(() => {
     const onVisibility = () => (document.visibilityState === "hidden" ? reader.hide() : reader.resume());
     document.addEventListener("visibilitychange", onVisibility);
-    return () => document.removeEventListener("visibilitychange", onVisibility);
+    // On unmount the 3s timeout goes too; nothing is marked.
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibility);
+      reader.dispose();
+    };
   }, [reader]);
 
   // Back to a list: as it was, scrolled where it was.

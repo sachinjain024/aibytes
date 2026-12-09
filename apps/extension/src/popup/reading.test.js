@@ -96,6 +96,16 @@ test("hidden time does not count, and the timeout waits for the rest", () => {
   assert.deepEqual(read, ["a"]);
 });
 
+test("dispose clears the timeout and marks nothing", () => {
+  const { clock, read, reader } = setup();
+  reader.show(A);
+  clock.advance(2000);
+  reader.dispose();
+  assert.equal(clock.pending(), 0);
+  clock.advance(10000);
+  assert.deepEqual(read, []);
+});
+
 test("hide and resume with no item are harmless", () => {
   const { clock, read, reader } = setup();
   reader.hide();

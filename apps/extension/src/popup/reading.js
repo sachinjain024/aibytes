@@ -62,6 +62,11 @@ export function popupReader({
       clear();
       timer.hide();
     },
+    /** The popup is unmounting: clear the timeout. Marks nothing. */
+    dispose() {
+      clear();
+      current = null;
+    },
     /** Visible again: time runs, and the timeout is set for what is left. */
     resume() {
       hidden = false;
