@@ -19,7 +19,14 @@ export const COPY = makeCopy([
   { key: "web.next", where: "Desktop › Gist panel › Next item button", text: "Next" },
   { key: "web.end", where: "Desktop › End of the feed", text: "That's the {date} edition." },
 
+  // Share, on every surface
+  { key: "share.share", where: "Gist actions › Share button, label (phone and popup)", text: "Share" },
+  { key: "share.copy", where: "Gist actions › Copy link button, label", text: "Copy link" },
+  { key: "share.copied", where: "Gist actions › After Copy link, a short notice", text: "Link copied" },
+
   // Phone
+  { key: "m.prev", where: "Phone reader › Top bar › Previous item button, label", text: "Previous item" },
+  { key: "m.next", where: "Phone reader › Top bar › Next item button, label", text: "Next item" },
   { key: "m.count", where: "Phone reader › Top bar › Position", text: "{n} of {total}" },
   { key: "m.all", where: "Phone reader › Top bar › Button to the list (F1)", text: "All items", when: o => o.mlist === "1" },
   { key: "m.tab.read", where: "Phone › Bottom bar › Reader tab (F2)", text: "Read", when: o => o.mlist === "2" },
@@ -38,10 +45,10 @@ export const COPY = makeCopy([
   { key: "m.list.unread", where: "Phone list › Heading › Unread count", text: "{count} unread" },
 
   // Extension popup
-  { key: "pop.close", where: "Popup › Gist › Close button, screen-reader label", text: "Close the gist and see all items" },
+  { key: "pop.all", where: "Popup › Gist › Bar › Button to the list (replaces the ×)", text: "All items" },
   { key: "pop.pos", where: "Popup › Gist › Position in the edition", text: "{n} of {total}" },
-  { key: "pop.next", where: "Popup › Gist › Next item button", text: "Next" },
-  { key: "pop.prev", where: "Popup › Gist › Previous item button, screen-reader label", text: "Previous item" },
+  { key: "pop.nextlabel", where: "Popup › Gist › Bar › Next item button, label", text: "Next item" },
+  { key: "pop.prev", where: "Popup › Gist › Bar › Previous item button, label", text: "Previous item" },
   { key: "pop.more", where: "Popup › Short gist › Button to the full gist (H1)", text: "Read the full gist", when: o => o.pdepth === "1" },
   { key: "pop.save", where: "Popup › Gist › Save, not saved", text: "Save" },
   { key: "pop.saved", where: "Popup › Gist › Save, saved", text: "Saved" },

@@ -37,12 +37,12 @@ html, body { margin: 0; }
 .proto-read-1 .proto-item.is-read:not(.is-sel):hover > .story, .proto-read-3 .proto-item.is-read:not(.is-sel):hover > .story,
 .proto-read-1 .proto-item.is-read:not(.is-sel):focus-within > .story, .proto-read-3 .proto-item.is-read:not(.is-sel):focus-within > .story { opacity: 1; }
 /* C3: a circled tick, full strength on the faded card; it undoes the read. */
-.proto-readtick { position: absolute; right: 12px; bottom: 10px; z-index: 2; display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 1px solid var(--control-border); border-radius: 50%; background: var(--surface); color: var(--text-2); cursor: pointer; transition: color 120ms ease, border-color 120ms ease; }
+.proto-readtick { position: absolute; right: 12px; bottom: 12px; z-index: 2; display: inline-grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 1px solid var(--control-border); border-radius: 50%; background: var(--surface); color: var(--text-2); cursor: pointer; transition: color 120ms ease, border-color 120ms ease; }
 .proto-readtick:hover, .proto-readtick:focus-visible { color: var(--text); border-color: var(--text-2); }
 .proto-readtick:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .ldg-row-list .proto-readtick, .app-rows .proto-readtick { bottom: 50%; transform: translateY(50%); right: 44px; }
 .proto-panelnav .ldg-iconbtn { position: relative; }
-[data-tip]:hover::after, [data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; right: 0; bottom: calc(100% + 6px); z-index: 70; padding: 4px 8px; border-radius: 6px; background: var(--text); color: var(--bg); font: 500 12px/1.3 var(--font-body); white-space: nowrap; pointer-events: none; box-shadow: 0 4px 12px var(--shadow); }
+[data-tip]:hover::after, [data-tip]:focus-visible::after { content: attr(data-tip); position: absolute; right: 0; bottom: calc(100% + 6px); z-index: 70; padding: 4px 8px; border-radius: 6px; background: var(--text); color: var(--bg); font: 400 12px/1.3 var(--font-body); white-space: nowrap; pointer-events: none; box-shadow: 0 4px 12px var(--shadow); }
 .gist-panel-bar [data-tip]:hover::after, .gist-panel-bar [data-tip]:focus-visible::after { bottom: auto; top: calc(100% + 6px); }
 .proto-read-2 .proto-item.is-read:not(.is-sel) h3, .proto-read-2 .proto-item.is-read:not(.is-sel) h3 a { color: var(--text-2); }
 .proto-readmark { position: absolute; right: 14px; bottom: 12px; display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-size: 12px; font-weight: 500; pointer-events: none; }
@@ -61,12 +61,15 @@ html, body { margin: 0; }
 .proto-panelnav .ldg-iconbtn:disabled { color: var(--disabled); cursor: default; }
 
 /* The toolbar in a narrow feed column: two rows, never clipped. Count, order and
-   date on the first; the search across the second. No List | Grid at one column. */
+   date on the first; the order and the search on the second. No List | Grid at one column. */
 .proto-web .toolbar-slot { container-type: inline-size; }
 @container (max-width: 640px) {
-  .proto-web .toolbar { flex-wrap: wrap; height: auto; row-gap: 4px; column-gap: 12px; }
-  .proto-web .toolbar .search { order: 3; flex: 1 1 100%; border-top: 1px solid var(--line); }
-  .proto-web .toolbar .date-wrap { margin-left: auto; }
+  .proto-web .toolbar { flex-wrap: wrap; height: auto; row-gap: 6px; column-gap: 12px; }
+  .proto-web .toolbar-count { order: 1; }
+  .proto-web .toolbar .date-wrap { order: 2; margin-left: auto; }
+  .proto-web .toolbar::after { content: ""; order: 3; flex-basis: 100%; height: 0; }
+  .proto-web .toolbar .feed-modes { order: 4; flex: none; }
+  .proto-web .toolbar .search { order: 5; flex: 1 1 120px; }
 }
 
 /* The logo: the raised icon (AIB-162b), blue bolt tile, white outline, orange
@@ -90,13 +93,13 @@ html, body { margin: 0; }
   /* B2: header and rail as one frame round a sheet */
   .proto-rail-2, .proto-rail-2 .masthead { background: var(--proto-chrome); }
   .proto-rail-2 .masthead { border-bottom-color: transparent; }
-  /* The feed and the gist are two sheets in the frame, each rounded at the top, 12px apart and 12px in from the right. */
+  /* The feed and the gist are one sheet in the frame, rounded at its top corners
+     and 12px in from the right. The gist sits in it behind a hairline. */
   .proto-rail-2 { --proto-gap: 12px; }
   .proto-rail-2::before { content: ""; position: fixed; z-index: 0; left: var(--proto-rail-w, 250px); right: var(--proto-gap); top: var(--redesign-top, 52px); bottom: 0; background: var(--bg); border: 1px solid var(--proto-divider); border-bottom: 0; border-radius: 14px 14px 0 0; }
-  .proto-rail-2.proto-panel-open::before { right: calc(var(--gist-panel-w, 460px) + var(--proto-gap) * 2); }
   .proto-rail-2 .redesign-main { position: relative; z-index: 1; padding-right: var(--proto-gap); }
-  .proto-rail-2.proto-panel-open .redesign-main { padding-right: calc(var(--gist-panel-w, 460px) + var(--proto-gap) * 2); }
-  .proto-rail-2 .gist-panel { right: var(--proto-gap); border: 1px solid var(--proto-divider); border-bottom: 0; border-radius: 14px 14px 0 0; overflow: hidden; }
+  .proto-rail-2.proto-panel-open .redesign-main { padding-right: calc(var(--gist-panel-w, 460px) + var(--proto-gap)); }
+  .proto-rail-2 .gist-panel { right: calc(var(--proto-gap) + 1px); top: calc(var(--redesign-top, 52px) + 1px); background: var(--bg); border: 0; border-left: 1px solid var(--proto-divider); border-top-right-radius: 13px; overflow: hidden; }
   .proto-rail-1 .sidebar .category.active, .proto-rail-2 .sidebar .category.active { background: var(--bg); }
 }
 
@@ -116,7 +119,7 @@ html, body { margin: 0; }
 .m-progress span { display: block; height: 100%; background: var(--accent); transition: width 200ms cubic-bezier(.2, .8, .2, 1); }
 [data-theme="dark"] .m-progress span { background: var(--text-2); }
 
-.m-reader { flex: 1; min-height: 0; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; }
+.m-reader { position: relative; flex: 1; min-height: 0; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; }
 .m-reader--full { scroll-snap-type: y proximity; }
 .m-slide { position: relative; height: 100%; box-sizing: border-box; scroll-snap-align: start; scroll-snap-stop: always; display: flex; flex-direction: column; padding: 24px 20px 16px; border-bottom: 1px solid var(--control-border); }
 .m-slide--full { height: auto; min-height: 100%; scroll-snap-stop: normal; padding-top: 16px; }
@@ -191,3 +194,17 @@ html, body { margin: 0; }
   .proto-phone { width: 100%; border-width: 0; border-radius: 0; height: 100dvh; }
   .proto-stage { padding: 0; }
 }
+
+/* Share and Copy link, and the up/down pairs on the phone and in the popup. */
+.proto-share { display: inline-flex; align-items: center; gap: 2px; }
+.proto-share .ldg-iconbtn, .m-nav .ldg-iconbtn, .pp-icon { position: relative; }
+.proto-panel-acts .proto-share { margin-left: 4px; }
+.m-nav { display: inline-flex; gap: 2px; }
+.m-nav .ldg-iconbtn:disabled { color: var(--disabled); }
+.m-bar .m-pos { margin-left: auto; }
+.pp-all { margin-left: -4px; }
+.pp-bar .pp-pos { margin-left: auto; margin-right: 6px; }
+.ldg-popup-actions .proto-share { margin-left: 6px; }
+.ldg-popup-actions [data-tip]:hover::after, .ldg-popup-actions [data-tip]:focus-visible::after { right: auto; left: 50%; transform: translateX(-50%); }
+.pp-bar [data-tip]:hover::after, .pp-bar [data-tip]:focus-visible::after, .m-bar [data-tip]:hover::after { bottom: auto; top: calc(100% + 6px); }
+.m-slide--full .m-acts { position: sticky; bottom: 0; z-index: 2; margin: 12px -20px -16px; padding: 10px 20px; background: var(--bg); }

@@ -116,7 +116,8 @@ const OPTIONS = {
 
 // Choices the publisher has confirmed: shown as "A1 ✓" and fixed. A3 B2 C3 D1
 // confirmed 9 Dec 2026 (C3 was added at the publisher's request: both the fade and a tick).
-const DECIDED = { sel: "3", rail: "2", read: "3", close: "1" };
+// E2 F2 G1 H2 confirmed the same day.
+const DECIDED = { sel: "3", rail: "2", read: "3", close: "1", mcard: "2", mlist: "2", pnext: "1", pdepth: "2" };
 const DEFAULTS = { ...Object.fromEntries(Object.keys(OPTIONS).map(k => [k, "1"])), ...DECIDED };
 const GROUPS = { desktop: ["sel", "rail", "read", "close"], phone: ["mcard", "mlist", "read"], popup: ["pnext", "pdepth", "read"], copy: Object.keys(OPTIONS) };
 
@@ -184,14 +185,33 @@ function ReadMark({ opts, id, markUnread }) {
   const label = t("web.unmark");
   return (
     <button type="button" className="proto-readtick" aria-label={label} data-tip={label} onClick={e => { e.stopPropagation(); markUnread(id); }}>
-      <Tick />
+      <svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 5.3l2 2L8 3" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/></svg>
     </button>
+  );
+}
+
+/** Share (the device's share sheet, where the browser has one) and Copy link,
+ *  both to the gist's page on aibytes.io. */
+const gistUrl = item => GISTS[item.id] ? `https://aibytes.io/gists/${GISTS[item.id].slug}/` : item.url;
+function ShareIcon() {
+  return <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V2.5M5 5.2 8 2.2l3 3M3.5 8.5v4.2c0 .5.4.8.8.8h7.4c.4 0 .8-.3.8-.8V8.5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/></svg>;
+}
+function ShareButtons({ item, setNote, share = true }) {
+  const copy = () => {
+    try { navigator.clipboard.writeText(gistUrl(item)).catch(() => {}); } catch {}
+    setNote(t("share.copied"));
+  };
+  return (
+    <span className="proto-share">
+      {share && <button type="button" className="ldg-iconbtn" aria-label={t("share.share")} data-tip={t("share.share")} onClick={() => setNote("Opens the device's share sheet: Messages, Mail, WhatsApp, Copy.")}><ShareIcon /></button>}
+      <button type="button" className="ldg-iconbtn" aria-label={t("share.copy")} data-tip={t("share.copy")} onClick={copy}><Icon name="link" width="16" height="16" /></button>
+    </span>
   );
 }
 
 /** Previous and Next in the gist panel's bar, before its close button. The
  *  real GistPanel has no slot for this; the build adds one (an optional prop). */
-function PanelNav({ sel, select }) {
+function PanelNav({ sel, total, select }) {
   const [box, setBox] = React.useState(null);
   React.useLayoutEffect(() => {
     const bar = document.querySelector(".gist-panel-bar");
@@ -205,9 +225,9 @@ function PanelNav({ sel, select }) {
   if (!box) return null;
   return createPortal(
     <>
-      <span className="proto-panelnav-pos">{t("web.pos", { n: sel + 1, total: ITEMS.length })}</span>
+      <span className="proto-panelnav-pos">{t("web.pos", { n: sel + 1, total })}</span>
       <button type="button" className="ldg-iconbtn" aria-label={t("web.prev")} data-tip={t("web.prev") + " (k)"} disabled={sel === 0} onClick={() => select(sel - 1)}><Chevron dir="up" /></button>
-      <button type="button" className="ldg-iconbtn" aria-label={t("web.next.label")} data-tip={t("web.next.label") + " (j)"} disabled={sel === ITEMS.length - 1} onClick={() => select(sel + 1)}><Chevron dir="down" /></button>
+      <button type="button" className="ldg-iconbtn" aria-label={t("web.next.label")} data-tip={t("web.next.label") + " (j)"} disabled={sel === total - 1} onClick={() => select(sel + 1)}><Chevron dir="down" /></button>
     </>, box);
 }
 
@@ -218,23 +238,37 @@ const panelStart = () => Math.max(560, Math.min(760, innerWidth - 250 - 760 - 48
 // ---------- desktop ----------
 
 function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, toggleSave, user, setUser }) {
-  const [sel, setSel] = React.useState(() => Math.max(0, HASH.fresh === "1" ? 0 : firstUnread(read)));
+  const [cat, setCat] = React.useState("all");
+  const [selId, setSelId] = React.useState(() => ITEMS[Math.max(0, HASH.fresh === "1" ? 0 : firstUnread(read))].id);
   const [panel, setPanel] = React.useState(HASH.closed !== "1");
   const [mode, setMode] = React.useState("ranked");
-  const [layout, setLayout] = React.useState("grid");
   const [width, setWidth] = React.useState(panelStart);
-  const [note, , capture] = useNote();
-  const item = ITEMS[sel];
+  const [note, setNote, capture] = useNote();
+  const list = cat === "all" ? ITEMS : ITEMS.filter(i => i.category === cat);
+  const sel = Math.max(0, list.findIndex(i => i.id === selId));
+  const item = list[sel];
   const gist = GISTS[item.id];
-  const unread = ITEMS.filter(i => !read[i.id]).length;
+  const unread = list.filter(i => !read[i.id]).length;
 
   // Leaving an item marks it read; so does the reader opening it by hand.
   const select = n => {
-    if (n < 0 || n >= ITEMS.length) return;
-    if (n !== sel) markRead(ITEMS[sel].id);
-    setSel(n);
+    if (n < 0 || n >= list.length) return;
+    if (list[n].id !== selId) markRead(selId);
+    setSelId(list[n].id);
     setPanel(true);
-    requestAnimationFrame(() => document.querySelector(`[data-item="${ITEMS[n].id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+    requestAnimationFrame(() => document.querySelector(`[data-item="${list[n].id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+  };
+  // A category keeps the open gist when its item is in it; otherwise the panel
+  // moves to that category's first unread item (its first item when all are read).
+  // A closed panel stays closed.
+  const onCategory = key => {
+    const next = key === "all" ? ITEMS : ITEMS.filter(i => i.category === key);
+    setCat(key);
+    if (!next.some(i => i.id === selId)) {
+      if (panel) markRead(selId);
+      setSelId((next.find(i => !read[i.id] && GISTS[i.id]) || next[0]).id);
+    }
+    document.querySelector(".redesign-main")?.scrollIntoView({ block: "start" });
   };
   React.useEffect(() => {
     const onKey = e => {
@@ -246,7 +280,7 @@ function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, tog
     return () => document.removeEventListener("keydown", onKey);
   });
 
-  // The rail options paint behind the fixed rail: measure where its right edge is.
+  // The frame paints behind the fixed rail: measure where its right edge is.
   const shell = React.useRef(null);
   React.useLayoutEffect(() => {
     const set = () => { const s = shell.current?.querySelector(".sidebar"); if (s) shell.current.style.setProperty("--proto-rail-w", Math.round(s.getBoundingClientRect().right) + "px"); };
@@ -254,7 +288,6 @@ function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, tog
     return () => removeEventListener("resize", set);
   }, []);
 
-  const oneCol = panel || opts.close === "1";
   const categories = D.categories.map(c => ({ ...c, count: ITEMS.filter(i => i.category === c.key).length }));
   const card = (i, n) => {
     const isSel = n === sel;
@@ -271,32 +304,29 @@ function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, tog
     <div className="proto-panel-acts">
       <SaveStar saved={saves.includes(item.id)} onToggle={() => toggleSave(item.id)} />
       <span>{t(saves.includes(item.id) ? "web.saved" : "web.save")}</span>
-      {sel < ITEMS.length - 1 && <button className="ldg-btn ldg-btn--secondary proto-next" onClick={() => select(sel + 1)}>{t("web.next")} <kbd>j</kbd></button>}
+      <ShareButtons item={item} setNote={setNote} share={false} />
+      {sel < list.length - 1 && <button className="ldg-btn ldg-btn--secondary proto-next" onClick={() => select(sel + 1)}>{t("web.next")} <kbd>j</kbd></button>}
     </div>
   );
 
   return (
-    <div ref={shell} className={`app-shell redesign redesign-grid proto-web proto-sel-${opts.sel} proto-rail-${opts.rail} proto-read-${opts.read}` + (oneCol ? " proto-onecol" : "") + (panel ? " proto-panel-open" : "")}
+    <div ref={shell} className={`app-shell redesign redesign-grid proto-web proto-onecol proto-sel-${opts.sel} proto-rail-${opts.rail} proto-read-${opts.read}` + (panel ? " proto-panel-open" : "")}
       data-theme={theme} onClickCapture={capture}>
       <AppHeader theme={theme} onToggleTheme={() => setTheme(x => x === "light" ? "dark" : "light")} githubUrl={D.githubUrl}
         onSignIn={() => setUser(USER)} user={user || undefined} onSignOut={() => setUser(null)} />
-      <Sidebar categories={categories} count={ITEMS.length} active="all" links={D.links} subscribeUrl={D.subscribeUrl} onSaved={() => {}} savedCount={saves.length} />
+      <Sidebar categories={categories} count={ITEMS.length} active={cat} onCategory={onCategory} links={D.links} subscribeUrl={D.subscribeUrl} onSaved={() => {}} savedCount={saves.length} />
       <main id="main" className="redesign-main" tabIndex={-1}>
         <div className="workspace"><section className="feed">
           <h1 className="app-sr">aiBytes_ edition, {DATE.mid}</h1>
           <div className="toolbar-slot">
-            <Toolbar count={`${t("web.count", { count: ITEMS.length })} · ${t("web.unread", { count: unread })}`} query="" onQuery={() => {}} mode={mode} onMode={setMode}
-              view={layout} onView={oneCol ? undefined : setLayout} date={<EditionBar dateLabel={DATE.mid} />} />
+            <Toolbar count={`${t("web.count", { count: list.length })} · ${t("web.unread", { count: unread })}`} query="" onQuery={() => {}} mode={mode} onMode={setMode}
+              date={<EditionBar dateLabel={DATE.mid} />} />
           </div>
           <div className="app-main">
-            {!panel && opts.close === "1" && GISTS[item.id] && (
+            {!panel && GISTS[item.id] && (
               <p className="proto-reopen"><button className="ldg-btn ldg-btn--secondary" onClick={() => setPanel(true)}>{t("web.reopen")}</button> <span>{item.title}</span></p>
             )}
-            {oneCol || layout === "grid" ? <CardGrid>{ITEMS.map(card)}</CardGrid> : <RowList>{ITEMS.map((i, n) => (
-              <div key={i.id} data-item={i.id} className={"proto-item" + (read[i.id] ? " is-read" : "")}>
-                <ListRow item={i} saved={saves.includes(i.id)} onToggleSave={() => toggleSave(i.id)} starPos="visual"
-                  {...(GISTS[i.id] ? { gistHref: "#gist", onOpenGist: () => select(n) } : {})} />
-              </div>))}</RowList>}
+            <CardGrid>{list.map(card)}</CardGrid>
             <p className="proto-end">{t("web.end", { date: DATE.short })}</p>
             <p className="proto-keys">{t("web.keys")}</p>
           </div>
@@ -304,7 +334,7 @@ function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, tog
       </main>
       {panel && gist && (
         <GistPanel gist={gist} pageHref={"#gist"} width={width} onWidthChange={setWidth} openerKey={item.id} onClose={() => { markRead(item.id); setPanel(false); }}>
-          <PanelNav sel={sel} select={select} />
+          <PanelNav sel={sel} total={list.length} select={select} />
           <GistView gist={gist} as="panel" actions={actions} />
         </GistPanel>
       )}
@@ -315,7 +345,7 @@ function Desktop({ opts, theme, setTheme, read, markRead, markUnread, saves, tog
 
 // ---------- phone ----------
 
-function Slide({ item, n, opts, saves, toggleSave, onMore, first }) {
+function Slide({ item, n, opts, saves, toggleSave, onMore, first, setNote }) {
   const gist = GISTS[item.id];
   const pts = keyPoints(gist).slice(0, 3);
   const save = (
@@ -329,7 +359,7 @@ function Slide({ item, n, opts, saves, toggleSave, onMore, first }) {
     return (
       <article className="m-slide m-slide--full" data-n={n} aria-label={item.title}>
         <div className="m-full ldg-prose">{gist ? <GistView gist={gist} as="panel" /> : <Short item={item} pts={[]} />}</div>
-        <div className="m-acts">{save}{source}</div>
+        <div className="m-acts">{save}<ShareButtons item={item} setNote={setNote} />{source}</div>
       </article>
     );
   }
@@ -338,6 +368,7 @@ function Slide({ item, n, opts, saves, toggleSave, onMore, first }) {
       <Short item={item} pts={pts} lede={gist?.lede} />
       <div className="m-acts">
         {save}
+        <ShareButtons item={item} setNote={setNote} />
         {gist && <button className="ldg-btn ldg-btn--secondary m-more" onClick={() => onMore(item.id)}>{t("m.more")}</button>}
         {source}
       </div>
@@ -361,7 +392,7 @@ function Phone({ opts, theme, read, markRead, markUnread, saves, toggleSave }) {
   const [screen, setScreen] = React.useState(HASH.screen || "reader");
   const [cur, setCur] = React.useState(() => Math.max(0, HASH.fresh === "1" ? 0 : firstUnread(read)));
   const [sheet, setSheet] = React.useState(null);
-  const [note, , capture] = useNote();
+  const [note, setNote, capture] = useNote();
   const scroller = React.useRef(null);
   const curRef = React.useRef(cur);
   const total = ITEMS.length;
@@ -416,11 +447,15 @@ function Phone({ opts, theme, read, markRead, markUnread, saves, toggleSave }) {
       <header className="m-bar">
         <Wordmark variant="compact" />
         <span className="m-pos">{cur < total ? t("m.count", { n: cur + 1, total }) : DATE.mid}</span>
+        <span className="m-nav">
+          <button type="button" className="ldg-iconbtn" aria-label={t("m.prev")} disabled={cur === 0} onClick={() => { const n = cur - 1; curRef.current = n; setCur(n); jump(n); }}><Chevron dir="up" /></button>
+          <button type="button" className="ldg-iconbtn" aria-label={t("m.next")} disabled={cur >= total} onClick={() => { markRead(ITEMS[cur].id); const n = cur + 1; curRef.current = n; setCur(n); jump(n); }}><Chevron dir="down" /></button>
+        </span>
         {opts.mlist === "1" && <button className="m-barbtn" onClick={() => setScreen("list")}><Icon name="list" width="16" height="16" /> {t("m.all")}</button>}
       </header>
       <div className="m-progress" aria-hidden="true"><span style={{ width: `${Math.min(100, (cur + 1) / total * 100)}%` }} /></div>
       <div className={"m-reader" + (opts.mcard === "2" ? " m-reader--full" : "")} ref={scroller} onScroll={onScroll}>
-        {ITEMS.map((i, n) => <Slide key={i.id} item={i} n={n} opts={opts} saves={saves} toggleSave={toggleSave} onMore={setSheet} first={n === 0 && readCount === 0} />)}
+        {ITEMS.map((i, n) => <Slide key={i.id} item={i} n={n} opts={opts} saves={saves} toggleSave={toggleSave} onMore={setSheet} first={n === 0 && readCount === 0} setNote={setNote} />)}
         <section className="m-slide m-slide--end" data-n={total}>
           <h2>{t("m.end.title", { date: DATE.short })}</h2>
           <p>{t("m.end.body", { read: readCount, total })}</p>
@@ -455,7 +490,7 @@ function Popup({ opts, theme, setTheme, startAt, read, markRead, markUnread, sav
   const [at, setAt] = React.useState(startAt);
   const [list, setList] = React.useState(startAt < 0);
   const [more, setMore] = React.useState(false);
-  const [note, , capture] = useNote();
+  const [note, setNote, capture] = useNote();
   const scroll = React.useRef(null);
   const item = at >= 0 ? ITEMS[at] : null;
   const gist = item && GISTS[item.id];
@@ -473,10 +508,10 @@ function Popup({ opts, theme, setTheme, startAt, read, markRead, markUnread, sav
       <div className="ldg-popup proto-popup" onClickCapture={capture}>
         {header}
         <div className="pp-bar">
+          <button className="pp-next pp-all" onClick={() => { markRead(item.id); setList(true); }}><Icon name="list" width="16" height="16" /> {t("pop.all")}</button>
           <span className="pp-pos">{t("pop.pos", { n: at + 1, total: ITEMS.length })}</span>
-          <button className="pp-icon" aria-label={t("pop.prev")} disabled={at === 0} onClick={() => show(at - 1)}><Chevron dir="left" /></button>
-          <button className="pp-next" disabled={at === ITEMS.length - 1} onClick={() => show(at + 1)}>{t("pop.next")} <Chevron dir="right" /></button>
-          <button className="pp-icon pp-close" aria-label={t("pop.close")} onClick={() => { markRead(item.id); setList(true); }}><Cross /></button>
+          <button className="pp-icon" aria-label={t("pop.prev")} data-tip={t("pop.prev")} disabled={at === 0} onClick={() => show(at - 1)}><Chevron dir="up" /></button>
+          <button className="pp-icon" aria-label={t("pop.nextlabel")} data-tip={t("pop.nextlabel")} disabled={at === ITEMS.length - 1} onClick={() => show(at + 1)}><Chevron dir="down" /></button>
         </div>
         <div className="ldg-popup__scroll ldg-popup__gist ldg-prose" ref={scroll}>
           {opts.pdepth === "2" || more || !gist ? (gist ? <GistView gist={gist} as="panel" /> : <Short item={item} pts={[]} />) : (
@@ -486,7 +521,7 @@ function Popup({ opts, theme, setTheme, startAt, read, markRead, markUnread, sav
             </>
           )}
         </div>
-        <PopupActionBar saved={saves.includes(item.id)} onToggleSave={() => toggleSave(item.id)} labels={{ save: t("pop.save"), saved: t("pop.saved") }}>{site}</PopupActionBar>
+        <PopupActionBar saved={saves.includes(item.id)} onToggleSave={() => toggleSave(item.id)} labels={{ save: t("pop.save"), saved: t("pop.saved") }}><ShareButtons item={item} setNote={setNote} />{site}</PopupActionBar>
         <Note note={note} />
       </div>
     );
