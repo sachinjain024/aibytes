@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: 49c52a25-c687-4ac2-858d-a6ab0c26e2c2
 key: AIB-173i
 title: "Gist-first home screen: desktop split view, mobile swipe reader, extension popup"
-status: in_progress
+status: done
 priority: p2
 labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T16:55:21.684Z
+updated_at: 2026-12-09T16:55:34.525Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -2201,4 +2201,41 @@ actor:
 ### Claude Code commented
 
 The publisher checked desktop at 1280px, the phone reader, and the extension popup, and all look good. 1440 and 1920px were not tested, for lack of a device. The overall check item is ticked from these three. Every checklist item is now done.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6c74b42e
+kind: update
+occurred_at: 2026-12-09T16:55:34.525Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_progress
+    to: done
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9ba41b2d
+kind: comment
+occurred_at: 2026-12-09T16:55:57.978Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Done. The gist-first home is shipped on aibytes.io (desktop and phone) and in the extension popup.
+- Merged PRs: #90 specs and plan, #91 read history, #92 brand icon, #93 Ledger components, #94 favicon versioning, #95 extension popup, #97 desktop home, #96 phone reader (Approve on its third review). Main's tests and Pages passed after each merge.
+- Publisher checks: desktop at 1280px, phone on iOS Safari and Android Chrome, and the popup in Chrome all look good. 1440 and 1920px were not tested.
+- Optional follow-ups:
+  - The desktop-leave test in dwell.test.js can't tell close from pause.
+  - reader.js duplicates the release decision.
+  - The brand-icons test flakes when headless Chrome starts slowly.
+  - Compute the favicon ?v= in the build.
+  - Before the store submission, confirm the 'User activity' row of the Chrome Web Store data-usage form.
 <!-- /longclaw:event -->
