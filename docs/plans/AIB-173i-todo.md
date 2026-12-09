@@ -115,12 +115,15 @@ Task ids match the ticket's checklist: T1.1 is item 1.1. Tick both together.
 
 ### T4.3 Default gist, j/k, panel nav
 - **Acceptance:** first unread gist open on load, focus unmoved, URL
-  unchanged, no event; j/k and up/down move with `replace`; card click as today.
+  unchanged, no event; j/k and up/down move with `replace`; card click as today;
+  `?item=<id>` opens that item's gist; crossing 760px keeps the item.
 - **Verify:** tests; dev with the Umami debug log.
 - **Files:** `App.jsx`, `gistPanel.js`, `route.js` and their tests
 
 ### T4.4 Read wiring and Show gist
-- **Acceptance:** dwell 3s, `markRead`, `gist-read {surface: desktop}`; read
+- **Acceptance:** dwell 3s, `markRead`, `gist-read {surface: desktop}`; the
+  default gist shown with `counts: false`; `pagehide` wired as
+  `() => timer.leave({ closed: true })` (never `timer.leave` itself); read
   cards with ticks on feed, Saved and weekly; × shows "Show gist".
 - **Files:** `App.jsx`, `hooks.js` (`useReadHistory`), `siteText.js`
 
@@ -136,11 +139,14 @@ Task ids match the ticket's checklist: T1.1 is item 1.1. Tick both together.
 ## Module 5 `app-phone-reader` (PR E)
 
 ### T5.1 reader.js
-- **Acceptance:** sequence, start item, `?item=`/`?tab=` helpers, end counts; tested.
+- **Acceptance:** sequence, start item (`?item=`, else `?gist=`, else
+  `nextUnread`), `?item=`/`?tab=` helpers, end counts; tested.
 - **Files:** `apps/web/src/reader.js`, `reader.test.js`, `route.js`
 
 ### T5.2 Reader
-- **Acceptance:** snap scrolling, observer, `replaceState`, dwell, `gist-read {surface: phone}`.
+- **Acceptance:** snap scrolling, observer, `replaceState`, dwell (start item
+  `counts: false` unless linked; `pagehide` as `() => timer.leave({ closed: true })`;
+  crossing 760px is not a move), `gist-read {surface: phone}`.
 - **Files:** `apps/web/src/Reader.jsx`, `App.jsx`
 
 ### T5.3 Actions, tabs, end

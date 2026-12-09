@@ -44,7 +44,9 @@ drops `?gist=`.
 
 **Crossing 760px.** A resize or rotation keeps the current item. Going from
 desktop to the phone starts the reader on the open gist's item; going from the
-phone to desktop opens the current item's gist (module 4).
+phone to desktop opens the current item's gist (module 4). Crossing is not a
+move: the dwell timer is not left, and the item keeps its `counts` and its time
+on screen.
 
 **The reader.** A vertical scroll container with `scroll-snap-type: y
 mandatory`; each `ReaderSlide` is at least the container's height and longer

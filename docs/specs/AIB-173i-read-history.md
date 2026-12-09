@@ -83,14 +83,15 @@ export function localReadHistory(storage = browserStorage(), events = globalThis
   return {
     list,            // () => entries; the same array until something changes
     isRead,          // (item) => boolean, by id or gist slug
-    markRead,        // (item) => { kept }; a no-op if already read
+    markRead,        // (item) => { kept }; a no-op if already read, except that an entry read by id alone gains the item's gist
     markUnread,      // (item) => { kept }; removes every entry matching by id or gist
     subscribe,       // (listener) => unsubscribe; own writes and other tabs' `storage` events
   };
 }
 
 /** The item a gist-first surface opens on: the first unread item with a gist
- *  after `afterId` in `items` (already in rank order), wrapping to the top;
+ *  after `afterId` in `items` (already in rank order), wrapping to the top and
+ *  round to `afterId` itself;
  *  from the top when `afterId` is null or not in `items`; null when every
  *  item with a gist is read. */
 export function nextUnread(items, isRead, afterId = null) {}

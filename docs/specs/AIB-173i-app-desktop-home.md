@@ -90,7 +90,8 @@ stays closed. Search behaves the same way.
 **Crossing 760px.** A resize or rotation keeps the current item. Going from
 the phone reader to desktop opens that item's gist in the panel, written as
 `?gist=<slug>` with `replace`; going from desktop to the phone starts the
-reader on the open gist's item (module 5).
+reader on the open gist's item (module 5). Crossing is not a move: the
+dwell timer is not left, and the item keeps its `counts` and its time on screen.
 
 **Width.** The panel opens at the reader's stored width
 (`aibytes-gist-panel-w`) if there is one; otherwise at 560px, or, on a wider
@@ -133,9 +134,11 @@ Logic that decides goes in a pure module beside `gistPanel.js` and is tested
 there; `App.jsx` wires it.
 
 ```js
-/** The gist the panel shows: the URL's, else the default unless closed. */
-export function shownGist({ urlSlug, closed, items, isRead }) {
+/** The gist the panel shows: the URL's (?gist=, or ?item= naming an item with a gist), else the default unless closed. */
+export function shownGist({ urlSlug, urlItem, closed, items, isRead }) {
   if (urlSlug) return { slug: urlSlug, byDefault: false };
+  const linked = urlItem && items.find((i) => i.id === urlItem && i.gist);
+  if (linked) return { slug: linked.gist, byDefault: false };
   if (closed) return null;
   const item = nextUnread(items, isRead) ?? items.find((i) => i.gist);
   return item ? { slug: item.gist, byDefault: true } : null;
