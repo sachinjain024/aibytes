@@ -44,6 +44,8 @@ const pairs = [
   ['control-border',['bg','surface'],3],
   // The confirmation tick: the mark on its fill, and the fill as a graphic on the page.
   ['success-fg',['success'],4.5], ['success',['bg','surface','surface-2'],3],
+  // The frame (AIB-173i): the header and the rail sit on --chrome when the shell is framed.
+  ['text',['chrome'],4.5], ['text-2',['chrome'],4.5], ['link',['chrome'],4.5], ['focus-ring',['chrome'],3],
 ];
 for (const name of ['light','dark']) test(`${name}: redesigned text, buttons, boundaries and focus indicators meet AA`, () => {
   const tokens = theme(name);

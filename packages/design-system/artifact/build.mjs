@@ -19,7 +19,7 @@ const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const HERE = join(ROOT, "artifact");
 const NAMESPACE = "LedgerAiBytesDesignSystem_b1be4f";
 const TITLE = "aiBytes_ App Design System";
-const GROUPS = ["brand", "content", "forms", "navigation", "extension"];
+const GROUPS = ["brand", "content", "forms", "navigation", "extension", "reader"];
 // Exports that are helpers, not components: no card.
 const NOT_COMPONENTS = new Set(["SOURCE_NAMES", "fmtNum", "bubble", "sizedImageUrl", "FeedItem", "Icon", "REACTIONS"]);
 
@@ -87,6 +87,7 @@ const alias = (v) => { const m = /^var\(--([\w-]+)\)$/.exec(v); return m ? `{${m
 // Where each token is used. Values come from token.css; only these words are ours.
 const USAGE = {
   paper: "The page ground: `bg` resolves to it.", surface: "Raised fills: cards' popovers, menus, inputs.",
+  chrome: "The frame round the one sheet: the header and the rail when the shell is `.redesign.is-framed`.",
   ink: "Body text on `paper` and `surface`; `text` resolves to it.", muted: "Secondary text (summaries, meta, labels) on `paper` and `surface`; `text-2` resolves to it.",
   line: "The 1px hairline between rows and around cards; `border` resolves to it.", blue: "Links in running text and the focus ring (`link`, `focus-ring`). Near-white in dark, so links read as text with an underline.",
   accent: "Filled actions (primary Button); text on it is `accent-fg`. Neutral grey in dark.", "accent-hover": "Hover on `accent` fills.", "accent-active": "Pressed `accent` fills.",
@@ -289,7 +290,7 @@ export async function buildArtifact(out, { ref = "", now = new Date().toISOStrin
     if (!spec) throw new Error(`no preview for ${name}`);
     await put(out, `components/${name}/README.md`, readmeFor(name, files));
     // Each component gets its own folder here, so a sibling import climbs one level.
-    if (files.get(name)?.dts) await put(out, `components/${name}/${name}.d.ts`, files.get(name).dts.replace(/from "\.\/(\w+)"/g, 'from "../$1/$1"'));
+    if (files.get(name)?.dts) await put(out, `components/${name}/${name}.d.ts`, files.get(name).dts.replace(/from "\.\.?\/(?:\w+\/)?(\w+)"/g, 'from "../$1/$1"'));
     await put(out, `components/${name}/preview.html`, await previewHtml(name, spec));
   }
 

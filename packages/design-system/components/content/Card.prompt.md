@@ -21,3 +21,9 @@ Star position: `starPos="visual"` takes the save star out of that cluster and pu
 ```
 
 Gist link: pass `gistHref` (the gist page) and `onOpenGist` for an item that has a gist. The title then links to the gist in the same tab and a plain click calls `onOpenGist`; a modified click follows the link. `open` marks the card whose gist is showing. Without `gistHref` the title opens the item in a new tab, as before. With `onOpenGist` the whole card is a click target for it, except the links, buttons and menu inside; the title stays the real link.
+
+Open and read (AIB-173i): `open` draws a full accent border and a small notch on the card's right edge pointing at the gist panel (A3; it replaced the 3px inset edge). `read` fades the card to 55%; hover, keyboard focus inside it and `open` bring it back. With `onMarkUnread` a read card also carries a `ReadTick` on its source row, at full strength, named "Mark as unread" (`unreadLabel`). The app keeps read state; Ledger only draws it.
+
+```jsx
+<Card item={item} gistHref={href} onOpenGist={open} open={item.id === openId} read={!!read[item.id]} onMarkUnread={markUnread} unreadLabel={t("web.unmark")} />
+```

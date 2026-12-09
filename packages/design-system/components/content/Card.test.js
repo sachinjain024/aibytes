@@ -167,3 +167,55 @@ test('a starred weekly X item (on /saved) names its source X and carries the X m
   assert.match(html,/class="discussion" href="https:\/\/x\.com\/lab\/status\/1[^"]*"[^>]*>X<\/a>/);
   assert.match(html,/aria-label="X"/);
 });
+
+// AIB-173i: read state and the tick that undoes it (C3); the open card (A3).
+test('read adds the class on cards and rows, and nothing else without onMarkUnread',()=>{
+  assert.match(render({read:true}),/class="story story--grid[^"]*story--read/);
+  assert.match(renderRow({read:true}),/class="story[^"]*story--read/);
+  assert.doesNotMatch(render({read:true}),/ldg-readtick/);
+  assert.doesNotMatch(render({}),/story--read|ldg-readtick/);
+});
+test('with onMarkUnread a read card draws the tick: a button named and tipped Mark as unread, on the source row',()=>{
+  const html=render({read:true,onMarkUnread:()=>{}});
+  const meta=html.slice(html.indexOf('class="metadata"'));
+  assert.match(meta,/<button type="button" class="ldg-readtick" aria-label="Mark as unread" data-tip="Mark as unread">/);
+  assert.match(renderRow({read:true,onMarkUnread:()=>{},unreadLabel:'Als ungelesen'}),/class="ldg-readtick" aria-label="Als ungelesen" data-tip="Als ungelesen"/);
+  assert.doesNotMatch(render({onMarkUnread:()=>{}}),/ldg-readtick/,'an unread card has no tick');
+});
+test('the open card keeps its class and aria-current; the A3 look on a grid card is the accent border, not the inset edge',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');
+  const open=css.slice(css.indexOf('/* The card whose gist is open'),css.indexOf('.app-grid {'));
+  const a3=open.match(/([^{}]*\.story--grid\.story--open[^{]*)\{([^}]*)\}/);
+  assert.ok(a3,'a grid-only A3 rule');
+  assert.match(a3[2],/border-color: var\(--accent\)/);
+  assert.match(a3[2],/box-shadow: none/);
+  assert.match(open,/rotate\(45deg\)/);
+});
+// PR #93 review, 1 and 6: a list row is a .story with only a bottom border and
+// no fill, so the A3 border and notch must not reach it. It keeps the 3px inset
+// accent edge it has on main. The notch shows only in the framed one-column
+// feed, where it points at the panel; in today's multi-column grid it would
+// point at the neighbouring card.
+test('an open list row keeps the inset accent edge, and the notch is only on a grid card in the framed shell',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8').replace(/\/\*[\s\S]*?\*\//g,'');
+  const rules=[...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(m=>[m[1].trim(),m[2]]);
+  const row=rules.find(([sel])=>sel.split(',').some(s=>s.trim()==='.story--open:not(.story--grid)'));
+  assert.ok(row,'a row-only open rule');
+  assert.match(row[1],/box-shadow: inset 3px 0 0 var\(--accent\)/);
+  for(const [sel,body] of rules){
+    if(!/story--open/.test(sel))continue;
+    for(const part of sel.split(',').map(s=>s.trim())){
+      if(/::after|::before/.test(part)){
+        assert.match(part,/^\.redesign\.is-framed /,`notch outside the framed shell: ${part}`);
+        assert.match(part,/\.story--grid/,`notch on a list row: ${part}`);
+      }
+      if(/border-color/.test(body)&&!/:not\(\.story--grid\)/.test(part))assert.match(part,/\.story--grid/,`full border on a list row: ${part}`);
+    }
+  }
+});
+test('a read card fades to 55% and comes back on hover, focus and open',()=>{
+  const css=readFileSync(new URL('../../styles.css',import.meta.url),'utf8');
+  const read=css.slice(css.indexOf('/* A read card (AIB-173i'));
+  assert.match(read,/\.story--read:not\(\.story--open\):not\(:hover\):not\(:focus-within\)/);
+  assert.match(read,/opacity: \.55/);
+});

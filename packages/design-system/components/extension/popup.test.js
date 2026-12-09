@@ -1,5 +1,6 @@
 // The popup's pieces (AIB-76n ledger-extension-ui; picks A2 and D2).
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { createRequire } from 'node:module';
 import Module from 'node:module';
@@ -69,6 +70,30 @@ test('the gist bar (D2) has one back button', () => {
   assert.match(h(PopupGistBar, { backLabel: '← Saved', onBack: noop }), />← Saved<\/button>/);
 });
 
+test('the gist bar in All items mode (AIB-173i, G1): All items at the left, then "3 of 33" and up and down', () => {
+  const html = h(PopupGistBar, { onAll: noop, pos: { n: 3, total: 33 }, onPrev: noop, onNext: noop });
+  assert.match(html, /^<div class="ldg-popup-gistbar ldg-popup-gistbar--all"><button type="button" class="ldg-popup-back ldg-popup-all"><svg/);
+  assert.match(html, /All items<\/button><span class="ldg-popup-gistbar__pos"[^>]*>3 of 33<\/span>/);
+  assert.match(html, /<button type="button" class="ldg-iconbtn ldg-popup-gistbar__nav" aria-label="Previous item" data-tip="Previous item">/);
+  assert.match(html, /<button type="button" class="ldg-iconbtn ldg-popup-gistbar__nav" aria-label="Next item" data-tip="Next item">/);
+  assert.doesNotMatch(html, /←/, 'no back button in this mode');
+});
+test('All items mode disables up on the first item and down on the last; its strings are props', () => {
+  assert.match(h(PopupGistBar, { onAll: noop, pos: { n: 1, total: 33 }, onPrev: noop, onNext: noop }), /aria-label="Previous item" data-tip="Previous item" aria-disabled="true"/);
+  assert.match(h(PopupGistBar, { onAll: noop, pos: { n: 33, total: 33 }, onPrev: noop, onNext: noop }), /aria-label="Next item" data-tip="Next item" aria-disabled="true"/);
+  for (const n of [1, 33]) assert.doesNotMatch(h(PopupGistBar, { onAll: noop, pos: { n, total: 33 }, onPrev: noop, onNext: noop }), /disabled=""/, 'never disabled: focus stays');
+  const de = h(PopupGistBar, { onAll: noop, pos: { n: 3, total: 33 }, onPrev: noop, onNext: noop, labels: { all: 'Alle', pos: '{n}/{total}', prev: 'Zurück', next: 'Weiter' } });
+  assert.match(de, /Alle<\/button>/);assert.match(de, />3\/33</);assert.match(de, /aria-label="Zurück"/);assert.match(de, /aria-label="Weiter"/);
+});
+
+test('copyHref adds Copy link before the link; without it the bar is unchanged', () => {
+  const html = h(PopupActionBar, { onToggleSave: noop, copyHref: 'https://aibytes.io/gists/x/' }, React.createElement('a', { href: '#' }, 'View on Web'));
+  assert.match(html, /<span class="ldg-popup-actions__label">Save<\/span><span class="ldg-copylink"><button type="button" class="ldg-iconbtn ldg-copylink__btn" aria-label="Copy link"/);
+  assert.ok(html.indexOf('ldg-copylink') < html.indexOf('View on Web'));
+  assert.match(h(PopupActionBar, { onToggleSave: noop, copyHref: 'u', labels: { copy: 'Link kopieren', copied: 'Kopiert' } }), /aria-label="Link kopieren"/);
+  assert.doesNotMatch(h(PopupActionBar, { onToggleSave: noop }), /ldg-copylink|ldg-share/);
+});
+
 test('the action bar (D2) is the star, Save or Saved, and the link', () => {
   const off = h(PopupActionBar, { onToggleSave: noop }, React.createElement('a', { href: '#' }, 'View on Web'));
   assert.match(off, /^<div class="ldg-popup-actions"><button type="button" class="ldg-star" aria-label="Save" aria-pressed="false">/);
@@ -76,4 +101,25 @@ test('the action bar (D2) is the star, Save or Saved, and the link', () => {
   const on = h(PopupActionBar, { saved: true, onToggleSave: noop, labels: { saved: 'Gespeichert' } });
   assert.match(on, /ldg-star--saved/);
   assert.match(on, />Gespeichert<\/span>/);
+});
+
+const buttons = (el, out = []) => { if (!el || typeof el !== 'object') return out; if (Array.isArray(el)) { el.forEach(e => buttons(e, out)); return out; }
+  if (el.type === 'button') out.push(el); buttons(el.props && el.props.children, out); return out; };
+const byLabel = (el, label) => buttons(el).find(b => b.props['aria-label'] === label);
+test('All items mode: at an end the marked button does nothing when pressed', () => {
+  const calls = []; const onPrev = () => calls.push('prev'); const onNext = () => calls.push('next');
+  const first = PopupGistBar({ onAll: noop, pos: { n: 1, total: 33 }, onPrev, onNext });
+  byLabel(first, 'Previous item').props.onClick?.(); byLabel(first, 'Next item').props.onClick?.();
+  const last = PopupGistBar({ onAll: noop, pos: { n: 33, total: 33 }, onPrev, onNext });
+  byLabel(last, 'Next item').props.onClick?.(); byLabel(last, 'Previous item').props.onClick?.();
+  assert.deepEqual(calls, ['next', 'prev']);
+});
+test('All items mode: the position is a polite, atomic live region', () => {
+  assert.match(h(PopupGistBar, { onAll: noop, pos: { n: 3, total: 33 } }), /<span class="ldg-popup-gistbar__pos" aria-live="polite" aria-atomic="true">3 of 33<\/span>/);
+});
+test('an aria-disabled nav button looks disabled and keeps a flat hover', () => {
+  const css = readFileSync(new URL('../components.css', import.meta.url), 'utf8');
+  assert.match(css, /\.ldg-iconbtn\[aria-disabled="true"\][^{]*\{[^}]*color:var\(--disabled\)[^}]*cursor:not-allowed/);
+  for (const cls of ['ldg-gistnav__btn', 'ldg-popup-gistbar__nav', 'ldg-reader-bar__nav .ldg-iconbtn'])
+    assert.ok(css.includes(`.${cls}[aria-disabled="true"]:hover`), cls);
 });

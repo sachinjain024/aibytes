@@ -3,7 +3,8 @@ import { Icon } from "./icons.jsx";
 
 // One row: item count, search, Filters, feed order, layout, then the date
 // picker on the far right. "/" focuses the search box from anywhere but a field.
-// Each control renders only when its handler (or value) is passed.
+// Each control renders only when its handler (or value) is passed. In a
+// narrow feed it wraps to two rows (styles.css, the ldg-toolbar container).
 export function Toolbar({ count, query = "", onQuery, date, mode = "ranked", onMode, view = "grid", onView, filterCount, open = false, onFilters, disabled = false }) {
   const input = React.useRef(null);
   React.useEffect(() => {

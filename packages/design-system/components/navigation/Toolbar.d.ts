@@ -1,4 +1,4 @@
-/** The actions for the current screen, in one row under the AppHeader: item count, search ("/" focuses it), Filters, Ranked | Grouped, List | Grid, then the edition date picker at the far right. No borders: it reads as the first row of the content. Each control renders only when its handler (or value) is passed.
+/** The actions for the current screen, in one row under the AppHeader: item count, search ("/" focuses it), Filters, Ranked | Grouped, List | Grid, then the edition date picker at the far right. No borders: it reads as the first row of the content. Each control renders only when its handler (or value) is passed. In a .redesign .toolbar-slot 640px wide or less (desktop window), it wraps to two rows: count and date, then order and search (AIB-173i).
  * @startingPoint section="Components" subtitle="Screen toolbar: count, search, filters, order, layout, date" viewport="1100x58"
  */
 export interface ToolbarProps {

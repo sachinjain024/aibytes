@@ -13,6 +13,10 @@ export interface GistPanelProps {
   onWidthChange?: (px: number) => void;
   /** changes when another card opens the panel (an id is enough). Closing returns focus to the card last clicked, and a second card showing the same gist is a new opener even though `gist` has not changed. */
   openerKey?: string | number;
+  /** a node in the bar after the page link and before the close button, usually a GistNav (AIB-173i). Default none. */
+  nav?: React.ReactNode;
+  /** default true: focus moves into the panel on mount and returns to the opener on close. false: the panel opens without taking focus and returns none on close (it opened by itself, so there is no opener). */
+  autoFocus?: boolean;
   children?: React.ReactNode;
 }
 export declare function GistPanel(props: GistPanelProps): JSX.Element;

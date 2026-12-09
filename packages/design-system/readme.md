@@ -85,8 +85,9 @@ Design system for **aiBytes_** (`aibytes.io`): a curated daily feed of AI resour
 - `components/navigation/` — the app shell: AppHeader, Sidebar, Toolbar, FilterPanel, ActiveFilters; and EditionBar (the toolbar's date picker), CalendarPopover. The app (`apps/web`) is built from these, so what ships and what Claude Design shows are the same components.
 - `components/content/` — Card, ListRow, CardGrid / RowList / StatusMessage (`Feed.jsx`), ItemImage, SectionHeading, Tag, SaveStar, CardMenu, SaveBanner, EmptyState, EndCard, Dialog
 - `components/forms/` — Button (`size="lg"` for the one sign-in on a page), Input
+- `components/reader/` — the phone reader (AIB-173i): ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd. See "Gist-first" below
 - `components/extension/` — the Chrome extension (AIB-76n): ExtensionIcon; the popup's PopupHeader, PopupFooter, PopupGistBar, PopupActionBar; the onboarding page's OnboardingStep (with OnboardingStatus) and PinAnimation; ExtensionPromo, the install box for Sidebar's `promo`. See `guidelines/extending-ledger.md`
-- `ui_kits/aibytes-app/` — the screens + interactive `index.html`, shared `data.js`; 12–14 show saves and sign-in; 15 shows the newsletter prompt in `Dialog`; 16–18 show the gists (`GistPanel` beside the feed, the gist page, the phone sheet), with sample gists in `gists.js`; 19–21 show the Chrome extension (the popup, the onboarding page, the install box in the rail)
+- `ui_kits/aibytes-app/` — the screens + interactive `index.html`, shared `data.js`; 12–14 show saves and sign-in; 15 shows the newsletter prompt in `Dialog`; 16–18 show the gists (`GistPanel` beside the feed, the gist page, the phone sheet), with sample gists in `gists.js`; 19–21 show the Chrome extension (the popup, the onboarding page, the install box in the rail); 22 shows the gist-first home (`GistFirst.jsx`: `?view=web|phone|ext`, `&theme=dark`)
 
 ### Saves and sign-in (AIB-75v)
 
@@ -99,6 +100,26 @@ Every option is off unless passed, so a page that passes none renders as before.
 - **SaveBanner.** A warning icon leads the centred message. `sticky` sticks it under the header over the rail and publishes its height as `--redesign-banner`; the rail, drawer, backdrop and toolbar are offset by `--redesign-top` (`--redesign-header` plus that height), so they clear it and move back up on dismissal. `--redesign-header` stays the masthead's height.
 - `guidelines/` — foundation specimen cards, `extending-ledger.md`
 - `SKILL.md` — agent skill entry point
+
+
+### Gist-first (AIB-173i)
+
+The pieces the gist-first home needs on aibytes.io (desktop and phone) and in the popup. Decided in `docs/decisions/product/AIB-173i-gist-first-home-design.md` (A3 B2 C3 D1 E2 F2 G1 H2); specified in `docs/specs/AIB-173i-ledger-gist-first-ui.md`. Every new piece is a prop or a component that is off or absent by default; every string it shows is a prop with a default from the prototype's `copy.js`. Screen 22 in the UI kit shows them together.
+
+**Two changes every page sees.**
+
+1. **The open card (A3).** `Card` with `open` now draws a full 1px `--accent` border in place of the 3px inset edge. The 10px notch on its right edge, pointing at the gist panel, shows only in `.redesign.is-framed`, where the feed is one column; in a multi-column grid it would point at the next card. `ListRow` with `open` is unchanged: it keeps the 3px inset edge. `open` is only set while the panel shows that card's gist, so this restyles a state the site already has.
+2. **The toolbar in a narrow feed.** From 761px, `.redesign .toolbar-slot` is a size container (`ldg-toolbar`) at `z-index: 30`, so the date calendar and the filter panel stay above the cards. On a desktop window, when it is 640px or less (the panel open beside the feed), the toolbar wraps to two rows: the count and the date, then the order switch and the search. Before, the date was clipped. Phones keep their own layout.
+
+**New, off by default.**
+
+- **`--chrome`** (`#e9edf5` light, `#0a0a0c` dark), in all three palette blocks, and **`.redesign.is-framed`**, a class the app sets on its root (B2): the header and the rail take `--chrome`; the feed and the gist panel sit on one `--bg` sheet that starts at the rail, stops 12px (`--frame-gap`) from the right edge and has 14px top corners, with a `--line` hairline between the feed and the panel. The workspace is laid out from the rail and the panel (not centred on the viewport), the feed is one column of at most 760px, centred in what is left, and the rail's active category takes the sheet's tone. Text and secondary text on `--chrome` pass AA in both themes.
+- **Read state (C3).** `read` on `Card` / `ListRow` fades the item to 55%; hover, focus inside it and `open` bring it back. With `onMarkUnread` (and `unreadLabel`) a **`ReadTick`** sits on the source row at full strength: a 16px circle in `--control-border` with an 8px check, a button named and tipped "Mark as unread". Ledger keeps no read state.
+- **`GistPanel`**: `nav`, a node in the bar between the page link and ×, usually a **`GistNav`** ("4 of 33", up and down 28px buttons "Previous item" / "Next item", `aria-disabled` and inert at the ends so focus is never dropped, the position a polite live region); `autoFocus={false}` opens the panel without moving focus and without returning it on close.
+- **`CopyLinkButton`** (clipboard, "Link copied" for 2s in a polite live region that is always rendered, `.ldg-sr` while empty; a selected read-only field if the clipboard refuses, announced with `fallbackLabel`) and **`ShareButton`** (the device's share sheet; nothing where there is none, and nothing on the server; a dismissed sheet is silent).
+- **The phone reader**, `components/reader/` (E2, F2): `ReaderBar` (the current bolt mark until BrandIcon lands, "3 of 33", up and down, a 2px progress line), `ReaderSlide` (the whole gist, or the summary when there is none, snapping at its top, with an action row pinned to its bottom: Save, Share, Copy link, Open {source}; an optional swipe hint), `ReaderTabs` (Read | All items, a `role="tablist"`) and `ReaderEnd`. Frame them with `.ldg-reader-app` and scroll them in `.ldg-reader`; reduced motion turns off smooth scrolling, the nudge and the progress glide.
+- **Popup (G1, H2).** `PopupGistBar` gains an All items mode (`onAll`, `pos`, `onPrev`, `onNext`): 40px on `--bg` with a `--line` under it; the `onBack` mode is unchanged. `PopupActionBar` gains `copyHref`, a `CopyLinkButton` before View on Web. No Share in the popup.
+- Tooltips: the new icon controls carry their name in `data-tip`, shown on hover and keyboard focus (`components.css`, tokens only, no shadow).
 
 ## Caveats / intentional notes
 

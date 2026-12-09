@@ -1,0 +1,32 @@
+<!-- @dsCard group="aiBytes_ App" viewport="1280x900" name="22 · Gist-first" subtitle="The gist-first home: the framed desktop with the gist beside one column, the phone reader, and the popup on the next unread gist (?view=web|phone|ext)" -->
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>22 · Gist-first</title>
+<link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="app.css">
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js?v=17"></script>
+<script src="data.js"></script>
+<script src="gists.js"></script>
+<style>
+  /* The kit's stand-ins: the device and popup frames, and the app's own lines
+     under the feed and the gist (modules 4 to 6 build those). Not Ledger. */
+  .kit-gf-stage { min-height: 100dvh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: var(--surface-2); }
+  .kit-gf-stage--ext { place-items: start end; padding: 24px 40px; }
+  .kit-gf-phone { display: block; width: 390px; height: min(844px, calc(100dvh - 48px)); border: 1px solid var(--control-border); border-radius: 24px; background: var(--bg); }
+  .kit-gf-popup { display: block; width: 550px; height: 580px; border: 1px solid var(--control-border); border-radius: 8px; background: var(--bg); }
+  body:has(.ldg-popup:only-child) .ldg-popup { width: 100%; height: 100vh; max-height: none; }
+  .kit-gf-reopen { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; color: var(--text-2); font-size: 13px; }
+  .kit-gf-end { margin: 24px 0 4px; color: var(--text-2); font-size: 13px; }
+  .kit-gf-keys { margin: 0 0 48px; color: var(--text-2); font-size: 12px; }
+  .kit-gf-acts { display: flex; align-items: center; gap: 6px; padding-top: 16px; margin-top: 8px; border-top: 1px solid var(--line); font-size: 13px; }
+  .kit-gf-next { margin-left: auto; gap: 8px; }
+  .kit-gf-next kbd { font: 500 11px var(--font-body); padding: 1px 5px; border: 1px solid var(--control-border); border-radius: 4px; color: var(--text-2); }
+  .kit-gf-listhead { margin: 0; padding: 14px 14px 6px; color: var(--text-2); font-size: 12px; font-weight: 600; }
+</style>
+</head><body style="margin:0;background:var(--bg)">
+<div id="root"></div>
+<script type="text/babel" src="GistFirst.jsx"></script>
+<script type="text/babel">
+ReactDOM.createRoot(document.getElementById("root")).render(<window.AiBytesGistFirst />);
+</script></body></html>

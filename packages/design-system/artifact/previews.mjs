@@ -97,6 +97,20 @@ function Demo() {
 }
 render(<Demo />);` },
 
+  ReadTick: { group: "Content", height: 260, width: 900, jsx: `
+function Demo() {
+  const [read, setRead] = React.useState({ [officecli.id]: 1 });
+  const unread = (id) => setRead(r => { const n = { ...r }; delete n[id]; return n; });
+  return <>
+    <L.CardGrid>
+      <L.Card item={chatcut} gistHref="#" onOpenGist={noop} open />
+      <L.Card item={officecli} read={!!read[officecli.id]} onMarkUnread={unread} />
+    </L.CardGrid>
+    <Label>Left: the open card (A3), an accent border and a notch pointing at the gist. Right: a read card, faded, with the tick; press it to mark the card unread.</Label>
+  </>;
+}
+render(<Demo />);` },
+
   SaveBanner: { group: "Content", height: 170, width: 1000, jsx: `
 render(<div className="pv-static">
   <L.SaveBanner onSignIn={noop} />
@@ -138,14 +152,38 @@ const gist = { schema_version: 1, slug: "ph-chatcut", kind: "launch", source: "p
   created_at: asOf, updated_at: asOf };
 function Demo() {
   const [width, setWidth] = React.useState(460);
+  const [n, setN] = React.useState(4);
   return <>
-    <L.GistPanel gist={gist} pageHref="#" width={width} onWidthChange={setWidth} onClose={noop}>
+    <L.GistPanel gist={gist} pageHref="#" width={width} onWidthChange={setWidth} onClose={noop} autoFocus={false}
+      nav={<L.GistNav n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />}>
       <L.GistView gist={gist} as="panel" />
     </L.GistPanel>
-    <Label>Fixed to the right edge: drag its left edge, or focus it and use the arrow keys. Escape closes it. Width: {width}px.</Label>
+    <Label>Fixed to the right edge: drag its left edge, or focus it and use the arrow keys. Escape closes it. The bar's nav (GistNav) sits between the page link and the close button. Width: {width}px.</Label>
   </>;
 }
 render(<Demo />);` },
+
+  GistNav: { group: "Content", height: 120, width: 520, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(1);
+  return <>
+    <div className="pv-row"><L.GistNav n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} /><L.GistNav n={33} total={33} onPrev={noop} onNext={noop} /></div>
+    <Label>The position and up and down, for GistPanel's nav. Up is disabled on the first item, down on the last.</Label>
+  </>;
+}
+render(<Demo />);` },
+
+  CopyLinkButton: { group: "Content", height: 110, width: 520, jsx: `
+render(<>
+  <div className="pv-row"><L.CopyLinkButton href="https://aibytes.io/gists/ph-chatcut/" /></div>
+  <Label>Copies the link; "Link copied" shows for two seconds in a polite live region. If the clipboard is refused, the link shows in a read-only field, selected.</Label>
+</>);` },
+
+  ShareButton: { group: "Content", height: 110, width: 520, jsx: `
+render(<>
+  <div className="pv-row"><L.ShareButton title="ChatCut" url="https://aibytes.io/gists/ph-chatcut/" /><L.CopyLinkButton href="https://aibytes.io/gists/ph-chatcut/" /></div>
+  <Label>Opens the device's share sheet. Where the browser has none (most desktop browsers) nothing is drawn, so only Copy link shows here.</Label>
+</>);` },
 
   ReactionBar: { group: "Content", height: 120, width: 520, jsx: `
 function Demo() {
@@ -279,15 +317,23 @@ render(<div style={{ width: 400, display: "flex", flexDirection: "column", gap: 
   PopupFooter: { group: "Extension", height: 90, width: 440, jsx: `
 render(<div style={{ width: 400 }}><L.PopupFooter meta="Aug 27 · 28 items"><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupFooter></div>);` },
 
-  PopupGistBar: { group: "Extension", height: 90, width: 440, jsx: `
-render(<div style={{ width: 400 }}><L.PopupGistBar backLabel="← Today" onBack={noop} /></div>);` },
+  PopupGistBar: { group: "Extension", height: 170, width: 440, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(3);
+  return <div style={{ width: 400, display: "flex", flexDirection: "column", gap: 12 }}>
+    <L.PopupGistBar onAll={noop} pos={{ n, total: 33 }} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />
+    <Label>All items mode (AIB-173i): the popup opened on a gist by itself. Below, back mode, for a gist opened from Saved.</Label>
+    <L.PopupGistBar backLabel="← Saved" onBack={noop} />
+  </div>;
+}
+render(<Demo />);` },
 
   PopupActionBar: { group: "Extension", height: 150, width: 440, jsx: `
 function Demo() {
   const [saved, setSaved] = React.useState(false);
-  return <div style={{ width: 400 }}><L.PopupActionBar saved={saved} onToggleSave={() => setSaved(s => !s)}><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupActionBar></div>;
+  return <div style={{ width: 400 }}><L.PopupActionBar saved={saved} onToggleSave={() => setSaved(s => !s)} copyHref="https://aibytes.io/gists/ph-chatcut/"><a className="ldg-popup-link" href="#">View on Web →</a></L.PopupActionBar></div>;
 }
-render(<><Demo /><Label>The star toggles Save and Saved.</Label></>);` },
+render(<><Demo /><Label>The star toggles Save and Saved; copyHref adds Copy link before View on Web.</Label></>);` },
 
   OnboardingStep: { group: "Extension", height: 420, width: 660, jsx: `
 render(<div className="pv-row" style={{ flexDirection: "column", alignItems: "stretch", width: 620 }}>
@@ -312,4 +358,37 @@ render(<div style={{ width: 580, display: "flex", flexDirection: "column", gap: 
   <Label>Loops every 1.1s. Below, with reduced motion: the last frame and the five captions.</Label>
   <L.PinAnimation captions={captions} reducedMotion />
 </div>);` },
+
+  ReaderBar: { group: "Reader", height: 140, width: 420, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(3);
+  return <div style={{ width: 390 }}>
+    <L.ReaderBar n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />
+    <Label>The phone reader's top bar: the logo, the position, up and down, and the progress line.</Label>
+  </div>;
+}
+render(<Demo />);` },
+
+  ReaderSlide: { group: "Reader", height: 520, width: 420, jsx: `
+function Demo() {
+  const [saved, setSaved] = React.useState(false);
+  return <div className="ldg-reader-app" style={{ width: 390, height: 480 }}>
+    <div className="ldg-reader">
+      <L.ReaderSlide item={officecli} shareUrl="https://aibytes.io/" saved={saved} onToggleSave={() => setSaved(!saved)} hint />
+      <L.ReaderSlide item={tc} shareUrl="https://aibytes.io/" />
+    </div>
+  </div>;
+}
+render(<Demo />);` },
+
+  ReaderTabs: { group: "Reader", height: 120, width: 420, jsx: `
+function Demo() {
+  const [cur, setCur] = React.useState("read");
+  return <div style={{ width: 390 }}><L.ReaderTabs current={cur} onRead={() => setCur("read")} onAll={() => setCur("all")} />
+    <Label>Fixed at the bottom of the phone: a tablist; the arrow keys move between the two.</Label></div>;
+}
+render(<Demo />);` },
+
+  ReaderEnd: { group: "Reader", height: 260, width: 420, jsx: `
+render(<div className="ldg-reader-app" style={{ width: 390, height: 240 }}><div className="ldg-reader"><L.ReaderEnd date="Dec 8" read={12} total={33} onList={noop} onTop={noop} /></div></div>);` },
 };
