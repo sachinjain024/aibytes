@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { endCounts, keepReader, planAll, planRead, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
 
@@ -103,6 +104,30 @@ test("back to the reader pops the All items entry when this page pushed it, so B
 test("back to the reader replaces the URL when All items was a link or a reload", () => {
   assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&tab=all" }, "b"), { to: "/?c=news&item=b", replace: true });
   assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&item=a&tab=all" }, null), { to: "/?c=news&item=a", replace: true });
+});
+
+// The no-flash guard (T5.4): index.html's head script marks only a daily
+// edition, not a weekly, saved or gist page, and not ?tab=all.
+test("the head script marks daily editions on a phone as reader-pending, and nothing else", () => {
+  const shell = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+  const script = shell.match(/<script>\s*\/\/ The phone reader[\s\S]*?<\/script>/);
+  assert.ok(script, "no reader guard in index.html");
+  const marked = (pathname, search = "", narrow = true) => {
+    const classes = new Set();
+    const run = new Function("location", "matchMedia", "document", script[0].replace(/<\/?script>/g, ""));
+    run({ pathname, search }, () => ({ matches: narrow }), { documentElement: { classList: { add: (c) => classes.add(c) } } });
+    return classes.has("reader-pending");
+  };
+  for (const page of ["/", "/2026-12-08", "/2026-12-08/"]) assert.equal(marked(page), true, page);
+  assert.equal(marked("/", "?c=news&item=a"), true);
+  assert.equal(marked("/", "?tab=all"), false);
+  assert.equal(marked("/", "", false), false, "desktop");
+  for (const page of ["/weekly/", "/weekly/issue-19/", "/saved/", "/gists/x/", "/privacy/"]) assert.equal(marked(page), false, page);
+});
+
+test("reader.css hides the snapshot only until the reader is up, and shows it anyway after a while", () => {
+  const css = readFileSync(new URL("./reader.css", import.meta.url), "utf8");
+  assert.match(css, /\.reader-pending:not\(\.is-reading\) #root > \[data-snapshot\] \{[^}]*visibility: hidden;[^}]*animation: phone-reader-reveal 0s 4s forwards;/);
 });
 
 // The page's one dwell timer, as the reader drives it.
