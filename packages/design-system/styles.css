@@ -1718,8 +1718,6 @@ html[data-theme=light] .calendar-days button:disabled {
 
 .redesign .toolbar-slot {
   position: relative;
-  /* The toolbar wraps by the feed's width, not the window's (AIB-173i). */
-  container: ldg-toolbar / inline-size;
 }
 
 .toolbar {
@@ -2829,6 +2827,17 @@ html:not([data-input-modality="keyboard"]) .app-shell :focus,.app-shell :focus:n
    screen can leave the feed 640px or less. Two rows then, nothing clipped: the
    count and the date, then the order switch and the search. Phones keep their
    own layout (max-width:760px above). */
+@media (min-width: 761px) {
+  .redesign .toolbar-slot {
+    /* The toolbar wraps by the feed's width, not the window's (AIB-173i). */
+    container: ldg-toolbar / inline-size;
+    /* container-type can apply layout containment, which makes the slot a
+       stacking context; the date calendar and the filter panel hang from it,
+       so lift it over the cards (position:relative) as the sticky slot
+       above 1000px already is. */
+    z-index: 30;
+  }
+}
 @media (min-width: 761px) {
   @container ldg-toolbar (max-width: 640px) {
     .toolbar {

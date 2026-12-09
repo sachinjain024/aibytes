@@ -178,7 +178,9 @@ class ToolbarTests(unittest.TestCase):
         # AIB-173i: with the gist panel open the feed can be narrow on a wide
         # screen; the toolbar wraps (count and date, then order and search)
         # instead of clipping the date. Phones keep their own layout.
-        self.assertIn("container: ldg-toolbar / inline-size", block_after(self.css, ".redesign .toolbar-slot"))
+        start = self.css.index("@media (min-width: 761px) {\n  .redesign .toolbar-slot {")
+        slot = declarations(block_after(self.css[start:], ".redesign .toolbar-slot"))
+        self.assertEqual(slot["container"], "ldg-toolbar / inline-size")
         start = self.css.index("@container ldg-toolbar (max-width: 640px)")
         narrow = self.css[start:self.css.index("\n  }\n}", start)]
         self.assertIn("flex-wrap: wrap", narrow)
@@ -189,6 +191,17 @@ class ToolbarTests(unittest.TestCase):
         self.assertLess(order[".toolbar::after"], order[".toolbar .feed-modes"])
         self.assertLess(order[".toolbar .feed-modes"], order[".toolbar .search"])
         self.assertIn("flex-basis: 100%", narrow)
+
+    def test_the_container_is_set_only_where_the_wrap_applies_and_lifts_the_popovers(self):
+        # PR #93 review, 5: container-type can apply layout containment, which
+        # makes the slot a stacking context; the date calendar and the filter
+        # panel hang from it, so it must sit above the (position:relative) cards.
+        # Phones never wrap by the container, so they do not get it.
+        self.assertNotIn("container", declarations(block_after(self.css, "\n.redesign .toolbar-slot")))
+        start = self.css.index("@media (min-width: 761px) {\n  .redesign .toolbar-slot {")
+        slot = declarations(block_after(self.css[start:], ".redesign .toolbar-slot"))
+        self.assertGreater(int(slot["z-index"]), 0)
+        self.assertEqual(slot["z-index"], declarations(block_after(self.css, "  .redesign .toolbar-slot"))["z-index"])
 
     def test_nothing_docks_it_from_javascript(self):
         jsx = TOOLBAR_JSX.read_text()
