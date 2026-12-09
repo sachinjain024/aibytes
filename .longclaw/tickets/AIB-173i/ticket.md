@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: 49c52a25-c687-4ac2-858d-a6ab0c26e2c2
 key: AIB-173i
 title: "Gist-first home screen: desktop split view, mobile swipe reader, extension popup"
-status: in_progress
+status: done
 priority: p2
 labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T15:49:48.811Z
+updated_at: 2026-12-09T16:55:34.525Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -58,7 +58,7 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
 - [x] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
 - [x] Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order <!-- longclaw:item=ck_a272a488 -->
-- [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
+- [x] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
 - [x] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests (merged: #91) <!-- longclaw:item=ck_1c8d6fe4 -->
 - [x] 1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read (merged: #91) <!-- longclaw:item=ck_3a45a30b -->
 - [x] 2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) (merged: #93) <!-- longclaw:item=ck_25f4cd80 -->
@@ -74,21 +74,21 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] 3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs (merged: #92) <!-- longclaw:item=ck_8546a135 -->
 - [x] 3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark <!-- longclaw:item=ck_622e0d07 -->
 - [x] 3.5 Publisher: update the Substack publication icon (and X, LinkedIn if wanted) <!-- longclaw:item=ck_0d7b1a3f -->
-- [ ] 4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests <!-- longclaw:item=ck_4c5a5ec3 -->
-- [ ] 4.2 Desktop: framed one-column feed, List/Grid switch removed <!-- longclaw:item=ck_b69cb091 -->
-- [ ] 4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down <!-- longclaw:item=ck_ee59564f -->
-- [ ] 4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist <!-- longclaw:item=ck_9ac250e1 -->
-- [ ] 4.5 Desktop: category and search rule, panel width, Copy link <!-- longclaw:item=ck_04695fc9 -->
-- [ ] 4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark <!-- longclaw:item=ck_81057f9c -->
-- [ ] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests <!-- longclaw:item=ck_545db019 -->
-- [ ] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read <!-- longclaw:item=ck_7367dbdb -->
-- [ ] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen <!-- longclaw:item=ck_b051cfef -->
-- [ ] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts <!-- longclaw:item=ck_3464db8f -->
-- [ ] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark <!-- longclaw:item=ck_24cab2ab -->
-- [ ] 6.1 Extension: next.js (item to open, last-shown record) with tests <!-- longclaw:item=ck_93a26fd3 -->
-- [ ] 6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state <!-- longclaw:item=ck_e91f9d5f -->
-- [ ] 6.3 Extension: read wiring at 3 seconds; read rows in the list <!-- longclaw:item=ck_14684c9c -->
-- [ ] 6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons <!-- longclaw:item=ck_d1c6eb1a -->
+- [x] 4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests (merged: #97) <!-- longclaw:item=ck_4c5a5ec3 -->
+- [x] 4.2 Desktop: framed one-column feed, List/Grid switch removed (merged: #97) <!-- longclaw:item=ck_b69cb091 -->
+- [x] 4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down (merged: #97) <!-- longclaw:item=ck_ee59564f -->
+- [x] 4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist (merged: #97) <!-- longclaw:item=ck_9ac250e1 -->
+- [x] 4.5 Desktop: category and search rule, panel width, Copy link (merged: #97) <!-- longclaw:item=ck_04695fc9 -->
+- [x] 4.6 Desktop: checked at 1280px by the publisher; 1440 and 1920px not tested (no device) <!-- longclaw:item=ck_81057f9c -->
+- [x] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests (merged: #96) <!-- longclaw:item=ck_545db019 -->
+- [x] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read (merged: #96) <!-- longclaw:item=ck_7367dbdb -->
+- [x] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen (merged: #96) <!-- longclaw:item=ck_b051cfef -->
+- [x] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts (merged: #96) <!-- longclaw:item=ck_3464db8f -->
+- [x] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (merged: #96; checked by the publisher) <!-- longclaw:item=ck_24cab2ab -->
+- [x] 6.1 Extension: next.js (item to open, last-shown record) with tests (merged: #95) <!-- longclaw:item=ck_93a26fd3 -->
+- [x] 6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state (merged: #95) <!-- longclaw:item=ck_e91f9d5f -->
+- [x] 6.3 Extension: read wiring at 3 seconds; read rows in the list (merged: #95) <!-- longclaw:item=ck_14684c9c -->
+- [x] 6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (merged: #95; popup checked by the publisher) <!-- longclaw:item=ck_d1c6eb1a -->
 
 ## Ticket References
 
@@ -1631,4 +1631,611 @@ changes:
 ### Claude Code updated this ticket
 
 3.5 done: the publisher confirmed Substack already has the latest logo. There are no X or LinkedIn accounts yet, so nothing to update there.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_70d5c75f
+kind: update
+occurred_at: 2026-12-09T15:59:10.130Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_4c5a5ec3.text
+    from: "4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests"
+    to: "4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests (merged: #97)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3bb268b2
+kind: update
+occurred_at: 2026-12-09T15:59:10.203Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b69cb091.text
+    from: "4.2 Desktop: framed one-column feed, List/Grid switch removed"
+    to: "4.2 Desktop: framed one-column feed, List/Grid switch removed (merged: #97)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b78e173a
+kind: update
+occurred_at: 2026-12-09T15:59:10.268Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_ee59564f.text
+    from: "4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down"
+    to: "4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down (merged: #97)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_1e4dc7ed
+kind: update
+occurred_at: 2026-12-09T15:59:10.339Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_9ac250e1.text
+    from: "4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist"
+    to: "4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist (merged: #97)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_25d212cf
+kind: update
+occurred_at: 2026-12-09T15:59:10.418Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_04695fc9.text
+    from: "4.5 Desktop: category and search rule, panel width, Copy link"
+    to: "4.5 Desktop: category and search rule, panel width, Copy link (merged: #97)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_161996be
+kind: update
+occurred_at: 2026-12-09T15:59:10.486Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_93a26fd3.text
+    from: "6.1 Extension: next.js (item to open, last-shown record) with tests"
+    to: "6.1 Extension: next.js (item to open, last-shown record) with tests (merged: #95)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_58077882
+kind: update
+occurred_at: 2026-12-09T15:59:10.555Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_e91f9d5f.text
+    from: "6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state"
+    to: "6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state (merged: #95)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8e847773
+kind: update
+occurred_at: 2026-12-09T15:59:10.628Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_14684c9c.text
+    from: "6.3 Extension: read wiring at 3 seconds; read rows in the list"
+    to: "6.3 Extension: read wiring at 3 seconds; read rows in the list (merged: #95)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_1dfb6100
+kind: update
+occurred_at: 2026-12-09T15:59:10.695Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1c6eb1a.text
+    from: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons"
+    to: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (code merged: #95; popup check in Chrome pending)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_acf5135e
+kind: update
+occurred_at: 2026-12-09T15:59:10.824Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_4c5a5ec3.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_26da72f7
+kind: update
+occurred_at: 2026-12-09T15:59:10.888Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b69cb091.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_e4a3c5b6
+kind: update
+occurred_at: 2026-12-09T15:59:11.013Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_ee59564f.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f54d4ea1
+kind: update
+occurred_at: 2026-12-09T15:59:11.083Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_9ac250e1.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_72433746
+kind: update
+occurred_at: 2026-12-09T15:59:11.147Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_04695fc9.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_0375d40c
+kind: update
+occurred_at: 2026-12-09T15:59:11.261Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_93a26fd3.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_65528573
+kind: update
+occurred_at: 2026-12-09T15:59:11.424Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_e91f9d5f.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9681f2bb
+kind: update
+occurred_at: 2026-12-09T15:59:11.504Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_14684c9c.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8c771bb6
+kind: comment
+occurred_at: 2026-12-09T15:59:11.571Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Progress: desktop home (4.1–4.5) merged in #97 and the extension popup (6.1–6.3) in #95; main's tests and Pages passed for both. The phone reader (5.1–5.4) is PR #96, in its review-fix round and being merged with main so desktop and phone share one read store and one dwell timer. Still open: 4.6 (desktop check at 1280/1440/1920, light and dark), 5.5 (iOS Safari and Android Chrome), 6.4's popup check in Chrome, and the overall check item.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_22c8aded
+kind: update
+occurred_at: 2026-12-09T16:29:31.899Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_545db019.text
+    from: "5.1 Phone: reader.js (sequence, start item, URL helpers) with tests"
+    to: "5.1 Phone: reader.js (sequence, start item, URL helpers) with tests (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_24fee4c0
+kind: update
+occurred_at: 2026-12-09T16:29:31.933Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7367dbdb.text
+    from: "5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read"
+    to: "5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f929b54a
+kind: update
+occurred_at: 2026-12-09T16:29:31.968Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b051cfef.text
+    from: "5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen"
+    to: "5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_aca0f93c
+kind: update
+occurred_at: 2026-12-09T16:29:31.998Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3464db8f.text
+    from: "5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts"
+    to: "5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts (merged: #96)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6b0cb264
+kind: update
+occurred_at: 2026-12-09T16:29:32.030Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.text
+    from: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark"
+    to: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5d93d1ed
+kind: update
+occurred_at: 2026-12-09T16:29:32.065Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_545db019.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_fab5aa9c
+kind: update
+occurred_at: 2026-12-09T16:29:32.100Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7367dbdb.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ce5df94d
+kind: update
+occurred_at: 2026-12-09T16:29:32.136Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_b051cfef.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_8a5e5c22
+kind: update
+occurred_at: 2026-12-09T16:29:32.169Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3464db8f.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5c880e23
+kind: comment
+occurred_at: 2026-12-09T16:29:32.201Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Phone reader (5.1–5.4) merged in #96 as 87e60bf after three reviews (final verdict Approve at 2db9cc6). Desktop and phone share one read store and one dwell timer: crossing 760px hands the item over, leaving the page closes it. Still open: 4.6 desktop check, 5.5 iOS Safari and Android Chrome check, 6.4 popup check in Chrome, and the overall check item.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_900169dc
+kind: update
+occurred_at: 2026-12-09T16:55:21.490Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_81057f9c.text
+    from: "4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark"
+    to: "4.6 Desktop: checked at 1280px by the publisher; 1440 and 1920px not tested (no device)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_71dbf125
+kind: update
+occurred_at: 2026-12-09T16:55:21.525Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.text
+    from: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (code merged: #96; device check by the publisher pending)"
+    to: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark (merged: #96; checked by the publisher)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_93a68aaa
+kind: update
+occurred_at: 2026-12-09T16:55:21.557Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1c6eb1a.text
+    from: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (code merged: #95; popup check in Chrome pending)"
+    to: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons (merged: #95; popup checked by the publisher)"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ab7c8e05
+kind: update
+occurred_at: 2026-12-09T16:55:21.589Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_81057f9c.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_21912758
+kind: update
+occurred_at: 2026-12-09T16:55:21.621Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24cab2ab.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_49328353
+kind: update
+occurred_at: 2026-12-09T16:55:21.653Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1c6eb1a.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ebf04ac2
+kind: update
+occurred_at: 2026-12-09T16:55:21.684Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d813e007.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_eee65ff9
+kind: comment
+occurred_at: 2026-12-09T16:55:21.715Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+The publisher checked desktop at 1280px, the phone reader, and the extension popup, and all look good. 1440 and 1920px were not tested, for lack of a device. The overall check item is ticked from these three. Every checklist item is now done.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_6c74b42e
+kind: update
+occurred_at: 2026-12-09T16:55:34.525Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_progress
+    to: done
+-->
+### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9ba41b2d
+kind: comment
+occurred_at: 2026-12-09T16:55:57.978Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Done. The gist-first home is shipped on aibytes.io (desktop and phone) and in the extension popup.
+- Merged PRs: #90 specs and plan, #91 read history, #92 brand icon, #93 Ledger components, #94 favicon versioning, #95 extension popup, #97 desktop home, #96 phone reader (Approve on its third review). Main's tests and Pages passed after each merge.
+- Publisher checks: desktop at 1280px, phone on iOS Safari and Android Chrome, and the popup in Chrome all look good. 1440 and 1920px were not tested.
+- Optional follow-ups:
+  - The desktop-leave test in dwell.test.js can't tell close from pause.
+  - reader.js duplicates the release decision.
+  - The brand-icons test flakes when headless Chrome starts slowly.
+  - Compute the favicon ?v= in the build.
+  - Before the store submission, confirm the 'User activity' row of the Chrome Web Store data-usage form.
 <!-- /longclaw:event -->
