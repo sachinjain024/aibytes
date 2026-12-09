@@ -1,0 +1,6 @@
+/* The phone reader's few app-side rules (AIB-173i app-phone-reader). The reader's
+   look is Ledger's (.ldg-reader-*); these only fit it to the app. Tokens only. */
+
+/* Each slide's wrapper carries its id and nothing else: the Ledger slide stays
+   the scroller's own child, for snapping and its min-height. */
+.phone-reader__slide { display: contents; }

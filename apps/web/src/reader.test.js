@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { endCounts, keepReader, readerSequence, startItem, withItem, withTab } from "./reader.js";
+import { endCounts, keepReader, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
 
 // AIB-173i module 5, app-phone-reader: docs/specs/AIB-173i-app-phone-reader.md
 
@@ -94,4 +94,80 @@ test("keepReader carries ?item= and ?tab= into a new filter query", () => {
   assert.equal(keepReader("?c=news&item=a&tab=all", "?c=repos"), "?c=repos&item=a&tab=all");
   assert.equal(keepReader("?c=news", "?c=repos"), "?c=repos");
   assert.equal(keepReader("?tab=all", ""), "?tab=all");
+});
+
+// The page's one dwell timer, as the reader drives it.
+function clock() {
+  let t = 0;
+  return { now: () => t, tick: (ms) => { t += ms; } };
+}
+const A = { id: "a", gist: "gist-a" };
+const B = { id: "b", gist: "gist-b" };
+const timed = () => {
+  const c = clock();
+  const read = [];
+  return { c, read, timer: readerTimer({ now: c.now, onRead: (item) => read.push(item.id) }) };
+};
+
+test("a default start shown with counts: false is not read when the page closes, even after 3s", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: false });
+  c.tick(5000);
+  timer.closed();
+  assert.deepEqual(read, []);
+});
+
+test("a moved-to item is read on close after 3s, and moving on reads the one left", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: false });
+  c.tick(3000);
+  timer.open(B, { counts: true }); // a swipe: A is left as a move
+  c.tick(3000);
+  timer.closed();
+  assert.deepEqual(read, ["a", "b"]);
+});
+
+test("under 3s nothing is read; hidden time does not count", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: true });
+  c.tick(2000);
+  timer.hidden(true);
+  c.tick(60000);
+  timer.hidden(false);
+  c.tick(500);
+  timer.open(B);
+  assert.deepEqual(read, []);
+});
+
+test("crossing 760px is not a move: opening the item already on screen keeps its time and counts", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: false });
+  c.tick(2000);
+  timer.open(A, { counts: true }); // the reader mounts again on the same item
+  assert.equal(timer.current(), "a");
+  c.tick(1500);
+  timer.closed();
+  assert.deepEqual(read, [], "still the default opening");
+  assert.equal(timer.current(), null);
+});
+
+test("leaving for All items or the end screen is a move", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: false });
+  c.tick(3000);
+  timer.leave();
+  assert.deepEqual(read, ["a"]);
+  assert.equal(timer.current(), null);
+});
+
+test("after a close the page can come back from the back-forward cache on the same item", () => {
+  const { c, read, timer } = timed();
+  timer.open(A, { counts: true });
+  c.tick(1000);
+  timer.closed();
+  timer.restored();
+  assert.equal(timer.current(), "a");
+  c.tick(3000);
+  timer.leave();
+  assert.deepEqual(read, ["a"]);
 });

@@ -5,7 +5,7 @@
 // end screen's counts. Reader.jsx wires the scroller, the observer and the
 // dwell timer to these.
 import { rankedItems } from "@aibytes/app-core/order.js";
-import { nextUnread } from "@aibytes/app-core/readHistory.js";
+import { dwellTimer, nextUnread } from "@aibytes/app-core/readHistory.js";
 import { inFeed } from "@aibytes/app-core/visibility.js";
 import { gistParam, itemParam } from "./route.js";
 
@@ -51,6 +51,54 @@ export function startItem(sequence, { search = "", isRead, chosen = null } = {})
   if (byGist) return { id: byGist.id, counts: true };
   const unread = nextUnread(sequence, isRead);
   return { id: (unread || sequence[0]).id, counts: false };
+}
+
+/**
+ * The page's one dwell timer (readHistory.js dwellTimer) as the reader drives
+ * it, kept above the reader so crossing 760px is not a move: opening the item
+ * already on screen keeps its time and its `counts`.
+ *
+ * - `open(item, { counts })`: the item is on screen. Another item is left first,
+ *   as a move on; the same item is kept as it is.
+ * - `leave()`: a move away with nothing new on screen (All items, the end).
+ * - `closed()`: pagehide, `leave({ closed: true })`, so a default opening
+ *   (counts: false) is never read by closing the tab.
+ * - `restored()`: the page came back from the back-forward cache; the item
+ *   last on screen is shown again as it was.
+ * - `hidden(yes)`: visibilitychange; hidden time does not count.
+ * - `current()`: the id on screen, or null.
+ */
+export function readerTimer({ onRead, now, ms } = {}) {
+  const timer = dwellTimer({ onRead, ...(now ? { now } : {}), ...(ms ? { ms } : {}) });
+  let shown = null; // { item, counts } on screen
+  let last = null; // the one on screen before a close
+  return {
+    open(item, { counts = true } = {}) {
+      if (shown && shown.item.id === item.id) return;
+      shown = { item, counts };
+      timer.show(item, { counts });
+    },
+    leave() {
+      shown = null;
+      timer.leave();
+    },
+    closed() {
+      last = shown;
+      shown = null;
+      timer.leave({ closed: true });
+    },
+    restored() {
+      if (!last || shown) return;
+      shown = last;
+      timer.show(last.item, { counts: last.counts });
+      last = null;
+    },
+    hidden(yes) {
+      if (yes) timer.hide();
+      else timer.resume();
+    },
+    current: () => (shown ? shown.item.id : null),
+  };
 }
 
 /** The end screen's "{read} of {total} read." over the sequence. */

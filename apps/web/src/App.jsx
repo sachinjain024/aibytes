@@ -40,6 +40,7 @@ import { dismissPromo, EXTENSION_LIVE, isDesktopChromium, promoDismissed, STORE_
 import { ExtensionPromo } from "@aibytes/design-system/components/extension/ExtensionPromo.jsx";
 import { t as extensionCopy } from "./copy/extension.js";
 import { ExtensionOnboarding, useOnboarding, useOnboardingEffects } from "./ExtensionOnboarding.jsx";
+import { usePhoneReader } from "./Reader.jsx";
 import { editionPath, gistParam, gistPath, olderEdition, olderWeeklyIssue, parseRoute, pickEdition, pickWeeklyIssue, savedPath, weeklyPath } from "./route.js";
 
 // The sidebar's links: live ones first, then those not live yet. GitHub is
@@ -671,6 +672,10 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const older = ref && olderEdition(editions, ref.date);
   // Paging back or forward keeps the filters, as the edition bar does.
   const goTo = (date) => navigate(editionPath(date) + withoutGist({ pathname: "", search: location.search }));
+
+  // The phone reader (AIB-173i module 5): Reader.jsx and reader.js.
+  const phone = usePhoneReader({ saves, route, location, navigate, index, editionRef: ref, edition });
+  if (phone.reader) return phone.reader;
 
   return (
     <FeedShell saves={saves} theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
