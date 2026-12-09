@@ -133,6 +133,7 @@ export function track(name, data) {
 | `extension-onboarding-step` | `{ step, outcome }`: `step` is `pin` or `signin`, `outcome` is `done` or `skipped` | each step of /extension-onboarding finishing | AIB-76n T19 |
 | `extension-onboarding-subscribe` | `{ outcome }`: `ok` or `failed` | the onboarding page's newsletter subscribe settling | AIB-76n T19 |
 | `gist-panel-open` | `{ slug, page }`, where `page` is `daily` or `weekly` | the panel opening from a card | T29 |
+| `gist-read` | `{ surface }`: `desktop` or `phone` | an item becoming read under the 3-second rule (AIB-173i read-history); the phone reader sends `phone` | AIB-173i T4.x, T5.2 |
 
 None of the AIB-76n events carries an email, a uid or a token.
 
