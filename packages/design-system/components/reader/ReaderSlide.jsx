@@ -24,7 +24,7 @@ export function ReaderSlide({ item, gist, shareUrl, saved = false, onToggleSave,
   return (
     <article className="ldg-reader-slide" aria-label={item.title}>
       <div className="ldg-reader-body">
-        {gist ? <GistView gist={gist} as="panel" /> : (
+        {gist ? <GistView gist={gist} as="panel" titleId={"gist-title-" + item.id} /> : (
           <>
             <div className="ldg-reader-src">
               <ItemImage item={item} size={28} className="source-icon" />

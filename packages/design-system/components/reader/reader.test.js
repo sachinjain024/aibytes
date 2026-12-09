@@ -76,6 +76,11 @@ test('a slide with a gist is the whole gist, then the pinned action row: Save, S
   assert.match(acts, /class="ldg-reader-acts__source" href="https:\/\/github\.com\/x\/officecli[^"]*" target="_blank" rel="noopener noreferrer">Open GitHub/);
   assert.match(h(ReaderSlide, { item, gist, shareUrl: 'u', saved: true, onToggleSave: noop }), />Saved<\/span>/);
 });
+test('each slide gives its gist title an id of its own, so slides side by side never repeat one', () => {
+  const html = h(ReaderSlide, { item, gist, shareUrl: 'u' });
+  assert.match(html, /<h2 class="gist-title" id="gist-title-gh-officecli">/);
+  assert.doesNotMatch(html, /id="gist-title"/);
+});
 test('a slide without a gist shows the source row, the title and the summary', () => {
   const html = h(ReaderSlide, { item, shareUrl: 'u' });
   assert.doesNotMatch(html, /class="gist /);
