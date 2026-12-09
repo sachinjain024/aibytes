@@ -1,4 +1,4 @@
-The aiBytes_ Chrome extension's icon: the same rounded cobalt tile and white bolt as aibytes.io's favicon (`apps/web/public/favicon.svg`). Use it wherever the UI points at the extension: the onboarding page's "Select [icon] in the toolbar to open today's edition", the pin animation's toolbar, and the install box in the sidebar.
+The aiBytes_ Chrome extension's icon, as the toolbar shows it: `BrandIcon` (AIB-173i), which at the usual 14 to 24px is its small form, S2: the blue bolt tile on its orange shadow, no white outline. Use it wherever the UI points at the extension: the onboarding page's "Select [icon] in the toolbar to open today's edition", the pin animation's toolbar, and the install box in the sidebar.
 
 ```jsx
 <span>Select <ExtensionIcon size={20} /> in the toolbar</span>

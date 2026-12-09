@@ -1,4 +1,4 @@
-/** The aiBytes_ extension's icon: the favicon tile (white bolt on cobalt), fixed brand colours in both themes. PNGs for Chrome live in assets/extension/. */
+/** The aiBytes_ extension's icon as the toolbar shows it: BrandIcon, its small form (S2) under 48px, fixed brand colours in both themes. PNGs for Chrome live in assets/extension/, made by scripts/brand-icons.mjs. */
 export interface ExtensionIconProps {
   /** px; 20 inline with text (the onboarding's "Select [icon] in the toolbar"), 16 to 24 elsewhere */
   size?: number;

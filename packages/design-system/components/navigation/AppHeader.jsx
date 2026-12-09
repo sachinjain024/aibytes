@@ -1,5 +1,6 @@
 import React from "react";
 import { Icon } from "./icons.jsx";
+import { BrandIcon } from "../brand/BrandIcon.jsx";
 
 // Photo URLs that failed to load this session; the avatar shows the initial for them from then on.
 const failedPhotos = new Set();
@@ -63,9 +64,7 @@ export function AppHeader({ theme = "light", onToggleTheme, menuOpen = false, on
         </button>
       )}
       <a className="brand" href="/">
-        <svg className="logo-mark" viewBox="0 0 24 30" fill="currentColor">
-          <path d="M14 2 3 17h8l-1 11 11-16h-8l1-10Z" />
-        </svg>
+        <BrandIcon className="logo-mark" size={24} variant="raised" />
         aiBytes<span className="brand-dot">_</span>
       </a>
       <nav>
