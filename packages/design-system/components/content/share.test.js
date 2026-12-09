@@ -7,7 +7,8 @@ import Module from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { build } from 'esbuild';
-import { canShare, copyLink, shareLink, COPIED_MS } from './share.js';
+import { readFileSync } from 'node:fs';
+import { canShare, copyLink, copyStatus, shareLink, COPIED_MS } from './share.js';
 
 async function load(file) {
   const result = await build({entryPoints:[new URL(file,import.meta.url).pathname],
@@ -24,7 +25,7 @@ const h = (C, props) => renderToStaticMarkup(React.createElement(C, props));
 test('Copy link is an icon button named and tipped Copy link, with an empty polite status beside it', () => {
   const html = h(CopyLinkButton, { href: 'https://aibytes.io/gists/x/' });
   assert.match(html, /^<span class="ldg-copylink"><button type="button" class="ldg-iconbtn ldg-copylink__btn" aria-label="Copy link" data-tip="Copy link">/);
-  assert.match(html, /<span class="ldg-copylink__status" role="status" aria-live="polite"><\/span><\/span>$/);
+  assert.match(html, /<span class="ldg-copylink__status ldg-sr" role="status" aria-live="polite"><\/span><\/span>$/);
   assert.doesNotMatch(html, /<input/, 'no fallback field until the clipboard is refused');
 });
 test('its labels are props', () => {
@@ -56,4 +57,25 @@ test('sharing hands the title and link to the share sheet; dismissing it is sile
   const abort = Object.assign(new Error('dismissed'), { name: 'AbortError' });
   assert.equal(await shareLink({ title: 'T', url: 'u' }, { share: async () => { throw abort; } }), 'dismissed');
   assert.equal(await shareLink({ title: 'T', url: 'u' }, { share: async () => { throw new Error('x'); } }), 'failed');
+});
+
+// PR #93 review: the live region is in the accessibility tree before its text
+// changes, or VoiceOver may not announce "Link copied".
+test('the status region is always rendered, hidden only visually while empty, never display:none', () => {
+  const html = h(CopyLinkButton, { href: 'u' });
+  assert.match(html, /class="ldg-copylink__status ldg-sr" role="status" aria-live="polite"/);
+  const css = readFileSync(new URL('../components.css', import.meta.url), 'utf8');
+  assert.doesNotMatch(css, /ldg-copylink__status[^{]*\{[^}]*display:none/);
+  const sr = css.match(/\.ldg-sr\{([^}]*)\}/);
+  assert.ok(sr, '.ldg-sr exists');
+  assert.match(sr[1], /clip:rect\(0 0 0 0\)/);
+  assert.match(sr[1], /width:1px/);
+  assert.doesNotMatch(sr[1], /display:none|visibility:hidden/);
+});
+test('the status says the copied label after a copy, and the fallback label (default: the copied label) when the field appears', () => {
+  const labels = { copiedLabel: 'Link copied' };
+  assert.equal(copyStatus('idle', labels), '');
+  assert.equal(copyStatus('copied', labels), 'Link copied');
+  assert.equal(copyStatus('fallback', labels), 'Link copied');
+  assert.equal(copyStatus('fallback', { copiedLabel: 'Link copied', fallbackLabel: 'Copy the link below' }), 'Copy the link below');
 });

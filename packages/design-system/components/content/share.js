@@ -16,6 +16,15 @@ export async function copyLink(href, clipboard) {
   }
 }
 
+/** What CopyLinkButton's live region says in each state: nothing at rest, the
+ * copied label after a copy, and the fallback label (default: the copied label,
+ * as there is no copy key for it yet) when the field to copy from appears. */
+export function copyStatus(state, { copiedLabel, fallbackLabel = copiedLabel } = {}) {
+  if (state === "copied") return copiedLabel;
+  if (state === "fallback") return fallbackLabel;
+  return "";
+}
+
 /** True where the browser has a share sheet. */
 export const canShare = (nav) => Boolean(nav && typeof nav.share === "function");
 

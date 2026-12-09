@@ -12,6 +12,8 @@
 .ldg-btn:disabled{background:var(--surface-2);border-color:var(--border);color:var(--disabled);cursor:not-allowed}
 .ldg-btn--google{background:var(--surface);border-color:var(--border);color:var(--text);font-weight:500}
 .ldg-btn--google:hover{border-color:var(--link)}
+/* — visually hidden, still read: a live region that must be in the tree before its text changes — */
+.ldg-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 /* — icon button (view/theme toggles, arrows, dismiss) — */
 .ldg-iconbtn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border:var(--border-w) solid transparent;border-radius:var(--radius-chip);background:transparent;color:var(--text-2);cursor:pointer;transition:background var(--transition),color var(--transition),border-color var(--transition)}
 .ldg-iconbtn:hover{background:var(--surface-2);color:var(--text)}
@@ -352,7 +354,6 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-copylink__btn,.ldg-share{position:relative;flex:none}
 .ldg-copylink__btn[data-tip]:hover::after,.ldg-copylink__btn[data-tip]:focus-visible::after,.ldg-share[data-tip]:hover::after,.ldg-share[data-tip]:focus-visible::after{right:auto;left:50%;transform:translateX(-50%)}
 .ldg-copylink__status{color:var(--text-2);font-size:var(--text-12);white-space:nowrap}
-.ldg-copylink__status:empty{display:none}
 .ldg-copylink__field{width:180px;min-width:0;height:28px;padding:0 8px;border:var(--border-w) solid var(--control-border);border-radius:var(--radius-chip);background:var(--surface);color:var(--text);font:400 var(--text-12) var(--font-body)}
 /* The phone reader (AIB-173i, E2 and F2). Tokens only. .ldg-reader-app is the
    frame (bar, reader, tabs in a column); .ldg-reader is the scroller the slides
