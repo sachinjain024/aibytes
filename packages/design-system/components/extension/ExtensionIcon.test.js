@@ -31,14 +31,12 @@ test('with a title it is a named image', () => {
   assert.doesNotMatch(html, /aria-hidden/);
 });
 
-test('it draws the favicon: the same tile and bolt, in fixed brand colours', () => {
-  const favicon = readFileSync(new URL('../../../../apps/web/public/favicon.svg', import.meta.url), 'utf8');
-  const html = render({});
-  for (const piece of ['viewBox="0 0 32 32"', 'rx="7"', 'fill="#285ed1"', 'fill="#fff"', 'M18.2 3 7 18.4h7.6L12.8 29 25 13.2h-7.9z']) {
-    assert.ok(favicon.includes(piece), `favicon has ${piece}`);
-    assert.ok(html.includes(piece), `icon has ${piece}`);
-  }
-  assert.doesNotMatch(html, /var\(--/, 'a logo, not a themed mark');
+test('it draws the brand icon as the toolbar does: the small form (S2) at toolbar sizes, in fixed colours', async () => {
+  const { brandIconSvg } = await import('../brand/brandIcon.js');
+  const shapes = (s) => s.match(/<(rect|path)[^>]*>/g).map((t) => t.replace(/\s*\/?>$/, ''));
+  for (const size of [14, 16, 20]) assert.deepEqual(shapes(render({ size })), shapes(brandIconSvg({ size })), `${size}px`);
+  assert.deepEqual(shapes(render({ size: 16 })), shapes(brandIconSvg({ size: 16, variant: 'small' })));
+  assert.doesNotMatch(render({}), /var\(--/, 'a logo, not a themed mark');
 });
 
 // The PNGs Chrome needs (action icons cannot be SVG; the store needs 128).

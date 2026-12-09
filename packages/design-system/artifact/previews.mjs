@@ -34,6 +34,12 @@ export const PREVIEWS = {
   Wordmark: { group: "Brand", height: 96, jsx: `
 render(<div className="pv-row"><L.Wordmark variant="full" /><L.Wordmark variant="compact" /><L.Wordmark variant="icon" /></div>);` },
 
+  BrandIcon: { group: "Brand", height: 230, jsx: `
+render(<>
+  <div className="pv-row">{[16, 20, 32, 48, 128].map(size => <L.BrandIcon key={size} size={size} />)}</div>
+  <Label>Small (S2: no outline) under 48px, raised from 48px. Fixed colours in both themes. The favicons and extension PNGs come from the same source.</Label>
+</>);` },
+
   SourceMark: { group: "Brand", height: 110, jsx: `
 render(<>
   <div className="pv-row">{sources.map(s => <L.SourceMark key={s.key} source={s.key} />)}{sources.map(s => <L.SourceMark key={s.key + "24"} source={s.key} size={24} />)}</div>
@@ -303,7 +309,7 @@ setTimeout(() => document.querySelector(".account")?.click(), 50);` },
   ExtensionIcon: { group: "Extension", height: 90, jsx: `
 render(<div className="pv-row">
   {[16, 20, 32, 48].map(size => <L.ExtensionIcon key={size} size={size} />)}
-  <Label>The favicon tile, the same in both themes. Chrome's PNGs are in assets/extension/.</Label>
+  <Label>BrandIcon as the toolbar shows it, the same in both themes. Chrome's PNGs are in assets/extension/.</Label>
 </div>);` },
 
   PopupHeader: { group: "Extension", height: 260, width: 440, jsx: `

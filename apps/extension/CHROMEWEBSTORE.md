@@ -97,7 +97,7 @@ script, stylesheet or font. Check it with `unzip -l`.
 
 | Asset | File | Size | Source |
 |---|---|---|---|
-| Store icon | `store/assets/store-icon/v1/store-icon.png` | 128×128 | The standard raised icon (blue bolt tile, white outline, orange offset shadow) in the centre 96×96 with a transparent margin; `promo.mjs icon` from `store/store-icon.html`, 27 Nov 2026. The manifest's toolbar icons stay the flat tile, which reads at 16px |
+| Store icon | `store/assets/store-icon/v1/store-icon.png` | 128×128 | The standard raised icon (blue bolt tile, white outline, orange offset shadow) in the centre 96×96 with a transparent margin; `promo.mjs icon` from `store/store-icon.html`, 27 Nov 2026. The manifest's icons (`icons/icon-{16,32,48,128}.png`) are the same icon since AIB-173i: its small form S2 (no white outline) at 16 and 32, raised at 48 and 128, from `packages/design-system/scripts/brand-icons.mjs` |
 | Screenshots (5) | `store/assets/screenshots/v12-cream/claude/screenshot-*.png` | 1280×800 | The real popup on a fixed edition, in Claude's frame with the standard raised icon; picked 27 Nov 2026 (T21) |
 | Small promo tile | `store/assets/promo-tile/v1/promo-tile.png` | 440×280 | Claude's T2, picked 27 Nov 2026 (T22) |
 | Marquee | `store/assets/marquee/v1/marquee.png` | 1400×560 | Claude's M4, picked 27 Nov 2026 (T22); shows the four sources' marks, which name what the feed reads |
@@ -158,6 +158,7 @@ above.
 
 | Version | Date | Changes | Status |
 |---|---|---|---|
+| next | with AIB-173i module 6 | The brand icon in the toolbar and on chrome://extensions: S2 at 16 and 32, raised at 48 and 128 (AIB-173i T3.3). Icon files only; the manifest, its paths and its permissions do not change | Not released |
 | 26.1.15 | existing listing | Placeholder "AI Bytes" | Published |
 | 26.11.27 | 2026-11-27 | The first full release (T23): this listing, version `YY.M.D`, `/privacy`'s extension section. Includes everything under 0.1.0 | Submitted for review, 27 Nov 2026 |
 | 0.1.0 | 2026-11-25 | Scaffold: popup placeholder, `storage` only, onboarding on install. Then today's edition (T9), stars and Saved signed out, kept in `chrome.storage.local` (T10), and gists in the popup (T11). Store zip: 19 files, 422 KB unpacked (T12). Popup review (27 Nov): 550px wide, stacked rows, a light/dark toggle (light by default) and the signed-out save banner; the theme and the banner's dismissal stay in the popup's own localStorage, on the device, and no permission changes | Draft |

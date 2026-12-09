@@ -276,9 +276,10 @@ test("robots.txt allows everything and names the sitemap", () => {
   assert.equal(read("robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: https://aibytes.io/sitemap.xml\n");
 });
 
-test("every built page links the favicon, and the icon files ship at the site root (GitHub #38)", () => {
+test("every built page links the favicon, and the icon files ship at the site root (GitHub #38, AIB-173i)", () => {
   for (const file of ["favicon.svg", "favicon.ico", "apple-touch-icon.png"]) assert.ok(existsSync(path.join(out, file)), file + " is not in dist/");
-  assert.match(read("favicon.svg"), /<path d="[^"]+" fill="#fff"\/>/);
+  // The brand icon's small form (S2): the blue tile on its orange shadow, the white bolt.
+  for (const fill of ["#285ed1", "#ff7a00", "#fff"]) assert.match(read("favicon.svg"), new RegExp(`fill="${fill}"`));
   for (const page of [["index.html"], ["2026-08-27", "index.html"], ["404.html"], ["saved", "index.html"], ["gists", "full-one", "index.html"]]) {
     const html = read(...page);
     assert.match(html, /<link rel="icon" href="\/favicon\.svg" type="image\/svg\+xml" \/>/, page.join("/"));

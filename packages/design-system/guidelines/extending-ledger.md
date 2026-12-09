@@ -23,7 +23,7 @@ One page for future surfaces and sources. The rule underneath everything: **text
 - **The popup** is a 400 × 580 `.ldg-popup` frame: `PopupHeader` (compact wordmark, the date, the saved toggle, Sign in or the avatar), then `.ldg-popup__scroll` holding a `RowList` of `ListRow` with `starPos="visual"` and the `.ldg-popup__end` line, then `PopupFooter`. A gist swaps the header for `PopupGistBar`, renders `GistView as="panel"` in `.ldg-popup__gist`, and ends with `PopupActionBar`. Same `content/editions/*.json`, same ranking. No filters, no theme toggle.
 - **Under 761px `ListRow` takes its narrow layout**, which is what the popup needs; don't restyle rows in the extension.
 - **The avatar is aibytes.io's**: `PopupHeader` uses `AppHeader`'s `AccountMenu`, so the menu, Escape and the outside click behave as on the site.
-- **The icon is the favicon**, `ExtensionIcon` (the bolt on the cobalt tile), not the wordmark's `icon` variant. Chrome's PNGs are `assets/extension/icon-{16,32,48,128}.png`, drawn by `scripts/extension-icons.mjs`.
+- **The icon is the brand icon**, `ExtensionIcon` (`BrandIcon`, its small form at toolbar sizes), not the wordmark's `icon` variant. Chrome's PNGs are `assets/extension/icon-{16,32,48,128}.png`, drawn with the favicons by `scripts/brand-icons.mjs`.
 - **The onboarding page and the install box live on aibytes.io**: `OnboardingStep`, `OnboardingStatus`, `PinAnimation` and `Button size="lg"` in `.ldg-onb`; `ExtensionPromo` in Sidebar's `promo`.
 - Respect the OS theme (`prefers-color-scheme`); there is no manual toggle in the popup.
 - Budget: no runtime fonts fetch. Package the .woff2 files with the extension.

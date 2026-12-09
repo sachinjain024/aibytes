@@ -68,7 +68,7 @@ Design system for **aiBytes_** (`aibytes.io`): a curated daily feed of AI resour
 - **Per-source marks** (`assets/marks/*.svg`, 40px tiles, theme-aware via CSS vars with fallbacks): `producthunt.svg` (orange P on white tile), `hackernews.svg` (white Y on `--hot` tile), `github.svg` (Octocat mark in `--text`), `techcrunch.svg` (green TC on white tile). Also inlined by the `SourceMark` component.
 - **Signal glyphs:** ▲ upvotes/points, ★ stars, a stroked speech-bubble for comments — always mono, always with tabular numbers.
 - **Emoji:** never. Unicode glyphs (▲, ·, ←, →) are used as typographic devices in mono strings.
-- **No logo file exists.** The wordmark is typographic — `⚡ aiBytes_`, Bricolage Grotesque 800, underscore in `--accent` — rendered by the `Wordmark` component (full / compact / icon variants). No drawn brand mark was provided and none was invented.
+- **The brand icon** (AIB-173i) is the one drawn mark: `BrandIcon`, the raised store icon (a `#285ed1` bolt tile, white outline, `#ff7a00` shadow down and right), and under 48px its small form S2 (no outline), so it stays crisp in a tab and the toolbar. Fixed colours in both themes, never tokens. Its shapes live in `components/brand/brandIcon.js`, the one source for the component and for every favicon and extension PNG. It leads `AppHeader`'s brand and `Wordmark`'s full and compact forms, in place of the ⚡, and draws `ExtensionIcon`. The letters stay typographic: `aiBytes_`, Bricolage Grotesque 800, underscore in `--accent`.
 
 ## Open decisions (section 11) — recommendations made and shown
 
@@ -81,7 +81,7 @@ Design system for **aiBytes_** (`aibytes.io`): a curated daily feed of AI resour
 
 - `styles.css` → fonts, base/accessibility, layouts, and component states; imports `tokens/token.css` and `components/components.css`
 - `assets/marks/` — per-source SVGs (standalone, theme-aware)
-- `components/brand/` — Wordmark, SourceMark
+- `components/brand/` — BrandIcon (and `brandIcon.js`, its shapes), Wordmark, SourceMark
 - `components/navigation/` — the app shell: AppHeader, Sidebar, Toolbar, FilterPanel, ActiveFilters; and EditionBar (the toolbar's date picker), CalendarPopover. The app (`apps/web`) is built from these, so what ships and what Claude Design shows are the same components.
 - `components/content/` — Card, ListRow, CardGrid / RowList / StatusMessage (`Feed.jsx`), ItemImage, SectionHeading, Tag, SaveStar, CardMenu, SaveBanner, EmptyState, EndCard, Dialog
 - `components/forms/` — Button (`size="lg"` for the one sign-in on a page), Input

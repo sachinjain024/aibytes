@@ -14,7 +14,7 @@
 // 1280×800. A frame never draws UI: the UI is always a raw capture.
 //
 // It drives headless Chrome over the DevTools protocol (Node's own WebSocket),
-// as packages/design-system/scripts/extension-icons.mjs does, so it adds no
+// as packages/design-system/scripts/brand-icons.mjs does, so it adds no
 // dependency. CHROME overrides the browser's path.
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";

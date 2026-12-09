@@ -36,7 +36,8 @@ test('the theme toggle comes before the star: a moon in light, a sun in dark, na
   assert.ok(light.indexOf('ldg-popup-theme') < light.indexOf('ldg-popup-saved'), 'the toggle is before the star');
   const dark = h(PopupHeader, { theme: 'dark', onToggleTheme: noop, labels: { toLight: 'Hell' } });
   assert.match(dark, /class="ldg-popup-theme" aria-label="Hell"/);
-  assert.notEqual(light.match(/<svg[\s\S]*?<\/svg>/)[0], dark.match(/<svg[\s\S]*?<\/svg>/)[0], 'moon and sun differ');
+  const glyph = (html) => html.match(/class="ldg-popup-theme"[\s\S]*?(<svg[\s\S]*?<\/svg>)/)[1];
+  assert.notEqual(glyph(light), glyph(dark), 'moon and sun differ');
   assert.doesNotMatch(h(PopupHeader, {}), /ldg-popup-theme/, 'no toggle without onToggleTheme');
 });
 
