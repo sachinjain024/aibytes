@@ -32,6 +32,7 @@ import { gistUrl, savedUrl, tabHref, todayUrl } from "../links.js";
 import { t } from "../copy.js";
 import { GistPanel } from "./GistPanel.jsx";
 import { chooseItem, gistItems } from "./next.js";
+import { popupReader } from "./reading.js";
 import { readTheme, writeTheme } from "./theme.js";
 import { readDismissed, showSaveBanner, writeDismissed } from "./banner.js";
 import { SaveBanner } from "@aibytes/design-system/components/content/SaveBanner.jsx";
@@ -82,13 +83,15 @@ function useReadHistory(openRead) {
 const RowContext = React.createContext(null);
 
 // A row with its star once the store is there, and its gist if it has one.
-// `from` names the item's file.
-function Row({ item, from }) {
-  const { site, store, saves, openGist } = React.useContext(RowContext);
+// `from` names the item's file. In Today (`marks`), a read row is faded and
+// ticked, and its tick marks it unread.
+function Row({ item, from, marks = false }) {
+  const { site, store, saves, openGist, reads } = React.useContext(RowContext);
   const saved = saves.some((s) => s.item_id === item.id);
   const gist = item.gist ? { gistHref: gistUrl(site, item.gist), onOpenGist: () => openGist(item, from) } : {};
+  const read = marks && reads ? { read: reads.isRead(item), onMarkUnread: () => reads.markUnread(item), unreadLabel: t("web.unmark") } : {};
   return <ListRow item={item} front={item.front_page === true} stacked starPos="visual" saved={saved}
-    onToggleSave={store ? () => store.toggle(item, from) : undefined} {...gist} />;
+    onToggleSave={store ? () => store.toggle(item, from) : undefined} {...gist} {...read} />;
 }
 
 const Message = ({ role = "status", title, className = "", children }) => (
@@ -128,7 +131,11 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
   // bar), "saved" for one opened from Saved (← Saved); gist null while it loads.
   const [open, setOpen] = React.useState(null);
   const { store, saves } = useSaves(openSaves);
-  const { store: reads } = useReadHistory(openRead);
+  const { store: reads, entries } = useReadHistory(openRead);
+  // The dwell timer (reading.js): a gist on screen for 3 visible seconds is read.
+  const readsRef = React.useRef(null);
+  readsRef.current = reads;
+  const [reader] = React.useState(() => popupReader({ onRead: (item) => readsRef.current?.markRead(item) }));
   // The cursor: undefined until it has been read, then the record or null.
   const [last, setLast] = React.useState(undefined);
   // The edition date the opening choice was made for; whether the reader has
@@ -192,6 +199,19 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
     showGist(item, from, view === "saved" ? "saved" : "all", () => openTab(withRef(item.url)));
   }, [showGist, openTab, view]);
 
+  // The timer runs while a loaded gist is on screen; a move or All items
+  // leaves it. Time stops while the popup is hidden.
+  const onScreen = open && open.gist ? open.item : null;
+  React.useEffect(() => {
+    if (onScreen) reader.show(onScreen);
+    else reader.leave();
+  }, [onScreen, reader]);
+  React.useEffect(() => {
+    const onVisibility = () => (document.visibilityState === "hidden" ? reader.hide() : reader.resume());
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, [reader]);
+
   // Back to a list: as it was, scrolled where it was.
   React.useLayoutEffect(() => {
     if (!open && scroller.current) scroller.current.scrollTop = scrollTop.current[view];
@@ -211,7 +231,8 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
   const withGist = React.useMemo(() => gistItems(items), [items]);
   const day = shown && shortDate(shown.date);
   const onSaved = view === "saved";
-  const rows = React.useMemo(() => ({ site, store, saves, openGist }), [site, store, saves, openGist]);
+  // `entries` changes on every mark, so the rows redraw their read state.
+  const rows = React.useMemo(() => ({ site, store, saves, openGist, reads, entries }), [site, store, saves, openGist, reads, entries]);
 
   // The opening choice (G1), once the edition, the read store and the cursor
   // are in; again for a newer edition if the reader has not moved.
@@ -277,7 +298,7 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
                   <Message className="ldg-popup__done" title={t("pop.done", { date: day })}><p>{t("pop.done.body")}</p></Message>
                 )}
                 {withGist.length > 0 && <p className="ldg-popup__listhead">{t("pop.list.head", { count: unread })}</p>}
-                <RowList>{items.map((item) => <Row key={item.id} item={item} from={{ edition_date: shown.date }} />)}</RowList>
+                <RowList>{items.map((item) => <Row key={item.id} item={item} from={{ edition_date: shown.date }} marks />)}</RowList>
                 <p className="ldg-popup__end">{t("pop.end", { date: day })}</p>
               </>
             ) : today.status === "error" ? (
