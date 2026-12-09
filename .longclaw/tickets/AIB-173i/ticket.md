@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T12:20:11.233Z
+updated_at: 2026-12-09T12:22:48.389Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -276,6 +276,18 @@ added_by:
   name: Claude Code
 -->
 [readme.md](../../../packages/design-system/readme.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_fa7424d2
+path: docs/specs/AIB-173i-capability-map.md
+added_at: 2026-12-09T12:22:48.389Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-capability-map.md](../../../docs/specs/AIB-173i-capability-map.md)
 <!-- /longclaw:reference -->
 
 ## Activity
@@ -662,6 +674,21 @@ actor:
 changes:
   - field: references.ref_a8a7ea00.added
     to: readme.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_25ab0354
+kind: update
+occurred_at: 2026-12-09T12:22:48.389Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_fa7424d2.added
+    to: AIB-173i-capability-map.md
 -->
 ### Claude Code updated this ticket
 <!-- /longclaw:event -->
