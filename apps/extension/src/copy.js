@@ -15,7 +15,6 @@ const POP = {
   "pop.end": "That's the {date} edition.",
   "pop.foot.meta": "{date} · {count} items",
   "pop.site": "View on Web",
-  "pop.back.today": "← Today",
   "pop.back.saved": "← Saved",
   "pop.gist.save": "Save",
   "pop.gist.saved": "Saved",

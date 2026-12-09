@@ -9,7 +9,7 @@ const agreed = Object.fromEntries([...prototype.matchAll(/key: "(pop\.[\w.]+)"[^
 
 test("every pop.* string the popup uses is the prototype's, word for word", () => {
   const used = ["pop.savedbtn", "pop.signin", "pop.empty.title", "pop.empty.body", "pop.end", "pop.foot.meta", "pop.site",
-    "pop.back.today", "pop.back.saved", "pop.gist.save", "pop.gist.saved", "pop.menu.signout",
+    "pop.back.saved", "pop.gist.save", "pop.gist.saved", "pop.menu.signout",
     "pop.loading", "pop.error", "pop.retry", "pop.stale", "pop.refused"];
   for (const key of used) assert.equal(t(key), agreed[key], key);
 });
