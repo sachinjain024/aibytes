@@ -29,7 +29,8 @@ const OPTIONS = {
     },
   },
 };
-const DECIDED = {};
+// Choices the publisher has confirmed: shown as "A2 ✓" and fixed. A2 (S2) confirmed 9 Dec 2026.
+const DECIDED = { small: "2" };
 const DEFAULTS = { small: "1", ...DECIDED };
 const GROUPS = { compare: ["small"], place: ["small"], copy: Object.keys(OPTIONS) };
 const NAMES = { 1: "S1", 2: "S2", 3: "S3" };

@@ -84,8 +84,20 @@ it says "Mark as unread", and pressing it brings the card back.
 
 **The icon.** The logo and the favicon take the raised store icon (blue bolt
 tile, white outline, orange offset shadow) in place of the flat bolt and the
-⚡, on the site, the phone and the popup. This is AIB-162b's change; its open
-question about a simpler 16 and 32px version still stands.
+⚡, on the site, the phone and the popup. This is AIB-162b's change.
+
+**The small sizes: S2** (publisher, 9 Dec 2026, from the review prototype
+`docs/ux/prototypes/AIB-173i-brand-icon/`, A2). Under 48px the icon drops the
+white outline: the blue tile sits straight on its orange shadow, offset on
+whole pixels (2px at 16, 4px at 32), with a larger bolt. From 48px up it is the
+full raised icon. S1 (the raised icon at every size) and S3 (the flat tile
+with a 1px orange edge) were not chosen. Two calls made in the prototype and
+kept:
+
+- The apple-touch icon (180px) is the raised icon inset on an opaque white
+  square, since iOS fills transparency with black.
+- At 48px and up, including the 128px extension icon, the raised icon is drawn
+  full-bleed, without the store icon's transparent margin.
 
 ## Ledger changes the build needs
 
