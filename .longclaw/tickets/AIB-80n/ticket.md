@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: b1252dac-4dc9-48e3-aaa9-bc7a99dacd1d
 key: AIB-80n
 title: "Iterate the edition card: hide tags, move the menu and upvotes"
-status: backlog
+status: canceled
 priority: p2
 labels:
   - app
 type: feature
 created_at: 2026-10-09T12:21:51.547Z
-updated_at: 2026-10-09T16:02:28.332Z
+updated_at: 2026-12-09T17:04:58.331Z
 ---
 
 Iterate the grid card in Ledger. The app renders it from `apps/web/src/App.jsx` with `signalsPos="bottom"`. Today that card is:
@@ -105,4 +105,22 @@ changes:
 ### Claude Code updated this ticket
 
 Parked for now. The upvote-placement brainstorm is published at https://claude.ai/artifact/ENdNqr4RrSQeiVKu5r7bzG (five numbered options; no pick yet). The prototype is uncommitted at docs/ux/prototypes/aib-80n-card.html in the aib-80n-card-design worktree.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_69efb113
+kind: update
+occurred_at: 2026-12-09T17:04:58.331Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: backlog
+    to: canceled
+-->
+### Claude Code updated this ticket
+
+Closed as superseded by the Ledger app shell (35f02de): the card is now FeedItem, tags are hidden (maxTags = 0), and upvotes sit beside the source name. The ticket's file and class references are obsolete. Only 'move the ⋮ menu to the top row' was not done; re-file it if it is still wanted.
 <!-- /longclaw:event -->
