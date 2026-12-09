@@ -19,7 +19,7 @@ const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const HERE = join(ROOT, "artifact");
 const NAMESPACE = "LedgerAiBytesDesignSystem_b1be4f";
 const TITLE = "aiBytes_ App Design System";
-const GROUPS = ["brand", "content", "forms", "navigation", "extension"];
+const GROUPS = ["brand", "content", "forms", "navigation", "extension", "reader"];
 // Exports that are helpers, not components: no card.
 const NOT_COMPONENTS = new Set(["SOURCE_NAMES", "fmtNum", "bubble", "sizedImageUrl", "FeedItem", "Icon", "REACTIONS"]);
 
@@ -290,7 +290,7 @@ export async function buildArtifact(out, { ref = "", now = new Date().toISOStrin
     if (!spec) throw new Error(`no preview for ${name}`);
     await put(out, `components/${name}/README.md`, readmeFor(name, files));
     // Each component gets its own folder here, so a sibling import climbs one level.
-    if (files.get(name)?.dts) await put(out, `components/${name}/${name}.d.ts`, files.get(name).dts.replace(/from "\.\/(\w+)"/g, 'from "../$1/$1"'));
+    if (files.get(name)?.dts) await put(out, `components/${name}/${name}.d.ts`, files.get(name).dts.replace(/from "\.\.?\/(?:\w+\/)?(\w+)"/g, 'from "../$1/$1"'));
     await put(out, `components/${name}/preview.html`, await previewHtml(name, spec));
   }
 

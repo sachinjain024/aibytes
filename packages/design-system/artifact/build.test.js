@@ -66,6 +66,8 @@ test("a component's .d.ts imports resolve from its own folder", async () => {
     const dts = await readFile(join(out, "project/components/ListRow/ListRow.d.ts"), "utf8");
     assert.match(dts, /from "\.\.\/Card\/Card"/);
     assert.doesNotMatch(dts, /from "\.\/Card"/);
+    const reader = await readFile(join(out, "project/components/ReaderSlide/ReaderSlide.d.ts"), "utf8");
+    assert.match(reader, /from "\.\.\/Card\/Card"/, "a sibling folder's type resolves too");
   } finally {
     await rm(out, { recursive: true, force: true });
   }

@@ -350,4 +350,37 @@ render(<div style={{ width: 580, display: "flex", flexDirection: "column", gap: 
   <Label>Loops every 1.1s. Below, with reduced motion: the last frame and the five captions.</Label>
   <L.PinAnimation captions={captions} reducedMotion />
 </div>);` },
+
+  ReaderBar: { group: "Reader", height: 140, width: 420, jsx: `
+function Demo() {
+  const [n, setN] = React.useState(3);
+  return <div style={{ width: 390 }}>
+    <L.ReaderBar n={n} total={33} onPrev={() => setN(n - 1)} onNext={() => setN(n + 1)} />
+    <Label>The phone reader's top bar: the logo, the position, up and down, and the progress line.</Label>
+  </div>;
+}
+render(<Demo />);` },
+
+  ReaderSlide: { group: "Reader", height: 520, width: 420, jsx: `
+function Demo() {
+  const [saved, setSaved] = React.useState(false);
+  return <div className="ldg-reader-app" style={{ width: 390, height: 480 }}>
+    <div className="ldg-reader">
+      <L.ReaderSlide item={officecli} shareUrl="https://aibytes.io/" saved={saved} onToggleSave={() => setSaved(!saved)} hint />
+      <L.ReaderSlide item={tc} shareUrl="https://aibytes.io/" />
+    </div>
+  </div>;
+}
+render(<Demo />);` },
+
+  ReaderTabs: { group: "Reader", height: 120, width: 420, jsx: `
+function Demo() {
+  const [cur, setCur] = React.useState("read");
+  return <div style={{ width: 390 }}><L.ReaderTabs current={cur} onRead={() => setCur("read")} onAll={() => setCur("all")} />
+    <Label>Fixed at the bottom of the phone: a tablist; the arrow keys move between the two.</Label></div>;
+}
+render(<Demo />);` },
+
+  ReaderEnd: { group: "Reader", height: 260, width: 420, jsx: `
+render(<div className="ldg-reader-app" style={{ width: 390, height: 240 }}><div className="ldg-reader"><L.ReaderEnd date="Dec 8" read={12} total={33} onList={noop} onTop={noop} /></div></div>);` },
 };

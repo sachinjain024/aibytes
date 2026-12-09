@@ -353,3 +353,40 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-copylink__status{color:var(--text-2);font-size:var(--text-12);white-space:nowrap}
 .ldg-copylink__status:empty{display:none}
 .ldg-copylink__field{width:180px;min-width:0;height:28px;padding:0 8px;border:var(--border-w) solid var(--control-border);border-radius:var(--radius-chip);background:var(--surface);color:var(--text);font:400 var(--text-12) var(--font-body)}
+/* The phone reader (AIB-173i, E2 and F2). Tokens only. .ldg-reader-app is the
+   frame (bar, reader, tabs in a column); .ldg-reader is the scroller the slides
+   snap in. Reduced motion: no smooth scrolling, no nudge, no progress glide. */
+.ldg-reader-app{position:relative;display:flex;flex-direction:column;height:100dvh;overflow:hidden;background:var(--bg);color:var(--text)}
+.ldg-reader-top{flex:none}
+.ldg-reader-bar{display:flex;align-items:center;gap:10px;height:52px;padding:0 12px 0 16px;background:var(--surface);border-bottom:var(--border-w) solid var(--control-border)}
+.ldg-reader-bar__brand{display:inline-flex;align-items:center;color:var(--text);font:800 var(--text-20)/1 var(--font-display);letter-spacing:-.5px;text-decoration:none;white-space:nowrap}
+.ldg-reader-bar__brand .logo-mark{width:16px;height:20px;margin-right:4px}
+.ldg-reader-bar__pos{margin-left:auto;color:var(--text-2);font-size:var(--text-12);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ldg-reader-bar__nav{display:inline-flex;gap:2px}
+.ldg-reader-progress{height:2px;background:var(--surface-2)}
+.ldg-reader-progress span{display:block;height:100%;background:var(--link);transition:width 200ms cubic-bezier(.2,.8,.2,1)}
+.ldg-reader{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-snap-type:y proximity;scroll-behavior:smooth}
+.ldg-reader-slide{position:relative;box-sizing:border-box;min-height:100%;display:flex;flex-direction:column;padding:16px 20px 0;border-bottom:var(--border-w) solid var(--control-border);scroll-snap-align:start}
+.ldg-reader-body{flex:1;min-width:0}
+.ldg-reader-body .gist--panel{padding:0}
+.ldg-reader-src{display:flex;align-items:center;gap:8px;padding-top:8px;color:var(--text-2);font-size:var(--text-13);font-weight:500}
+.ldg-reader-src .source-icon{flex:none;width:28px;height:28px;border-radius:var(--radius-chip)}
+.ldg-reader-src .ldg-signals{margin-left:auto}
+.ldg-reader-title{margin:12px 0 0;font:700 24px/1.2 var(--font-display);letter-spacing:var(--tracking-heading);text-wrap:balance}
+.ldg-reader-summary{margin:12px 0 0;font-size:var(--text-16);line-height:1.55}
+.ldg-reader-acts{position:sticky;bottom:0;z-index:2;display:flex;align-items:center;gap:8px;margin:16px -20px 0;padding:10px 20px;background:var(--bg);border-top:var(--border-w) solid var(--control-border);font-size:var(--text-13)}
+.ldg-reader-acts__save{display:inline-flex;align-items:center;gap:2px}
+.ldg-reader-acts__source{margin-left:auto;display:inline-flex;align-items:center;gap:4px;color:var(--link);font-weight:500;text-decoration:none;white-space:nowrap}
+.ldg-reader-acts__source:hover{text-decoration:underline;text-underline-offset:3px}
+.ldg-reader-hint{position:absolute;left:0;right:0;bottom:calc(100% + 16px);margin:0;display:flex;justify-content:center;align-items:center;gap:6px;color:var(--text-2);font-size:var(--text-12);pointer-events:none;animation:ldg-reader-nudge 1.8s cubic-bezier(.2,.8,.2,1) infinite}
+@keyframes ldg-reader-nudge{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
+.ldg-reader-end{justify-content:center;align-items:flex-start;gap:10px;padding-bottom:24px;border-bottom:0}
+.ldg-reader-end__title{margin:0;font:700 24px/1.2 var(--font-display);letter-spacing:var(--tracking-heading)}
+.ldg-reader-end__body{margin:0 0 8px;color:var(--text-2);font-size:var(--text-14);font-variant-numeric:tabular-nums}
+.ldg-reader-tabs{flex:none;background:var(--surface);border-top:var(--border-w) solid var(--control-border);padding-bottom:env(safe-area-inset-bottom,0px)}
+.ldg-reader-tabs__list{display:grid;grid-template-columns:1fr 1fr;height:56px}
+.ldg-reader-tab{position:relative;border:0;background:none;color:var(--text-2);font:500 var(--text-13) var(--font-body);cursor:pointer}
+.ldg-reader-tab[aria-selected="true"]{color:var(--text);font-weight:600}
+.ldg-reader-tab[aria-selected="true"]::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--link)}
+.ldg-reader-tab:focus-visible{outline-offset:calc(-1 * var(--focus-w))}
+@media (prefers-reduced-motion:reduce){.ldg-reader{scroll-behavior:auto}.ldg-reader-hint{animation:none}.ldg-reader-progress span{transition:none}}
