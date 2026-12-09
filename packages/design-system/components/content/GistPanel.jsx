@@ -1,6 +1,6 @@
 import React from "react";
 import { Out } from "./gistIcons.jsx";
-import { PANEL, clampWidth, closeOnEscape, enterPanel, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from "./gistPanel.js";
+import { PANEL, clampWidth, enterPanel, escapeListener, isNarrow, leavePanel, nextOpener, openerKeys, panelMax, widthForKey } from "./gistPanel.js";
 
 // The panel beside the feed (and, on a phone, a full-screen sheet). It holds
 // the width, the focus and the keys; what goes in it is the caller's, usually a
@@ -68,9 +68,12 @@ export function GistPanel({ gist, pageHref, onClose, width = PANEL.def, onWidthC
   // and closing returns to the second. With autoFocus={false} (the panel opened
   // by itself) focus stays where it is and there is no opener to return to.
   const opener = React.useRef(null);
+  // Escape calls the latest onClose: the listener is bound once, on mount.
+  const latestClose = React.useRef(onClose);
+  React.useEffect(() => { latestClose.current = onClose; });
   React.useEffect(() => {
     opener.current = enterPanel(autoFocus, document.activeElement, panel.current);
-    const onKey = (event) => closeOnEscape(event, onClose);
+    const onKey = escapeListener(latestClose);
     document.addEventListener("keydown", onKey);
     return () => {
       document.removeEventListener("keydown", onKey);
