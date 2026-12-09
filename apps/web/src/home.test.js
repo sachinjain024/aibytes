@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { closeLink, dwellGate, gistAfterFilter, itemParam, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
+import { closeLink, dwellGate, gistAfterFilter, moveKey, panelWidth, position, screenOrder, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
 import { dwellTimer } from "@aibytes/app-core/readHistory.js";
 
 test("closeLink: after a move from the default, × or Escape drops the ?gist= the move wrote", () => {
@@ -181,16 +181,6 @@ test("screenOrder: Grouped reads category by category, Ranked as ranked", () => 
   assert.deepEqual(screenOrder(ranked, "grouped").map((i) => i.id), ["p1", "r1", "r2", "n1"]);
   assert.deepEqual(screenOrder(ranked, "ranked").map((i) => i.id), ["r1", "n1", "p1", "r2"]);
   assert.equal(screenOrder(null, "grouped"), null);
-});
-
-test("itemParam: one well-formed ?item= id, else null", () => {
-  assert.equal(itemParam("?item=gh-x-2026-11-13"), "gh-x-2026-11-13");
-  assert.equal(itemParam("?c=repos&item=ph-chatcut-2026-08-27&gist=a"), "ph-chatcut-2026-08-27");
-  assert.equal(itemParam(""), null);
-  assert.equal(itemParam("?item="), null);
-  assert.equal(itemParam("?item=a&item=b"), null);
-  assert.equal(itemParam("?item=" + "a".repeat(201)), null);
-  assert.equal(itemParam("?item=%3Cscript%3E"), null);
 });
 
 test("shownGist: ?gist= wins, and is not a default opening", () => {

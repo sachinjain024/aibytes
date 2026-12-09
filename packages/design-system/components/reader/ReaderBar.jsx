@@ -1,10 +1,11 @@
 import React from "react";
 import { Chevron } from "../content/gistIcons.jsx";
 import { fill } from "../content/fill.js";
+import { BrandIcon } from "../brand/BrandIcon.jsx";
 
 // The phone reader's top bar (AIB-173i, E2): the logo, "3 of 33", up and down,
-// and a 2px progress line under it. The logo is the current mark until the
-// raised icon (BrandIcon, AIB-173i module 3) lands. The app owns the position.
+// and a 2px progress line under it. The logo is the raised icon (BrandIcon), as
+// in AppHeader. The app owns the position.
 // At an end the button is aria-disabled and does nothing, so focus stays on it;
 // the position is a polite live region, so a move is announced.
 export function ReaderBar({ n, total, onPrev, onNext, canPrev = n > 1, canNext = n < total, pos, href = "/",
@@ -14,7 +15,7 @@ export function ReaderBar({ n, total, onPrev, onNext, canPrev = n > 1, canNext =
     <div className="ldg-reader-top">
       <header className="ldg-reader-bar">
         <a className="ldg-reader-bar__brand" href={href}>
-          <svg className="logo-mark" viewBox="0 0 24 30" fill="currentColor" aria-hidden="true"><path d="M14 2 3 17h8l-1 11 11-16h-8l1-10Z" /></svg>
+          <BrandIcon className="logo-mark" size={24} variant="raised" />
           aiBytes<span className="brand-dot">_</span>
         </a>
         <span className="ldg-reader-bar__pos" aria-live="polite" aria-atomic="true">{pos ?? fill(posLabel, { n, total })}</span>

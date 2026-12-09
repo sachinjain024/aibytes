@@ -96,7 +96,10 @@ export function localReadHistory(storage = browserStorage(), events = globalThis
  *  item with a gist is read. */
 export function nextUnread(items, isRead, afterId = null) {}
 
-/** The 3-second rule (map decision 3). One timer per surface. */
+/** The 3-second rule (map decision 3). One timer per page, with a view for each
+ *  surface: on the site the desktop home and the phone reader share one
+ *  (apps/web dwell.js, held by hooks.js pageDwell), so crossing 760px pauses
+ *  and resumes it and one dwell is one read; the popup has its own. */
 export function dwellTimer({ ms = DWELL_MS, now = () => Date.now(), onRead }) {
   return {
     show(item, { counts = true } = {}),  // an item's gist is now on screen; `counts: false` for a default opening

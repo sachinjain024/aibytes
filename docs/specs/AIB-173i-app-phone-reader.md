@@ -7,6 +7,11 @@ Status: **approved 9 Dec 2026.** Module 5 of 6 in
 Amended 9 Dec 2026 after review: which slides count as the reader's own
 opening, `visibilitychange` and `pagehide`; `?gist=` links from desktop;
 crossing 760px keeps the current item.
+Amended 9 Dec 2026 after review of PR #96: `proximity` snapping, with
+`mandatory` as the device-check fallback; the prerender is `createRoot` with a
+`reader-pending` guard, not hydration; the end screen's date is the
+prototype's short date; the start item stays pinned until the reader's first
+interaction; gists load in a window round the item on screen.
 
 ## Objective
 
@@ -25,7 +30,8 @@ Success looks like:
 - After 3 seconds on an item, moving on marks it read.
 - The All items tab shows the ranked list with read rows faded and ticked; a
   row opens the reader on that item.
-- The last screen reads "That's the 8 December edition. 12 of 33 read."
+- The last screen reads "That's the Dec 8 edition. 12 of 33 read.", and the
+  top bar shows the date ("Tue, Dec 8") in place of the position.
 
 ## Behaviour
 
@@ -46,17 +52,26 @@ drops `?gist=`.
 desktop to the phone starts the reader on the open gist's item; going from the
 phone to desktop opens the current item's gist (module 4). Crossing is not a
 move: the dwell timer is not left, and the item keeps its `counts` and its time
-on screen.
+on screen. The page has one read store and one dwell timer, shared by the
+desktop home and the reader (`hooks.js` `readHistory` and `pageDwell`; the
+timer is `dwell.js`): the surface on screen drives it, the one going pauses it,
+and the one coming carries on with the same item, so one dwell sends at most
+one `gist-read`, with the `surface` it ended on.
 
 **The reader.** A vertical scroll container with `scroll-snap-type: y
-mandatory`; each `ReaderSlide` is at least the container's height and longer
-gists scroll inside the flow, the next one snapping in when its top reaches
-the top (E2). `ReaderBar` at the top: the position, the progress line, and
+proximity` (Ledger's `.ldg-reader`); each `ReaderSlide` is at least the
+container's height and longer gists scroll inside the flow, the next one
+snapping in when its top reaches the top (E2). Proximity, because a gist many
+screens long must scroll freely and never be skipped. If the real-phone check
+finds swipes stopping between two items, switch to `mandatory` (one line in the
+app's `reader.css`) and check again. `ReaderBar` at the top: the position, the progress line, and
 up/down, which scroll to the previous and next slide (instant under reduced
 motion). The first slide shows "Swipe up for the next item" until the reader
 has moved once (kept in `sessionStorage`).
 
-An `IntersectionObserver` (threshold 0.6) decides which slide is current.
+An `IntersectionObserver` (threshold 0.6, measured against the screen: the
+slide across a line 40% down the scroller, so the slide that fills 60% of it)
+decides which slide is current.
 On change: `replaceState` to `?item=<id>` (on top of the existing route and
 filters), the previous item is `leave()`d, and the dwell timer `show`s the new
 one. `onRead` calls `markRead` and sends `gist-read` with `{ surface:
@@ -81,16 +96,29 @@ rows faded and ticked; a row's click opens the reader on that item instead of
 the full-screen gist dialog. The tab is in the URL as `?tab=all` (pushed, so
 Back returns to the reader).
 
-**The end.** After the last item, `ReaderEnd` with the edition's date and the
-read count of the sequence; See all items opens the All items tab, Back to
+**The end.** After the last item, `ReaderEnd`: "That's the {date} edition."
+with the prototype's short date ("Dec 8", `m.end.title`), "{read} of {total}
+read." over the sequence, and the bar showing the date ("Tue, Dec 8") in place
+of the position; See all items opens the All items tab, Back to
 the first item scrolls to the top.
 
 **The prerender.** The prerendered snapshot (AIB-171i) stays the feed, for
-search engines and for no-JS. The reader mounts after hydration: at 760px and
-under, a CSS rule hides the snapshot's feed until the app adds
-`is-reading` to the root, so the phone never flashes the list. Hydration
-itself renders the same tree as the snapshot; the reader takes over in an
-effect.
+search engines and for no-JS, and is unchanged. Feed pages mount with
+`createRoot` (only gist pages hydrate), whose first commit replaces the
+snapshot. Until then, a head script in `index.html` marks a daily edition at
+760px and under (not `?tab=all`) as `reader-pending`, and a CSS rule hides the
+snapshot's list until the reader adds `is-reading` to the root, so the phone
+never flashes the list. Without JavaScript nothing is marked. If the app never
+comes, the script's 4-second timer (not a CSS animation, which reduced motion
+turns off) unmarks the page and the list shows.
+
+**Late gists.** Gist files load for the item on screen and two either side,
+below first, the window moving with the reader. Until the reader's first own
+touch, wheel, key, focus or button press, the start item is pinned: content
+growing above it never moves it, and the observer never makes another item
+current, counts it or writes it to the URL. After that, the growth above the
+current slide is added to the scroll (the reader's own scroll anchoring; iOS
+Safari has none).
 
 ## Commands
 
@@ -126,9 +154,12 @@ observer and the timer.
   end counts.
 - `route.test.js`: `?item=` and `?tab=all` alongside existing filters.
 - Snapshot test unchanged.
-- By eye on a real phone (iOS Safari and Android Chrome): snap, long gists,
-  the sticky action row over the home indicator (`env(safe-area-inset-bottom)`),
-  share sheet, copy, light and dark.
+- By eye on a real phone (iOS Safari and Android Chrome): snap (proximity;
+  `mandatory` if swipes stop between items), long gists, starting on a
+  non-first item (a `?item=` link, or with earlier items read) and waiting for
+  its gists to load without the reader moving, the sticky action row over the
+  home indicator (`env(safe-area-inset-bottom)`), share sheet, copy, light and
+  dark.
 
 ## Boundaries
 

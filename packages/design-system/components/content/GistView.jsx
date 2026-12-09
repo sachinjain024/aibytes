@@ -103,7 +103,7 @@ function XPost({ gist }) {
     </figure>);
 }
 
-export function GistView({ gist, as = "panel", appearanceHref, actions }) {
+export function GistView({ gist, as = "panel", appearanceHref, actions, titleId = "gist-title" }) {
   const Heading = as === "page" ? "h1" : "h2";
   const first = gist.appearances[0];
   const firstLabel = appearanceLink(first).label;
@@ -125,7 +125,7 @@ export function GistView({ gist, as = "panel", appearanceHref, actions }) {
         </p>
         <div className="gist-titlerow">
           {hasImage && <ItemImage item={{ image: gist.image, source: gist.source }} size={32} className="gist-mark" circleClassName="gist-mark--circle" />}
-          <Heading className="gist-title" id="gist-title">{gist.title}</Heading>
+          <Heading className="gist-title" id={titleId}>{gist.title}</Heading>
         </div>
         {buttons[0] && <SourceButton link={buttons[0]} primary={false} />}
       </header>

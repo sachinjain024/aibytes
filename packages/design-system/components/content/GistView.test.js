@@ -75,6 +75,12 @@ test('the title is an h2 in the panel and the one h1 on the page', () => {
   assert.match(render(hn, { as: 'page' }), /<h1 class="gist-title"[^>]*>Fixture HN story/);
   assert.match(render(hn, { as: 'page' }), /^<article class="gist gist--page"/);
 });
+test('the title carries id="gist-title" by default, and titleId when several gists share a page', () => {
+  assert.match(render(hn), /<h2 class="gist-title" id="gist-title">/);
+  const html = render(hn, { titleId: 'gist-title-hn-1' });
+  assert.match(html, /<h2 class="gist-title" id="gist-title-hn-1">/);
+  assert.doesNotMatch(html, /id="gist-title"/);
+});
 test('section headings sit one level under the title, so neither the page nor the panel skips one (AIB-171i)', () => {
   const page = render(hn, { as: 'page' });
   assert.match(page, /<h2>Stats<\/h2>/);

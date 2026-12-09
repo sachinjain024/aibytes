@@ -9,4 +9,4 @@ The top of the phone reader (AIB-173i, E2): the home on a phone is one item's wh
 </div>
 ```
 
-52px on `--surface`, a `--control-border` line under it, then the 2px progress line (`--link` on `--surface-2`), which glides unless reduced motion is on. The logo is the flat bolt and `aiBytes_` the site uses today; module 3 (BrandIcon) swaps in the raised icon. Up and down, not left and right: the reader scrolls vertically. `pos` replaces the position text, for the end screen.
+At least 52px (it grows with the text size) on `--surface`, a `--control-border` line under it, then the 2px progress line (`--link` on `--surface-2`), which glides unless reduced motion is on. The logo is the raised icon (`BrandIcon`, 24px, as in `AppHeader`) and `aiBytes_`. Up and down, not left and right: the reader scrolls vertically. `pos` replaces the position text, for the end screen.

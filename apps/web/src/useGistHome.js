@@ -7,18 +7,20 @@
 // `home` is true on the daily edition only. Elsewhere (a weekly issue, /saved)
 // the URL alone says which gist is open, as before. `items` is the visible list
 // in screen order, or null while it loads; `fromOf(item)` names the file an item
-// lives in, for the save row; `onRead(item)` is called when an item becomes read.
+// lives in, for the save row. A read is the page's dwell timer's (hooks.js pageDwell).
 import React from "react";
 import { track } from "./analytics.js";
 import { planOpen, withGist, withoutGist } from "./gistPanel.js";
-import { closeLink, dwellGate, gistAfterFilter, itemParam, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
-import { gistParam } from "./route.js";
-import { dwellTimer } from "@aibytes/app-core/readHistory.js";
+import { closeLink, dwellGate, gistAfterFilter, moveKey, panelWidth, position, selectedItem, shownGist, stepItem, syncDwell, wireDwell } from "./home.js";
+import { gistParam, itemParam } from "./route.js";
+import { release } from "./dwell.js";
+import { pageDwell } from "./hooks.js";
+import { READER_MEDIA } from "./reader.js";
 
 const dialogOpen = () => Boolean(document.querySelector('[aria-modal="true"], dialog[open]'));
 const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-export function useGistHome({ home, filtering, mobile, items, isRead, location, navigate, fromOf, onRead }) {
+export function useGistHome({ home, filtering, mobile, items, isRead, location, navigate, fromOf }) {
   const urlSlug = filtering ? gistParam(location.search) : null;
   const urlItem = home ? itemParam(location.search) : null;
   // Set by ×, for this page view: no default opens until something opens a gist again.
@@ -45,12 +47,13 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   // A different item (a move, a click, a category or search that drops it)
   // leaves the last one, and × leaves it. Crossing 760px pauses and resumes; a
   // phone is never shown the default. Closing the page, or going to another
-  // page of the site, is a close.
-  const onReadRef = React.useRef(onRead);
+  // page of the site, is a close. The timer is the page's one (hooks.js
+  // pageDwell), shared with the phone reader: when the reader takes over at
+  // 760px this page goes, and the item is handed over, not left.
   const timer = React.useRef(null);
   const gate = React.useRef(null);
   if (!timer.current) {
-    timer.current = dwellTimer({ onRead: (item) => onReadRef.current && onReadRef.current(item) });
+    timer.current = pageDwell().surface("desktop");
     gate.current = dwellGate(timer.current);
   }
   const timed = React.useRef(null);
@@ -59,7 +62,8 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
     const unwire = wireDwell(timer.current, { gate: gate.current });
     return () => {
       unwire();
-      timer.current.leave({ closed: true });
+      // At phone width the reader is taking over: hand the item over. Otherwise a close.
+      release(timer.current, { crossing: window.matchMedia(READER_MEDIA).matches });
       timed.current = null;
     };
   }, [home]);
@@ -134,7 +138,6 @@ export function useGistHome({ home, filtering, mobile, items, isRead, location, 
   React.useLayoutEffect(() => {
     pinned.current = shown && shown.byDefault ? shown.id : null;
     if (reading) last.current = reading;
-    onReadRef.current = onRead;
     moveRef.current = move;
   });
   const keys = home && !mobile && visible;

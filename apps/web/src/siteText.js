@@ -30,3 +30,20 @@ export const HOME_TEXT = Object.freeze({
 
 /** A source key's name: the four feed sources, and X for the weekly X rows. */
 export const SOURCE_LABEL = Object.freeze(Object.fromEntries([...SOURCES.map((s) => [s.key, s.label]), ["x", "X"]]));
+
+// The phone reader's strings (AIB-173i app-phone-reader), each by its key in the
+// approved prototype's copy.js (docs/ux/prototypes/AIB-173i-gist-first/), passed
+// to the Ledger reader component that shows it.
+export const READER_TEXT = Object.freeze({
+  bar: { posLabel: "{n} of {total}", prevLabel: "Previous item", nextLabel: "Next item" }, // m.count, m.prev, m.next
+  slide: { // m.save, m.saved, share.share, share.copy, share.copied, m.source, m.swipe
+    save: "Save", saved: "Saved", share: "Share", copy: "Copy link", copied: "Link copied",
+    source: "Open {source}", swipe: "Swipe up for the next item",
+  },
+  tabs: { read: "Read", all: "All items" }, // m.tab.read, m.tab.all
+  end: { // m.end.title, m.end.body, m.end.list, m.end.top
+    title: "That's the {date} edition.", body: "{read} of {total} read.",
+    list: "See all items", top: "Back to the first item",
+  },
+  unread: "Mark as unread", // web.unmark: the tick on a read row
+});

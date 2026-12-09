@@ -34,7 +34,8 @@ test('the bar: the logo, "3 of 33", then up and down named Previous item and Nex
   const html = h(ReaderBar, { n: 3, total: 33, onPrev: noop, onNext: noop });
   assert.match(html, /^<div class="ldg-reader-top"><header class="ldg-reader-bar">/);
   assert.match(html, /class="ldg-reader-bar__brand"[^>]*href="\/"/);
-  assert.match(html, /<svg class="logo-mark"/, 'the current mark until BrandIcon lands');
+  assert.match(html, /<svg[^>]*class="logo-mark"/, 'the raised BrandIcon, as in AppHeader');
+  assert.doesNotMatch(html, /M14 2 3 17h8/, 'not the old flat bolt');
   assert.match(html, /<span class="ldg-reader-bar__pos"[^>]*>3 of 33<\/span>/);
   assert.match(html, /aria-label="Previous item"/);assert.match(html, /aria-label="Next item"/);
   assert.match(html, /<div class="ldg-reader-progress" aria-hidden="true"><span style="width:9\.\d+%"><\/span><\/div>/);
@@ -75,6 +76,11 @@ test('a slide with a gist is the whole gist, then the pinned action row: Save, S
   assert.match(acts, /<span class="ldg-reader-acts__label">Save<\/span>/);
   assert.match(acts, /class="ldg-reader-acts__source" href="https:\/\/github\.com\/x\/officecli[^"]*" target="_blank" rel="noopener noreferrer">Open GitHub/);
   assert.match(h(ReaderSlide, { item, gist, shareUrl: 'u', saved: true, onToggleSave: noop }), />Saved<\/span>/);
+});
+test('each slide gives its gist title an id of its own, so slides side by side never repeat one', () => {
+  const html = h(ReaderSlide, { item, gist, shareUrl: 'u' });
+  assert.match(html, /<h2 class="gist-title" id="gist-title-gh-officecli">/);
+  assert.doesNotMatch(html, /id="gist-title"/);
 });
 test('a slide without a gist shows the source row, the title and the summary', () => {
   const html = h(ReaderSlide, { item, shareUrl: 'u' });

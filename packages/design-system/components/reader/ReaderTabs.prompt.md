@@ -1,4 +1,4 @@
-The bottom bar of aibytes.io on a phone (AIB-173i, F2): Read (the reader) and All items (the ranked list, with read rows faded and ticked). Always visible; it costs 56px of every screen, chosen over a button at the top because it is easier to find.
+The bottom bar of aibytes.io on a phone (AIB-173i, F2): Read (the reader) and All items (the ranked list, with read rows faded and ticked). Always visible; it costs at least 56px of every screen (more with a larger text size, never clipping its labels), chosen over a button at the top because it is easier to find.
 
 ```jsx
 <ReaderTabs current={screen} onRead={() => setScreen("read")} onAll={() => setScreen("all")}

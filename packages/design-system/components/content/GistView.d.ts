@@ -36,5 +36,7 @@ export interface GistViewProps {
   appearanceHref?: (appearance: { item_id: string; edition_date?: string; issue_slug?: string }) => string;
   /** rendered last: the save control and reactions (the app owns what they do) */
   actions?: React.ReactNode;
+  /** the title's id; default "gist-title", which GistPanel's aria-labelledby names. Pass a unique one where several gists share a page (the phone reader's slides) */
+  titleId?: string;
 }
 export declare function GistView(props: GistViewProps): JSX.Element;
