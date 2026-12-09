@@ -7,6 +7,22 @@
 // `items` is always the visible list (the category and search applied) in the
 // order on screen. Moves and the position count only items with a gist.
 import { nextUnread } from "@aibytes/app-core/readHistory.js";
+import { groupedItems } from "./order.js";
+
+/** The visible list in the order on screen: Grouped reads category by category, Ranked as ranked. */
+export function screenOrder(items, mode) {
+  if (!Array.isArray(items)) return items;
+  return mode === "grouped" ? groupedItems(items).flatMap((group) => group.items) : items;
+}
+
+// An item id as the contract writes them (`ph-chatcut-2026-08-27`), with room to spare.
+const ITEM_ID = /^[a-z0-9][a-z0-9-]{0,199}$/;
+
+/** The phone reader's `?item=<id>`: one well-formed id, else null (a hand-edited link opens the page as if it were absent). */
+export function itemParam(search) {
+  const all = new URLSearchParams(search).getAll("item");
+  return all.length === 1 && ITEM_ID.test(all[0]) ? all[0] : null;
+}
 
 const hasGist = (item) => Boolean(item) && typeof item.gist === "string" && item.gist !== "";
 const gistItems = (items) => (Array.isArray(items) ? items.filter(hasGist) : []);

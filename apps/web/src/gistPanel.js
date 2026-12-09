@@ -9,9 +9,13 @@ const query = (params) => {
   return text ? "?" + text : "";
 };
 
+// The phone reader's `?item=<id>` (AIB-173i) is read on desktop but never
+// written there: every URL the panel writes drops it, so ?gist= alone remains.
+
 /** The path and query that open `slug` on `location`, filters kept. */
 export function withGist(location, slug) {
   const params = new URLSearchParams(location.search);
+  params.delete("item");
   params.set("gist", slug);
   return location.pathname + query(params);
 }
@@ -19,6 +23,7 @@ export function withGist(location, slug) {
 /** The path and query with the panel closed, filters kept. */
 export function withoutGist(location) {
   const params = new URLSearchParams(location.search);
+  params.delete("item");
   params.delete("gist");
   return location.pathname + query(params);
 }

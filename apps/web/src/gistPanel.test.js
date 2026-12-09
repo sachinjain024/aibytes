@@ -17,6 +17,12 @@ test("closing removes only ?gist=", () => {
   assert.equal(withoutGist(at("/", "?c=repos")), "/?c=repos");
 });
 
+test("desktop writes only ?gist=: opening, moving and closing drop the phone's ?item=", () => {
+  assert.equal(withGist(at("/", "?c=repos&item=gh-x-2026-11-13"), "hn-y"), "/?c=repos&gist=hn-y");
+  assert.equal(withGist(at("/", "?item=a&gist=old"), "new"), "/?gist=new");
+  assert.equal(withoutGist(at("/", "?item=gh-x-2026-11-13&c=repos")), "/?c=repos");
+});
+
 test("a filter change keeps the open gist; a new day does not", () => {
   assert.equal(keepGist("?gist=x1", "?c=repos"), "?c=repos&gist=x1");
   assert.equal(keepGist("?c=news&gist=x1", ""), "?gist=x1");

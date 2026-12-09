@@ -18,7 +18,11 @@ import { CATEGORIES, countMatches, describeFilters, filtersToSearch, matches, NO
 import { inFeed } from "@aibytes/app-core/visibility.js";
 import { FOOTER_LINKS, GITHUB_URL, mailto, SUBSCRIBE_HREF } from "./footer.js";
 import { longDate, midDate, shortDate } from "@aibytes/app-core/format.js";
-import { useChoice, useDismiss, useGridColumns, useMedia, useReactions, useReturnFocus, useSaves, useTheme } from "./hooks.js";
+import { useChoice, useDismiss, useGridColumns, useMedia, useReactions, useReadHistory, useReturnFocus, useSaves, useTheme } from "./hooks.js";
+import { localReadHistory } from "@aibytes/app-core/readHistory.js";
+import { useGistHome } from "./useGistHome.js";
+import { screenOrder } from "./home.js";
+import { GistNav } from "@aibytes/design-system/components/content/GistNav.jsx";
 import { shownView } from "./layout.js";
 import { groupedItems } from "./order.js";
 import { rankedItems } from "@aibytes/app-core/order.js";
@@ -31,7 +35,7 @@ import { NewsletterPrompt } from "./NewsletterPrompt.jsx";
 import { GistPage } from "./GistPage.jsx";
 import { FeedGistPanel } from "./FeedGistPanel.jsx";
 import { track } from "./analytics.js";
-import { focusMainAfterClose, isOpenCard, keepGist, planClose, planOpen, withoutGist } from "./gistPanel.js";
+import { focusMainAfterClose, isOpenCard, keepGist, withoutGist } from "./gistPanel.js";
 import { editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead } from "./pageMeta.js";
 import { failureReport, initialPrompt, promptReducer, shouldOpenPrompt } from "./newsletterPrompt.js";
 import { NEWSLETTER_PRIVACY, showSubscribeOptions } from "./subscribeOptions.js";
@@ -442,10 +446,15 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
   );
 }
 
+// This browser's read items (AIB-173i read-history), one store for the session.
+let readStore = null;
+const reads = () => (readStore ||= localReadHistory());
+
 // `home` marks the daily edition's gist-first home (spec AIB-173i app-desktop-home):
 // framed, and one column of Cards with no List | Grid switch. The stored
-// `aibytes-view` is left as it is, for /saved.
-function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleTheme, location, navigate, skipLabel, heading, date, all, children }) {
+// `aibytes-view` is left as it is, for /saved. `fromOf(item)` names the file an
+// item lives in, for the save row under a gist the home opened itself.
+function FeedShell({ saves: store, page = "feed", home = false, fromOf, theme, onToggleTheme, location, navigate, skipLabel, heading, date, all, children }) {
   const { saves } = useSaves(store);
   const { subscribed } = React.useContext(AccountContext);
   const headerProps = useHeaderAccount(navigate);
@@ -467,41 +476,7 @@ function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleT
   const menuOpen = mobile && menuRequested;
   React.useEffect(() => { if (!mobile) setMenuOpen(false); }, [mobile]);
   const closePanel = React.useCallback(() => setPanel(null), []);
-  // The gist panel (spec AIB-145y-app-gist-panel). The URL holds which gist is
-  // open; `opened` remembers the card that opened it, for the save row.
-  const gistSlug = filtering ? gistParam(location.search) : null;
-  const gistReactions = useGistReactions(gistSlug);
-  const [opened, setOpened] = React.useState(null);
   const [panelWidth, setPanelWidth] = React.useState(() => readWidth(PANEL_WIDTH) ?? undefined);
-  const gistState = React.useMemo(() => ({
-    slug: gistSlug,
-    opened,
-    open(item, from) {
-      const plan = planOpen({ slug: gistSlug, opened }, item, from, location);
-      if (!plan) return;
-      setOpened(plan.opened);
-      if (plan.event) track("gist-panel-open", plan.event);
-      if (plan.nav) navigate(plan.nav.to, { replace: plan.nav.replace, state: plan.nav.state, scroll: false });
-    },
-  }), [gistSlug, opened, location, navigate]);
-  const closeGist = React.useCallback(() => {
-    // Back, when this page view pushed the panel open on this same list, so no
-    // history entry is left behind; otherwise (a reload, a shared link, a filter
-    // changed meanwhile) replace the URL without ?gist=.
-    if (planClose(window.history.state, here()) === "back") window.history.back();
-    else navigate(withoutGist(here()), { replace: true });
-  }, [navigate]);
-  // A panel nobody clicked open (a reload, a shared link) has no card to give focus
-  // back to, so closing it leaves focus on the main region, not lost on the page.
-  const shownGist = React.useRef(null);
-  React.useEffect(() => {
-    if (focusMainAfterClose(shownGist.current, gistSlug, document.activeElement, document.body)) {
-      const main = document.getElementById("main");
-      if (main) main.focus({ preventScroll: true });
-    }
-    shownGist.current = gistSlug;
-  }, [gistSlug]);
-  const dropGist = React.useCallback(() => navigate(withoutGist(here()), { replace: true }), [navigate]);
   const keepWidth = React.useCallback((px) => { setPanelWidth(px); writeWidth(PANEL_WIDTH, px); }, []);
   const sticky = React.useRef(null);
   const shell = React.useRef(null);
@@ -538,7 +513,6 @@ function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleT
   const parsed = parseFilters(location.search, tagGroups);
   // /saved has no category filter, whatever its URL says.
   const filters = feedPage ? parsed : { ...parsed, category: NO_FILTERS.category };
-  const setFilters = (next) => navigate(location.pathname + keepGist(location.search, filtersToSearch(next, tagGroups)), { replace: true });
 
   const visible = all && all.filter(inFeed);
   const categories = CATEGORIES.map((c) => ({ ...c, count: visible && feedPage ? visible.filter((i) => i.category === c.key).length : undefined }));
@@ -551,7 +525,32 @@ function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleT
   // what it leaves. Both modes use it - Grouped only splits the ranked list by
   // category - so the two never disagree about what is best.
   // /saved passes its items already in order: newest file first, each file ranked on its own.
-  const items = all && (savedPage ? all : rankedItems(all)).filter((item) => (savedPage ? !item.hidden : inFeed(item)) && matches(item, filters));
+  const listFor = (f) => all && (savedPage ? all : rankedItems(all)).filter((item) => (savedPage ? !item.hidden : inFeed(item)) && matches(item, f));
+  const items = listFor(filters);
+  // The gist panel (spec AIB-145y-app-gist-panel; on the daily edition, the
+  // gist-first home of AIB-173i): useGistHome.js decides which gist shows.
+  const { isRead } = useReadHistory(reads());
+  const gist = useGistHome({ home, filtering, mobile, items: screenOrder(items, mode), isRead, location, navigate, fromOf });
+  const panelSlug = gist.visible ? gist.shown.slug : null;
+  const gistReactions = useGistReactions(panelSlug);
+  const gistState = { slug: panelSlug, opened: gist.mark, open: gist.open };
+  // A panel nobody clicked open (a reload, a shared link) has no card to give focus
+  // back to, so closing it leaves focus on the main region, not lost on the page.
+  const lastSlug = React.useRef(null);
+  React.useEffect(() => {
+    if (focusMainAfterClose(lastSlug.current, panelSlug, document.activeElement, document.body)) {
+      const main = document.getElementById("main");
+      if (main) main.focus({ preventScroll: true });
+    }
+    lastSlug.current = panelSlug;
+  }, [panelSlug]);
+  // A category or search keeps the open gist while its card is in the new list
+  // (on the home, home.js says when); otherwise the new list's default opens.
+  const setFilters = (next) => {
+    const search = filtersToSearch(next, tagGroups);
+    const kept = home ? gist.afterFilter(listFor(next)) : gistParam(location.search);
+    navigate(location.pathname + (kept ? keepGist("?gist=" + kept, search) : search), { replace: true });
+  };
   const setCategory = (key) => setFilters({ ...filters, category: key });
   const setQuery = (query) => setFilters({ ...filters, query });
 
@@ -590,9 +589,10 @@ function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleT
           </div>
         </section></div>
       </main>
-      {gistSlug && (
-        <FeedGistPanel slug={gistSlug} opened={opened} store={store} reactions={gistReactions} onClose={closeGist} onMissing={dropGist}
-          width={panelWidth} onWidthChange={keepWidth} />)}
+      {panelSlug && (
+        <FeedGistPanel slug={panelSlug} opened={gist.mark} store={store} reactions={gistReactions} onClose={gist.close} onMissing={gist.missing}
+          width={panelWidth} onWidthChange={keepWidth} autoFocus={gist.autoFocus}
+          nav={gist.pos && gist.pos.total ? <GistNav n={gist.pos.n} total={gist.pos.total} onPrev={() => gist.move(-1)} onNext={() => gist.move(1)} /> : undefined} />)}
     </div>
   );
 }
@@ -676,7 +676,7 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const goTo = (date) => navigate(editionPath(date) + withoutGist({ pathname: "", search: location.search }));
 
   return (
-    <FeedShell saves={saves} home theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
+    <FeedShell saves={saves} home fromOf={ref ? () => ({ edition_date: ref.date }) : undefined} theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
       skipLabel="Skip to the edition"
       heading={ref ? `aiBytes_ edition, ${new Date(ref.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}` : "aiBytes_"}
       date={ref ? <Bar refAt={ref} editions={editions} search={withoutGist({ pathname: "", search: location.search })} navigate={navigate} /> : null}

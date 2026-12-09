@@ -1,0 +1,140 @@
+// The gist panel's state on a feed page (spec AIB-145y-app-gist-panel), and on
+// the daily edition the gist-first home (spec AIB-173i app-desktop-home): which
+// gist shows, the card it belongs to, opening from a card, moving with j / k or
+// the panel's arrows, closing, and what a category or search keeps. The rules
+// are home.js's; this hook holds the page-view state and talks to the URL.
+//
+// `home` is true on the daily edition only. Elsewhere (a weekly issue, /saved)
+// the URL alone says which gist is open, as before. `items` is the visible list
+// in screen order, or null while it loads; `fromOf(item)` names the file an item
+// lives in, for the save row.
+import React from "react";
+import { track } from "./analytics.js";
+import { planClose, planOpen, withGist, withoutGist } from "./gistPanel.js";
+import { gistAfterFilter, itemParam, moveKey, position, selectedItem, shownGist, stepItem } from "./home.js";
+import { gistParam } from "./route.js";
+
+const dialogOpen = () => Boolean(document.querySelector('[aria-modal="true"], dialog[open]'));
+const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+export function useGistHome({ home, filtering, mobile, items, isRead, location, navigate, fromOf }) {
+  const urlSlug = filtering ? gistParam(location.search) : null;
+  const urlItem = home ? itemParam(location.search) : null;
+  // Set by ×, for this page view: no default opens until something opens a gist again.
+  const [closed, setClosed] = React.useState(false);
+  // The card that opened (or was moved to) the gist: which card carries the marker.
+  const [opened, setOpened] = React.useState(null);
+  // The item the default opening shows, so it stays put while it is in the list.
+  const pinned = React.useRef(null);
+  const shown = home
+    ? shownGist({ urlSlug, urlItem, closed, items, isRead, current: pinned.current })
+    : (urlSlug ? { slug: urlSlug, byDefault: false } : null);
+  pinned.current = shown && shown.byDefault ? shown.id : null;
+  const selected = home ? selectedItem(items, shown, opened) : null;
+  // On the home the marker and the save row follow the selected card; elsewhere the clicked one.
+  const mark = selected ? { slug: shown.slug, id: selected.id, from: fromOf ? fromOf(selected) : undefined } : opened;
+  // The default opening is desktop only: a phone keeps its list until module 5's reader.
+  const visible = Boolean(shown) && !(shown.byDefault && mobile);
+  // The slug the URL holds for the panel (?gist=, or the item ?item= names): a click replaces it.
+  const linked = shown && !shown.byDefault ? shown.slug : null;
+
+  // Whether the reader has opened or moved a gist in this page view. On the
+  // home, a panel that is there on load (the default, or a link) leaves focus
+  // where it is; one the reader opens takes it. Other pages keep AIB-145y's rule.
+  const [acted, setActed] = React.useState(false);
+
+  const open = (item, from) => {
+    const plan = planOpen({ slug: linked, opened: mark }, item, from, location);
+    if (!plan) return;
+    setActed(true);
+    setClosed(false);
+    setOpened(plan.opened);
+    if (plan.event) track("gist-panel-open", plan.event);
+    if (plan.nav) navigate(plan.nav.to, { replace: plan.nav.replace, state: plan.nav.state, scroll: false });
+  };
+
+  // A move writes ?gist= with replace: no history entry per item, and a reload lands on it.
+  const scrollTo = React.useRef(null);
+  const move = (dir) => {
+    const target = stepItem(items, selected ? selected.id : null, dir);
+    if (!target) return;
+    setClosed(false);
+    setOpened({ slug: target.gist, id: target.id, from: fromOf ? fromOf(target) : undefined });
+    scrollTo.current = target.id;
+    navigate(withGist(location, target.gist), { replace: true, scroll: false });
+  };
+
+  const close = () => {
+    setClosed(true);
+    if (!linked) return;
+    // Back, when this page view pushed the panel open on this same list, so no
+    // history entry is left behind; otherwise (a reload, a shared link, a filter
+    // changed meanwhile) replace the URL without ?gist=.
+    if (planClose(window.history.state, location) === "back") window.history.back();
+    else navigate(withoutGist(location), { replace: true });
+  };
+
+  // A gist with no file: drop it from the URL, or leave a default opening closed.
+  const missing = () => {
+    if (linked) navigate(withoutGist(location), { replace: true });
+    else setClosed(true);
+  };
+
+  // j and k, while the home's panel shows on desktop.
+  const moveRef = React.useRef(move);
+  moveRef.current = move;
+  const keys = home && !mobile && visible;
+  React.useEffect(() => {
+    if (!keys) return undefined;
+    const onKey = (event) => {
+      const dir = moveKey(event, { dialogOpen: dialogOpen() });
+      if (!dir) return;
+      event.preventDefault();
+      moveRef.current(dir === "next" ? 1 : -1);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [keys]);
+
+  // After a move, the selected card comes into view.
+  const selectedId = selected ? selected.id : null;
+  React.useEffect(() => {
+    if (!selectedId || scrollTo.current !== selectedId) return;
+    scrollTo.current = null;
+    const card = document.querySelector(".app-main .story--open");
+    if (!card) return;
+    // Clear of the sticky toolbar (one or two rows) as well as the masthead.
+    const slot = document.querySelector(".toolbar-slot");
+    const style = slot && getComputedStyle(slot);
+    if (style && style.position === "sticky") card.style.scrollMarginTop = `${(parseFloat(style.top) || 0) + slot.offsetHeight + 12}px`;
+    card.scrollIntoView({ block: "nearest", behavior: reducedMotion() ? "auto" : "smooth" });
+  }, [selectedId]);
+
+  // From the phone to desktop: the item the reader was on (?item=) opens as ?gist=, replaced.
+  // Not a move: the item and its time on screen carry over.
+  const wasMobile = React.useRef(mobile);
+  React.useEffect(() => {
+    const crossed = wasMobile.current && !mobile;
+    wasMobile.current = mobile;
+    if (!crossed || !home || urlSlug || !urlItem || !shown || shown.byDefault) return;
+    if (selected) setOpened({ slug: shown.slug, id: selected.id, from: fromOf ? fromOf(selected) : undefined });
+    navigate(withGist(location, shown.slug), { replace: true, scroll: false });
+  }, [mobile]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  return {
+    shown,
+    visible,
+    /** For GistPanel, which reads it when the panel mounts. */
+    autoFocus: !home || acted,
+    selected,
+    mark,
+    // GistNav's "{n} of {total}", over the items with a gist in the visible list.
+    pos: home && items ? position(items, selectedId) : null,
+    open,
+    move,
+    close,
+    missing,
+    /** The ?gist= to keep when a category or search makes the list `nextItems`. */
+    afterFilter: (nextItems) => gistAfterFilter({ shown, selectedId: selectedId, nextItems }),
+  };
+}
