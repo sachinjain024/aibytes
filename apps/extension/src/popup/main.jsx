@@ -12,6 +12,8 @@ import { browserStorage } from "@aibytes/app-core/storage.js";
 import { localSaves } from "@aibytes/app-core/saves.js";
 import { ONBOARDING_PATH } from "../install.js";
 import { extensionStorage } from "../extensionStorage.js";
+import { READ_KEY, localReadHistory } from "@aibytes/app-core/readHistory.js";
+import { readLast, writeLast } from "./next.js";
 import { Popup } from "./Popup.jsx";
 import { useAccount } from "./useAccount.js";
 
@@ -20,6 +22,11 @@ const fetchJson = (url) => fetch(url);
 // Signed-out saves, in chrome.storage.local (T10). Read once per popup.
 let saves;
 const openLocal = () => (saves ??= extensionStorage(chrome).then(({ storage, events }) => localSaves(storage, events)));
+// What the reader has read (AIB-173i), in chrome.storage.local apart from the
+// site's, and the cursor: which item the last popup opened on.
+const openRead = () => extensionStorage(chrome, READ_KEY).then(({ storage, events }) => localReadHistory(storage, events));
+const loadLast = () => readLast(chrome);
+const saveLast = (last) => writeLast(chrome, last);
 // Firebase, after the first paint (extension-auth): its own chunk.
 const loadSession = () => import("./session.js");
 
@@ -38,6 +45,9 @@ function App() {
       fetch={fetchJson}
       site={site}
       openSaves={openSaves}
+      openRead={openRead}
+      loadLast={loadLast}
+      saveLast={saveLast}
       openTab={(url) => chrome.tabs.create({ url })}
       onSignIn={() => chrome.tabs.create({ url: site + ONBOARDING_PATH + "?step=signin" })}
       user={user}

@@ -854,7 +854,7 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
       skipLabel="Skip to the privacy page" date={null} all={null}>
       {() => <article className="app-privacy">
         <h1 className="ldg-section-h">Privacy</h1>
-        <p>Last changed 8 December 2026.</p>
+        <p>Last changed 9 December 2026.</p>
 
         <h2 className="ldg-section-h">Reading</h2>
         <p>aiBytes_ sets no cookies. The site and its fonts are hosted on GitHub Pages, and item images come from
@@ -896,8 +896,10 @@ function PrivacyApp({ saves, location, navigate, theme, onToggleTheme }) {
           profile photo to show in its header, and your saves, including the ones you made before signing in, are
           stored in your account in Cloud Firestore, as on the site. Firebase keeps the extension signed in using the
           extension&apos;s own storage.</p>
-        <p>On your device the extension also keeps the last edition it showed, your light or dark theme, and whether
-          you closed its sign-in banner. None of that leaves your device. Removing the extension from Chrome deletes
+        <p>On your device the extension also keeps the last edition it showed, your light or dark theme, whether
+          you closed its sign-in banner, which items you have read (each item&apos;s id and gist name, with the time,
+          kept for 30 days) and which item the popup last opened on, so each press of its icon opens the next
+          unread one. None of that leaves your device, and it needs no extra permission. Removing the extension from Chrome deletes
           everything it keeps there; to delete your saves or your account, see Deleting above.</p>
 
         <h2 className="ldg-section-h">The newsletter</h2>

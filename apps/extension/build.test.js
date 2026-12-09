@@ -75,6 +75,17 @@ test("the production build", async (t) => {
     assert.equal(manifest.name, "aiBytes – AI News Feed for Developers");
   });
 
+  // AIB-173i T6.4: the gist-first popup ships with T3.3's icons, and with no
+  // content script and no new permission (checked above).
+  await t.test("carries Ledger's brand icons byte for byte, and no content script", async () => {
+    const ledger = new URL("../../packages/design-system/assets/extension/", import.meta.url);
+    for (const size of [16, 32, 48, 128]) {
+      const built = await readFile(path.join(dist, `icons/icon-${size}.png`));
+      assert.ok(built.equals(await readFile(new URL(`icon-${size}.png`, ledger))), `icon-${size}.png`);
+    }
+    assert.equal(manifest.content_scripts, undefined);
+  });
+
   await t.test("bundles its fonts and sends nothing to Google Fonts or localhost", async () => {
     assert.equal(rel.filter((f) => f.endsWith(".woff2")).length, 7);
     for (const f of all.filter((f) => /\.(css|js|html|json)$/.test(f))) {
