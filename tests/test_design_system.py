@@ -174,6 +174,22 @@ class ToolbarTests(unittest.TestCase):
         header = declarations(COLORS.read_text())["--redesign-header"]
         self.assertEqual(declarations(block_after(self.css, "\n.masthead"))["height"], header)
 
+    def test_a_narrow_feed_wraps_it_to_two_rows(self):
+        # AIB-173i: with the gist panel open the feed can be narrow on a wide
+        # screen; the toolbar wraps (count and date, then order and search)
+        # instead of clipping the date. Phones keep their own layout.
+        self.assertIn("container: ldg-toolbar / inline-size", block_after(self.css, ".redesign .toolbar-slot"))
+        start = self.css.index("@container ldg-toolbar (max-width: 640px)")
+        narrow = self.css[start:self.css.index("\n  }\n}", start)]
+        self.assertIn("flex-wrap: wrap", narrow)
+        order = {sel.strip(): int(re.search(r"order:\s*(\d+)", body).group(1))
+                 for sel, body in re.findall(r"(\.toolbar[^{]*)\{([^}]*order:[^}]*)\}", narrow)}
+        self.assertLess(order[".toolbar-count"], order[".toolbar > .date-wrap"])
+        self.assertLess(order[".toolbar > .date-wrap"], order[".toolbar::after"])
+        self.assertLess(order[".toolbar::after"], order[".toolbar .feed-modes"])
+        self.assertLess(order[".toolbar .feed-modes"], order[".toolbar .search"])
+        self.assertIn("flex-basis: 100%", narrow)
+
     def test_nothing_docks_it_from_javascript(self):
         jsx = TOOLBAR_JSX.read_text()
         self.assertNotIn("toolbar--docked", self.css + jsx)

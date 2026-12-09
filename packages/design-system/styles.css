@@ -1718,6 +1718,8 @@ html[data-theme=light] .calendar-days button:disabled {
 
 .redesign .toolbar-slot {
   position: relative;
+  /* The toolbar wraps by the feed's width, not the window's (AIB-173i). */
+  container: ldg-toolbar / inline-size;
 }
 
 .toolbar {
@@ -2808,6 +2810,49 @@ html:not([data-input-modality="keyboard"]) .app-shell :focus,.app-shell :focus:n
 .story--stacked .ldg-signals svg {
   width: 12px;
   height: 12px;
+}
+
+/* The toolbar in a narrow feed (AIB-173i): with the gist panel open, a wide
+   screen can leave the feed 640px or less. Two rows then, nothing clipped: the
+   count and the date, then the order switch and the search. Phones keep their
+   own layout (max-width:760px above). */
+@media (min-width: 761px) {
+  @container ldg-toolbar (max-width: 640px) {
+    .toolbar {
+      flex-wrap: wrap;
+      height: auto;
+      row-gap: 8px;
+      column-gap: 12px;
+    }
+    .toolbar-count {
+      order: 1;
+    }
+    .toolbar > .date-wrap {
+      order: 2;
+      margin-left: auto;
+    }
+    .toolbar::after {
+      content: "";
+      order: 3;
+      flex-basis: 100%;
+      height: 0;
+    }
+    .toolbar .feed-modes {
+      order: 4;
+      flex: none;
+      margin-left: 0;
+    }
+    .toolbar .view-toggle {
+      order: 5;
+    }
+    .toolbar .control {
+      order: 6;
+    }
+    .toolbar .search {
+      order: 7;
+      flex: 1 1 120px;
+    }
+  }
 }
 
 /* The framed shell (AIB-173i, B2). The app sets .is-framed on its .redesign
