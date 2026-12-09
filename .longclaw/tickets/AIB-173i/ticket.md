@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T12:22:48.389Z
+updated_at: 2026-12-09T12:32:09.232Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -55,10 +55,40 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] Designs: mobile gist-first swipe-up reader, with a way back to the list <!-- longclaw:item=ck_059f8c93 -->
 - [x] Designs: extension popup opens on a gist, a different item on each open, close to see all items <!-- longclaw:item=ck_20dfff5b -->
 - [x] Designs approved by the publisher <!-- longclaw:item=ck_ce3ae4d9 -->
-- [ ] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
+- [x] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
 - [ ] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
-- [ ] Implementation plan and build <!-- longclaw:item=ck_a272a488 -->
+- [ ] Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order <!-- longclaw:item=ck_a272a488 -->
 - [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
+- [ ] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests <!-- longclaw:item=ck_1c8d6fe4 -->
+- [ ] 1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read <!-- longclaw:item=ck_3a45a30b -->
+- [ ] 2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed) <!-- longclaw:item=ck_25f4cd80 -->
+- [ ] 2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow <!-- longclaw:item=ck_7bbf6e07 -->
+- [ ] 2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav <!-- longclaw:item=ck_521e421d -->
+- [ ] 2.4 Ledger: Toolbar two-row wrap in a narrow column <!-- longclaw:item=ck_8b6c976f -->
+- [ ] 2.5 Ledger: CopyLinkButton and ShareButton <!-- longclaw:item=ck_d5ec19b4 -->
+- [ ] 2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd) <!-- longclaw:item=ck_a1c02dc7 -->
+- [ ] 2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref <!-- longclaw:item=ck_4eec51ba -->
+- [ ] 2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests <!-- longclaw:item=ck_52151139 -->
+- [ ] 3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one <!-- longclaw:item=ck_d864041d -->
+- [ ] 3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon <!-- longclaw:item=ck_595357be -->
+- [ ] 3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs <!-- longclaw:item=ck_8546a135 -->
+- [ ] 3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark <!-- longclaw:item=ck_622e0d07 -->
+- [ ] 3.5 Publisher: update the Substack publication icon (and X, LinkedIn if wanted) <!-- longclaw:item=ck_0d7b1a3f -->
+- [ ] 4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests <!-- longclaw:item=ck_4c5a5ec3 -->
+- [ ] 4.2 Desktop: framed one-column feed, List/Grid switch removed <!-- longclaw:item=ck_b69cb091 -->
+- [ ] 4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down <!-- longclaw:item=ck_ee59564f -->
+- [ ] 4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist <!-- longclaw:item=ck_9ac250e1 -->
+- [ ] 4.5 Desktop: category and search rule, panel width, Copy link <!-- longclaw:item=ck_04695fc9 -->
+- [ ] 4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark <!-- longclaw:item=ck_81057f9c -->
+- [ ] 5.1 Phone: reader.js (sequence, start item, URL helpers) with tests <!-- longclaw:item=ck_545db019 -->
+- [ ] 5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read <!-- longclaw:item=ck_7367dbdb -->
+- [ ] 5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen <!-- longclaw:item=ck_b051cfef -->
+- [ ] 5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts <!-- longclaw:item=ck_3464db8f -->
+- [ ] 5.5 Phone: checked on iOS Safari and Android Chrome, light and dark <!-- longclaw:item=ck_24cab2ab -->
+- [ ] 6.1 Extension: next.js (item to open, last-shown record) with tests <!-- longclaw:item=ck_93a26fd3 -->
+- [ ] 6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state <!-- longclaw:item=ck_e91f9d5f -->
+- [ ] 6.3 Extension: read wiring at 3 seconds; read rows in the list <!-- longclaw:item=ck_14684c9c -->
+- [ ] 6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons <!-- longclaw:item=ck_d1c6eb1a -->
 
 ## Ticket References
 
@@ -288,6 +318,78 @@ added_by:
   name: Claude Code
 -->
 [AIB-173i-capability-map.md](../../../docs/specs/AIB-173i-capability-map.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_b899beda
+path: docs/specs/AIB-173i-read-history.md
+added_at: 2026-12-09T12:32:08.922Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-read-history.md](../../../docs/specs/AIB-173i-read-history.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_8b4ff2ce
+path: docs/specs/AIB-173i-ledger-gist-first-ui.md
+added_at: 2026-12-09T12:32:08.969Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-ledger-gist-first-ui.md](../../../docs/specs/AIB-173i-ledger-gist-first-ui.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_a219f451
+path: docs/specs/AIB-173i-brand-icon.md
+added_at: 2026-12-09T12:32:09.055Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-brand-icon.md](../../../docs/specs/AIB-173i-brand-icon.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_28d8dc4f
+path: docs/specs/AIB-173i-app-desktop-home.md
+added_at: 2026-12-09T12:32:09.107Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-app-desktop-home.md](../../../docs/specs/AIB-173i-app-desktop-home.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_380672dc
+path: docs/specs/AIB-173i-app-phone-reader.md
+added_at: 2026-12-09T12:32:09.157Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-app-phone-reader.md](../../../docs/specs/AIB-173i-app-phone-reader.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_53f57ab8
+path: docs/specs/AIB-173i-extension-gist-first.md
+added_at: 2026-12-09T12:32:09.232Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-extension-gist-first.md](../../../docs/specs/AIB-173i-extension-gist-first.md)
 <!-- /longclaw:reference -->
 
 ## Activity
@@ -689,6 +791,177 @@ actor:
 changes:
   - field: references.ref_fa7424d2.added
     to: AIB-173i-capability-map.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_724772fb
+kind: update
+occurred_at: 2026-12-09T12:32:08.880Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_a6f915f7.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_a272a488.text
+    from: Implementation plan and build
+    to: Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order
+  - field: checklist.ck_1c8d6fe4.added
+    to: "1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests"
+  - field: checklist.ck_3a45a30b.added
+    to: "1.2 read-history: app-core export, and extensionStorage round trip for aibytes-read"
+  - field: checklist.ck_25f4cd80.added
+    to: "2.1 Ledger: --chrome token in all three blocks, and the framed shell (is-framed)"
+  - field: checklist.ck_7bbf6e07.added
+    to: "2.2 Ledger: open card restyled to A3, and read + ReadTick on Card and ListRow"
+  - field: checklist.ck_521e421d.added
+    to: "2.3 Ledger: GistPanel nav slot and autoFocus, and GistNav"
+  - field: checklist.ck_8b6c976f.added
+    to: "2.4 Ledger: Toolbar two-row wrap in a narrow column"
+  - field: checklist.ck_d5ec19b4.added
+    to: "2.5 Ledger: CopyLinkButton and ShareButton"
+  - field: checklist.ck_a1c02dc7.added
+    to: "2.6 Ledger: phone reader components (ReaderBar, ReaderSlide, ReaderTabs, ReaderEnd)"
+  - field: checklist.ck_4eec51ba.added
+    to: "2.7 Ledger: PopupGistBar All items mode, PopupActionBar copyHref"
+  - field: checklist.ck_52151139.added
+    to: "2.8 Ledger: UI-kit Gist-first screen, readme, contrast tests"
+  - field: checklist.ck_d864041d.added
+    to: "3.1 Brand icon: local prototype of small-size versions S1-S3; publisher picks one"
+  - field: checklist.ck_595357be.added
+    to: "3.2 Brand icon: BrandIcon in Ledger, used by AppHeader, Wordmark and ExtensionIcon"
+  - field: checklist.ck_8546a135.added
+    to: "3.3 Brand icon: brand-icons.mjs writes favicons, apple-touch icon and extension PNGs"
+  - field: checklist.ck_622e0d07.added
+    to: "3.4 Brand icon: checked in a browser tab, phone home screen and Chrome toolbar, light and dark"
+  - field: checklist.ck_0d7b1a3f.added
+    to: "3.5 Publisher: update the Substack publication icon (and X, LinkedIn if wanted)"
+  - field: checklist.ck_4c5a5ec3.added
+    to: "4.1 Desktop: home.js (shown gist, next/prev, panel width) with tests"
+  - field: checklist.ck_b69cb091.added
+    to: "4.2 Desktop: framed one-column feed, List/Grid switch removed"
+  - field: checklist.ck_ee59564f.added
+    to: "4.3 Desktop: default-open gist (no focus, no URL, no event), j/k and panel up/down"
+  - field: checklist.ck_9ac250e1.added
+    to: "4.4 Desktop: read wiring with gist-read event; read cards on feed, Saved and weekly; Show gist"
+  - field: checklist.ck_04695fc9.added
+    to: "4.5 Desktop: category and search rule, panel width, Copy link"
+  - field: checklist.ck_81057f9c.added
+    to: "4.6 Desktop: checked at 1280, 1440 and 1920px, light and dark"
+  - field: checklist.ck_545db019.added
+    to: "5.1 Phone: reader.js (sequence, start item, URL helpers) with tests"
+  - field: checklist.ck_7367dbdb.added
+    to: "5.2 Phone: Reader with scroll snap, ?item= URL, dwell and gist-read"
+  - field: checklist.ck_b051cfef.added
+    to: "5.3 Phone: action row (Save, Share, Copy link, source), tabs, end screen"
+  - field: checklist.ck_3464db8f.added
+    to: "5.4 Phone: prerendered snapshot kept, no list flash before the reader mounts"
+  - field: checklist.ck_24cab2ab.added
+    to: "5.5 Phone: checked on iOS Safari and Android Chrome, light and dark"
+  - field: checklist.ck_93a26fd3.added
+    to: "6.1 Extension: next.js (item to open, last-shown record) with tests"
+  - field: checklist.ck_e91f9d5f.added
+    to: "6.2 Extension: popup opens on the gist; All items, up/down, Copy link, done state"
+  - field: checklist.ck_14684c9c.added
+    to: "6.3 Extension: read wiring at 3 seconds; read rows in the list"
+  - field: checklist.ck_d1c6eb1a.added
+    to: "6.4 Extension: CHROMEWEBSTORE.md, manifest test unchanged, checked in Chrome; ship with 3.x icons"
+-->
+### Claude Code updated this ticket
+
+Capability map approved 9 Dec 2026 with decisions: AIB-165y absorbed; raised icon done here as module 3 (AIB-162b superseded); read after 3 seconds; gist-read event, no default gist-panel-open; phone URL /?item=<id>. Module specs: docs/specs/AIB-173i-{read-history,ledger-gist-first-ui,brand-icon,app-desktop-home,app-phone-reader,extension-gist-first}.md. Checklist items N.x follow module N.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_41710d29
+kind: update
+occurred_at: 2026-12-09T12:32:08.922Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_b899beda.added
+    to: AIB-173i-read-history.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5ed9530a
+kind: update
+occurred_at: 2026-12-09T12:32:08.969Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_8b4ff2ce.added
+    to: AIB-173i-ledger-gist-first-ui.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_538d710d
+kind: update
+occurred_at: 2026-12-09T12:32:09.055Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_a219f451.added
+    to: AIB-173i-brand-icon.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_0e5d3f49
+kind: update
+occurred_at: 2026-12-09T12:32:09.107Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_28d8dc4f.added
+    to: AIB-173i-app-desktop-home.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_85af96cf
+kind: update
+occurred_at: 2026-12-09T12:32:09.157Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_380672dc.added
+    to: AIB-173i-app-phone-reader.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b144a61c
+kind: update
+occurred_at: 2026-12-09T12:32:09.232Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_53f57ab8.added
+    to: AIB-173i-extension-gist-first.md
 -->
 ### Claude Code updated this ticket
 <!-- /longclaw:event -->

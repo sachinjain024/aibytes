@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: e9d3a417-1af4-48c1-8b8c-bb28d619e7ac
 key: AIB-162b
 title: Use the Chrome store icon everywhere
-status: todo
+status: canceled
 priority: p3
 labels:
   - app
 type: chore
 created_at: 2026-11-30T12:03:51.484Z
-updated_at: 2026-11-30T12:03:51.484Z
+updated_at: 2026-12-09T12:32:09.341Z
 ---
 
 Use the Chrome Web Store icon as the aiBytes_ icon everywhere. Logged 2026-11-30.
@@ -58,4 +58,22 @@ actor:
   name: Claude Code
 -->
 ### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_4d736590
+kind: update
+occurred_at: 2026-12-09T12:32:09.341Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: canceled
+-->
+### Claude Code updated this ticket
+
+Superseded by AIB-173i module 3 brand-icon (decided 9 Dec 2026); this ticket's findings and checklist are carried in docs/specs/AIB-173i-brand-icon.md and AIB-173i's 3.x checklist items.
 <!-- /longclaw:event -->

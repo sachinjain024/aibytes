@@ -1,8 +1,8 @@
 # Capability map: AIB-173i, the gist-first home
 
-Status: **draft, 9 Dec 2026, for review.** No module spec is written until the
-map (module boundaries, dependency direction, build order) and the answers
-below are approved. Progress is tracked in the ticket's checklist.
+Status: **approved 9 Dec 2026**, with the answers under Decisions. Each module
+has its own spec, `docs/specs/AIB-173i-<module id>.md`, and its own numbered
+group in the ticket's checklist (1.x for module 1, and so on).
 
 Source of the work: `.longclaw/tickets/AIB-173i/ticket.md`, and the design
 approved on 9 Dec 2026 in
@@ -56,29 +56,31 @@ can land and be tested first with nothing visible changing.
 
 | Module id | Responsibility | Depends on |
 |---|---|---|
-| `read-history` | A pure module in `packages/app-core`, `readHistory.js`, with `node --test` coverage: the reader's read items, kept in browser storage under one key (`aibytes-read`), each entry `{ item_id, gist?, read_at }`. `isRead` matches by item id, or by gist slug so an item read in one edition counts as read when it reappears in another or in a weekly issue. `markRead`, `markUnread`, and pruning after 30 days. Every read is validated, so a corrupt entry is dropped, and a storage that throws behaves like an empty one, as `saves.js` does. A subscribe hook, so another tab's change arrives (the `storage` event). The extension uses it through `extensionStorage.js` with the read key added to what it copies. Local only in this version; sync is deferred (below). No visible change | — |
+| `read-history` | A pure module in `packages/app-core`, `readHistory.js`, with `node --test` coverage: the reader's read items, kept in browser storage under one key (`aibytes-read`), each entry `{ item_id, gist?, read_at }`. `isRead` matches by item id, or by gist slug so an item read in one edition counts as read when it reappears in another or in a weekly issue. `markRead`, `markUnread`, and pruning after 30 days. Also the two rules every surface shares: the 3-second dwell that makes an item read, and `nextUnread`, which picks the item a gist-first surface opens on. Every read is validated, so a corrupt entry is dropped, and a storage that throws behaves like an empty one, as `saves.js` does. A subscribe hook, so another tab's change arrives (the `storage` event). The extension uses it through `extensionStorage.js` with the read key added to what it copies. Local only in this version; sync is deferred (below). No visible change | — |
 | `ledger-gist-first-ui` | The new visual pieces in Ledger, each with `.d.ts`, `.prompt.md`, a test and a UI-kit screen, every option off by default so aibytes.io is unchanged until the app modules opt in. **Frame:** a `--chrome` token in both themes (and the OS-dark block, which the drift test checks), and a `framed` shell where the header and rail share it round one rounded sheet. **Cards:** `Card` and `ListRow` take `selected` (A3: full accent border and a notch, replacing today's inset edge for the open card) and `read` with `onMarkUnread` (C3: fade to about 55%, restored on hover, focus and selection; a 16px circled tick at the bottom right in line with the source row, labelled "Mark as unread"). **Gist panel:** a `nav` slot in `GistPanel`'s bar before ×, a wider default (560px; up to 760px when the column leaves room), and `autoFocus` (default true, as today) so an opening the reader didn't ask for keeps focus where it is. **Toolbar:** wraps to two rows in a narrow column (count and date; then order and search). **Reader (phone):** the reader bar (logo, position, up/down), a reader slide with a pinned action row (Save, Share, Copy link, Open source), the Read / All items tab bar, and the end screen. **Popup:** a gist bar (All items, position, up/down) and Copy link in `PopupActionBar`; Share is not offered in the popup. **Shared:** `ShareButton` (shown only where `navigator.share` exists) and `CopyLinkButton` with its "Link copied" notice | — |
-| `app-desktop-home` | `apps/web` over 760px. The feed is always one column of `Card`s at most 760px, centred in what the rail and panel leave; the List / Grid toggle is removed and the stored `aibytes-view` value is ignored (not deleted). On load the first unread item with a gist is selected and its gist opened, without taking focus and without a `gist-panel-open` event (or with `trigger: "default"`; open question 4). `j`/`k` and the panel's up/down move the selection; leaving an item or closing the panel marks it read (`read-history`). × keeps the column and shows "Show gist"; a new visit opens it again. A category keeps the open gist if its item is in it, else moves to that category's first unread; a closed panel stays closed. The panel width: 560px default, or what a 760px column leaves up to 760px; a width the reader dragged to is still kept (`aibytes-gist-panel-w`). Copy link under the gist. The prerendered feed snapshot from AIB-171i is unchanged: the default-open panel is client-side only | `read-history`, `ledger-gist-first-ui` |
-| `app-phone-reader` | `apps/web` at 760px and under. The home is the reader: today's edition in ranked order, one whole gist per screen with scroll snapping, starting at the first unread item. The top bar's up/down and a swipe both move; moving on marks an item read. The Read / All items tabs; All items is the ranked list with read rows faded and ticked, and a row opens the reader there. Share uses the device's share sheet; Copy link copies the gist's aibytes.io URL. An item without a gist shows its summary and source. The last screen: "That's the {date} edition. {read} of {total} read." Where the reader is lives in the URL (open question 5), so Back and a shared link land on the same item. The prerendered snapshot is unchanged | `read-history`, `ledger-gist-first-ui` |
+| `brand-icon` | The raised store icon (blue bolt tile, white outline, orange offset shadow) as aiBytes_' one icon, absorbing AIB-162b. A small-size version for 16 and 32px, chosen from a local review prototype first. Ledger's `BrandIcon` component, used by `AppHeader`'s logo mark, `Wordmark` and `ExtensionIcon`; the site's `favicon.svg`, `favicon.ico` and `apple-touch-icon.png`; the extension's toolbar and store icons (`assets/extension/icon-16/32/48/128.png`). The Substack publication icon is the publisher's, by hand | — |
+| `app-desktop-home` | `apps/web` over 760px. The feed is always one column of `Card`s at most 760px, centred in what the rail and panel leave; the List / Grid toggle is removed and the stored `aibytes-view` value is ignored (not deleted). On load the first unread item with a gist is selected and its gist opened, without taking focus and without a `gist-panel-open` event (decision 4). `j`/`k` and the panel's up/down move the selection; leaving an item or closing the panel marks it read after 3 seconds (`read-history`). × keeps the column and shows "Show gist"; a new visit opens it again. A category keeps the open gist if its item is in it, else moves to that category's first unread; a closed panel stays closed. The panel width: 560px default, or what a 760px column leaves up to 760px; a width the reader dragged to is still kept (`aibytes-gist-panel-w`). Copy link under the gist. The prerendered feed snapshot from AIB-171i is unchanged: the default-open panel is client-side only | `read-history`, `ledger-gist-first-ui` |
+| `app-phone-reader` | `apps/web` at 760px and under. The home is the reader: today's edition in ranked order, one whole gist per screen with scroll snapping, starting at the first unread item. The top bar's up/down and a swipe both move; moving on marks an item read. The Read / All items tabs; All items is the ranked list with read rows faded and ticked, and a row opens the reader there. Share uses the device's share sheet; Copy link copies the gist's aibytes.io URL. An item without a gist shows its summary and source. The last screen: "That's the {date} edition. {read} of {total} read." Where the reader is lives in the URL (decision 5), so Back and a shared link land on the same item. The prerendered snapshot is unchanged | `read-history`, `ledger-gist-first-ui` |
 | `extension-gist-first` | `apps/extension`. A fresh popup opens on the next unread item with a gist after the last one shown, by rank (G1), with the whole gist (H2); the last-shown id is kept in `chrome.storage.local` so the next open moves on. The gist bar's All items goes to the list (it replaces the gist view's "← Today"); up/down move; Copy link and View on Web in the bottom bar. An item shown and moved on from, or left by closing the popup, is read. When every item is read the popup opens on the list with "You've read the {date} edition." The list fades and ticks read rows. No new permission: `storage` is already granted, and the frozen permission set stays as it is. `apps/extension/CHROMEWEBSTORE.md` records the change | `read-history`, `ledger-gist-first-ui` |
 
-Not a module here: **the raised icon** (logo and favicon on the site, the
-phone and the popup). It is AIB-162b's change, with its own open question on a
-simpler 16 and 32px version; the prototype shows the target. See open
-question 2.
+Module numbers, used by the specs and the ticket's checklist: 1
+`read-history`, 2 `ledger-gist-first-ui`, 3 `brand-icon`, 4 `app-desktop-home`,
+5 `app-phone-reader`, 6 `extension-gist-first`.
 
 ## Build order
 
 ```
-read-history ───────────┐
-                        ├─► app-desktop-home ─┐
-ledger-gist-first-ui ───┤                     ├─► (all three can ship apart)
-                        ├─► app-phone-reader ─┤
-                        └─► extension-gist-first
+1 read-history ──────────┐
+                         ├─► 4 app-desktop-home
+2 ledger-gist-first-ui ──┼─► 5 app-phone-reader
+                         └─► 6 extension-gist-first
+3 brand-icon  (independent; ships whenever its small-size choice is made)
 ```
 
 1. `read-history` and `ledger-gist-first-ui`, in either order. Neither
-   changes anything a reader sees.
+   changes anything a reader sees, apart from Ledger's open-card look (A3).
+   `brand-icon` runs alongside; its new extension icons ride the same store
+   update as module 6.
 2. `app-desktop-home`, `app-phone-reader` and `extension-gist-first`, in any
    order, each its own PR. Desktop first is the suggestion: it carries the
    most of the design and is the easiest to check. The extension ships to
@@ -113,36 +115,27 @@ npm run dev:extension                  # load apps/extension/dist unpacked
 
 - **Read-history sync** for signed-in readers, so the site and the extension
   agree: needs a rules change and a merge; local first, sync later.
-- **The raised icon**: AIB-162b.
 - **A daily counter and "hide read for 30 days" in the reader**, from
   AIB-165y: the approved design keeps read items in the sequence and fades
-  them instead. See open question 1.
+  them instead (decision 1).
 - **Swipe left/right between editions** on the phone: the reader moves within
   one edition.
 - **Weekly issues and the Saved list in the reader**: this version covers
   today's edition.
 
-## Open questions
+## Decisions (answered 9 Dec 2026)
 
-1. **AIB-165y.** Its reading mode overlaps the phone reader and the popup,
-   and its `readHistory` module is `read-history` here. Recommendation: this
-   map absorbs it. Take its 30-day pruning and slug-or-id matching; keep the
-   approved design's choice that read items stay in the sequence, faded,
-   rather than being hidden. Close AIB-165y as superseded once this map is
-   approved.
-2. **The raised icon.** Recommendation: leave it to AIB-162b and do that
-   ticket next, so the icon change ships across the site, the extension and
-   the store at once, with its small-size decision.
-3. **What counts as read.** The prototype marks an item read when the reader
-   moves on from it or closes it. AIB-165y asked that a quick bounce not
-   count. Recommendation: moving on with Next, `j`, a swipe or a click counts
-   only after the gist has been on screen for 2 seconds; closing the panel or
-   the popup counts after the same 2 seconds. The default-opened gist counts
-   only once the reader moves on.
-4. **Analytics.** The default-open would inflate `gist-panel-open`.
-   Recommendation: no event for the default opening; one new event,
-   `gist-read`, with `surface` (`desktop`, `phone`, `extension`) when an item
-   is marked read. (The extension has no analytics today; it stays without.)
-5. **The phone reader's URL.** Recommendation: `/?item=<id>` with
-   `history.replaceState` as the reader moves, so Back leaves the reader
-   rather than stepping through every item, and a link opens on that item.
+1. **AIB-165y is absorbed.** Its 30-day pruning and its id-or-slug matching
+   are in `read-history`. Read items stay in the sequence, faded, as the
+   approved design shows; they are not hidden. AIB-165y is closed as
+   superseded.
+2. **The raised icon is done here**, as module 3 `brand-icon`. AIB-162b is
+   closed as superseded, its checklist carried into module 3.
+3. **What counts as read:** the reader moves on from a gist (Next, `j`, a
+   swipe, another card, a category without it) or closes it, after the gist
+   has been on screen for **3 seconds**. A gist opened by default counts only
+   once the reader moves on from it.
+4. **Analytics:** no `gist-panel-open` for the default opening; one new event,
+   `gist-read`, with `surface` (`desktop` or `phone`). The extension stays
+   without analytics.
+5. **The phone reader's URL:** `/?item=<id>`, updated with `replaceState`.
