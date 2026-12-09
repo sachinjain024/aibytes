@@ -27,11 +27,15 @@ import "./reader.css";
 let readStore = null;
 const readHistory = () => (readStore ||= localReadHistory());
 
-/** The read history as render state: re-renders on every change, here or in another tab. */
+/**
+ * The read history as render state: `[store, entries]`, re-rendering on every
+ * change here or in another tab. `entries` is a new array on each change, so
+ * it is what memos over read state depend on.
+ */
 export function useReadHistory() {
   const store = readHistory();
-  React.useSyncExternalStore(store.subscribe, store.list, store.list);
-  return store;
+  const entries = React.useSyncExternalStore(store.subscribe, store.list, store.list);
+  return [store, entries];
 }
 
 /**
@@ -135,7 +139,7 @@ export const ReaderListContext = React.createContext(null);
 export function usePhoneReader({ saves, route, location, navigate, index, editionRef, edition }) {
   const phone = useMedia(READER_MEDIA);
   const timer = useReaderTimer();
-  const reads = useReadHistory();
+  const [reads, readEntries] = useReadHistory();
   const daily = route.kind === "latest" || route.kind === "edition";
   const on = phone && daily;
   const tab = tabParam(location.search);
@@ -145,13 +149,14 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
 
   // Back to the reader pops the All items entry this page pushed; once the pop
   // lands, the reader's URL takes All items' filters and the row picked.
-  const pending = React.useRef(null);
+  // `returning` is the reader URL to replace with, kept in state so the
+  // render shows the loading frame (not a stale reader) until it lands.
+  const [returning, setReturning] = React.useState(null);
   React.useLayoutEffect(() => {
-    if (!pending.current || tab !== "read") return;
-    const to = pending.current;
-    pending.current = null;
-    navigate(to, { replace: true, scroll: false });
-  }, [location, tab, navigate]);
+    if (!returning || tab !== "read") return;
+    setReturning(null);
+    navigate(returning, { replace: true, scroll: false });
+  }, [returning, tab, navigate]);
 
   const openAll = React.useCallback(() => {
     timer.leave(); // All items is a move
@@ -161,7 +166,7 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
   const openReader = React.useCallback((id) => {
     const plan = planRead(window.history.state, here(), id);
     if (plan.back) {
-      pending.current = planRead(null, here(), id).to;
+      setReturning(planRead(null, here(), id).to);
       window.history.back();
     } else navigate(plan.to, { replace: true });
   }, [navigate]);
@@ -172,7 +177,7 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
       unreadLabel: READER_TEXT.unread,
       ...(item.gist ? { onOpenGist: () => openReader(item.id) } : {}),
     }),
-  }), [reads, reads.list(), openReader]); // eslint-disable-line react-hooks/exhaustive-deps
+  }), [reads, readEntries, openReader]); // readEntries: new rows' read state after each change
 
   const off = { reader: null, wrap: (feed) => feed };
   if (!on) return off;
@@ -192,7 +197,7 @@ export function usePhoneReader({ saves, route, location, navigate, index, editio
         </ReaderListContext.Provider>),
     };
   }
-  if (!items || pending.current) return { ...off, reader: <ReaderFrame message="Loading the edition...">{tabs("read")}</ReaderFrame> };
+  if (!items || returning) return { ...off, reader: <ReaderFrame message="Loading the edition...">{tabs("read")}</ReaderFrame> };
   const date = editionRef.date;
   return {
     ...off,
@@ -220,7 +225,9 @@ function FixedTabs({ children }) {
     const measure = () => root.style.setProperty("--phone-tabs-h", el.offsetHeight + "px");
     measure();
     const observer = typeof ResizeObserver === "function" ? new ResizeObserver(measure) : null;
-    if (observer) observer.observe(el);
+    // border-box: offsetHeight includes the safe-area padding, which the
+    // default content box would not report changes to.
+    if (observer) observer.observe(el, { box: "border-box" });
     return () => {
       if (observer) observer.disconnect();
       root.style.removeProperty("--phone-tabs-h");
@@ -249,7 +256,7 @@ export function ReaderFrame({ message, children }) {
  * screen; `children` renders below the scroller: the tabs.
  */
 export function PhoneReader({ sequence, date, saves: store, location, navigate, timer, end, heading, children }) {
-  const reads = useReadHistory();
+  const [reads] = useReadHistory();
   const { has, toggle } = useSaves(store);
   // Where it starts, worked out once: the URL (a link, a row in All items), or the next unread.
   const [start] = React.useState(() => startItem(sequence, { search: location.search, isRead: reads.isRead }));
@@ -273,7 +280,9 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
     const el = slideOf(scroller.current, start.id);
     if (el) scroller.current.scrollTo({ top: el.offsetTop, behavior: "instant" });
     timer.open(sequence.find((item) => item.id === start.id), { counts: start.counts });
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+    // Once, on mount: the start is worked out once, and the reader moving on is
+    // the observer's job, so this must not run again when its inputs change.
+  }, []);
 
   // What the listeners below need from the latest render, without re-subscribing.
   const latest = React.useRef({ location, current });
