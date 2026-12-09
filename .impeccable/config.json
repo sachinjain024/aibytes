@@ -1,7 +1,9 @@
 {
   "detector": {
     "ignoreRules": [],
-    "ignoreFiles": [],
+    "ignoreFiles": [
+      "newsletter/sources/producthunt/**"
+    ],
     "ignoreValues": [
       {
         "rule": "overused-font",

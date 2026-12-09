@@ -18,6 +18,10 @@ Everything the weekly aiBytes_ issue needs lives under `newsletter/`:
   issue is written from. Produced by the fetch skills; committed.
 - `newsletter/sources/<provider>/<api>/` — downloaded/mirrored reference docs
   (the ProductHunt GraphQL mirror). Regenerate with the skill, never hand-edit.
+  The mirror is ProductHunt's markup, not our design: the design hook skips
+  `newsletter/sources/producthunt/**` (`detector.ignoreFiles` in
+  `.impeccable/config.json`, approved by the publisher). Don't fix, triage or
+  report design findings there.
 - `newsletter/apis/aibytes/` — Requestly project mirroring the HTTP calls the
   fetch skills make. Keep collections in sync with the source modules.
 - `newsletter/artifacts/` — dated taste decision records (`YYYY-MMM-DD-*.html`).
