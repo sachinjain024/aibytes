@@ -4,3 +4,11 @@
 /* Each slide's wrapper carries its id and nothing else: the Ledger slide stays
    the scroller's own child, for snapping and its min-height. */
 .phone-reader__slide { display: contents; }
+
+/* All items: the feed as before, with the Read / All items tabs fixed at the
+   bottom. Over the sticky toolbar (30), under the drawer and its backdrop
+   (34, 35). The page keeps room for them, and the browser scrolls a focused
+   row clear of them. */
+.phone-tabs { position: fixed; inset-inline: 0; bottom: 0; z-index: 33; }
+.phone-tabs-space { height: calc(56px + env(safe-area-inset-bottom, 0px)); }
+html:has(.phone-tabs) { scroll-padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { endCounts, keepReader, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
+import { endCounts, keepReader, planAll, planRead, readerSequence, readerTimer, startItem, withItem, withTab } from "./reader.js";
 
 // AIB-173i module 5, app-phone-reader: docs/specs/AIB-173i-app-phone-reader.md
 
@@ -61,11 +61,6 @@ test("an item carried across 760px from desktop (its ?gist=) is where the reader
   assert.deepEqual(startItem(SEQ, { search: "?c=all&gist=gist-d", isRead: readOf("a") }), { id: "d", counts: true });
 });
 
-test("a row chosen in All items wins over the URL and counts", () => {
-  assert.deepEqual(startItem(SEQ, { search: "?item=b", isRead: none, chosen: "d" }), { id: "d", counts: true });
-  assert.deepEqual(startItem(SEQ, { search: "?item=b", isRead: none, chosen: "h" }), { id: "b", counts: true });
-});
-
 test("every item read: the first item, not counting", () => {
   assert.deepEqual(startItem(SEQ, { search: "", isRead: () => true }), { id: "a", counts: false });
 });
@@ -94,6 +89,20 @@ test("keepReader carries ?item= and ?tab= into a new filter query", () => {
   assert.equal(keepReader("?c=news&item=a&tab=all", "?c=repos"), "?c=repos&item=a&tab=all");
   assert.equal(keepReader("?c=news", "?c=repos"), "?c=repos");
   assert.equal(keepReader("?tab=all", ""), "?tab=all");
+});
+
+test("All items is pushed, marked so the way back can pop it", () => {
+  assert.deepEqual(planAll({ pathname: "/", search: "?item=a" }), { to: "/?item=a&tab=all", state: { readerTab: true } });
+});
+
+test("back to the reader pops the All items entry when this page pushed it, so Back then leaves the reader", () => {
+  assert.deepEqual(planRead({ readerTab: true }, { pathname: "/", search: "?item=a&tab=all" }, "b"), { back: true });
+  assert.deepEqual(planRead({ readerTab: true }, { pathname: "/", search: "?tab=all" }, null), { back: true });
+});
+
+test("back to the reader replaces the URL when All items was a link or a reload", () => {
+  assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&tab=all" }, "b"), { to: "/?c=news&item=b", replace: true });
+  assert.deepEqual(planRead(null, { pathname: "/", search: "?c=news&item=a&tab=all" }, null), { to: "/?c=news&item=a", replace: true });
 });
 
 // The page's one dwell timer, as the reader drives it.

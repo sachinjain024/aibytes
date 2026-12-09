@@ -33,17 +33,16 @@ export function readerSequence(items, category = "all") {
  * Where the reader starts, and whether that opening counts (map decision 3):
  * `{ id, counts }`, or null for an empty sequence.
  *
- * 1. `chosen`, a row picked in All items, if it is in the sequence (counts);
- * 2. `?item=<id>` if it names an item in the sequence (a link: counts);
- * 3. `?gist=<slug>` (desktop's parameter) if an item in the sequence has that
+ * 1. `?item=<id>` if it names an item in the sequence (a link, a row picked
+ *    in All items, or where the reader was: counts);
+ * 2. `?gist=<slug>` (desktop's parameter) if an item in the sequence has that
  *    gist (a link, or the item carried across 760px: counts);
- * 4. the next unread item with a gist (a default opening: does not count);
- * 5. the first item (does not count).
+ * 3. the next unread item with a gist (a default opening: does not count);
+ * 4. the first item (does not count).
  */
-export function startItem(sequence, { search = "", isRead, chosen = null } = {}) {
+export function startItem(sequence, { search = "", isRead } = {}) {
   if (!sequence.length) return null;
   const has = (id) => id !== null && sequence.some((item) => item.id === id);
-  if (has(chosen)) return { id: chosen, counts: true };
   const linked = itemParam(search);
   if (has(linked)) return { id: linked, counts: true };
   const slug = gistParam(search);
@@ -122,6 +121,23 @@ export function withTab(location, tab) {
   params.delete("tab");
   if (tab === "all") params.set("tab", "all");
   return location.pathname + query(params);
+}
+
+/** Opening All items: pushed, so Back returns to the reader, and marked as this page's own entry. */
+export function planAll(location) {
+  return { to: withTab(location, "all"), state: { readerTab: true } };
+}
+
+/**
+ * Back to the reader from All items, on `id` (a row) or where it was (null,
+ * the Read tab). When this page pushed All items (`historyState.readerTab`),
+ * pop it: `{ back: true }`, the app then starts the reader on `id`; so no
+ * entry is left behind and Back leaves the reader. Otherwise (a shared
+ * ?tab=all link, a reload) replace the URL: `{ to, replace: true }`.
+ */
+export function planRead(historyState, location, id) {
+  if (historyState && historyState.readerTab) return { back: true };
+  return { to: id ? withItem(location, id) : withTab(location, "read"), replace: true };
 }
 
 /** `next` (a new filter query) with `current`'s ?item= and ?tab= carried over. */

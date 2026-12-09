@@ -1,16 +1,18 @@
 import React from "react";
 import { ReaderBar } from "@aibytes/design-system/components/reader/ReaderBar.jsx";
 import { ReaderSlide } from "@aibytes/design-system/components/reader/ReaderSlide.jsx";
+import { ReaderTabs } from "@aibytes/design-system/components/reader/ReaderTabs.jsx";
+import { ReaderEnd } from "@aibytes/design-system/components/reader/ReaderEnd.jsx";
 import { StatusMessage } from "@aibytes/design-system/components/content/Feed.jsx";
 import { localReadHistory } from "@aibytes/app-core/readHistory.js";
-import { midDate } from "@aibytes/app-core/format.js";
+import { midDate, shortDate } from "@aibytes/app-core/format.js";
 import { CONTENT_URL } from "./content.js";
 import { track } from "./analytics.js";
 import { editionHeading } from "./feedSnapshot.js";
 import { parseFilters } from "./filters.js";
 import { useMedia, useSaves } from "./hooks.js";
-import { gistUrl } from "./route.js";
-import { READER_MEDIA, readerSequence, readerTimer, startItem, withItem } from "./reader.js";
+import { gistUrl, tabParam } from "./route.js";
+import { endCounts, planAll, planRead, READER_MEDIA, readerSequence, readerTimer, startItem, withItem } from "./reader.js";
 import { READER_TEXT } from "./siteText.js";
 import "./reader.css";
 
@@ -98,6 +100,7 @@ function useGists(sequence, at) {
 }
 
 const END = "end";
+const here = () => ({ pathname: window.location.pathname, search: window.location.search });
 // Each slide sits in a display: contents wrapper that carries its id, so the
 // Ledger slide stays the scroller's own child for snapping and min-height.
 const slideOf = (root, id) => root && root.querySelector(`[data-slide="${CSS.escape(id)}"] > .ldg-reader-slide`);
@@ -106,30 +109,96 @@ const movedBefore = () => { try { return sessionStorage.getItem(MOVED) === "1"; 
 const noteMoved = () => { try { sessionStorage.setItem(MOVED, "1"); } catch { /* the hint just stays */ } };
 
 /**
+ * What the All items tab tells its rows (App.jsx ItemList): `rowProps(item)`
+ * fades and ticks read rows and makes a row with a gist open the reader on it,
+ * in place of the gist dialog. null everywhere else, where rows are as before.
+ */
+export const ReaderListContext = React.createContext(null);
+
+/**
  * The phone reader's mount point in a daily edition page (EditionApp). At 760px
- * and under, on / or /YYYY-MM-DD, the page is the reader. Returns `{ reader }`:
- * the element to render in place of the feed, or null to render the feed as
- * before (desktop, and on the phone an edition that is missing or failed, whose
- * message the feed shows).
+ * and under, on / or /YYYY-MM-DD:
+ *
+ * - the Read tab: `reader` is the element to render in place of the feed;
+ * - the All items tab (`?tab=all`): `reader` is null, and `wrap(feed)` puts
+ *   the page's feed in `ReaderListContext` with the tabs after it.
+ *
+ * Elsewhere, and for an edition that is missing or failed (whose message the
+ * feed shows), `reader` is null and `wrap` returns the feed: the page is unchanged.
  */
 export function usePhoneReader({ saves, route, location, navigate, index, editionRef, edition }) {
   const phone = useMedia(READER_MEDIA);
   const timer = useReaderTimer();
+  const reads = useReadHistory();
   const daily = route.kind === "latest" || route.kind === "edition";
   const on = phone && daily;
+  const tab = tabParam(location.search);
   const category = parseFilters(location.search, []).category;
   const items = edition.status === "ready" ? edition.data.items : null;
   const sequence = React.useMemo(() => readerSequence(items, category), [items, category]);
 
-  if (!on) return { reader: null };
+  // Back to the reader pops the All items entry this page pushed; once the pop
+  // lands, the reader's URL takes All items' filters and the row picked.
+  const pending = React.useRef(null);
+  React.useLayoutEffect(() => {
+    if (!pending.current || tab !== "read") return;
+    const to = pending.current;
+    pending.current = null;
+    navigate(to, { replace: true, scroll: false });
+  }, [location, tab, navigate]);
+
+  const openAll = React.useCallback(() => {
+    timer.leave(); // All items is a move
+    const plan = planAll(here());
+    navigate(plan.to, { state: plan.state });
+  }, [timer, navigate]);
+  const openReader = React.useCallback((id) => {
+    const plan = planRead(window.history.state, here(), id);
+    if (plan.back) {
+      pending.current = planRead(null, here(), id).to;
+      window.history.back();
+    } else navigate(plan.to, { replace: true });
+  }, [navigate]);
+  const list = React.useMemo(() => ({
+    rowProps: (item) => ({
+      read: reads.isRead(item),
+      onMarkUnread: () => reads.markUnread(item),
+      unreadLabel: READER_TEXT.unread,
+      ...(item.gist ? { onOpenGist: () => openReader(item.id) } : {}),
+    }),
+  }), [reads, reads.list(), openReader]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const off = { reader: null, wrap: (feed) => feed };
+  if (!on) return off;
   const failed = index.status === "error" || (index.status === "ready" && !editionRef) || edition.status === "error";
-  if (failed) return { reader: null };
-  if (!items) return { reader: <ReaderFrame message="Loading the edition..." /> };
+  if (failed) return off;
+  const tabs = (current) => (
+    <ReaderTabs current={current} labels={READER_TEXT.tabs}
+      onRead={() => { if (current !== "read") openReader(null); }}
+      onAll={() => { if (current !== "all") openAll(); }} />);
+  if (tab === "all") {
+    return {
+      reader: null,
+      wrap: (feed) => (
+        <ReaderListContext.Provider value={list}>
+          {feed}
+          <div className="phone-tabs-space" aria-hidden="true" />
+          <div className="phone-tabs">{tabs("all")}</div>
+        </ReaderListContext.Provider>),
+    };
+  }
+  if (!items || pending.current) return { ...off, reader: <ReaderFrame message="Loading the edition...">{tabs("read")}</ReaderFrame> };
+  const date = editionRef.date;
   return {
+    ...off,
     reader: (
-      <PhoneReader key={editionRef.date + " " + category} sequence={sequence} date={editionRef.date} saves={saves}
-        location={location} navigate={navigate} timer={timer} heading={editionHeading(editionRef.date)}
-        end={() => null} />),
+      <PhoneReader key={date + " " + category} sequence={sequence} date={date} saves={saves}
+        location={location} navigate={navigate} timer={timer} heading={editionHeading(date)}
+        end={({ toTop }) => (
+          <ReaderEnd date={shortDate(date)} {...endCounts(sequence, reads.isRead)} labels={READER_TEXT.end}
+            onList={openAll} onTop={toTop} />)}>
+        {tabs("read")}
+      </PhoneReader>),
   };
 }
 
@@ -144,16 +213,15 @@ export function ReaderFrame({ message, children }) {
 }
 
 /**
- * The reader over `sequence` (reader.js readerSequence). `chosen` is a row
- * picked in All items, `from` names the edition for saves, `timer` is
- * useReaderTimer's. `onAll` opens the All items tab. `children` renders
- * below the scroller: the tabs.
+ * The reader over `sequence` (reader.js readerSequence) of the edition of
+ * `date`. `timer` is useReaderTimer's; `end({ toTop })` renders the end
+ * screen; `children` renders below the scroller: the tabs.
  */
-export function PhoneReader({ sequence, date, saves: store, location, navigate, timer, chosen = null, end, heading, children }) {
+export function PhoneReader({ sequence, date, saves: store, location, navigate, timer, end, heading, children }) {
   const reads = useReadHistory();
   const { has, toggle } = useSaves(store);
-  // Where it starts, worked out once: the URL, a chosen row, or the next unread.
-  const [start] = React.useState(() => startItem(sequence, { search: location.search, isRead: reads.isRead, chosen }));
+  // Where it starts, worked out once: the URL (a link, a row in All items), or the next unread.
+  const [start] = React.useState(() => startItem(sequence, { search: location.search, isRead: reads.isRead }));
   const [current, setCurrent] = React.useState(start ? start.id : null);
   const [hint] = React.useState(() => !movedBefore());
   const scroller = React.useRef(null);
@@ -169,13 +237,12 @@ export function PhoneReader({ sequence, date, saves: store, location, navigate, 
   }, []);
 
   // Land on the start item before the first paint, without animating, and put
-  // it on the timer: a chosen row or a link counts, a default start does not.
+  // it on the timer: a link or a row counts, a default start does not.
   React.useLayoutEffect(() => {
     if (!start) return;
     const el = slideOf(scroller.current, start.id);
     if (el) scroller.current.scrollTo({ top: el.offsetTop, behavior: "instant" });
     timer.open(sequence.find((item) => item.id === start.id), { counts: start.counts });
-    if (chosen === start.id) navigate(withItem(location, start.id), { replace: true, scroll: false });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Which slide is current: the one across the line 40% down the scroller, so

@@ -40,7 +40,8 @@ import { dismissPromo, EXTENSION_LIVE, isDesktopChromium, promoDismissed, STORE_
 import { ExtensionPromo } from "@aibytes/design-system/components/extension/ExtensionPromo.jsx";
 import { t as extensionCopy } from "./copy/extension.js";
 import { ExtensionOnboarding, useOnboarding, useOnboardingEffects } from "./ExtensionOnboarding.jsx";
-import { usePhoneReader } from "./Reader.jsx";
+import { ReaderListContext, usePhoneReader } from "./Reader.jsx";
+import { keepReader } from "./reader.js";
 import { editionPath, gistParam, gistPath, olderEdition, olderWeeklyIssue, parseRoute, pickEdition, pickWeeklyIssue, savedPath, weeklyPath } from "./route.js";
 
 // The sidebar's links: live ones first, then those not live yet. GitHub is
@@ -536,7 +537,7 @@ function FeedShell({ saves: store, page = "feed", theme, onToggleTheme, location
   const parsed = parseFilters(location.search, tagGroups);
   // /saved has no category filter, whatever its URL says.
   const filters = feedPage ? parsed : { ...parsed, category: NO_FILTERS.category };
-  const setFilters = (next) => navigate(location.pathname + keepGist(location.search, filtersToSearch(next, tagGroups)), { replace: true });
+  const setFilters = (next) => navigate(location.pathname + keepGist(location.search, keepReader(location.search, filtersToSearch(next, tagGroups))), { replace: true });
 
   const visible = all && all.filter(inFeed);
   const categories = CATEGORIES.map((c) => ({ ...c, count: visible && feedPage ? visible.filter((i) => i.category === c.key).length : undefined }));
@@ -624,12 +625,15 @@ function ItemSections({ items, view, mode, saves, from }) {
 function ItemList({ items, view, saves: store, from }) {
   const { has, toggle } = useSaves(store);
   const gist = React.useContext(GistContext);
+  const phoneList = React.useContext(ReaderListContext);
   const fromOf = typeof from === "function" ? from : () => from;
   // A card with a gist opens the panel; one without behaves as before.
   const props = (item) => ({
     saved: has(item.id), onToggleSave: () => toggle(item, fromOf(item)), starPos: "visual",
     front: item.front_page === true,
     ...(item.gist && gist ? { gistHref: gistPath(item.gist), onOpenGist: () => gist.open(item, fromOf(item)), open: isOpenCard(gist.opened, gist.slug, item) } : {}),
+    // The phone's All items tab: read rows fade and tick, a row opens the reader (AIB-173i).
+    ...(phoneList ? phoneList.rowProps(item) : {}),
   });
   return view === "list"
     ? <RowList>{items.map((item) => <ListRow key={item.id} item={item} {...props(item)} />)}</RowList>
@@ -677,14 +681,14 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const phone = usePhoneReader({ saves, route, location, navigate, index, editionRef: ref, edition });
   if (phone.reader) return phone.reader;
 
-  return (
+  return phone.wrap(
     <FeedShell saves={saves} theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
       skipLabel="Skip to the edition"
       heading={ref ? `aiBytes_ edition, ${new Date(ref.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}` : "aiBytes_"}
       date={ref ? <Bar refAt={ref} editions={editions} search={withoutGist({ pathname: "", search: location.search })} navigate={navigate} /> : null}
       all={edition.status === "ready" ? edition.data.items : null}>
       {(feed) => <EditionFeed saves={saves} route={route} index={index} editionRef={ref} edition={edition} older={older} goTo={goTo} {...feed} />}
-    </FeedShell>
+    </FeedShell>,
   );
 }
 
