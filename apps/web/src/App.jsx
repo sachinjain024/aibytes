@@ -442,7 +442,10 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
   );
 }
 
-function FeedShell({ saves: store, page = "feed", theme, onToggleTheme, location, navigate, skipLabel, heading, date, all, children }) {
+// `home` marks the daily edition's gist-first home (spec AIB-173i app-desktop-home):
+// framed, and one column of Cards with no List | Grid switch. The stored
+// `aibytes-view` is left as it is, for /saved.
+function FeedShell({ saves: store, page = "feed", home = false, theme, onToggleTheme, location, navigate, skipLabel, heading, date, all, children }) {
   const { saves } = useSaves(store);
   const { subscribed } = React.useContext(AccountContext);
   const headerProps = useHeaderAccount(navigate);
@@ -506,7 +509,7 @@ function FeedShell({ saves: store, page = "feed", theme, onToggleTheme, location
   // the stored view is kept for when there is room again (spec AIB-83x).
   const [mainEl, setMainEl] = React.useState(null);
   const columns = useGridColumns(mainEl);
-  const shown = shownView(view, columns);
+  const shown = home ? "grid" : shownView(view, columns);
   useDismiss(sticky, panel !== null, closePanel);
 
   useReturnFocus(panel !== null);
@@ -553,7 +556,7 @@ function FeedShell({ saves: store, page = "feed", theme, onToggleTheme, location
   const setQuery = (query) => setFilters({ ...filters, query });
 
   return (
-    <div className={"app-shell redesign" + (shown === "grid" ? " redesign-grid" : "") + (menuOpen ? " mobile-menu-open" : "")} ref={shell} data-theme={theme}>
+    <div className={"app-shell redesign" + (shown === "grid" ? " redesign-grid" : "") + (home ? " is-framed" : "") + (menuOpen ? " mobile-menu-open" : "")} ref={shell} data-theme={theme}>
       <a className="app-skip" href="#main">{skipLabel}</a>
       <AppHeader theme={theme} onToggleTheme={onToggleTheme} menuOpen={menuOpen} onMenu={() => setMenuOpen(o => !o)} githubUrl={GITHUB_URL} {...headerProps} />
       <StickyBanner saveCount={saves.length} />
@@ -572,7 +575,7 @@ function FeedShell({ saves: store, page = "feed", theme, onToggleTheme, location
         <div className="workspace"><section className="feed">
           {filtering && <>
           <div ref={sticky} className="toolbar-slot">
-            <Toolbar count={items ? `${items.length} items` : null} query={filters.query} onQuery={setQuery} view={view} onView={columns > 1 ? setView : undefined} mode={mode} onMode={setMode}
+            <Toolbar count={items ? `${items.length} items` : null} query={filters.query} onQuery={setQuery} view={view} onView={columns > 1 && !home ? setView : undefined} mode={mode} onMode={setMode}
               disabled={!filterable} filterCount={filters.tags.length + filters.sources.length} open={panel !== null} onFilters={() => onPanel("filters")}
               date={date} />
             {panel && <FilterPanel groups={tagGroups} filters={filters} onChange={setFilters} sources={SOURCES} /> }
@@ -673,7 +676,7 @@ function EditionApp({ saves, route, location, navigate, theme, onToggleTheme }) 
   const goTo = (date) => navigate(editionPath(date) + withoutGist({ pathname: "", search: location.search }));
 
   return (
-    <FeedShell saves={saves} theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
+    <FeedShell saves={saves} home theme={theme} onToggleTheme={onToggleTheme} location={location} navigate={navigate}
       skipLabel="Skip to the edition"
       heading={ref ? `aiBytes_ edition, ${new Date(ref.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}` : "aiBytes_"}
       date={ref ? <Bar refAt={ref} editions={editions} search={withoutGist({ pathname: "", search: location.search })} navigate={navigate} /> : null}
