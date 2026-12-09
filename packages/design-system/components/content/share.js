@@ -17,9 +17,11 @@ export async function copyLink(href, clipboard) {
 }
 
 /** What CopyLinkButton's live region says in each state: nothing at rest, the
- * copied label after a copy, and the fallback label (default: the copied label,
- * as there is no copy key for it yet) when the field to copy from appears. */
-export function copyStatus(state, { copiedLabel, fallbackLabel = copiedLabel } = {}) {
+ * copied label after a copy, and the fallback label when the field to copy from
+ * appears. The fallback label defaults to nothing: nothing was copied, so
+ * saying "Link copied" would be false; the focused, selected field speaks for
+ * itself until there is a copy key for it. */
+export function copyStatus(state, { copiedLabel, fallbackLabel = "" } = {}) {
   if (state === "copied") return copiedLabel;
   if (state === "fallback") return fallbackLabel;
   return "";

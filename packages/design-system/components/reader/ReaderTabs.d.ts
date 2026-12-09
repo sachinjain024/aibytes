@@ -11,7 +11,7 @@ export interface ReaderTabsProps {
   allPanel?: string;
   /** copy: m.tab.read ("Read"), m.tab.all ("All items") */
   labels?: { read?: string; all?: string };
-  /** the accessible name of the nav and the tablist; no copy key yet, default "Views" */
+  /** the accessible name of the tablist; no copy key yet, default "Views" */
   label?: string;
 }
 export declare function ReaderTabs(props: ReaderTabsProps): JSX.Element;

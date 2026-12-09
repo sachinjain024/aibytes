@@ -20,13 +20,13 @@ export function ReaderTabs({ current = "read", onRead, onAll, readPanel, allPane
     if (buttons[go]) buttons[go].focus();
   };
   return (
-    <nav className="ldg-reader-tabs" aria-label={label}>
+    <div className="ldg-reader-tabs">
       <div role="tablist" aria-label={label} className="ldg-reader-tabs__list" onKeyDown={key}>
-        {tabs.map(([name, label, select, panel]) => (
+        {tabs.map(([name, text, select, panel]) => (
           <button key={name} type="button" role="tab" aria-selected={current === name} tabIndex={current === name ? 0 : -1}
-            aria-controls={panel} className="ldg-reader-tab" onClick={select}>{label}</button>
+            aria-controls={panel} className="ldg-reader-tab" onClick={select}>{text}</button>
         ))}
       </div>
-    </nav>
+    </div>
   );
 }

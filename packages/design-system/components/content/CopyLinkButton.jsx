@@ -8,7 +8,7 @@ import { COPIED_MS, copyLink, copyStatus } from "./share.js";
 // The live region is always rendered (hidden only visually while it is empty or
 // the field is showing), so a screen reader is already watching it when the
 // text arrives.
-export function CopyLinkButton({ href, label = "Copy link", copiedLabel = "Link copied", fallbackLabel = copiedLabel }) {
+export function CopyLinkButton({ href, label = "Copy link", copiedLabel = "Link copied", fallbackLabel = "" }) {
   const [state, setState] = React.useState("idle"); // idle | copied | fallback
   const field = React.useRef(null);
   React.useEffect(() => {

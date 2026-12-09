@@ -94,7 +94,7 @@ test('the first slide can carry the swipe hint; every slide string is a prop', (
 // ReaderTabs
 test('the tabs: a tablist of Read and All items, the current one selected', () => {
   const html = h(ReaderTabs, { current: 'read', onRead: noop, onAll: noop });
-  assert.match(html, /^<nav class="ldg-reader-tabs"[^>]*><div role="tablist"[^>]*class="ldg-reader-tabs__list">/);
+  assert.match(html, /^<div class="ldg-reader-tabs"><div role="tablist"[^>]*class="ldg-reader-tabs__list">/);
   assert.match(html, /<button type="button" role="tab" aria-selected="true" tabindex="0"[^>]*>Read<\/button>/);
   assert.match(html, /<button type="button" role="tab" aria-selected="false" tabindex="-1"[^>]*>All items<\/button>/);
   assert.match(h(ReaderTabs, { current: 'all', onRead: noop, onAll: noop, labels: { read: 'Lesen', all: 'Alle' } }), /aria-selected="true" tabindex="0"[^>]*>Alle</);
@@ -121,10 +121,10 @@ test('the reader turns off smooth scrolling and the hint nudge under reduced mot
 });
 
 // PR #93 review, 7 and 8.
-test('the tablist has a name (default Views) and the nav a label; aria-controls passes through when given', () => {
+test('the tablist has a name (default Views), said once (no landmark around it); aria-controls passes through when given', () => {
   const html = h(ReaderTabs, { current: 'read', onRead: noop, onAll: noop });
-  assert.match(html, /^<nav class="ldg-reader-tabs" aria-label="Views"><div role="tablist" aria-label="Views" class="ldg-reader-tabs__list">/);
-  assert.match(h(ReaderTabs, { onRead: noop, onAll: noop, label: 'Ansichten' }), /<nav class="ldg-reader-tabs" aria-label="Ansichten"><div role="tablist" aria-label="Ansichten"/);
+  assert.match(html, /^<div class="ldg-reader-tabs"><div role="tablist" aria-label="Views" class="ldg-reader-tabs__list">/);
+  assert.match(h(ReaderTabs, { onRead: noop, onAll: noop, label: 'Ansichten' }), /<div class="ldg-reader-tabs"><div role="tablist" aria-label="Ansichten"/);
   assert.doesNotMatch(html, /aria-controls/);
   const ids = h(ReaderTabs, { onRead: noop, onAll: noop, readPanel: 'p-read', allPanel: 'p-all' });
   assert.match(ids, /aria-controls="p-read"[^>]*>Read</);

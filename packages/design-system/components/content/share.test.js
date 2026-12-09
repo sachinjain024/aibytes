@@ -72,10 +72,10 @@ test('the status region is always rendered, hidden only visually while empty, ne
   assert.match(sr[1], /width:1px/);
   assert.doesNotMatch(sr[1], /display:none|visibility:hidden/);
 });
-test('the status says the copied label after a copy, and the fallback label (default: the copied label) when the field appears', () => {
+test('the status says the copied label after a copy, and the fallback label (default: nothing) when the field appears', () => {
   const labels = { copiedLabel: 'Link copied' };
   assert.equal(copyStatus('idle', labels), '');
   assert.equal(copyStatus('copied', labels), 'Link copied');
-  assert.equal(copyStatus('fallback', labels), 'Link copied');
+  assert.equal(copyStatus('fallback', labels), '');
   assert.equal(copyStatus('fallback', { copiedLabel: 'Link copied', fallbackLabel: 'Copy the link below' }), 'Copy the link below');
 });
