@@ -14,7 +14,12 @@ import { gistPath } from "./route.js";
 // `onMissing` and shows nothing: the feed is still there and the reader loses nothing.
 //
 // `opened` is the card that was clicked: its item is the one the panel's save row presses. A reload or a shared link has no card, so the gist's first appearance is used.
-export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissing, width, onWidthChange }) {
+//
+// `nav` goes in the panel's bar (the home's GistNav). `autoFocus={false}` is for a
+// gist the home opened by itself: focus stays where it was. GistPanel reads it
+// once, on mount, so it stays mounted (and the bar with it) from item to item.
+// `copyHref` and `onNext` go to the actions under the gist (GistActions).
+export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissing, width, onWidthChange, nav, autoFocus = true, copyHref, onNext }) {
   const [state, setState] = React.useState({ status: "loading", slug });
   const missing = React.useRef(onMissing);
   missing.current = onMissing;
@@ -32,14 +37,16 @@ export function FeedGistPanel({ slug, opened, store, reactions, onClose, onMissi
   let body;
   if (ready) {
     const own = targetFor(opened, slug, state.gist);
-    body = <GistView gist={state.gist} as="panel" actions={<GistActions saved={has(own.id)} onToggle={() => toggle({ id: own.id }, own.from)} reactions={reactions} />} />;
+    body = <GistView gist={state.gist} as="panel" actions={<GistActions saved={has(own.id)} onToggle={() => toggle({ id: own.id }, own.from)} reactions={reactions}
+      copyHref={copyHref} onNext={onNext} />} />;
   } else {
     body = (
       <div className="gist-panel-status"><StatusMessage role={state.status === "failed" ? "alert" : "status"}>
         {state.status === "failed" ? "Could not load this gist. Try again." : "Loading the gist…"}</StatusMessage></div>);
   }
   return (
-    <GistPanel gist={ready ? state.gist : { slug }} pageHref={gistPath(slug)} onClose={onClose} width={width} onWidthChange={onWidthChange} openerKey={opened && opened.slug === slug ? opened.id : undefined}>
+    <GistPanel gist={ready ? state.gist : { slug }} pageHref={gistPath(slug)} onClose={onClose} width={width} onWidthChange={onWidthChange} openerKey={opened && opened.slug === slug ? opened.id : undefined}
+      nav={nav} autoFocus={autoFocus}>
       {body}
     </GistPanel>);
 }

@@ -110,6 +110,16 @@ export function useSaves(store) {
 }
 
 /**
+ * A read store (app-core readHistory.js) as render state, as useSaves: `entries`
+ * newest first, `isRead(item)`, and the store's `markRead` / `markUnread`.
+ * Re-renders on every change, in this tab or another.
+ */
+export function useReadHistory(store) {
+  const entries = React.useSyncExternalStore(store.subscribe, store.list, store.list);
+  return { entries, isRead: store.isRead, markRead: store.markRead, markUnread: store.markUnread };
+}
+
+/**
  * The reactions on one gist as render state (spec AIB-145y-app-reactions): what GistActions
  * takes as `reactions`. `store` is reactions.js's, or null while Firebase has not loaded;
  * `user` is undefined while the session restores, null signed out, an object signed in.

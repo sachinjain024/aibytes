@@ -8,6 +8,10 @@ Builds on `docs/specs/AIB-76n-extension-popup.md`.
 Amended 9 Dec 2026 after review: the popup marks read by calling the timer's
 `leave()` at 3 seconds, not `markRead` directly; every gist the popup shows
 counts as the reader's own opening.
+Amended 9 Dec 2026 after review: while the gist file loads, the bars show
+around an empty, busy body, because `GistView` has no loading state; once the
+reader has acted, the popup never opens a gist by itself or writes the cursor
+for one; over a gist, the header's Saved button always goes to Saved.
 
 ## Objective
 
@@ -51,9 +55,9 @@ with the done state.
 (`pop.all`) on the left, then "{n} of {total}" and up/down, which move through
 the edition's items with a gist and update `aibytes-popup-last`. The whole
 gist scrolls (H2). `PopupActionBar`: Save, Copy link (`copyHref` = the gist's
-aibytes.io URL), View on Web. While the gist file loads, the bar and a
-loading `GistView` show; if it fails, the popup opens on the list (as a failed
-gist does today).
+aibytes.io URL), View on Web. While the gist file loads, the bars show around
+an empty, busy body (`aria-busy`), because `GistView` has no loading state; if
+it fails, the popup opens on the list (as a failed gist does today).
 
 **Read.** The dwell timer from module 1. A gist the popup opens on an icon
 press counts as the reader's own act, and so does a gist opened from a row:

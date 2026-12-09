@@ -16,6 +16,8 @@ export const todayUrl = (site, date) => tagged(site, `/${date}`, "today");
 export const savedUrl = (site) => tagged(site, "/saved", "saved");
 /** A gist's page: /gists/<slug>. */
 export const gistUrl = (site, slug) => tagged(site, `/gists/${encodeURIComponent(slug)}`, "gist");
+/** Copy link (AIB-173i): the gist's page with no tags, since the reader passes it on. */
+export const gistLink = (site, slug) => new URL(`/gists/${encodeURIComponent(slug)}`, site).href;
 /** A gist's "Appeared in" link: the edition's page, or the weekly issue's. */
 export const appearanceUrl = (site, { edition_date, issue_slug }) =>
   tagged(site, edition_date ? `/${edition_date}` : `/weekly/${encodeURIComponent(issue_slug)}`, "gist");

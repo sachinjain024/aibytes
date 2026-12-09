@@ -16,6 +16,18 @@ export const visibleItems = (items) => rankedItems(Array.isArray(items) ? items 
 /** Every gist slug counts as having a page, unless the caller knows better. */
 export const ANY_GIST = () => true;
 
+/**
+ * The desktop home's strings (AIB-173i app-desktop-home), as agreed in
+ * docs/ux/prototypes/AIB-173i-gist-first/copy.js (web.*, share.*). Change them there
+ * first. GistNav's position and arrow labels are Ledger's defaults, the same copy.
+ */
+export const HOME_TEXT = Object.freeze({
+  reopen: "Show gist", // web.reopen
+  next: "Next", // web.next
+  copyLink: "Copy link", // share.copy
+  linkCopied: "Link copied", // share.copied
+});
+
 /** A source key's name: the four feed sources, and X for the weekly X rows. */
 export const SOURCE_LABEL = Object.freeze(Object.fromEntries([...SOURCES.map((s) => [s.key, s.label]), ["x", "X"]]));
 

@@ -402,3 +402,7 @@ body.gist-resizing{cursor:col-resize;user-select:none}
 .ldg-popup-gistbar__nav{position:relative;width:30px;height:30px}
 .ldg-popup-gistbar__nav:disabled:hover,.ldg-popup-gistbar__nav[aria-disabled="true"]:hover{background:transparent;color:var(--disabled)}
 .ldg-popup-actions .ldg-copylink{margin-left:4px}
+/* The popup's All items list (AIB-173i): "Today · 5 unread" over the rows, and
+   the done state ruled off above it once every item is read. */
+.ldg-popup__listhead{margin:0;padding:14px 14px 6px;color:var(--text-2);font-size:var(--text-12);font-weight:600;font-variant-numeric:tabular-nums}
+.ldg-popup__done{border-bottom:var(--border-w) solid var(--control-border)}

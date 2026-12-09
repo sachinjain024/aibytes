@@ -41,6 +41,16 @@ export function closeOnEscape(event, onClose) {
   return true;
 }
 
+/**
+ * The document's keydown listener, bound once on mount: Escape calls
+ * `latest.current`, the onClose of the latest render. The panel stays mounted
+ * while the app moves from item to item, so the first render's onClose may
+ * close over a page that has changed since.
+ */
+export function escapeListener(latest) {
+  return (event) => closeOnEscape(event, () => { if (typeof latest.current === "function") latest.current(); });
+}
+
 /** True when the panel is a full-screen sheet with no resize edge. */
 export const isNarrow = (viewport) => viewport <= PANEL.narrow;
 

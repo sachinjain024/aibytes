@@ -7,10 +7,13 @@
     <title>aiBytes_</title>
     <!-- Favicon (AIB-173i): the brand icon, its small form at tab sizes. SVG for current browsers,
          .ico for the /favicon.ico fallback and bookmarks, PNG for iOS home screens. All three are
-         written by packages/design-system/scripts/brand-icons.mjs; do not edit them by hand. -->
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+         written by packages/design-system/scripts/brand-icons.mjs; do not edit them by hand.
+         ?v= is the first 8 hex of sha256(favicon.svg + favicon.ico + apple-touch-icon.png): browsers
+         keep a favicon per URL and do not refetch a changed file, so a new icon needs a new URL.
+         gistBuild.test.js fails until it matches the files. -->
+    <link rel="icon" href="/favicon.ico?v=d4cb7880" sizes="any" />
+    <link rel="icon" href="/favicon.svg?v=d4cb7880" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=d4cb7880" />
     <script>
       // The theme before first paint (see useTheme): the reader's pick, else light.
       var theme = "light";
