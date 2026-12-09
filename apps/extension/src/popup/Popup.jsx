@@ -33,6 +33,7 @@ import { t } from "../copy.js";
 import { GistPanel } from "./GistPanel.jsx";
 import { chooseItem, gistItems } from "./next.js";
 import { popupReader } from "./reading.js";
+import { openingStep, viewAfterSavedPress } from "./opening.js";
 import { readTheme, writeTheme } from "./theme.js";
 import { readDismissed, showSaveBanner, writeDismissed } from "./banner.js";
 import { SaveBanner } from "@aibytes/design-system/components/content/SaveBanner.jsx";
@@ -235,10 +236,11 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
   const rows = React.useMemo(() => ({ site, store, saves, openGist, reads, entries }), [site, store, saves, openGist, reads, entries]);
 
   // The opening choice (G1), once the edition, the read store and the cursor
-  // are in; again for a newer edition if the reader has not moved.
+  // are in; again for a newer edition if the reader has not moved; never once
+  // the reader has acted (opening.js).
   React.useEffect(() => {
-    if (!shown || !reads || last === undefined || decided === shown.date) return;
-    if (decided !== null && acted.current) return;
+    const step = openingStep({ shownDate: shown?.date ?? null, ready: Boolean(reads) && last !== undefined, decided, acted: acted.current });
+    if (step !== "choose") return;
     setDecided(shown.date);
     const item = chooseItem({ items, isRead: reads.isRead, last, date: shown.date });
     if (item) showGist(item, { edition_date: shown.date }, "all");
@@ -247,11 +249,12 @@ export function Popup({ storage, fetch, site, openSaves, openRead, loadLast, sav
   // Until then the gist's place stays empty, so the list does not flash.
   const choosing = Boolean(shown) && decided === null && !acted.current;
 
+  // The header's Saved button: over a gist, always to Saved; over a list, the other list.
   const toggleView = () => {
     acted.current = true;
     if (open) closeGist();
     else scrollTop.current[view] = scroller.current?.scrollTop ?? 0;
-    setView((v) => (v === "saved" ? "today" : "saved"));
+    setView(viewAfterSavedPress({ open: Boolean(open), view }));
   };
   // Up and down, through today's items with a gist.
   const at = open && open.mode === "all" ? withGist.findIndex((i) => i.id === open.item.id) : -1;
