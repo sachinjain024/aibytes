@@ -1,6 +1,6 @@
 # Spec: AIB-173i, module 2 `ledger-gist-first-ui`
 
-Status: **draft, 9 Dec 2026, awaiting review.** Module 2 of 6 in
+Status: **approved 9 Dec 2026.** Module 2 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on nothing. Design:
 `docs/decisions/product/AIB-173i-gist-first-home-design.md` (A3 B2 C3 D1 E2 F2
 G1 H2). The prototype, `docs/ux/prototypes/AIB-173i-gist-first/`, is the

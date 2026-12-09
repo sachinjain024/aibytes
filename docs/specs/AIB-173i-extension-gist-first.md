@@ -1,6 +1,6 @@
 # Spec: AIB-173i, module 6 `extension-gist-first`
 
-Status: **draft, 9 Dec 2026, awaiting review.** Module 6 of 6 in
+Status: **approved 9 Dec 2026.** Module 6 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on 1 `read-history` and 2
 `ledger-gist-first-ui`. Design: `docs/decisions/product/AIB-173i-gist-first-home-design.md`
 (G1 H2); prototype `docs/ux/prototypes/AIB-173i-gist-first/` (`#view=ext`).

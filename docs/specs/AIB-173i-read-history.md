@@ -1,6 +1,6 @@
 # Spec: AIB-173i, module 1 `read-history`
 
-Status: **draft, 9 Dec 2026, awaiting review.** Module 1 of 6 in
+Status: **approved 9 Dec 2026.** Module 1 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on nothing. Design:
 `docs/decisions/product/AIB-173i-gist-first-home-design.md`. Absorbs the
 `readHistory` part of AIB-165y (map decision 1).

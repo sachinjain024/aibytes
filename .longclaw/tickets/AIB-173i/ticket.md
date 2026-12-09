@@ -9,7 +9,7 @@ labels:
   - app
 type: feature
 created_at: 2026-12-09T10:49:05.331Z
-updated_at: 2026-12-09T12:32:09.232Z
+updated_at: 2026-12-09T12:34:29.458Z
 ---
 
 Redesign the aibytes.io home screen and the extension popup so they open on a gist instead of on the feed. Reported 2026-12-09.
@@ -56,7 +56,7 @@ Redesign the aibytes.io home screen and the extension popup so they open on a gi
 - [x] Designs: extension popup opens on a gist, a different item on each open, close to see all items <!-- longclaw:item=ck_20dfff5b -->
 - [x] Designs approved by the publisher <!-- longclaw:item=ck_ce3ae4d9 -->
 - [x] Decide the relationship with AIB-165y (absorb or build on it) <!-- longclaw:item=ck_a6f915f7 -->
-- [ ] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
+- [x] Spec in docs/specs/, recorded on the ticket <!-- longclaw:item=ck_17f6688d -->
 - [ ] Implementation plan in docs/plans/AIB-173i-plan.md, then build in module order <!-- longclaw:item=ck_a272a488 -->
 - [ ] Checked at 1280px and 390px, in the extension popup, light and dark <!-- longclaw:item=ck_d813e007 -->
 - [ ] 1.1 read-history: readHistory.js (store, nextUnread, dwellTimer) with node tests <!-- longclaw:item=ck_1c8d6fe4 -->
@@ -390,6 +390,30 @@ added_by:
   name: Claude Code
 -->
 [AIB-173i-extension-gist-first.md](../../../docs/specs/AIB-173i-extension-gist-first.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_bcf5e5e3
+path: docs/plans/AIB-173i-plan.md
+added_at: 2026-12-09T12:34:29.430Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-plan.md](../../../docs/plans/AIB-173i-plan.md)
+<!-- /longclaw:reference -->
+
+<!-- longclaw:reference
+id: ref_61948766
+path: docs/plans/AIB-173i-todo.md
+added_at: 2026-12-09T12:34:29.458Z
+added_by:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+[AIB-173i-todo.md](../../../docs/plans/AIB-173i-todo.md)
 <!-- /longclaw:reference -->
 
 ## Activity
@@ -962,6 +986,54 @@ actor:
 changes:
   - field: references.ref_53f57ab8.added
     to: AIB-173i-extension-gist-first.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_916df227
+kind: update
+occurred_at: 2026-12-09T12:34:29.400Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_17f6688d.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Module specs approved 9 Dec 2026. Plan: docs/plans/AIB-173i-plan.md, task list docs/plans/AIB-173i-todo.md (task ids match checklist numbers).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_17265108
+kind: update
+occurred_at: 2026-12-09T12:34:29.430Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_bcf5e5e3.added
+    to: AIB-173i-plan.md
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_40a8df08
+kind: update
+occurred_at: 2026-12-09T12:34:29.458Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: references.ref_61948766.added
+    to: AIB-173i-todo.md
 -->
 ### Claude Code updated this ticket
 <!-- /longclaw:event -->

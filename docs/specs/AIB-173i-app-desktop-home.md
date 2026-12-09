@@ -1,6 +1,6 @@
 # Spec: AIB-173i, module 4 `app-desktop-home`
 
-Status: **draft, 9 Dec 2026, awaiting review.** Module 4 of 6 in
+Status: **approved 9 Dec 2026.** Module 4 of 6 in
 `docs/specs/AIB-173i-capability-map.md`. Depends on 1 `read-history` and 2
 `ledger-gist-first-ui`. Design: `docs/decisions/product/AIB-173i-gist-first-home-design.md`
 (A3 B2 C3 D1); prototype `docs/ux/prototypes/AIB-173i-gist-first/` (`#view=web`).
