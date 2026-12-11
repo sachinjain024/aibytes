@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-11",
+  "items": {
+    "ph-bond-721-2026-12-11": {
+      "summary": "Turns emails, Slack messages and meeting notes into one self-updating prioritized to-do list, preps you for meetings, drafts follow-ups and hands tasks to AI agents or teammates.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-ai-search-console-by-writesonic-2026-12-11": {
+      "summary": "Puts ChatGPT mentions and clicks from Business Hub beside Writesonic AI visibility data and follows them into GA4 visits and conversions, on every Writesonic plan.",
+      "tags": ["LLM", "Launch"]
+    },
+    "ph-ideogram-4-6-dev-2026-12-11": {
+      "summary": "Open-weights 9.3B image editing model that applies one-sentence edits while leaving the rest intact, also does text-to-image up to 4096x4096; fp8 and nf4 builds fit a 24 GB GPU.",
+      "tags": ["Model Release", "Image Gen", "Launch"]
+    },
+    "ph-tavus-pal-portal-2026-12-11": {
+      "summary": "A 30-inch transparent touchscreen kiosk with an AI character that answers from your product and policy docs in 42+ languages, takes orders and checks guests in, and plugs into any POS.",
+      "tags": ["Agents", "Voice / Speech", "Launch"]
+    },
+    "gh-magnitude-2026-12-11": {
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, Nvidia, AMD, Intel or a CPU alone.",
+      "tags": ["Inference", "Local LLM", "Open Source"]
+    },
+    "gh-ai-money-maker-handbook-2026-12-11": {
+      "summary": "Chinese-language guide, with an English version, collecting AI side-hustle project ideas and how to run them for extra income.",
+      "tags": ["Tutorial"]
+    },
+    "gh-locally-uncensored-2026-12-11": {
+      "summary": "Free desktop app for Windows and Linux bundling local chat, image and video generation and a coding agent, set up without Docker, a terminal or any cloud service.",
+      "tags": ["Local LLM", "Open Source"]
+    },
+    "gh-langbot-2026-12-11": {
+      "summary": "Python platform that runs LLM agents, workflows and knowledge bases as bots on Discord, Slack, Telegram, WeChat, Feishu, QQ and more, backed by models or Dify, n8n and Ollama.",
+      "tags": ["Agents", "Framework", "Open Source"]
+    },
+    "gh-context-mode-2026-12-11": {
+      "summary": "Local plugin that sandboxes tool output and indexes it in SQLite FTS5 so coding agents like Claude Code, Codex and Gemini CLI search it instead of loading it into context.",
+      "tags": ["Dev Tool", "Code Gen", "Claude Code"]
+    },
+    "gh-worldmonitor-2026-12-11": {
+      "summary": "TypeScript dashboard, REST API and MCP server tracking geopolitics, conflicts, shipping chokepoints, markets and country risk in real time.",
+      "tags": ["MCP", "Open Source"]
+    },
+    "gh-minimax-code-2026-12-11": {
+      "summary": "TypeScript coding tool from the MiniMax-AI org, pitched as delivering intelligence under cost and attention constraints; the repo description gives no more detail.",
+      "tags": ["Code Gen", "Dev Tool"]
+    },
+    "gh-sf-skills-2026-12-11": {
+      "summary": "Salesforce's curated set of agent skills for building applications, tuned for Agentforce Vibes but usable from any AI coding tool.",
+      "tags": ["Agents", "Code Gen"]
+    },
+    "tc-google-engineer-resigns-over-reckless-pace-of-2026-12-11": {
+      "summary": "Jeff Klingner left after 14 years, citing Google's break with its stance against building AI weapons as well as the speed of its AI work.",
+      "tags": ["Google", "Safety"]
+    },
+    "tc-sunflowers-ai-email-app-is-designed-to-make-2026-12-11": {
+      "summary": "Backed by $4.2M in seed funding, the app personalizes and declutters the inbox and drafts replies in the user's own writing voice.",
+      "tags": ["Funding", "LLM"]
+    },
+    "tc-nscales-anthropic-data-center-on-hold-as-2026-12-11": {
+      "summary": "Nscale says it is halting construction of a data center being built for Anthropic, which TechCrunch ties to Nvidia's spending cutbacks.",
+      "tags": ["Anthropic", "Nvidia"]
+    },
+    "tc-palantir-alums-hit-1-35b-valuation-betting-on-2026-12-11": {
+      "summary": "Conduct's valuation rose 4.5x in under six months as investors back AI-driven software modernization for enterprises.",
+      "tags": ["Funding", "Code Gen"]
+    },
+    "tc-nvidias-stock-gives-back-its-huang-bump-entirely-2026-12-11": {
+      "summary": "The share gains that followed Jensen Huang's Nov. 23 hero's welcome have almost fully reversed in under three weeks.",
+      "tags": ["Nvidia"]
+    },
+    "tc-here-is-jensen-huangs-plan-to-stop-nvidia-chip-2026-12-11": {
+      "summary": "The Nvidia CEO set it out during his third testimony before Congress this month.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-gemini-in-chrome-can-now-automatically-apply-2026-12-11": {
+      "summary": "Chrome can now trigger saved skills on its own, build a new skill through a Gemini chat, and attach reference files to a skill's instructions.",
+      "tags": ["Google", "Agents", "Launch"]
+    },
+    "tc-instinct-brings-its-ai-agent-to-google-messages-2026-12-11": {
+      "summary": "A Google partnership lets users reach the Instinct assistant over RCS in Google Messages, with no separate app to install.",
+      "tags": ["Agents", "Google"]
+    },
+    "tc-muse-now-integrates-with-adobe-hubspot-and-more-2026-12-11": {
+      "summary": "New connectors for Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join existing ones such as Shopify and Slack.",
+      "tags": ["Launch"]
+    },
+    "hn-qwen-svg-2026-12-11": {
+      "summary": "A GitHub repository from QwenLM, the org behind the Qwen models, focused on SVG.",
+      "tags": ["Open Source", "Image Gen"]
+    },
+    "hn-a-bill-to-provide-for-federal-oversight-of-2026-12-11": {
+      "summary": "Full bill text as a PDF from Rep. Sara Jacobs's House site, filed as the Safe AI Act; a separate item in this edition covers two House bills aimed at open-weight models.",
+      "tags": ["Policy", "Safety"]
+    },
+    "hn-gemini-transcribe-1-2026-12-11": {
+      "summary": "Google's announcement post for a speech-to-text model in the Gemini family, published on the Google blog.",
+      "tags": ["Model Release", "Voice / Speech", "Google"]
+    },
+    "hn-gitlab-pushes-a-prompt-injection-to-every-2026-12-11": {
+      "summary": "Blog post on dera.page alleging GitLab shipped content that acts as a prompt injection to every GitLab instance.",
+      "tags": ["Security"]
+    },
+    "hn-deepseek-reportedly-seeks-a-250b-valuation-in-a-2026-12-11": {
+      "summary": "Report on maccus.fr that DeepSeek is weighing a Shanghai listing at a valuation of around $250B.",
+      "tags": ["Funding"]
+    },
+    "hn-alphafold-kinome-mapping-the-internal-wiring-of-2026-12-11": {
+      "summary": "Google DeepMind blog post on an AlphaFold project mapping the kinome, the set of protein kinases that carry signals through a cell.",
+      "tags": ["Google"]
+    },
+    "hn-unbricking-six-google-wifi-pucks-for-7-by-2026-12-11": {
+      "summary": "Personal blog writeup of recovering six bricked Google WiFi units for $7, using Claude as a debugging partner at each roadblock.",
+      "tags": ["Deep Dive"]
+    },
+    "hn-two-house-bills-target-open-weight-ai-with-kyc-2026-12-11": {
+      "summary": "A post on X summarizing the two bills; a separate federal frontier AI oversight bill also appears in this edition as a House PDF.",
+      "tags": ["Policy", "Open Source"]
+    },
+    "hn-does-yc-still-accept-non-ai-startups-since-most-2026-12-11": {
+      "summary": "Ask HN thread on whether Y Combinator still funds startups that are not building with AI.",
+      "tags": ["Funding"]
+    },
+    "hn-like-sabine-hossenfelder-i-was-offered-money-to-2026-12-11": {
+      "summary": "YouTube video in which the creator says that, like physicist Sabine Hossenfelder, they were offered payment to tell viewers AI is an extinction risk.",
+      "tags": ["Safety"]
+    }
+  }
+}

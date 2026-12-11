@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-alphafold-kinome-mapping-the-internal-wiring-of",
+  "kind": "hn",
+  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "source_url": "https://news.ycombinator.com/item?id=50838361",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Google"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google DeepMind's AlphaFold Kinome, built on AlphaFold 3, predicts which kinases attach phosphate tags to which protein sites. DeepMind is releasing over 150 million such predictions across six species.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It models the kinase, the full-length target protein and cofactors together in 3D, catching distant docking effects that peptide screens miss.",
+        "Across 372 active human serine and threonine kinases, a known kinase typically ranks in its top 12, against the top 33 for wet-lab peptide screens.",
+        "Each prediction carries a pairwise probability and a five-tier site trust score, and the lowest tier is flagged for abstention.",
+        "Trained only on human and mouse data, it ranked the true kinase at a median of 4 in fission yeast; Francis Crick Institute experiments confirmed new Ark1 targets.",
+        "Predictions are free for non-commercial research in the AlphaFold Database, with a science skill for Google Antigravity."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "A commenter welcomes it as a way to shrink the search space, trusting it more there than as a direct structural answer.",
+          "url": "https://news.ycombinator.com/item?id=50838882"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls it a static map of a constantly moving system, where cell type and state decide which kinases are active.",
+          "url": "https://news.ycombinator.com/item?id=50841456"
+        },
+        {
+          "stance": "theme",
+          "text": "Much of the thread turns to DeepMind itself, praised as the only lab with a Nobel and the vision commenters find easiest to back.",
+          "url": "https://news.ycombinator.com/item?id=50838946"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some say DeepMind delivers what other labs only promise on disease; a reply points to Anthropic's biolab and OpenAI's GPT-Rosalind.",
+          "url": "https://news.ycombinator.com/item?id=50839057"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "role": "discussion",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://news.ycombinator.com/item?id=50838361"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-alphafold-kinome-mapping-the-internal-wiring-of-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "points": 271,
+    "comments": 41,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-10T14:04:16Z"
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z",
+  "front_page": true
+}

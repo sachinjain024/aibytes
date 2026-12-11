@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-ideogram-4-6-dev",
+  "kind": "launch",
+  "title": "Ideogram 4.6 Dev",
+  "url": "https://www.producthunt.com/products/ideogram",
+  "source_url": "https://www.producthunt.com/products/ideogram",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Image Gen",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Ideogram released open weights for its 4.6 image editing model: describe one change in a sentence and it edits only that, leaving the rest of the picture alone. It also generates images from text.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A 9.3B-parameter flow-matching transformer that samples in 12 steps without classifier-free guidance.",
+        "Text-to-image output goes up to 4096 x 4096, and edits can draw on several reference images, up to 20,480 reference tokens.",
+        "fp8 (21 GB) and nf4 (14 GB) builds fit one 24 GB GPU; the 38 GB bf16 build gives the best quality, and nf4 needs an NVIDIA or AMD card.",
+        "Weights are on Hugging Face and the code on GitHub under Apache-2.0; a local prompt-rewriting model is on by default and can be switched off.",
+        "Runs in ComfyUI workflows; Diffusers support covers bf16 only."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who want to edit images locally, build tools on an open editing model or work in ComfyUI. Commenters want it for small repeated fixes such as app store screenshots."
+    },
+    {
+      "key": "pricing",
+      "text": "Free to self-host under a non-commercial agreement that allows commercial use below US$1 million in annual revenue. API or hosted services need a separate deal; hosted Ideogram 4.6 bills per image."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Ideogram 4.6 Dev on Product Hunt",
+      "url": "https://www.producthunt.com/products/ideogram"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-ideogram-4-6-dev-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "upvotes": 161,
+    "comments": 3
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z"
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-sf-skills",
+  "kind": "repo",
+  "title": "forcedotcom/sf-skills",
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "source_url": "https://github.com/forcedotcom/sf-skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/forcedotcom.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Salesforce publishes its agent skills and plugins for building on its platform in one repo, covering Agentforce, Apex, Flow, SOQL, Lightning Web Components and more, for any coding tool that supports skills.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Skills follow the open Agent Skills format: a SKILL.md plus optional scripts, references and assets.",
+        "Builder plugins bundle skills with agents, hooks, commands and MCP servers; each client loads what its manifest supports.",
+        "Agentforce Vibes installs and updates the skills automatically; Claude Code and Codex get a Salesforce Development plugin.",
+        "Demos show Claude Code and Codex CLI going from a plain-language request to a deployed Lightning or React app.",
+        "Salesforce warns that skills may be renamed, restructured or removed between releases, without GA API stability."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add forcedotcom/sf-skills"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The Flow generation skill has an MCP problem, the most-discussed open issue.",
+          "url": "https://github.com/forcedotcom/sf-skills/issues/210"
+        },
+        {
+          "text": "The official Claude Code marketplace still carries plugin 2.5.0, and a newer build may fail its size checks.",
+          "url": "https://github.com/forcedotcom/sf-skills/issues/454"
+        },
+        {
+          "text": "A guardrail script in the Agentforce plugin skips every block rule when a command starts with echo.",
+          "url": "https://github.com/forcedotcom/sf-skills/issues/453"
+        },
+        {
+          "text": "Coverage gaps: no dashboard skill, and the docs-fetching skill cannot read developer.salesforce.com articles.",
+          "url": "https://github.com/forcedotcom/sf-skills/issues/427"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-sf-skills-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "stars": 1350,
+    "forks": 455,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2025-11-07",
+    "contributors": 50,
+    "last_release": {
+      "tag": "1.74.0",
+      "published_on": "2026-12-09"
+    },
+    "open_issues": 40,
+    "stars_gained": 6
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z"
+}

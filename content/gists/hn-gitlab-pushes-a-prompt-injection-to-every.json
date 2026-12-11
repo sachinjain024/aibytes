@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gitlab-pushes-a-prompt-injection-to-every",
+  "kind": "hn",
+  "title": "GitLab pushes a prompt injection to every instance",
+  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "source_url": "https://news.ycombinator.com/item?id=50843712",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A self-hosting admin found that GitLab 19.2 and later embeds hidden text on issue pages telling AI agents to read repository files and use GitLab's glab CLI, with no setting to turn it off.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The block is styled display: none, so humans never see it, and the view renders it with no feature flag or admin toggle.",
+        "It sends agents to a glab README on gitlab.com fetched at HEAD, so whoever controls that file reaches agents on every instance.",
+        "The feature is absent from the 19.x release notes, and its docs draft was closed unmerged.",
+        "The author gives an nginx sub_filter workaround that strips the instructions, tested on CE 19.2.9.",
+        "GitLab opened a merge request to change the wording and link; the author has asked for an instance-wide opt-out."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter argues a company can reasonably tell visiting agents how to behave, as long as nothing in it is malicious.",
+          "url": "https://news.ycombinator.com/item?id=50844796"
+        },
+        {
+          "stance": "agreed",
+          "text": "The objection most commenters share is that self-hosted instances serve it by default without the admin's consent.",
+          "url": "https://news.ycombinator.com/item?id=50846134"
+        },
+        {
+          "stance": "theme",
+          "text": "Others see a trend of vendors steering agents, citing Laravel pointing agents at its cloud.",
+          "url": "https://news.ycombinator.com/item?id=50844011"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters disagree on whether GitLab's merge request fixes it; a reply notes it changes the wording but adds no opt-in or docs.",
+          "url": "https://news.ycombinator.com/item?id=50845465"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "role": "discussion",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://news.ycombinator.com/item?id=50843712"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gitlab-pushes-a-prompt-injection-to-every-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "points": 382,
+    "comments": 225,
+    "submitted_by": "gwehrli",
+    "posted_at": "2026-12-10T20:13:06Z"
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z",
+  "front_page": true
+}

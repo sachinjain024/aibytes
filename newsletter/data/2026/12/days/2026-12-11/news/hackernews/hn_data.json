@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-11",
+  "window": {
+    "after": "2026-12-10",
+    "before": "2026-12-12"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 14,
+  "poolCount": 55,
+  "stories": [
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "type": "story",
+      "points": 648,
+      "num_comments": 91,
+      "author": "theanonymousone",
+      "created_at": "2026-12-10T12:50:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50837516",
+      "front_page": true
+    },
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "type": "story",
+      "points": 422,
+      "num_comments": 331,
+      "author": "freakynit",
+      "created_at": "2026-12-10T04:24:35Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "front_page": false
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "type": "story",
+      "points": 412,
+      "num_comments": 232,
+      "author": "acossta",
+      "created_at": "2026-12-10T17:17:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50841026",
+      "front_page": true
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "type": "story",
+      "points": 382,
+      "num_comments": 225,
+      "author": "gwehrli",
+      "created_at": "2026-12-10T20:13:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50843712",
+      "front_page": true
+    },
+    {
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "type": "story",
+      "points": 330,
+      "num_comments": 194,
+      "author": "theanonymousone",
+      "created_at": "2026-12-10T19:11:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50842707",
+      "front_page": false
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "type": "story",
+      "points": 271,
+      "num_comments": 41,
+      "author": "acossta",
+      "created_at": "2026-12-10T14:04:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50838361",
+      "front_page": true
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "type": "story",
+      "points": 191,
+      "num_comments": 88,
+      "author": "romania1",
+      "created_at": "2026-12-10T08:34:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50835309",
+      "front_page": false
+    },
+    {
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "type": "story",
+      "points": 176,
+      "num_comments": 159,
+      "author": "bigwheels",
+      "created_at": "2026-12-10T18:59:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50842509",
+      "front_page": false
+    },
+    {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "type": "ask_hn",
+      "points": 131,
+      "num_comments": 131,
+      "author": "ilyaster",
+      "created_at": "2026-12-10T16:14:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50840177",
+      "front_page": false
+    },
+    {
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "type": "story",
+      "points": 117,
+      "num_comments": 83,
+      "author": "Betelbuddy",
+      "created_at": "2026-12-10T18:03:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50841671",
+      "front_page": false
+    }
+  ]
+}

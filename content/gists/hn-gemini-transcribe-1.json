@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gemini-transcribe-1",
+  "kind": "hn",
+  "title": "Gemini Transcribe 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "source_url": "https://news.ycombinator.com/item?id=50841026",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Voice / Speech",
+    "Google"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google launched two speech-to-text models: Gemini Transcribe Live 1 for real-time streaming and voice agents, and Gemini Transcribe 1 for batch audio up to eight hours long.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Both accept up to 1,000 custom terms per request to steer recognition toward names and jargon.",
+        "Live 1 handles 8kHz phone audio, background noise, short replies and spoken account codes across 88 languages.",
+        "Transcribe 1 covers 93 languages with word-level timestamps and separates up to 8 speakers on recordings under 15 minutes.",
+        "Google reports 2.2% non-streaming WER for Transcribe 1 on Artificial Analysis, down from 2.6%, and a top streaming rank for Live 1 on Voice Arena.",
+        "Available now in the Gemini API and AI Studio; Pipecat, Agora, LiveKit and Stream are integrating Live 1."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Price splits the thread: one commenter estimates about $0.19 an hour and calls self-hosted models far cheaper, while a reply says no open model covers dozens of languages.",
+          "url": "https://news.ycombinator.com/item?id=50841140"
+        },
+        {
+          "stance": "agreed",
+          "text": "Custom vocabulary is the draw for some, such as a city council transcriber who now pays for a second LLM pass to fix names.",
+          "url": "https://news.ycombinator.com/item?id=50841557"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others ask why anyone would pay for cloud transcription when free local models already work.",
+          "url": "https://news.ycombinator.com/item?id=50847114"
+        },
+        {
+          "stance": "theme",
+          "text": "Some worry that cheap, accurate transcription means most conversations will end up recorded and kept.",
+          "url": "https://news.ycombinator.com/item?id=50841594"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "role": "discussion",
+      "title": "Gemini Transcribe 1",
+      "url": "https://news.ycombinator.com/item?id=50841026"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gemini-transcribe-1-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "points": 412,
+    "comments": 232,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-10T17:17:34Z"
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z",
+  "front_page": true
+}

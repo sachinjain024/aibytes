@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-qwen-svg",
+  "kind": "hn",
+  "title": "Qwen-SVG",
+  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "source_url": "https://news.ycombinator.com/item?id=50837516",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Open Source",
+    "Image Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "QwenLM's Qwen-SVG represents images, video, text and audio in a single SVG code file, so generated media can be read and edited as code instead of pixels or waveforms.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Images are built from paths and gradients grouped by object, so individual parts can be found and edited.",
+        "Motion comes from animateTransform or CSS keyframes; text is either editable text elements or calligraphy traced as paths.",
+        "Audio is stored as quantized cosine coefficients per window plus noise bands, and a JavaScript decoder rebuilds the waveform.",
+        "One example packs a drawing, its animation, subtitles and voice into one SVG that plays in a browser.",
+        "The authors call it an initial exploration, since SVG cannot yet capture real-world complexity."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters who want editable output prefer code-based images to diffusion; one says a Qwen 4 model was the first local model to give coherent SVGs.",
+          "url": "https://news.ycombinator.com/item?id=50839403"
+        },
+        {
+          "stance": "theme",
+          "text": "Several readers could not tell whether Qwen-SVG is a model, a prompting setup, a format or a renderer, even after reading the paper.",
+          "url": "https://news.ycombinator.com/item?id=50841531"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on credit: some tie it to the pelican-on-a-bike benchmark, while a reply notes SVG generation research goes back years.",
+          "url": "https://news.ycombinator.com/item?id=50837836"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "For image-to-SVG, one commenter thinks Baidu's Unlimited-SVG looks better.",
+          "url": "https://news.ycombinator.com/item?id=50837882"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "role": "discussion",
+      "title": "Qwen-SVG",
+      "url": "https://news.ycombinator.com/item?id=50837516"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-qwen-svg-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "points": 648,
+    "comments": 91,
+    "submitted_by": "theanonymousone",
+    "posted_at": "2026-12-10T12:50:21Z"
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z",
+  "front_page": true
+}

@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:27:44Z",
+  "counts": {
+    "launches": 4,
+    "repos": 8,
+    "news": 9,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-bond-721-2026-12-11",
+      "title": "Bond",
+      "summary": "Turns emails, Slack messages and meeting notes into one self-updating prioritized to-do list, preps you for meetings, drafts follow-ups and hands tasks to AI agents or teammates.",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/bond-12",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 309,
+        "comments": 29
+      },
+      "published_at": "2026-12-10T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-bond-721"
+    },
+    {
+      "id": "ph-ai-search-console-by-writesonic-2026-12-11",
+      "title": "AI Search Console by Writesonic",
+      "summary": "Puts ChatGPT mentions and clicks from Business Hub beside Writesonic AI visibility data and follows them into GA4 visits and conversions, on every Writesonic plan.",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/writesonic-2",
+      "category": "launches",
+      "tags": [
+        "LLM",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 196,
+        "comments": 41
+      },
+      "published_at": "2026-12-10T08:01:00Z",
+      "hidden": false,
+      "rank": 11,
+      "gist": "ph-ai-search-console-by-writesonic"
+    },
+    {
+      "id": "ph-ideogram-4-6-dev-2026-12-11",
+      "title": "Ideogram 4.6 Dev",
+      "summary": "Open-weights 9.3B image editing model that applies one-sentence edits while leaving the rest intact, also does text-to-image up to 4096x4096; fp8 and nf4 builds fit a 24 GB GPU.",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ideogram",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Image Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 161,
+        "comments": 3
+      },
+      "published_at": "2026-12-10T08:01:00Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "ph-ideogram-4-6-dev"
+    },
+    {
+      "id": "ph-tavus-pal-portal-2026-12-11",
+      "title": "Tavus PAL Portal",
+      "summary": "A 30-inch transparent touchscreen kiosk with an AI character that answers from your product and policy docs in 42+ languages, takes orders and checks guests in, and plugs into any POS.",
+      "url": "https://www.producthunt.com/products/tavus",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/tavus",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 131,
+        "comments": 5
+      },
+      "published_at": "2026-12-10T08:01:00Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "ph-tavus-pal-portal"
+    },
+    {
+      "id": "gh-magnitude-2026-12-11",
+      "title": "magnitudedev/magnitude",
+      "summary": "Rust inference engine that splits a model across GPU, RAM and SSD so it runs on ordinary Macs and PCs, on Apple Silicon, Nvidia, AMD, Intel or a CPU alone.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "github",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "Local LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/magnitudedev.png?size=80"
+      },
+      "signals": {
+        "stars": 16519,
+        "stars_gained": 1741,
+        "forks": 1392
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-magnitude"
+    },
+    {
+      "id": "gh-ai-money-maker-handbook-2026-12-11",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "summary": "Chinese-language guide, with an English version, collecting AI side-hustle project ideas and how to run them for extra income.",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "github",
+      "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "category": "repos",
+      "tags": [
+        "Tutorial"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/XiaomingX.png?size=80"
+      },
+      "signals": {
+        "stars": 11020,
+        "stars_gained": 1184,
+        "forks": 1012
+      },
+      "meta": {
+        "language": "CSS"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-ai-money-maker-handbook"
+    },
+    {
+      "id": "gh-locally-uncensored-2026-12-11",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "summary": "Free desktop app for Windows and Linux bundling local chat, image and video generation and a coding agent, set up without Docker, a terminal or any cloud service.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "github",
+      "source_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "category": "repos",
+      "tags": [
+        "Local LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/PurpleDoubleD.png?size=80"
+      },
+      "signals": {
+        "stars": 7410,
+        "stars_gained": 1102,
+        "forks": 1050
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 10,
+      "gist": "gh-locally-uncensored"
+    },
+    {
+      "id": "gh-langbot-2026-12-11",
+      "title": "langbot-app/LangBot",
+      "summary": "Python platform that runs LLM agents, workflows and knowledge bases as bots on Discord, Slack, Telegram, WeChat, Feishu, QQ and more, backed by models or Dify, n8n and Ollama.",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "github",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Framework",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/langbot-app.png?size=80"
+      },
+      "signals": {
+        "stars": 21807,
+        "stars_gained": 832,
+        "forks": 2043
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 14,
+      "gist": "gh-langbot"
+    },
+    {
+      "id": "gh-context-mode-2026-12-11",
+      "title": "mksglu/context-mode",
+      "summary": "Local plugin that sandboxes tool output and indexes it in SQLite FTS5 so coding agents like Claude Code, Codex and Gemini CLI search it instead of loading it into context.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mksglu.png?size=80"
+      },
+      "signals": {
+        "stars": 35864,
+        "stars_gained": 438,
+        "forks": 2451
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 17,
+      "gist": "gh-context-mode"
+    },
+    {
+      "id": "gh-worldmonitor-2026-12-11",
+      "title": "koala73/worldmonitor",
+      "summary": "TypeScript dashboard, REST API and MCP server tracking geopolitics, conflicts, shipping chokepoints, markets and country risk in real time.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source": "github",
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "category": "repos",
+      "tags": [
+        "MCP",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/koala73.png?size=80"
+      },
+      "signals": {
+        "stars": 92293,
+        "stars_gained": 239,
+        "forks": 14477
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-worldmonitor"
+    },
+    {
+      "id": "gh-minimax-code-2026-12-11",
+      "title": "MiniMax-AI/minimax-code",
+      "summary": "TypeScript coding tool from the MiniMax-AI org, pitched as delivering intelligence under cost and attention constraints; the repo description gives no more detail.",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "github",
+      "source_url": "https://github.com/MiniMax-AI/minimax-code",
+      "category": "repos",
+      "tags": [
+        "Code Gen",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/MiniMax-AI.png?size=80"
+      },
+      "signals": {
+        "stars": 3002,
+        "stars_gained": 201,
+        "forks": 396
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-minimax-code"
+    },
+    {
+      "id": "gh-sf-skills-2026-12-11",
+      "title": "forcedotcom/sf-skills",
+      "summary": "Salesforce's curated set of agent skills for building applications, tuned for Agentforce Vibes but usable from any AI coding tool.",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "source": "github",
+      "source_url": "https://github.com/forcedotcom/sf-skills",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/forcedotcom.png?size=80"
+      },
+      "signals": {
+        "stars": 1350,
+        "stars_gained": 6,
+        "forks": 455
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-sf-skills"
+    },
+    {
+      "id": "tc-google-engineer-resigns-over-reckless-pace-of-2026-12-11",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "Jeff Klingner left after 14 years, citing Google's break with its stance against building AI weapons as well as the speed of its AI work.",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-10T21:14:59Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-google-engineer-resigns-over-reckless-pace-of"
+    },
+    {
+      "id": "tc-sunflowers-ai-email-app-is-designed-to-make-2026-12-11",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "Backed by $4.2M in seed funding, the app personalizes and declutters the inbox and drafts replies in the user's own writing voice.",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-10T15:20:13Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "tc-sunflowers-ai-email-app-is-designed-to-make"
+    },
+    {
+      "id": "tc-nscales-anthropic-data-center-on-hold-as-2026-12-11",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nscale says it is halting construction of a data center being built for Anthropic, which TechCrunch ties to Nvidia's spending cutbacks.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Tim De Chant",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-10T14:58:02Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "tc-nscales-anthropic-data-center-on-hold-as"
+    },
+    {
+      "id": "tc-palantir-alums-hit-1-35b-valuation-betting-on-2026-12-11",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation rose 4.5x in under six months as investors back AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-10T13:00:00Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "tc-palantir-alums-hit-1-35b-valuation-betting-on"
+    },
+    {
+      "id": "tc-nvidias-stock-gives-back-its-huang-bump-entirely-2026-12-11",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "The share gains that followed Jensen Huang's Nov. 23 hero's welcome have almost fully reversed in under three weeks.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "category": "news",
+      "tags": [
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
+      },
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-11T00:55:42Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "tc-nvidias-stock-gives-back-its-huang-bump-entirely"
+    },
+    {
+      "id": "tc-here-is-jensen-huangs-plan-to-stop-nvidia-chip-2026-12-11",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The Nvidia CEO set it out during his third testimony before Congress this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-10T21:20:03Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "tc-here-is-jensen-huangs-plan-to-stop-nvidia-chip"
+    },
+    {
+      "id": "tc-gemini-in-chrome-can-now-automatically-apply-2026-12-11",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "Chrome can now trigger saved skills on its own, build a new skill through a Gemini chat, and attach reference files to a skill's instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Aisha Malik",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-10T18:49:39Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "tc-gemini-in-chrome-can-now-automatically-apply"
+    },
+    {
+      "id": "tc-instinct-brings-its-ai-agent-to-google-messages-2026-12-11",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "A Google partnership lets users reach the Instinct assistant over RCS in Google Messages, with no separate app to install.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "category": "news",
+      "tags": [
+        "Agents",
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-10T16:39:55Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-instinct-brings-its-ai-agent-to-google-messages"
+    },
+    {
+      "id": "tc-muse-now-integrates-with-adobe-hubspot-and-more-2026-12-11",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "New connectors for Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join existing ones such as Shopify and Slack.",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "category": "news",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Aisha Malik",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-10T16:00:00Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "tc-muse-now-integrates-with-adobe-hubspot-and-more"
+    },
+    {
+      "id": "hn-qwen-svg-2026-12-11",
+      "title": "Qwen-SVG",
+      "summary": "A GitHub repository from QwenLM, the org behind the Qwen models, focused on SVG.",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50837516",
+      "category": "hn",
+      "tags": [
+        "Open Source",
+        "Image Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 648,
+        "comments": 91
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-10T12:50:21Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-qwen-svg"
+    },
+    {
+      "id": "hn-a-bill-to-provide-for-federal-oversight-of-2026-12-11",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "summary": "Full bill text as a PDF from Rep. Sara Jacobs's House site, filed as the Safe AI Act; a separate item in this edition covers two House bills aimed at open-weight models.",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50833479",
+      "category": "hn",
+      "tags": [
+        "Policy",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 422,
+        "comments": 331
+      },
+      "meta": {
+        "author": "freakynit"
+      },
+      "published_at": "2026-12-10T04:24:35Z",
+      "hidden": false,
+      "rank": 5,
+      "gist": "hn-a-bill-to-provide-for-federal-oversight-of"
+    },
+    {
+      "id": "hn-gemini-transcribe-1-2026-12-11",
+      "title": "Gemini Transcribe 1",
+      "summary": "Google's announcement post for a speech-to-text model in the Gemini family, published on the Google blog.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50841026",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "Voice / Speech",
+        "Google"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 412,
+        "comments": 232
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-10T17:17:34Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 8,
+      "gist": "hn-gemini-transcribe-1"
+    },
+    {
+      "id": "hn-gitlab-pushes-a-prompt-injection-to-every-2026-12-11",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "summary": "Blog post on dera.page alleging GitLab shipped content that acts as a prompt injection to every GitLab instance.",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50843712",
+      "category": "hn",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 382,
+        "comments": 225
+      },
+      "meta": {
+        "author": "gwehrli"
+      },
+      "published_at": "2026-12-10T20:13:06Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 12,
+      "gist": "hn-gitlab-pushes-a-prompt-injection-to-every"
+    },
+    {
+      "id": "hn-deepseek-reportedly-seeks-a-250b-valuation-in-a-2026-12-11",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "summary": "Report on maccus.fr that DeepSeek is weighing a Shanghai listing at a valuation of around $250B.",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50842707",
+      "category": "hn",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 330,
+        "comments": 194
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-10T19:11:45Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "hn-deepseek-reportedly-seeks-a-250b-valuation-in-a"
+    },
+    {
+      "id": "hn-alphafold-kinome-mapping-the-internal-wiring-of-2026-12-11",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "Google DeepMind blog post on an AlphaFold project mapping the kinome, the set of protein kinases that carry signals through a cell.",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50838361",
+      "category": "hn",
+      "tags": [
+        "Google"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 271,
+        "comments": 41
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-10T14:04:16Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 18,
+      "gist": "hn-alphafold-kinome-mapping-the-internal-wiring-of"
+    },
+    {
+      "id": "hn-unbricking-six-google-wifi-pucks-for-7-by-2026-12-11",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "Personal blog writeup of recovering six bricked Google WiFi units for $7, using Claude as a debugging partner at each roadblock.",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50835309",
+      "category": "hn",
+      "tags": [
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 191,
+        "comments": 88
+      },
+      "meta": {
+        "author": "romania1"
+      },
+      "published_at": "2026-12-10T08:34:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "hn-unbricking-six-google-wifi-pucks-for-7-by"
+    },
+    {
+      "id": "hn-two-house-bills-target-open-weight-ai-with-kyc-2026-12-11",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "summary": "A post on X summarizing the two bills; a separate federal frontier AI oversight bill also appears in this edition as a House PDF.",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50842509",
+      "category": "hn",
+      "tags": [
+        "Policy",
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 176,
+        "comments": 159
+      },
+      "meta": {
+        "author": "bigwheels"
+      },
+      "published_at": "2026-12-10T18:59:11Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-two-house-bills-target-open-weight-ai-with-kyc"
+    },
+    {
+      "id": "hn-does-yc-still-accept-non-ai-startups-since-most-2026-12-11",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "summary": "Ask HN thread on whether Y Combinator still funds startups that are not building with AI.",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50840177",
+      "category": "hn",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 131,
+        "comments": 131
+      },
+      "meta": {
+        "author": "ilyaster"
+      },
+      "published_at": "2026-12-10T16:14:23Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "hn-does-yc-still-accept-non-ai-startups-since-most"
+    },
+    {
+      "id": "hn-like-sabine-hossenfelder-i-was-offered-money-to-2026-12-11",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "summary": "YouTube video in which the creator says that, like physicist Sabine Hossenfelder, they were offered payment to tell viewers AI is an extinction risk.",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50841671",
+      "category": "hn",
+      "tags": [
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 117,
+        "comments": 83
+      },
+      "meta": {
+        "author": "Betelbuddy"
+      },
+      "published_at": "2026-12-10T18:03:56Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "hn-like-sabine-hossenfelder-i-was-offered-money-to"
+    }
+  ]
+}

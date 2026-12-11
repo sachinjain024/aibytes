@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-minimax-code",
+  "kind": "repo",
+  "title": "MiniMax-AI/minimax-code",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "source_url": "https://github.com/MiniMax-AI/minimax-code",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Code Gen",
+    "Dev Tool"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/MiniMax-AI.png?size=80"
+  },
+  "depth": "full",
+  "lede": "MiniMax Code (mcode) is an open-source agentic coding harness with a terminal UI, a headless CLI for CI, TypeScript and Python SDKs and an Agent Client Protocol server, usable with MiniMax models or your own API key.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Tool calls are batched by default: the agent writes sandboxed JavaScript in a QuickJS WebAssembly worker to run reads, greps and fetches and return compact results.",
+        "Its technical report runs one model through eight harnesses on 230 tasks and claims mcode matches Claude Code's quality on 57% fewer tokens.",
+        "Bring-your-own-key works over OpenAI, Anthropic and Gemini protocols; MCP catalogs above 64 tools load schemas only when needed.",
+        "Bunny, a preview coordinator, keeps a long-running main conversation on a SQLite ledger and delegates work into parallel Spaces.",
+        "mcode exec review checks uncommitted local changes headlessly; the project is MIT licensed."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Bring-your-own-key setup is rough: users want OpenRouter routing honoured and model IDs editable during provider onboarding.",
+          "url": "https://github.com/MiniMax-AI/minimax-code/issues/288"
+        },
+        {
+          "text": "Desktop error reporting misleads, including false network-problem alerts when a stream is cancelled.",
+          "url": "https://github.com/MiniMax-AI/minimax-code/issues/430"
+        },
+        {
+          "text": "Platform gaps: Computer Use fails to start on macOS, and a Windows test run turned up 30 failures.",
+          "url": "https://github.com/MiniMax-AI/minimax-code/issues/572"
+        },
+        {
+          "text": "ACP clients cannot pick the context window the way the TUI model picker can.",
+          "url": "https://github.com/MiniMax-AI/minimax-code/issues/384"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-minimax-code-2026-12-11",
+      "edition_date": "2026-12-11"
+    }
+  ],
+  "created_at": "2026-12-11T01:31:23Z",
+  "updated_at": "2026-12-11T01:31:23Z",
+  "stats": {
+    "stars": 3003,
+    "forks": 396,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-06-01",
+    "contributors": 15,
+    "last_release": {
+      "tag": "v0.8.5",
+      "published_on": "2026-12-07"
+    },
+    "open_issues": 208,
+    "stars_gained": 201
+  },
+  "stats_as_of": "2026-12-11T01:27:44Z"
+}
