@@ -4,8 +4,11 @@
 /* Shared app presentation and base accessibility rules. */
 @import './components/components.css';
 
-/* Ledger base — minimal defaults consumers can drop into Astro. */
-a:hover {
+/* Ledger base — minimal defaults consumers can drop into Astro.
+   The link rules skip .ldg-btn: an <a> styled as a button keeps its own
+   colours, or a primary button's label turns link-blue on the accent and
+   vanishes on hover (AIB-174d). :where() keeps the specificity unchanged. */
+a:where(:not(.ldg-btn)):hover {
   color: var(--link);
   text-decoration: underline;
 }
@@ -40,16 +43,16 @@ a {
 /* Links in running text show at rest, by colour and underline (WCAG 1.4.1):
    a paragraph in the app's main column, or anything under .ldg-prose. Nav,
    card, row and button links keep the base rule above. */
-.app-main p a,
-.ldg-prose a {
+.app-main p a:where(:not(.ldg-btn)),
+.ldg-prose a:where(:not(.ldg-btn)) {
   color: var(--link);
   text-decoration-line: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
 
-.app-main p a:hover,
-.ldg-prose a:hover {
+.app-main p a:where(:not(.ldg-btn)):hover,
+.ldg-prose a:where(:not(.ldg-btn)):hover {
   text-decoration-thickness: 2px;
 }
 
