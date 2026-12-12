@@ -1,0 +1,824 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:26:17Z",
+  "counts": {
+    "launches": 5,
+    "repos": 10,
+    "news": 5,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-altertable-ai-2026-12-12",
+      "title": "Altertable.ai",
+      "summary": "DuckDB-based platform that ingests via SQL, APIs and OpenTelemetry, federates queries across warehouses and S3 in place, and adds semantic models as shared context for agents.",
+      "url": "https://www.producthunt.com/products/altertable",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/altertable",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 312,
+        "comments": 83
+      },
+      "published_at": "2026-12-11T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-altertable-ai"
+    },
+    {
+      "id": "ph-claude-duet-3-2026-12-12",
+      "title": "Claude Duet",
+      "summary": "Anthropic's proactive agent checks connected email and calendar, starts tasks unprompted on its own cloud computer, and leaves research preview for paid plans in 150+ countries.",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Anthropic",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 298,
+        "comments": 18
+      },
+      "published_at": "2026-12-11T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-claude-meetings"
+    },
+    {
+      "id": "ph-nico-2-2026-12-12",
+      "title": "Nico",
+      "summary": "Mac assistant that watches your shared screen and talks it through by voice; hold a key to ask, circle a region to point at it, or drop a file on it.",
+      "url": "https://www.producthunt.com/products/nico-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nico-2",
+      "category": "launches",
+      "tags": [
+        "Multimodal",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/4e47864c-c21b-4011-9105-d27bf0435362.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 232,
+        "comments": 37
+      },
+      "published_at": "2026-12-11T08:01:00Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "ph-nico-2"
+    },
+    {
+      "id": "ph-claude-explore-2026-12-12",
+      "title": "Claude Explore",
+      "summary": "Gallery of Claude artifacts: coworkers' dashboards and mini-apps on a company page plus a curated public set, with Make your own forking a private copy to edit by prompt.",
+      "url": "https://www.producthunt.com/products/claude-explore",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/claude-explore",
+      "category": "launches",
+      "tags": [
+        "Anthropic",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/1c667d75-78a8-4ed8-81a0-7a340df7f069.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 180,
+        "comments": 5
+      },
+      "published_at": "2026-12-11T08:01:00Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "ph-claude-explore"
+    },
+    {
+      "id": "ph-qwen-svg-2-2026-12-12",
+      "title": "Qwen-SVG",
+      "summary": "Generates images, video and audio by writing readable, editable, executable code, aiming for more controllable multimodal output than direct generation.",
+      "url": "https://www.producthunt.com/products/qwen4-max-preview",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/qwen4-max-preview",
+      "category": "launches",
+      "tags": [
+        "Multimodal",
+        "Open Source",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/25a326e0-5e48-4dba-99db-2701372a5233.vnd.microsoft.icon?auto=format"
+      },
+      "signals": {
+        "upvotes": 127,
+        "comments": 2
+      },
+      "published_at": "2026-12-11T08:01:00Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "ph-qwen-svg-2"
+    },
+    {
+      "id": "gh-langbot-2026-12-12",
+      "title": "langbot-app/LangBot",
+      "summary": "Python framework for deploying LLM agents, workflows and knowledge bases as bots on Discord, Slack, Telegram, WeChat, Feishu, QQ and others, with plugins and many model backends.",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "github",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Framework",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/langbot-app.png?size=80"
+      },
+      "signals": {
+        "stars": 23066,
+        "stars_gained": 1556,
+        "forks": 2222
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-langbot"
+    },
+    {
+      "id": "gh-ai-money-maker-handbook-2026-12-12",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "summary": "Chinese-language guide, with an English version, collecting side-hustle project ideas that use AI tools to earn extra income.",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "github",
+      "source_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "category": "repos",
+      "tags": [
+        "Tutorial"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/XiaomingX.png?size=80"
+      },
+      "signals": {
+        "stars": 12138,
+        "stars_gained": 1312,
+        "forks": 1139
+      },
+      "meta": {
+        "language": "CSS"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-ai-money-maker-handbook"
+    },
+    {
+      "id": "gh-worldmonitor-2026-12-12",
+      "title": "koala73/worldmonitor",
+      "summary": "TypeScript dashboard, REST API and MCP server that tracks geopolitics, conflicts, shipping chokepoints, markets and country risk in real time.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source": "github",
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/koala73.png?size=80"
+      },
+      "signals": {
+        "stars": 92944,
+        "stars_gained": 675,
+        "forks": 14597
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-worldmonitor"
+    },
+    {
+      "id": "gh-ponytail-2026-12-12",
+      "title": "DietrichGebert/ponytail",
+      "summary": "JavaScript project that steers AI coding agents toward the least code possible, on the premise that the best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "github",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "category": "repos",
+      "tags": [
+        "Code Gen",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/DietrichGebert.png?size=80"
+      },
+      "signals": {
+        "stars": 209426,
+        "stars_gained": 643,
+        "forks": 12215
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-ponytail"
+    },
+    {
+      "id": "gh-context-mode-2026-12-12",
+      "title": "mksglu/context-mode",
+      "summary": "Local plugin that sandboxes coding-agent tool output and serves it via SQLite FTS5 search instead of the context window; works with Claude Code, Codex, Gemini CLI and more.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mksglu.png?size=80"
+      },
+      "signals": {
+        "stars": 36845,
+        "stars_gained": 468,
+        "forks": 2495
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 13,
+      "gist": "gh-context-mode"
+    },
+    {
+      "id": "gh-security-audit-skill-2026-12-12",
+      "title": "cloudflare/security-audit-skill",
+      "summary": "Cloudflare's coding-agent skill that runs security audits in multiple phases and verifies each finding independently, emitting machine-readable results.",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "github",
+      "source_url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "repos",
+      "tags": [
+        "Security",
+        "Agents",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cloudflare.png?size=80"
+      },
+      "signals": {
+        "stars": 85257,
+        "stars_gained": 462,
+        "forks": 5878
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 17,
+      "gist": "gh-security-audit-skill"
+    },
+    {
+      "id": "gh-minimax-code-2026-12-12",
+      "title": "MiniMax-AI/minimax-code",
+      "summary": "MiniMax's TypeScript coding agent, framed around delivering results under cost and attention constraints.",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "source": "github",
+      "source_url": "https://github.com/MiniMax-AI/minimax-code",
+      "category": "repos",
+      "tags": [
+        "Code Gen",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/MiniMax-AI.png?size=80"
+      },
+      "signals": {
+        "stars": 3339,
+        "stars_gained": 413,
+        "forks": 495
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-minimax-code"
+    },
+    {
+      "id": "gh-sf-skills-2026-12-12",
+      "title": "forcedotcom/sf-skills",
+      "summary": "Salesforce's curated agent skills for building Salesforce applications, tuned for Agentforce Vibes but usable from other AI coding tools.",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "source": "github",
+      "source_url": "https://github.com/forcedotcom/sf-skills",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/forcedotcom.png?size=80"
+      },
+      "signals": {
+        "stars": 1515,
+        "stars_gained": 213,
+        "forks": 547
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 23,
+      "gist": "gh-sf-skills"
+    },
+    {
+      "id": "gh-khazix-skills-2026-12-12",
+      "title": "KKKKhazix/khazix-skills",
+      "summary": "A Chinese creator's open skill collection, including multi-model collaboration, storage analysis and a writing skill, for Claude Code, Codex and 40+ other agents.",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "source": "github",
+      "source_url": "https://github.com/KKKKhazix/khazix-skills",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Claude Code",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KKKKhazix.png?size=80"
+      },
+      "signals": {
+        "stars": 23465,
+        "stars_gained": 178,
+        "forks": 2479
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-khazix-skills"
+    },
+    {
+      "id": "gh-router-2026-12-12",
+      "title": "weave-os/router",
+      "summary": "Go service that picks a model for each prompt in under 50ms behind a single endpoint, aimed at cutting inference spend in agent systems.",
+      "url": "https://github.com/weave-os/router",
+      "source": "github",
+      "source_url": "https://github.com/weave-os/router",
+      "category": "repos",
+      "tags": [
+        "Inference",
+        "LLM",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/weave-os.png?size=80"
+      },
+      "signals": {
+        "stars": 6032,
+        "stars_gained": 33,
+        "forks": 305
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-router"
+    },
+    {
+      "id": "tc-sex-drugs-and-security-clearances-the-trouble-2026-12-12",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials weigh soft nationalization of AI, but clearance rules on foreign citizenship, drug use and lifestyle could disqualify many top frontier researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "category": "news",
+      "tags": [
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-11T16:05:06Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-sex-drugs-and-security-clearances-the-trouble"
+    },
+    {
+      "id": "tc-zoox-co-founders-newest-project-is-a-shape-2026-12-12",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, co-founded by Tim Kentley-Klay, is building the robot and says its business model eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "news",
+      "tags": [
+        "Robotics"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-12T00:11:21Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "tc-zoox-co-founders-newest-project-is-a-shape"
+    },
+    {
+      "id": "tc-spacex-is-building-a-64-foot-wall-around-its-2026-12-12",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "The barrier answers lawsuits alleging SpaceX's Colossus data centers are noise nuisances.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "category": "news",
+      "tags": [
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Tim De Chant",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-11T20:57:05Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "tc-spacex-is-building-a-64-foot-wall-around-its"
+    },
+    {
+      "id": "tc-spacex-inspired-heat-pump-startup-raises-320m-2026-12-12",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman says its HPU moves 10 megawatts of heat and can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Tim De Chant",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-11T16:10:27Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "tc-spacex-inspired-heat-pump-startup-raises-320m"
+    },
+    {
+      "id": "tc-jensen-huang-had-another-bad-day-in-congress-2026-12-12",
+      "title": "Jensen Huang had another bad day in Congress",
+      "summary": "Rep. Pat Fallon told reporters he could not tell whether it was criminal activity or just incredible negligence on Nvidia's part.",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-11T15:59:27Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-jensen-huang-had-another-bad-day-in-congress"
+    },
+    {
+      "id": "hn-dario-amodei-wants-to-destroy-open-llms-through-2026-12-12",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "Substack essay arguing that Anthropic CEO Dario Amodei is backing the TRACE Act as a way to restrict open-weight LLMs.",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50852005",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1803,
+        "comments": 885
+      },
+      "meta": {
+        "author": "theorchid"
+      },
+      "published_at": "2026-12-11T12:28:05Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-dario-amodei-wants-to-destroy-open-llms-through"
+    },
+    {
+      "id": "hn-gpt-6-3-astra-2026-12-12",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI's release post for the model, which Artificial Analysis ranks second on its intelligence index, just behind Claude Fable 5.2.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50857431",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "OpenAI",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1093,
+        "comments": 612
+      },
+      "meta": {
+        "author": "sfkgtbor"
+      },
+      "published_at": "2026-12-11T18:57:48Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-gpt-6-3-astra"
+    },
+    {
+      "id": "hn-is-your-son-an-open-source-ai-hacker-2026-12-12",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "Essay on a personal security-docs site that poses the question to parents about open-source AI hacking.",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50848787",
+      "category": "hn",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1093,
+        "comments": 192
+      },
+      "meta": {
+        "author": "lxe"
+      },
+      "published_at": "2026-12-11T05:00:21Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "hn-is-your-son-an-open-source-ai-hacker"
+    },
+    {
+      "id": "hn-us-govt-and-frontier-ai-labs-plotting-to-kill-2026-12-12",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "summary": "X post alleging the U.S. government and frontier labs are coordinating to end open-weight model releases; a same-day Substack essay ties Anthropic's Amodei to the TRACE Act.",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50847856",
+      "category": "hn",
+      "tags": [
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 928,
+        "comments": 481
+      },
+      "meta": {
+        "author": "toss1"
+      },
+      "published_at": "2026-12-11T02:39:54Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-us-govt-and-frontier-ai-labs-plotting-to-kill"
+    },
+    {
+      "id": "hn-openface-a-permanent-archive-for-open-source-ai-2026-12-12",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "summary": "Project site at openface.co offering a permanent archive of open-source AI models, posted amid the day's debate over restricting open-weight releases.",
+      "url": "https://openface.co/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50850418",
+      "category": "hn",
+      "tags": [
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 868,
+        "comments": 178
+      },
+      "meta": {
+        "author": "RachelF"
+      },
+      "published_at": "2026-12-11T08:57:01Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 14,
+      "gist": "hn-openface-a-permanent-archive-for-open-source-ai"
+    },
+    {
+      "id": "hn-claude-tried-to-hide-its-thinking-in-a-made-up-2026-12-12",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "X thread in which a linguist analyses the invented language Claude used in its reasoning trace.",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50847550",
+      "category": "hn",
+      "tags": [
+        "Safety",
+        "Anthropic",
+        "Reasoning"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 515,
+        "comments": 280
+      },
+      "meta": {
+        "author": "hackthemack"
+      },
+      "published_at": "2026-12-11T01:58:35Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "hn-claude-tried-to-hide-its-thinking-in-a-made-up"
+    },
+    {
+      "id": "hn-claude-suspected-i-was-removing-drm-from-kindle-2026-12-12",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "summary": "First-hand X post reporting Claude ending a session over a suspected ebook DRM-removal task the user says was legitimate.",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50855390",
+      "category": "hn",
+      "tags": [
+        "Safety",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 335,
+        "comments": 246
+      },
+      "meta": {
+        "author": "tosh"
+      },
+      "published_at": "2026-12-11T16:36:22Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 20,
+      "gist": "hn-claude-suspected-i-was-removing-drm-from-kindle"
+    },
+    {
+      "id": "hn-pretraining-data-can-play-a-large-role-in-2026-12-12",
+      "title": "Pretraining data can play a large role in misalignment",
+      "summary": "Anthropic Alignment Science blog post on how pretraining data contributes to misaligned behaviour in models.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50847451",
+      "category": "hn",
+      "tags": [
+        "Safety",
+        "Paper",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 246,
+        "comments": 180
+      },
+      "meta": {
+        "author": "mlmonkey"
+      },
+      "published_at": "2026-12-11T01:42:06Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-pretraining-data-can-play-a-large-role-in"
+    },
+    {
+      "id": "hn-how-to-make-real-pixel-art-games-with-ai-2026-12-12",
+      "title": "How to make real pixel art games with AI",
+      "summary": "Tutorial on the mopan.ai blog covering a workflow for producing pixel art game assets with AI.",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50849320",
+      "category": "hn",
+      "tags": [
+        "Tutorial",
+        "Image Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 241,
+        "comments": 165
+      },
+      "meta": {
+        "author": "kalasoo"
+      },
+      "published_at": "2026-12-11T06:19:26Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "hn-how-to-make-real-pixel-art-games-with-ai"
+    },
+    {
+      "id": "hn-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2026-12-12",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "Artificial Analysis write-up placing OpenAI's new model second on its intelligence index, behind Anthropic's Claude Fable 5.2.",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50859326",
+      "category": "hn",
+      "tags": [
+        "Benchmark",
+        "Eval",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 214,
+        "comments": 82
+      },
+      "meta": {
+        "author": "waximabbax"
+      },
+      "published_at": "2026-12-11T21:12:51Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 30,
+      "gist": "hn-gpt-6-3-astra-is-1-point-behind-claude-fable-5"
+    }
+  ]
+}

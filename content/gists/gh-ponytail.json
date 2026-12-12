@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ponytail",
+  "kind": "repo",
+  "title": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Code Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/DietrichGebert.png?size=80"
+  },
+  "depth": "full",
+  "lede": "ponytail is a prompt, packaged as a plugin for Claude Code, Codex and other agents, that pushes the agent to reuse what already exists and write only the code a task needs, while keeping validation and tests.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The README reports a Claude Code benchmark over 39 tasks: 53% less code, 41% less time and 26% lower cost than the same agent without it.",
+        "Security, input validation, error handling and accessibility are exempt from cutting; logic with branches, money or parsing keeps one small test.",
+        "/ponytail-review and /ponytail-audit check a diff or the whole repo for bugs, security, load, missing tests and code to delete.",
+        "Version 5.3 adds a band above the Claude Code prompt with task cost, tokens, agent time, reuse and test status, plus a local history board.",
+        "Intensity is set with /ponytail lite, full or ultra; agents without plugins can load the AGENTS.md rules file instead."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "/plugin marketplace add DietrichGebert/ponytail"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Installation fails in Hermes Agent, the most-discussed open issue.",
+          "url": "https://github.com/DietrichGebert/ponytail/issues/1085"
+        },
+        {
+          "text": "The band has rough edges: it disables Claude Code's Code Mode, keeps working while hidden, and misfiles desktop and Windows sessions.",
+          "url": "https://github.com/DietrichGebert/ponytail/issues/1433"
+        },
+        {
+          "text": "Resuming a session resets the chosen level to the default and resends the ruleset.",
+          "url": "https://github.com/DietrichGebert/ponytail/issues/1318"
+        },
+        {
+          "text": "Users ask for a ponytail agent that picks the right skill automatically.",
+          "url": "https://github.com/DietrichGebert/ponytail/issues/1617"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ponytail-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "stars": 209428,
+    "forks": 12215,
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_on": "2026-06-12",
+    "contributors": 144,
+    "last_release": {
+      "tag": "v5.3.3",
+      "published_on": "2026-10-29"
+    },
+    "open_issues": 147,
+    "stars_gained": 643
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}

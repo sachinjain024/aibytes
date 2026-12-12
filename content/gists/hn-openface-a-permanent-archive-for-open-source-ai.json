@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-openface-a-permanent-archive-for-open-source-ai",
+  "kind": "hn",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "source_url": "https://news.ycombinator.com/item?id=50850418",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Open Source",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "OpenFace archives open model weights and datasets across BitTorrent v2 swarms, HTTP web seeds and Hugging Face-compatible mirrors, while storing only metadata itself.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Downloads are checked against SHA-256 hashes and can pull from torrents and web seeds at the same time.",
+        "Volunteers pledge disk space, and their nodes automatically seed the archives that have the fewest copies.",
+        "Anyone can mirror the catalog and torrent index on a VPS or a Tor onion service; the project is MIT-licensed and non-commercial.",
+        "It works as a drop-in HF_ENDPOINT, and the site puts running costs at about $40 to $50 a month."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "A request for published hashes gets an answer: each torrent's manifest lists a SHA-256 for every file.",
+          "url": "https://news.ycombinator.com/item?id=50856015"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Commenters point out that OpenFace and the similar PirateFace both rely on Cloudflare, a U.S. dependency that cuts against the goal.",
+          "url": "https://news.ycombinator.com/item?id=50854533"
+        },
+        {
+          "stance": "disputed",
+          "text": "One sees Claude's hand in the polished site and calls it a Hugging Face rival; a reply says it is a torrent index, not a central store.",
+          "url": "https://news.ycombinator.com/item?id=50851943"
+        },
+        {
+          "stance": "theme",
+          "text": "Others argue these are open-weight rather than open-source models, since the training data is not released.",
+          "url": "https://news.ycombinator.com/item?id=50854986"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "OpenFace — The Permanent Archive for Open-Source AI",
+      "url": "https://openface.co/"
+    },
+    {
+      "role": "discussion",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://news.ycombinator.com/item?id=50850418"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-openface-a-permanent-archive-for-open-source-ai-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "points": 868,
+    "comments": 178,
+    "submitted_by": "RachelF",
+    "posted_at": "2026-12-11T08:57:01Z"
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z",
+  "front_page": true
+}

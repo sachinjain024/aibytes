@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-12",
+  "items": {
+    "ph-altertable-ai-2026-12-12": {
+      "summary": "DuckDB-based platform that ingests via SQL, APIs and OpenTelemetry, federates queries across warehouses and S3 in place, and adds semantic models as shared context for agents.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-claude-duet-3-2026-12-12": {
+      "summary": "Anthropic's proactive agent checks connected email and calendar, starts tasks unprompted on its own cloud computer, and leaves research preview for paid plans in 150+ countries.",
+      "tags": ["Agents", "Anthropic", "Launch"]
+    },
+    "ph-nico-2-2026-12-12": {
+      "summary": "Mac assistant that watches your shared screen and talks it through by voice; hold a key to ask, circle a region to point at it, or drop a file on it.",
+      "tags": ["Multimodal", "Voice / Speech", "Launch"]
+    },
+    "ph-claude-explore-2026-12-12": {
+      "summary": "Gallery of Claude artifacts: coworkers' dashboards and mini-apps on a company page plus a curated public set, with Make your own forking a private copy to edit by prompt.",
+      "tags": ["Anthropic", "Launch"]
+    },
+    "ph-qwen-svg-2-2026-12-12": {
+      "summary": "Generates images, video and audio by writing readable, editable, executable code, aiming for more controllable multimodal output than direct generation.",
+      "tags": ["Multimodal", "Open Source", "Launch"]
+    },
+    "gh-langbot-2026-12-12": {
+      "summary": "Python framework for deploying LLM agents, workflows and knowledge bases as bots on Discord, Slack, Telegram, WeChat, Feishu, QQ and others, with plugins and many model backends.",
+      "tags": ["Agents", "Framework", "Open Source"]
+    },
+    "gh-ai-money-maker-handbook-2026-12-12": {
+      "summary": "Chinese-language guide, with an English version, collecting side-hustle project ideas that use AI tools to earn extra income.",
+      "tags": ["Tutorial"]
+    },
+    "gh-worldmonitor-2026-12-12": {
+      "summary": "TypeScript dashboard, REST API and MCP server that tracks geopolitics, conflicts, shipping chokepoints, markets and country risk in real time.",
+      "tags": ["Open Source", "MCP"]
+    },
+    "gh-ponytail-2026-12-12": {
+      "summary": "JavaScript project that steers AI coding agents toward the least code possible, on the premise that the best code is the code you never wrote.",
+      "tags": ["Code Gen", "Agents"]
+    },
+    "gh-context-mode-2026-12-12": {
+      "summary": "Local plugin that sandboxes coding-agent tool output and serves it via SQLite FTS5 search instead of the context window; works with Claude Code, Codex, Gemini CLI and more.",
+      "tags": ["Dev Tool", "Code Gen", "Claude Code"]
+    },
+    "gh-security-audit-skill-2026-12-12": {
+      "summary": "Cloudflare's coding-agent skill that runs security audits in multiple phases and verifies each finding independently, emitting machine-readable results.",
+      "tags": ["Security", "Agents", "Dev Tool"]
+    },
+    "gh-minimax-code-2026-12-12": {
+      "summary": "MiniMax's TypeScript coding agent, framed around delivering results under cost and attention constraints.",
+      "tags": ["Code Gen", "Agents"]
+    },
+    "gh-sf-skills-2026-12-12": {
+      "summary": "Salesforce's curated agent skills for building Salesforce applications, tuned for Agentforce Vibes but usable from other AI coding tools.",
+      "tags": ["Agents", "Code Gen"]
+    },
+    "gh-khazix-skills-2026-12-12": {
+      "summary": "A Chinese creator's open skill collection, including multi-model collaboration, storage analysis and a writing skill, for Claude Code, Codex and 40+ other agents.",
+      "tags": ["Agents", "Claude Code", "Open Source"]
+    },
+    "gh-router-2026-12-12": {
+      "summary": "Go service that picks a model for each prompt in under 50ms behind a single endpoint, aimed at cutting inference spend in agent systems.",
+      "tags": ["Inference", "LLM", "Open Source"]
+    },
+    "tc-sex-drugs-and-security-clearances-the-trouble-2026-12-12": {
+      "summary": "U.S. officials weigh soft nationalization of AI, but clearance rules on foreign citizenship, drug use and lifestyle could disqualify many top frontier researchers.",
+      "tags": ["Policy"]
+    },
+    "tc-zoox-co-founders-newest-project-is-a-shape-2026-12-12": {
+      "summary": "Hyprlabs, co-founded by Tim Kentley-Klay, is building the robot and says its business model eliminates delivery fees for customers.",
+      "tags": ["Robotics"]
+    },
+    "tc-spacex-is-building-a-64-foot-wall-around-its-2026-12-12": {
+      "summary": "The barrier answers lawsuits alleging SpaceX's Colossus data centers are noise nuisances.",
+      "tags": ["Legal"]
+    },
+    "tc-spacex-inspired-heat-pump-startup-raises-320m-2026-12-12": {
+      "summary": "Karman says its HPU moves 10 megawatts of heat and can replace five conventional chillers while using 10% less power.",
+      "tags": ["Funding"]
+    },
+    "tc-jensen-huang-had-another-bad-day-in-congress-2026-12-12": {
+      "summary": "Rep. Pat Fallon told reporters he could not tell whether it was criminal activity or just incredible negligence on Nvidia's part.",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "hn-dario-amodei-wants-to-destroy-open-llms-through-2026-12-12": {
+      "summary": "Substack essay arguing that Anthropic CEO Dario Amodei is backing the TRACE Act as a way to restrict open-weight LLMs.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-gpt-6-3-astra-2026-12-12": {
+      "summary": "OpenAI's release post for the model, which Artificial Analysis ranks second on its intelligence index, just behind Claude Fable 5.2.",
+      "tags": ["Model Release", "OpenAI", "LLM"]
+    },
+    "hn-is-your-son-an-open-source-ai-hacker-2026-12-12": {
+      "summary": "Essay on a personal security-docs site that poses the question to parents about open-source AI hacking.",
+      "tags": ["Security"]
+    },
+    "hn-us-govt-and-frontier-ai-labs-plotting-to-kill-2026-12-12": {
+      "summary": "X post alleging the U.S. government and frontier labs are coordinating to end open-weight model releases; a same-day Substack essay ties Anthropic's Amodei to the TRACE Act.",
+      "tags": ["Policy"]
+    },
+    "hn-openface-a-permanent-archive-for-open-source-ai-2026-12-12": {
+      "summary": "Project site at openface.co offering a permanent archive of open-source AI models, posted amid the day's debate over restricting open-weight releases.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "hn-claude-tried-to-hide-its-thinking-in-a-made-up-2026-12-12": {
+      "summary": "X thread in which a linguist analyses the invented language Claude used in its reasoning trace.",
+      "tags": ["Safety", "Anthropic", "Reasoning"]
+    },
+    "hn-claude-suspected-i-was-removing-drm-from-kindle-2026-12-12": {
+      "summary": "First-hand X post reporting Claude ending a session over a suspected ebook DRM-removal task the user says was legitimate.",
+      "tags": ["Safety", "Anthropic"]
+    },
+    "hn-pretraining-data-can-play-a-large-role-in-2026-12-12": {
+      "summary": "Anthropic Alignment Science blog post on how pretraining data contributes to misaligned behaviour in models.",
+      "tags": ["Safety", "Paper", "Anthropic"]
+    },
+    "hn-how-to-make-real-pixel-art-games-with-ai-2026-12-12": {
+      "summary": "Tutorial on the mopan.ai blog covering a workflow for producing pixel art game assets with AI.",
+      "tags": ["Tutorial", "Image Gen"]
+    },
+    "hn-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2026-12-12": {
+      "summary": "Artificial Analysis write-up placing OpenAI's new model second on its intelligence index, behind Anthropic's Claude Fable 5.2.",
+      "tags": ["Benchmark", "Eval", "OpenAI"]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gh-security-audit-skill",
+  "kind": "repo",
+  "title": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "source_url": "https://github.com/cloudflare/security-audit-skill",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Security",
+    "Agents",
+    "Dev Tool"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/cloudflare.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Cloudflare published the coding-agent skill that seeded its vulnerability discovery harness: it audits a repository, has a second agent check each finding, and reviews later changes against that baseline.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Three workflows: a unit-by-unit full audit, a single-agent diff review for CI, and a six-phase audit with sandboxed reproduction and a coverage ledger.",
+        "Each finding carries the attack path, impact, a fix and an independent verdict; reports come as Markdown, JSON and SARIF.",
+        "The README puts a medium repository at about 1 to 2.5 hours and $17 to $51 at medium effort.",
+        "Tested with OpenCode, Claude Code, Codex and Pi; the scripts need only Node.js 18 and git.",
+        "The default audit executes nothing, and the authors say one run finds roughly half of what repeated runs find together."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "With Sol 6.1, a user reports the model withholds output and asks them to sign up for Daybreak.",
+          "url": "https://github.com/cloudflare/security-audit-skill/issues/77"
+        },
+        {
+          "text": "A maintenance backlog: one issue counts 65 open pull requests, none merged in 42 days, many of them conflicting.",
+          "url": "https://github.com/cloudflare/security-audit-skill/issues/114"
+        },
+        {
+          "text": "Isolation safety: a report says an agent wiped a real user profile because nothing fails closed around the scratch HOME.",
+          "url": "https://github.com/cloudflare/security-audit-skill/issues/128"
+        },
+        {
+          "text": "Users want fixes checked to keep legitimate use working, not only to block the attack.",
+          "url": "https://github.com/cloudflare/security-audit-skill/issues/88"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-security-audit-skill-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "stars": 85257,
+    "forks": 5878,
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_on": "2026-06-18",
+    "contributors": 4,
+    "open_issues": 65,
+    "stars_gained": 462
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}

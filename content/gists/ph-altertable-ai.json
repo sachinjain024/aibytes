@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "ph-altertable-ai",
+  "kind": "launch",
+  "title": "Altertable.ai",
+  "url": "https://www.producthunt.com/products/altertable",
+  "source_url": "https://www.producthunt.com/products/altertable",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Altertable is a data platform built on DuckDB that pulls company data in through SQL, APIs, SDKs and OpenTelemetry, queries external stores where they sit, and exposes it all to agents and people.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Records and files arrive by SQL, APIs or existing pipelines; product events come from SDKs, and logs, traces and metrics over OpenTelemetry.",
+        "Federated queries reach databases, warehouses and S3 buckets without copying the data, and one SQL engine joins them with ingested tables.",
+        "Metrics, semantic models and docs are stored as shared context that agents and humans both work from.",
+        "The launch comment says answers are available from Slack, ChatGPT or Claude, and that the product aims to surface problems before anyone asks."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "The launch comment pitches it at companies stuck with expensive data stacks and overloaded data teams that want agents answering questions across all their data."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says it can be tried for free; no paid tiers are described."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Altertable.ai on Product Hunt",
+      "url": "https://www.producthunt.com/products/altertable"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-altertable-ai-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "upvotes": 312,
+    "comments": 83
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}

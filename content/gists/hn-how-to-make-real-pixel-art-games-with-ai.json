@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-how-to-make-real-pixel-art-games-with-ai",
+  "kind": "hn",
+  "title": "How to make real pixel art games with AI",
+  "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+  "source_url": "https://news.ycombinator.com/item?id=50849320",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Tutorial",
+    "Image Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Mopan's guide argues that AI-made pixel games look sloppy because agents are never told the craft's rules, and sets out eight principles with prompts to hand a coding agent.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Image models imitate chunky pixels without a real grid, and coding agents add fractional scaling, smoothing and system fonts.",
+        "Choose one canvas size, such as 640x360, draw every asset for it, and enlarge only by whole numbers with nearest-neighbor sampling.",
+        "Use a single palette of a few dozen colors with hue-shifted ramps, and one light direction across every asset.",
+        "Keep the camera smooth by applying the sub-pixel remainder at screen resolution, and step the game at a fixed rate.",
+        "It points to Emberwick, a demo drawn entirely in code, whose author released the approach as the pixelcore skill."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Pixel art fans say the results still show missing and doubled pixels no human artist would place.",
+          "url": "https://news.ycombinator.com/item?id=50850980"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter notes the demo cat's weapon swaps hands mid walk cycle, so a human still has to check every animation.",
+          "url": "https://news.ycombinator.com/item?id=50849792"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Some doubt the author's game development background, since standard terms like palette swapping go unnamed.",
+          "url": "https://news.ycombinator.com/item?id=50850060"
+        },
+        {
+          "stance": "theme",
+          "text": "A reply explains that image models ignore strict grids and palettes, so the rules hold only when art is generated as code.",
+          "url": "https://news.ycombinator.com/item?id=50849880"
+        },
+        {
+          "stance": "theme",
+          "text": "A reader who tried pixelcore with GPT-6.2 Sol reports shimmering sprite sheets with no frame-to-frame stability.",
+          "url": "https://news.ycombinator.com/item?id=50849996"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "How to Make Real Pixel Art Games with AI | Mopan",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
+    },
+    {
+      "role": "discussion",
+      "title": "How to make real pixel art games with AI",
+      "url": "https://news.ycombinator.com/item?id=50849320"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-how-to-make-real-pixel-art-games-with-ai-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "points": 241,
+    "comments": 165,
+    "submitted_by": "kalasoo",
+    "posted_at": "2026-12-11T06:19:26Z"
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}

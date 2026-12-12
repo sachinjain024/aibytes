@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-khazix-skills",
+  "kind": "repo",
+  "title": "KKKKhazix/khazix-skills",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "source_url": "https://github.com/KKKKhazix/khazix-skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Claude Code",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/KKKKhazix.png?size=80"
+  },
+  "depth": "full",
+  "lede": "A set of seven Agent Skills from Chinese creator Khazix, installable as one plugin in Claude Code or Codex, covering multi-model collaboration, goal writing, disk cleanup and a personal writing style.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "agent-cast lets the current coding agent call other installed CLI agents, such as Codex or Gemini CLI, to draft plans, review changes or work in a separate copy.",
+        "leader turns a vague request into a goal brief, including what the agent must not do, for long unattended runs under /goal.",
+        "storage-analyzer scans the disk and opens a local HTML report that sorts files into green, yellow and red by how safe they are to delete.",
+        "neat-freak, run as /neat, brings docs, CLAUDE.md or AGENTS.md and agent memory back in line with what a session changed.",
+        "The rest fetch the aihot.news AI digest, write long sourced research reports, and imitate the author's article voice."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "/plugin marketplace add KKKKhazix/khazix-skills"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "agent-cast misreads Claude Code 2.1.x output that comes back as a JSON array and reports no result.",
+          "url": "https://github.com/KKKKhazix/khazix-skills/issues/97"
+        },
+        {
+          "text": "On Windows, Codex read-only scenes still run with a workspace-write sandbox.",
+          "url": "https://github.com/KKKKhazix/khazix-skills/issues/94"
+        },
+        {
+          "text": "Requests to dispatch agents on remote machines or servers, not only local CLIs.",
+          "url": "https://github.com/KKKKhazix/khazix-skills/issues/99"
+        },
+        {
+          "text": "Requests to support more agents, including WorkBuddy and Doubao.",
+          "url": "https://github.com/KKKKhazix/khazix-skills/issues/98"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-khazix-skills-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "stars": 23465,
+    "forks": 2479,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-04-06",
+    "contributors": 5,
+    "last_release": {
+      "tag": "v1.4.3",
+      "published_on": "2026-12-09"
+    },
+    "open_issues": 6,
+    "stars_gained": 178
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}

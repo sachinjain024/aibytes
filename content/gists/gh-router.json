@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "gh-router",
+  "kind": "repo",
+  "title": "weave-os/router",
+  "url": "https://github.com/weave-os/router",
+  "source_url": "https://github.com/weave-os/router",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Inference",
+    "LLM",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/weave-os.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Weave Router is a proxy that picks a model for each API request from Anthropic, OpenAI or Gemini clients, either hosted by Weave or run yourself with your own provider keys.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It accepts Anthropic Messages, OpenAI Chat Completions and Responses, and Gemini requests, and supports streaming, tool calls and vision.",
+        "Routing uses an HMM classifier policy; the self-hosted version is a frozen copy without the managed service's training and online learning.",
+        "An npx installer points Claude Code, Codex, Copilot, OpenCode or pi at the router, and can switch each tool back or uninstall.",
+        "Self-hosting runs the router, Postgres and a dashboard with Docker and Go, and can export traces over OpenTelemetry.",
+        "POST /v1/route returns the routing decision without sending the request to any model."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx @weave-os/router"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-router-2026-12-12",
+      "edition_date": "2026-12-12"
+    }
+  ],
+  "created_at": "2026-12-12T01:30:03Z",
+  "updated_at": "2026-12-12T01:30:03Z",
+  "stats": {
+    "stars": 6032,
+    "forks": 305,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "created_on": "2026-04-27",
+    "contributors": 50,
+    "open_issues": 72,
+    "stars_gained": 33
+  },
+  "stats_as_of": "2026-12-12T01:26:17Z"
+}
