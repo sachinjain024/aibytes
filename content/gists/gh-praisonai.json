@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-praisonai",
+  "kind": "repo",
+  "title": "MervinPraison/PraisonAI",
+  "url": "https://github.com/MervinPraison/PraisonAI",
+  "source_url": "https://github.com/MervinPraison/PraisonAI",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Framework",
+    "Agents",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/MervinPraison.png?size=80"
+  },
+  "depth": "full",
+  "lede": "PraisonAI is an MIT-licensed Python agent framework covering agents, multi-agent flows, memory, tools and MCP, designed so the same code can run on a local model with no network.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "An agent pointed at an Ollama model needs no API key; vLLM and LM Studio connect through a base URL.",
+        "AgentFlow composes agents with routing, parallel fan-out, loops and repeat-until steps, and the same graph can be written in YAML.",
+        "Loop controls include iteration caps, budget ceilings, and doom-loop detection that is on by default.",
+        "Tools can run in a shared sandbox such as Docker, E2B or Modal while model calls stay on your machine.",
+        "Separate packages add chat bots, a terminal coding agent, an MCP bridge for editors, and fine-tuning on your own GPUs."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "pip install praisonaiagents"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-praisonai-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "stars": 10276,
+    "forks": 1891,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2024-03-19",
+    "contributors": 145,
+    "last_release": {
+      "tag": "v4.9.0",
+      "published_on": "2026-12-10"
+    },
+    "open_issues": 143,
+    "stars_gained": 27
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

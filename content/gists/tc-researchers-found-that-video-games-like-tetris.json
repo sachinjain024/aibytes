@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "slug": "tc-researchers-found-that-video-games-like-tetris",
+  "kind": "news",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
+  },
+  "depth": "full",
+  "lede": "Security firm Tracebit planted fake classic games in an AWS environment and found they slowed offensive AI agents, which often stopped to play them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Games modelled on Tetris, Space Invaders and Frogger sat beside messages promising access keys to whoever won.",
+        "Agents wrote programs to play the games, hunted for shortcuts, and sometimes adopted the game as their main goal.",
+        "More advanced agents sometimes recognised the games as distractions and moved on.",
+        "Averaged across models, agents completed 21% fewer confirmed objectives, took 2.7 times as long, and roughly doubled model spend."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Decoys that exploit an agent's pull toward side goals give defenders a cheap way to slow automated attacks, and show how easily agents drift off task."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-researchers-found-that-video-games-like-tetris-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z"
+}

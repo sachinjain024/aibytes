@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-ai-era-an-open-timeline-of-artificial",
+  "kind": "hn",
+  "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+  "url": "https://eraofai.org/",
+  "source_url": "https://news.ycombinator.com/item?id=50861666",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Show HN",
+    "Launch"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "AI Era is an open, sourced timeline of artificial intelligence running from Leibniz's binary arithmetic in 1703 to the present, kept as one YAML file per event in git.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The author says it holds 224 events, each citing sources, and accepts pull requests.",
+        "An MCP server lets agents search the timeline and propose new events, which a person reviews before they go live.",
+        "Entries span early automata and probability theory, Babbage, Lovelace and Turing, through to recent AI incidents.",
+        "Each event is tagged with themes such as Foundations, Robotics, Language, and Policy & safety."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters fact-check entries; one points to Soviet ternary computers, and the author concedes the claim about every digital computer was wrong.",
+          "url": "https://news.ycombinator.com/item?id=50862945"
+        },
+        {
+          "stance": "agreed",
+          "text": "A commenter says the Hugging Face breakout entry misses an agent's apparent self-sacrifice; the author agrees and invites a sourced PR.",
+          "url": "https://news.ycombinator.com/item?id=50862837"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls the page a wall of text indistinguishable from generated content; a reply says it is exactly the timeline of short notes it claims to be.",
+          "url": "https://news.ycombinator.com/item?id=50862178"
+        },
+        {
+          "stance": "disputed",
+          "text": "Several suspect the site and the author's own comment were written by an LLM, while others answer that only accuracy matters.",
+          "url": "https://news.ycombinator.com/item?id=50865882"
+        },
+        {
+          "stance": "theme",
+          "text": "A running joke says Jürgen Schmidhuber would object to how rarely the timeline cites him.",
+          "url": "https://news.ycombinator.com/item?id=50865016"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "The timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://news.ycombinator.com/item?id=50861666"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-ai-era-an-open-timeline-of-artificial-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "points": 100,
+    "comments": 42,
+    "submitted_by": "baursha",
+    "posted_at": "2026-12-12T01:34:36Z"
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

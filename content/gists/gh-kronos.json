@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-kronos",
+  "kind": "repo",
+  "title": "shiyu-coder/Kronos",
+  "url": "https://github.com/shiyu-coder/Kronos",
+  "source_url": "https://github.com/shiyu-coder/Kronos",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Model Release"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/shiyu-coder.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Kronos is a family of open decoder-only models pre-trained on candlestick (K-line) price data from more than 45 exchanges, for forecasting and other quantitative tasks.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A tokenizer quantizes open, high, low, close and volume data into hierarchical discrete tokens, and an autoregressive Transformer trains on those.",
+        "Mini, small and base checkpoints, from 4.1M to 102.3M parameters, are on Hugging Face; the 499.2M large model is not released.",
+        "KronosPredictor handles normalization and sampling, with a batch method for forecasting several series at once.",
+        "Fine-tuning scripts use Qlib on Chinese A-share data and end in a simple top-K backtest, which the authors label a demo, not a trading system.",
+        "The paper was accepted at AAAI 2026."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "pip install -r requirements.txt"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Skeptics argue the method suits explaining the past rather than predicting, one thread likening it to a coin toss.",
+          "url": "https://github.com/shiyu-coder/Kronos/issues/299"
+        },
+        {
+          "text": "Long threads where users share fine-tuning results and validation numbers.",
+          "url": "https://github.com/shiyu-coder/Kronos/issues/78"
+        },
+        {
+          "text": "Users ask whether forecasts must keep the example's 400-in, 120-out ratio.",
+          "url": "https://github.com/shiyu-coder/Kronos/issues/92"
+        },
+        {
+          "text": "Interest in the unreleased Kronos-large model.",
+          "url": "https://github.com/shiyu-coder/Kronos/issues/325"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-kronos-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "stars": 49053,
+    "forks": 8184,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2025-07-01",
+    "contributors": 19,
+    "open_issues": 223,
+    "stars_gained": 65
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-claude-ultra-plan-now-only-10x-pro",
+  "kind": "hn",
+  "title": "Claude Ultra Plan now only 10x Pro",
+  "url": "https://claude.com/pricing",
+  "source_url": "https://news.ycombinator.com/item?id=50869666",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Pricing",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic's pricing page now describes the $200 Ultra plan as 10x Pro's weekly usage with no 5-hour limit, a wording change commenters say matches how the plan always worked.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Pro costs $20 a month, or $17 billed annually; Max is $100 for 5x Pro usage per 5-hour window and per week.",
+        "Ultra costs $200 for 10x Pro's weekly usage and lifts the 5-hour limit for verified accounts.",
+        "Max and Ultra include Fable for up to half the weekly limit, plus monthly API credits of $100 and $200 respectively.",
+        "Chat, Claude Code and the other Claude apps all draw from one shared usage pool.",
+        "API list prices put Fable 5.2 at $8 input and $40 output per million tokens, and Opus 5.5 at $4 and $20."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters say it was always 10x on the weekly limit; the old 20x figure applied only to the 5-hour window, so the new wording is simply more honest.",
+          "url": "https://news.ycombinator.com/item?id=50870180"
+        },
+        {
+          "stance": "theme",
+          "text": "Many split their budget across Claude, Codex and Google so they can drop whichever one slips.",
+          "url": "https://news.ycombinator.com/item?id=50870067"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One heavy user says Google and OpenAI tools get more done per token, so Claude's limits run out first.",
+          "url": "https://news.ycombinator.com/item?id=50870296"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters disagree on rankings, with some putting Astra 6.3 in front and one placing Opus third in personal tests.",
+          "url": "https://news.ycombinator.com/item?id=50870039"
+        },
+        {
+          "stance": "theme",
+          "text": "A few report getting real work done on local models and doubt they will keep paying for a subscription.",
+          "url": "https://news.ycombinator.com/item?id=50870070"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Plans & pricing | Claude by Anthropic",
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "role": "discussion",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://news.ycombinator.com/item?id=50869666"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-claude-ultra-plan-now-only-10x-pro-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "points": 68,
+    "comments": 73,
+    "submitted_by": "franze",
+    "posted_at": "2026-12-12T21:12:15Z"
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

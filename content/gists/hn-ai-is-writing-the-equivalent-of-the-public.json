@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-ai-is-writing-the-equivalent-of-the-public",
+  "kind": "hn",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source_url": "https://news.ycombinator.com/item?id=50879862",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "SID Research estimates that in 2026 LLMs produced an indexed public web's worth of output tokens about every 15 days, and 1.7 times all human digital writing overall.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It puts 2026 global LLM volume at 200 to 230 quadrillion tokens, about 6.5% of them output, or roughly 15Q output tokens.",
+        "Human-written digital text is estimated at 8.7Q tokens: 0.6Q on the indexed web and 8.1Q in private messages, email, tools and files.",
+        "A revenue-based estimate, summed provider disclosures and third-party trackers land within about 10% of each other.",
+        "China may account for about two-thirds of volume; the authors argue its reported 500T tokens a day is feasible without export-controlled chips.",
+        "Most output never lands on the public web, whose apparent growth rate has dropped to a ten-year low."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "The top reaction is that counting generated text says little, since most of it is never kept or read, likened to comparing CCTV footage with every film ever released.",
+          "url": "https://news.ycombinator.com/item?id=50881029"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters stress it counts text written, not published; if it were published, the public web would double every 15 days.",
+          "url": "https://news.ycombinator.com/item?id=50880156"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter argues private agent swarms mean the paper undercounts, though a reply asks for sources.",
+          "url": "https://news.ycombinator.com/item?id=50880791"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether people can absorb this much output; a reply says readers already do without noticing.",
+          "url": "https://news.ycombinator.com/item?id=50879990"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI is writing the equivalent of the public internet every 15 days: Comparing the volumes of LLM output and human-authored text",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "role": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://news.ycombinator.com/item?id=50879862"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-ai-is-writing-the-equivalent-of-the-public-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "points": 295,
+    "comments": 217,
+    "submitted_by": "theanonymousone",
+    "posted_at": "2026-12-13T19:06:06Z"
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z",
+  "front_page": true
+}
