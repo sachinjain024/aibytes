@@ -3,10 +3,10 @@ format: longclaw.ticket/v1
 id: d684917c-49cb-46b3-b4aa-ceaf69d2fe77
 key: AIB-134r
 title: "Move the daily edition job from launchd to GitHub Actions"
-status: todo
+status: done
 priority: none
 created_at: 2026-11-06T08:06:12.838Z
-updated_at: 2026-11-06T08:06:12.838Z
+updated_at: 2026-12-09T17:04:58.262Z
 ---
 
 The daily edition (`io.aibytes.edition`, 13:30 IST) and its watchdog (`io.aibytes.watchdog`, 14:30 IST) run as launchd agents, so they only run while this Mac is on and awake. `.github/workflows/edition.yml` already runs the same `packages/runner/run.py` as a manual-only fallback; this ticket makes it the primary scheduler and replaces the watchdog.
@@ -27,7 +27,7 @@ Open questions: whether any fetcher is blocked from cloud IPs. The Claude creden
 - [x] Dry-run the scheduled workflow with workflow_dispatch for a past --date and confirm the commit lands on main and Pages deploys <!-- longclaw:item=ck_9d6f5e11 -->
 - [x] Cut over: uninstall both launchd agents (io.aibytes.edition, io.aibytes.watchdog) so only one scheduler runs <!-- longclaw:item=ck_ac59fd0d -->
 - [x] Update CLAUDE.md, packages/runner/README.md and .claude/rules docs: the scheduler is now GitHub Actions; launchd/install.sh becomes a fallback or is removed <!-- longclaw:item=ck_78bd3bc9 -->
-- [ ] Watch the first three scheduled runs (including start-time delay and any skipped run) before removing the launchd templates <!-- longclaw:item=ck_41b4eccb -->
+- [x] Watch the first three scheduled runs (including start-time delay and any skipped run) before removing the launchd templates <!-- longclaw:item=ck_41b4eccb -->
 
 ## Activity
 
@@ -40,4 +40,25 @@ actor:
   id: claude-code
 -->
 ### claude-code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_ab78d71a
+kind: update
+occurred_at: 2026-12-09T17:04:58.262Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: done
+  - field: checklist.ck_41b4eccb.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Closed as done. The last item is met: gh run list shows 30 successful scheduled edition runs and 1 failure. The start delay (up to about 10h) is recorded in .github/workflows/watchdog.yml. The launchd templates stay as the fallback, as CLAUDE.md says.
 <!-- /longclaw:event -->

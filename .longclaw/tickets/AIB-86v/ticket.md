@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 34e92d0b-3292-40c6-a5be-62e529efb0e5
 key: AIB-86v
 title: Explore & include the Cloudflare security-audit skill in the repo
-status: backlog
+status: done
 priority: none
 labels:
   - learn-explore
 created_at: 2026-10-12T06:17:10.948Z
-updated_at: 2026-10-12T06:17:10.948Z
+updated_at: 2026-12-09T17:04:58.279Z
 ---
 
 GitHub Repo - https://github.com/cloudflare/security-audit-skill
@@ -37,4 +37,22 @@ actor:
   name: Claude Code
 -->
 ### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3dbb3555
+kind: update
+occurred_at: 2026-12-09T17:04:58.279Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: backlog
+    to: done
+-->
+### Claude Code updated this ticket
+
+Closed as done: the skill was added as .claude/skills/security-audit/ in a5081b5 (PR #64), and sj-review-pr runs it on every review. The 'record findings in a comment' step was never written up separately.
 <!-- /longclaw:event -->

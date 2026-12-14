@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: 5d650303-821f-4db3-afdc-e738aa5a9892
 key: AIB-157n
 title: Google search shows an edition card's summary as aibytes.io's description
-status: todo
+status: canceled
 priority: p2
 labels:
   - app
 type: bug
 created_at: 2026-11-30T11:58:29.257Z
-updated_at: 2026-11-30T11:58:29.257Z
+updated_at: 2026-12-09T17:04:58.314Z
 ---
 
 Google's result for aibytes.io shows a snippet taken from one day's edition card, not the site's description. Reported 2026-11-30.
@@ -48,7 +48,7 @@ The snippet describes the site, e.g. the homepage meta description: "The latest 
 
 ## Checklist
 
-- [ ] Add canonical, OG tags and WebSite JSON-LD to the root page, with a build test <!-- longclaw:item=ck_a628e136 -->
+- [x] Add canonical, OG tags and WebSite JSON-LD to the root page, with a build test <!-- longclaw:item=ck_a628e136 -->
 - [ ] Decide on data-nosnippet for the edition cards on / <!-- longclaw:item=ck_4c0f21ac -->
 - [ ] Request re-indexing in Search Console and confirm the Google snippet <!-- longclaw:item=ck_60c4d3b4 -->
 
@@ -80,4 +80,25 @@ actor:
   name: Claude Code
 -->
 ### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_47a4c39e
+kind: update
+occurred_at: 2026-12-09T17:04:58.314Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: canceled
+  - field: checklist.ck_a628e136.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Closed as superseded by AIB-171i. PR #88 (c179643) added a canonical, OG tags and WebSite JSON-LD to / (apps/web/src/pageMeta.js) and requested indexing. What remains, confirming Google's snippet for / and the data-nosnippet decision, belongs with the AIB-172r two-week check.
 <!-- /longclaw:event -->
