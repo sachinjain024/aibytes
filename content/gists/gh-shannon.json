@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-shannon",
+  "kind": "repo",
+  "title": "KeygraphHQ/shannon",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "source_url": "https://github.com/KeygraphHQ/shannon",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Security",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/KeygraphHQ.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Shannon is Keygraph's open-source AI pentester: it reads a web app's source, plans attack paths, exploits the running app, and reports only the vulnerabilities it could prove.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Pairs source-code analysis with live exploitation through browser automation and command-line tools.",
+        "Targets injection, XSS, SSRF, broken authentication and broken authorization.",
+        "Writes PDF and Markdown reports plus JSON and SARIF, and resumes interrupted scans.",
+        "Bring your own key for Anthropic, OpenAI, AWS Bedrock or local models via Ollama, vLLM or LM Studio; each scan runs in a throwaway Docker container.",
+        "A GitHub Action and a GitLab component can fail a pipeline, but only on exploited findings above a chosen severity."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx @keygraph/shannon@latest"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Browser-driven phases fail on Linux hosts running AppArmor, where the Chromium sandbox is denied inside the worker.",
+          "url": "https://github.com/KeygraphHQ/shannon/issues/469"
+        },
+        {
+          "text": "A reported bug where the exploit stage finishes with nothing collected, so the report shows zero findings.",
+          "url": "https://github.com/KeygraphHQ/shannon/issues/529"
+        },
+        {
+          "text": "The worker Docker image ships a Chromium build carrying hundreds of critical CVEs.",
+          "url": "https://github.com/KeygraphHQ/shannon/issues/479"
+        },
+        {
+          "text": "Users want an interactive terminal dashboard for managing scans.",
+          "url": "https://github.com/KeygraphHQ/shannon/issues/448"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-shannon-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "stars": 53376,
+    "forks": 6421,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "created_on": "2025-09-27",
+    "contributors": 8,
+    "last_release": {
+      "tag": "v3.7.0",
+      "published_on": "2026-12-02"
+    },
+    "open_issues": 10,
+    "stars_gained": 78
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

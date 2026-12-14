@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "slug": "ph-kilo-desktop",
+  "kind": "launch",
+  "title": "Kilo Desktop",
+  "url": "https://www.producthunt.com/products/kilocode",
+  "source_url": "https://www.producthunt.com/products/kilocode",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Kilo Desktop is an open-source workspace for macOS, Windows and Linux that runs several coding agents in parallel, each in its own git worktree, alongside diffs, terminals and notebooks.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Every agent session gets a separate git worktree, so parallel agents never edit the same files.",
+        "Agents run in the cloud or locally, and you can review a diff, commit, push and open a PR in the app.",
+        "It reaches 500+ models at provider rates, can auto-pick one per task, or runs a model on your machine.",
+        "Notebooks and tests sit next to code, with access to Anaconda's catalog of 19,000 vetted packages.",
+        "A marketplace adds agents, MCP servers and skills."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers juggling several coding agents at once who want sessions, review and data work in one window; the team also uses it for marketing reports built on MCP servers."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says the app is free to download and models are billed at provider rates with no markup."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Kilo Desktop on Product Hunt",
+      "url": "https://www.producthunt.com/products/kilocode"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-kilo-desktop-issue-22",
+      "issue_slug": "issue-22"
+    }
+  ],
+  "created_at": "2026-12-14T03:16:10Z",
+  "updated_at": "2026-12-14T03:16:10Z",
+  "stats": {
+    "upvotes": 454
+  },
+  "stats_as_of": "2026-12-14T03:16:10Z"
+}

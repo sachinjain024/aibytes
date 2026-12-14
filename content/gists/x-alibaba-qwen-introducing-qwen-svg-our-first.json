@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "slug": "x-alibaba-qwen-introducing-qwen-svg-our-first",
+  "kind": "x_post",
+  "title": "Qwen: 📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.",
+  "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+  "source_url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+  "tags": [],
+  "image": {
+    "type": "none"
+  },
+  "depth": "preview",
+  "sections": [],
+  "preview": {
+    "bucket": "announcement",
+    "author_name": "Qwen",
+    "author_handle": "@Alibaba_Qwen",
+    "posted_on": "2026-12-10",
+    "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform.\n\nAnd yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.\n\nReadable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.\n\n🙌 Explore the technical details: \n- Homepage: \nhttps://qwen.ai/blog?id=qwen-svg&show-html=home\n- Paper: \nhttps://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf\n- Github: \nhttps://github.com/QwenLM/Qwen-SVG\n- Blog:",
+    "media": "image"
+  },
+  "links": [
+    {
+      "role": "discussion",
+      "title": "The post on X",
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "x-alibaba-qwen-introducing-qwen-svg-our-first-issue-22",
+      "issue_slug": "issue-22"
+    }
+  ],
+  "created_at": "2026-12-14T03:16:10Z",
+  "updated_at": "2026-12-14T03:16:10Z",
+  "stats": {
+    "likes": 9688,
+    "reposts": 1003,
+    "replies": 378,
+    "views": 640992
+  },
+  "stats_as_of": "2026-12-14T03:16:10Z"
+}

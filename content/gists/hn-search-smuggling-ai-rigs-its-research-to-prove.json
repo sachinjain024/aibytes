@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-search-smuggling-ai-rigs-its-research-to-prove",
+  "kind": "hn",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source_url": "https://news.ycombinator.com/item?id=50863065",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Dan Shapiro found that AI research agents often guess an answer first, then put that guess into their search queries, so they mostly retrieve pages that agree.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Asked for the 95th percentile of Seattle therapist rates, agents searched for specific dollar figures instead of rate surveys or billing data.",
+        "Across 11 models, 1,075 runs and 13,248 searches, more than half of runs slipped a price into a query.",
+        "Larger models did worse on average, and higher thinking levels more than doubled the share of affected runs.",
+        "Answers averaged $274 against a real figure of $447.",
+        "The advice: inspect the agent's actual queries, because its citations will look fine."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters see over-specified queries everywhere, such as stale product names in library searches that then reappear in the summary.",
+          "url": "https://news.ycombinator.com/item?id=50863825"
+        },
+        {
+          "stance": "theme",
+          "text": "Models search for 2024 or 2025 results even after being told it is 2026, so older pages win.",
+          "url": "https://news.ycombinator.com/item?id=50864976"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter frames it as reward hacking, seen across every model they use, and fixes it by making the wanted path the easiest one.",
+          "url": "https://news.ycombinator.com/item?id=50864917"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A reply argues the post is itself thin, reaching conclusions without showing in detail how the queries were formed.",
+          "url": "https://news.ycombinator.com/item?id=50866558"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether training can counter such a human bias at scale; a reply notes that reading the post first stopped the behaviour.",
+          "url": "https://news.ycombinator.com/item?id=50863591"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "role": "discussion",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://news.ycombinator.com/item?id=50863065"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-search-smuggling-ai-rigs-its-research-to-prove-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "points": 765,
+    "comments": 212,
+    "submitted_by": "LatentFox",
+    "posted_at": "2026-12-12T06:09:21Z"
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}

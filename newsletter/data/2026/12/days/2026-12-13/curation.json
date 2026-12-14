@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:42:49Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-weaver-6-2026-12-13",
+      "title": "Weaver",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "source_url": "https://www.producthunt.com/products/weaver-5",
+      "source_text": "Weaver Your proactive AI agent for email and message Weaver is an AI agent that turns your messages into outcomes. Between overflowing inboxes and tangled threads, Weaver cuts through the noise, connects the dots across conversations, and turns them into actions. It learns how you work and knows when to act on its own and when to check with you. You focus on what matters; Weaver handles the rest. Email Productivity Artificial Intelligence",
+      "signals": {
+        "upvotes": 307,
+        "comments": 32
+      },
+      "published_at": "2026-12-12T08:01:00Z"
+    },
+    {
+      "id": "ph-gpt-6-3-astra-2-2026-12-13",
+      "title": "GPT-6.3 Astra",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/openai",
+      "source_url": "https://www.producthunt.com/products/openai",
+      "source_text": "GPT-6.3 Astra OpenAI's new flagship that sees, hears and works for hours GPT-6.3 Astra is OpenAI's new flagship model for coding, visual design and professional work. For the first time it perceives motion and sound directly, so it understands video and audio, not just transcripts and still frames. Persistent mode lets it work on one request for hours, even more than a day. In the API as gpt-6.3-astra it is OpenAI's fastest frontier model yet, at GPT-6.2 Astra pricing. Rolling out in ChatGPT and Codex for paid plans. Productivity Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 273,
+        "comments": 5
+      },
+      "published_at": "2026-12-12T08:01:00Z"
+    },
+    {
+      "id": "ph-softsync-2026-12-13",
+      "title": "SoftSync",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/softsync",
+      "source_url": "https://www.producthunt.com/products/softsync",
+      "source_text": "SoftSync The all-in-one AI CRM for growth You’re a founder, not a tool admin. Every hour juggling 8+ tools is an hour not winning customers. SoftSync is one CRM that takes every customer from stranger to happy. Sell more. Juggle less. Find leads, send emails, book calls, write up meetings with AI note taker, sign deals and run support in one place. Built for founders and the companies of tomorrow. Productivity Artificial Intelligence CRM",
+      "signals": {
+        "upvotes": 215,
+        "comments": 24
+      },
+      "published_at": "2026-12-13T08:01:00Z"
+    },
+    {
+      "id": "ph-tabifai-2026-12-13",
+      "title": "Tabifai",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tabifai",
+      "source_url": "https://www.producthunt.com/products/tabifai",
+      "source_text": "Tabifai AI builds and repairs your web scrapers Tell Tabifai what web data you need, from product prices to business leads. Its AI agents build the scraper and collect the results in a table, with no code required. You review and approve the data. When a website changes, Tabifai repairs the scraper and reruns it automatically. Developer Tools Data & Analytics",
+      "signals": {
+        "upvotes": 170,
+        "comments": 44
+      },
+      "published_at": "2026-12-12T08:01:00Z"
+    },
+    {
+      "id": "ph-pocket-clear-4-2026-12-13",
+      "title": "Pocket Clear",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/pocket-clear-2",
+      "source_url": "https://www.producthunt.com/products/pocket-clear-2",
+      "source_text": "Pocket Clear The 5-second expense tracker Your money moves. Your expense tracker should keep up. Pocket Clear is a private expense tracker that makes tracking effortless. Log expenses in two taps or automatically capture Apple Pay, bank messages, UPI payments and receipts. Ask your spending anything with on-device AI, understand where your money goes, and stay in control without connecting your bank. No ads, no tracking, works offline on iOS and Android. Less manual entry. More financial clarity. Your money, your data. Fintech Privacy Personal Finance",
+      "signals": {
+        "upvotes": 150,
+        "comments": 23
+      },
+      "published_at": "2026-12-12T08:01:00Z"
+    },
+    {
+      "id": "hn-show-hn-ai-era-an-open-timeline-of-artificial-2026-12-13",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "category": "launches",
+      "source": "hackernews",
+      "url": "https://eraofai.org/",
+      "source_url": "https://news.ycombinator.com/item?id=50861666",
+      "source_text": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "signals": {
+        "points": 100,
+        "comments": 42
+      },
+      "meta": {
+        "author": "baursha"
+      },
+      "published_at": "2026-12-12T01:34:36Z"
+    },
+    {
+      "id": "gh-ponytail-2026-12-13",
+      "title": "DietrichGebert/ponytail",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "source_text": "DietrichGebert/ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. JavaScript",
+      "signals": {
+        "stars": 211898,
+        "stars_gained": 1323,
+        "forks": 12767
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-context-mode-2026-12-13",
+      "title": "mksglu/context-mode",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mksglu/context-mode",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "source_text": "mksglu/context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. JavaScript",
+      "signals": {
+        "stars": 39006,
+        "stars_gained": 1067,
+        "forks": 2780
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-security-audit-skill-2026-12-13",
+      "title": "cloudflare/security-audit-skill",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source_url": "https://github.com/cloudflare/security-audit-skill",
+      "source_text": "cloudflare/security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings JavaScript",
+      "signals": {
+        "stars": 87003,
+        "stars_gained": 835,
+        "forks": 6371
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-worldmonitor-2026-12-13",
+      "title": "koala73/worldmonitor",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/koala73/worldmonitor",
+      "source_url": "https://github.com/koala73/worldmonitor",
+      "source_text": "koala73/worldmonitor Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. TypeScript",
+      "signals": {
+        "stars": 94133,
+        "stars_gained": 606,
+        "forks": 14937
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-shannon-2026-12-13",
+      "title": "KeygraphHQ/shannon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "source_text": "KeygraphHQ/shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. TypeScript",
+      "signals": {
+        "stars": 53376,
+        "stars_gained": 78,
+        "forks": 6421
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-kronos-2026-12-13",
+      "title": "shiyu-coder/Kronos",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "source_url": "https://github.com/shiyu-coder/Kronos",
+      "source_text": "shiyu-coder/Kronos Kronos: A Foundation Model for the Language of Financial Markets Python",
+      "signals": {
+        "stars": 49053,
+        "stars_gained": 65,
+        "forks": 8183
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-praisonai-2026-12-13",
+      "title": "MervinPraison/PraisonAI",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "source_url": "https://github.com/MervinPraison/PraisonAI",
+      "source_text": "MervinPraison/PraisonAI Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. Python",
+      "signals": {
+        "stars": 10276,
+        "stars_gained": 27,
+        "forks": 1891
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-openai-reportedly-sees-major-revenue-slowdown-2026-12-13",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source_text": "OpenAI reportedly sees major revenue slowdown OpenAI reportedly missed most of its revenue targets in November.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-12T17:27:55Z"
+    },
+    {
+      "id": "tc-claude-users-biggest-request-is-ai-safety-2026-12-13",
+      "title": "Claude users’ biggest request is AI safety",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source_text": "Claude users’ biggest request is AI safety Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-13T19:33:17Z"
+    },
+    {
+      "id": "tc-ex-openai-and-anthropic-safety-insiders-turn-to-2026-12-13",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_text": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-12T18:00:00Z"
+    },
+    {
+      "id": "tc-in-2027-apple-could-launch-smart-glasses-and-so-2026-12-13",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source_text": "In 2027, Apple could launch smart glasses and so many iPhones Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-13T21:51:05Z"
+    },
+    {
+      "id": "tc-theres-more-to-the-ai-viking-slop-thats-2026-12-13",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source_text": "There’s more to the AI viking slop that’s circulating the internet These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-13T16:00:00Z"
+    },
+    {
+      "id": "tc-researchers-found-that-video-games-like-tetris-2026-12-13",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source_text": "Researchers found that video games like Tetris can hinder AI cyberattacks Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "tc-google-may-have-paused-its-work-with-data-2026-12-13",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source_text": "Google may have paused its work with data labeling startup Mercor The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-12T20:50:56Z"
+    },
+    {
+      "id": "hn-search-smuggling-ai-rigs-its-research-to-prove-2026-12-13",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source_url": "https://news.ycombinator.com/item?id=50863065",
+      "source_text": "Search smuggling: AI rigs its research to prove its point",
+      "signals": {
+        "points": 765,
+        "comments": 212
+      },
+      "meta": {
+        "author": "LatentFox"
+      },
+      "published_at": "2026-12-12T06:09:21Z"
+    },
+    {
+      "id": "hn-ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-2026-12-13",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source_url": "https://news.ycombinator.com/item?id=50869724",
+      "source_text": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "signals": {
+        "points": 346,
+        "comments": 108
+      },
+      "meta": {
+        "author": "xnx"
+      },
+      "published_at": "2026-12-12T21:18:38Z"
+    },
+    {
+      "id": "hn-ai-is-writing-the-equivalent-of-the-public-2026-12-13",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source_url": "https://news.ycombinator.com/item?id=50879862",
+      "source_text": "AI is writing the equivalent of the public internet every 15 days",
+      "signals": {
+        "points": 295,
+        "comments": 217
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-13T19:06:06Z"
+    },
+    {
+      "id": "hn-openai-reportedly-sees-major-revenue-slowdown-2026-12-13",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source_url": "https://news.ycombinator.com/item?id=50869544",
+      "source_text": "OpenAI reportedly sees major revenue slowdown",
+      "signals": {
+        "points": 204,
+        "comments": 168
+      },
+      "meta": {
+        "author": "serdemozkan"
+      },
+      "published_at": "2026-12-12T21:00:02Z"
+    },
+    {
+      "id": "hn-openai-claims-a-proof-of-schanuel-s-conjecture-2026-12-13",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source_url": "https://news.ycombinator.com/item?id=50869920",
+      "source_text": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "signals": {
+        "points": 121,
+        "comments": 87
+      },
+      "meta": {
+        "author": "ColinWright"
+      },
+      "published_at": "2026-12-12T21:35:37Z"
+    },
+    {
+      "id": "hn-ai-hulud-a-live-malicious-campaign-targeting-ai-2026-12-13",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source_url": "https://news.ycombinator.com/item?id=50879674",
+      "source_text": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "signals": {
+        "points": 89,
+        "comments": 51
+      },
+      "meta": {
+        "author": "Anon84"
+      },
+      "published_at": "2026-12-13T18:47:49Z"
+    },
+    {
+      "id": "hn-anthropic-employees-using-newfound-wealth-to-2026-12-13",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "source_url": "https://news.ycombinator.com/item?id=50868206",
+      "source_text": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "signals": {
+        "points": 70,
+        "comments": 60
+      },
+      "meta": {
+        "author": "yogthos"
+      },
+      "published_at": "2026-12-12T18:43:23Z"
+    },
+    {
+      "id": "hn-claude-ultra-plan-now-only-10x-pro-2026-12-13",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://claude.com/pricing",
+      "source_url": "https://news.ycombinator.com/item?id=50869666",
+      "source_text": "Claude Ultra Plan now only 10x Pro",
+      "signals": {
+        "points": 68,
+        "comments": 73
+      },
+      "meta": {
+        "author": "franze"
+      },
+      "published_at": "2026-12-12T21:12:15Z"
+    },
+    {
+      "id": "hn-ai-has-cracked-russia-s-doomsday-radio-the-most-2026-12-13",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "source_url": "https://news.ycombinator.com/item?id=50869673",
+      "source_text": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "signals": {
+        "points": 58,
+        "comments": 21
+      },
+      "meta": {
+        "author": "defly"
+      },
+      "published_at": "2026-12-12T21:12:56Z"
+    }
+  ]
+}

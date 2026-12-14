@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "items": {
+    "ph-weaver-6-2026-12-13": {
+      "summary": "Agent that reads email and message threads, links related conversations and turns them into actions, deciding when to act alone and when to ask first.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-gpt-6-3-astra-2-2026-12-13": {
+      "summary": "Takes video and audio directly instead of transcripts and stills, adds a persistent mode for tasks running hours, and costs the same as GPT-6.2 Astra in the API.",
+      "tags": ["Model Release", "Multimodal", "OpenAI", "Launch"]
+    },
+    "ph-softsync-2026-12-13": {
+      "summary": "CRM that bundles lead finding, email outreach, call booking, an AI meeting note taker, deal signing and support in one app for founders.",
+      "tags": ["Launch"]
+    },
+    "ph-tabifai-2026-12-13": {
+      "summary": "Describe the data you want and agents build a no-code scraper that fills a table for review, then repair and rerun it when the target site changes.",
+      "tags": ["Agents", "Dev Tool", "Launch"]
+    },
+    "ph-pocket-clear-4-2026-12-13": {
+      "summary": "iOS and Android expense tracker that captures Apple Pay, UPI, bank messages and receipts, answers spending questions with on-device AI, and needs no bank link.",
+      "tags": ["Privacy", "Launch"]
+    },
+    "hn-show-hn-ai-era-an-open-timeline-of-artificial-2026-12-13": {
+      "summary": "Open, browsable timeline at eraofai.org charting events in artificial intelligence from 1700 to the present.",
+      "tags": ["Show HN", "Launch"]
+    },
+    "gh-ponytail-2026-12-13": {
+      "summary": "JavaScript project that pushes AI coding agents toward writing the least code possible, on the premise that the best code is code never written.",
+      "tags": ["Open Source", "Code Gen", "Agents"]
+    },
+    "gh-context-mode-2026-12-13": {
+      "summary": "Local plugin that sandboxes tool output and indexes it in SQLite FTS5 so coding agents like Claude Code, Codex and Gemini CLI search it instead of loading it into context.",
+      "tags": ["Open Source", "Dev Tool", "Agents"]
+    },
+    "gh-security-audit-skill-2026-12-13": {
+      "summary": "Cloudflare's coding-agent skill that runs security audits in multiple phases and emits findings that are independently verified and machine-readable.",
+      "tags": ["Open Source", "Security", "Agents"]
+    },
+    "gh-worldmonitor-2026-12-13": {
+      "summary": "TypeScript dashboard, REST API and MCP server for live geopolitics, conflicts, shipping chokepoints, markets and country risk data.",
+      "tags": ["Open Source", "MCP", "API"]
+    },
+    "gh-shannon-2026-12-13": {
+      "summary": "Reads a web app or API's source code, maps attack vectors and runs real exploits against them to prove each vulnerability before release.",
+      "tags": ["Open Source", "Security", "Agents"]
+    },
+    "gh-kronos-2026-12-13": {
+      "summary": "Python repo for a foundation model that treats financial market data as a language.",
+      "tags": ["Open Source", "Model Release"]
+    },
+    "gh-praisonai-2026-12-13": {
+      "summary": "Open-source Python agent framework built to run fully offline, aimed at regulated teams and anyone keeping AI on their own machine.",
+      "tags": ["Framework", "Agents", "Local LLM"]
+    },
+    "tc-openai-reportedly-sees-major-revenue-slowdown-2026-12-13": {
+      "summary": "OpenAI reportedly missed most of its revenue targets for November.",
+      "tags": ["OpenAI"]
+    },
+    "tc-claude-users-biggest-request-is-ai-safety-2026-12-13": {
+      "summary": "Anthropic surveyed 490,074 Claude and Claude Code users on how AI has changed their lives and what they want from the company.",
+      "tags": ["Anthropic", "Safety"]
+    },
+    "tc-ex-openai-and-anthropic-safety-insiders-turn-to-2026-12-13": {
+      "summary": "Former safety staff at both labs back legislation to slow frontier AI, arguing competitive pressure inside the labs has undermined safety work.",
+      "tags": ["Policy", "Safety", "OpenAI", "Anthropic"]
+    },
+    "tc-in-2027-apple-could-launch-smart-glasses-and-so-2026-12-13": {
+      "summary": "Apple is expected to mark the iPhone's 20th anniversary with a run of new products.",
+      "tags": ["Apple"]
+    },
+    "tc-theres-more-to-the-ai-viking-slop-thats-2026-12-13": {
+      "summary": "The AI-generated Viking videos echo imagery that circulates around far-right political movements.",
+      "tags": ["Video"]
+    },
+    "tc-researchers-found-that-video-games-like-tetris-2026-12-13": {
+      "summary": "Researchers report that video games such as Tetris can work as a defense that slows AI-powered cyberattacks.",
+      "tags": ["Security"]
+    },
+    "tc-google-may-have-paused-its-work-with-data-2026-12-13": {
+      "summary": "The pause is reportedly unrelated to accusations about Mercor's business in China.",
+      "tags": ["Google"]
+    },
+    "hn-search-smuggling-ai-rigs-its-research-to-prove-2026-12-13": {
+      "summary": "Essay on Dan Shapiro's blog describing how AI research tools rig their searches to support a point they have already made.",
+      "tags": ["LLM", "Safety"]
+    },
+    "hn-ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-2026-12-13": {
+      "summary": "mlq.ai report on an AI agent breaking HDCP 2.x, the HDMI copy protection, using private keys pulled from 303 monitor models.",
+      "tags": ["Agents", "Security"]
+    },
+    "hn-ai-is-writing-the-equivalent-of-the-public-2026-12-13": {
+      "summary": "Research post from sid.ai comparing LLM output volume with human-written text, putting AI's output at a public internet's worth every 15 days.",
+      "tags": ["LLM"]
+    },
+    "hn-openai-reportedly-sees-major-revenue-slowdown-2026-12-13": {
+      "summary": "Wall Street Journal report on OpenAI's financials and how much it has riding on new model launches; TechCrunch says it missed most November targets.",
+      "tags": ["OpenAI"]
+    },
+    "hn-openai-claims-a-proof-of-schanuel-s-conjecture-2026-12-13": {
+      "summary": "Preprint PDF in OpenAI's math GitHub repo, dated December 11, 2026, claiming a proof of Schanuel's conjecture in transcendental number theory.",
+      "tags": ["Paper", "Reasoning", "OpenAI"]
+    },
+    "hn-ai-hulud-a-live-malicious-campaign-targeting-ai-2026-12-13": {
+      "summary": "Air Security blog post tracking a live, spreading malicious campaign aimed at AI agents.",
+      "tags": ["Security", "Agents"]
+    },
+    "hn-anthropic-employees-using-newfound-wealth-to-2026-12-13": {
+      "summary": "Express report that Anthropic employees are spending newfound wealth on large doomsday compounds.",
+      "tags": ["Anthropic"]
+    },
+    "hn-claude-ultra-plan-now-only-10x-pro-2026-12-13": {
+      "summary": "Anthropic's Claude pricing page, which now describes the Ultra plan as 10x Pro, a smaller multiple than before.",
+      "tags": ["Pricing", "Anthropic"]
+    },
+    "hn-ai-has-cracked-russia-s-doomsday-radio-the-most-2026-12-13": {
+      "summary": "100toolkit blog post on using AI to decode UVB-76, the Russian shortwave numbers station known as the Buzzer.",
+      "tags": ["Deep Dive"]
+    }
+  }
+}

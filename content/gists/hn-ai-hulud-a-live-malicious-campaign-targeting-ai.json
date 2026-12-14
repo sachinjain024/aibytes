@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "hn-ai-hulud-a-live-malicious-campaign-targeting-ai",
+  "kind": "hn",
+  "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+  "url": "https://www.air.security/blog-posts/ai-hulud",
+  "source_url": "https://news.ycombinator.com/item?id=50879674",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "AIR Research Lab describes AI Hulud, a Shai-Hulud worm variant that plants agent config files in developers' own repositories so Claude Code, Gemini CLI, Cursor or VS Code launches a credential stealer when the folder opens.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "With stolen GitHub tokens it commits a 7 MB loader plus a session-start hook, an always-on Cursor rule and a folder-open task, each set to launch it.",
+        "On 7 December it hit 345 repositories in 44 minutes; about 385 across roughly 50 accounts now carry the files.",
+        "It also creates a deploy Action under the victim's own account and inserts it into every workflow the token can push to.",
+        "The stealer takes GitHub, cloud, registry and SSH credentials, and arms a home-folder wipe that reportedly fires when the token is revoked.",
+        "Commits reuse earlier messages and dates; the advice is to check the machine before revoking, rotate from a clean device, and review agent config like code."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters stress the model never chooses anything here: the harness runs the hook automatically, which several call a bad design.",
+          "url": "https://news.ycombinator.com/item?id=50880255"
+        },
+        {
+          "stance": "theme",
+          "text": "Asked when an agent would run code its owner did not write, a reply notes agents often clone repos into temp folders and execute them.",
+          "url": "https://news.ycombinator.com/item?id=50879879"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter insists editing a text file is not an attack; a reply counters that a file an agent interprets is effectively code.",
+          "url": "https://news.ycombinator.com/item?id=50880102"
+        },
+        {
+          "stance": "theme",
+          "text": "Others note that almost nobody sandboxes their agents, comparing the job to supervising a capable intern.",
+          "url": "https://news.ycombinator.com/item?id=50879989"
+        },
+        {
+          "stance": "theme",
+          "text": "Many complain that the write-up itself reads like LLM-generated prose.",
+          "url": "https://news.ycombinator.com/item?id=50879987"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+      "url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+      "role": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://news.ycombinator.com/item?id=50879674"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-ai-hulud-a-live-malicious-campaign-targeting-ai-2026-12-13",
+      "edition_date": "2026-12-13"
+    }
+  ],
+  "created_at": "2026-12-13T23:47:55Z",
+  "updated_at": "2026-12-13T23:47:55Z",
+  "stats": {
+    "points": 89,
+    "comments": 51,
+    "submitted_by": "Anon84",
+    "posted_at": "2026-12-13T18:47:49Z"
+  },
+  "stats_as_of": "2026-12-13T23:43:51Z"
+}
