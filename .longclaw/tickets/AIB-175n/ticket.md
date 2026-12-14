@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-14
 created_at: 2026-12-13T18:30:17.436Z
-updated_at: 2026-12-14T03:57:44.869Z
+updated_at: 2026-12-14T08:25:42.789Z
 ---
 
 Weekly aiBytes_ Issue #22.
@@ -29,9 +29,9 @@ Checklist copied from Issue #21 (AIB-169y).
 - [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_c2a798bc -->
 - [x] Publish the weekly gists to main <!-- longclaw:item=ck_abd2fb3b -->
 - [x] Generate Weekly Content <!-- longclaw:item=ck_31730230 -->
-- [ ] Update the Content <!-- longclaw:item=ck_fb36867e -->
-- [ ] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
-- [ ] Update Intro Content <!-- longclaw:item=ck_18c51ffa -->
+- [x] Update the Content <!-- longclaw:item=ck_fb36867e -->
+- [x] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
+- [x] Update Intro Content <!-- longclaw:item=ck_18c51ffa -->
 - [ ] Generate Thumbnail <!-- longclaw:item=ck_4682c6e4 -->
 - [ ] Create the Substack draft <!-- longclaw:item=ck_f83e93fc -->
 - [ ] Send the newsletter <!-- longclaw:item=ck_734ca45a -->
@@ -160,4 +160,28 @@ changes:
 ### Claude Code updated this ticket
 
 Issue drafted: newsletter/issues/2026/week-51-Issue-22/ (issue HTML + Substack export). AI News 8 (story of the week: TRACE Act), Official Announcements 5, Viral on X 5, GitHub 5, Products 4, HN Deep 5. Draft title: ⚖️ The fight over open weights and OpenAI's revenue slowdown. Review artifact: https://claude.ai/artifact/74zRrY9gXnM8bKcet3Gmxo (slug 31257471-2fe8-4abb-9cab-7973236248ec).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_51c47813
+kind: update
+occurred_at: 2026-12-14T08:25:42.789Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_fb36867e.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_5b238dbe.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_18c51ffa.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Review done on the artifact. Greeting now one line (template + skill updated). Title: '⚖️ Open-source models under pressure and OpenAI's revenue slowdown'. Description: 'Plus GitLab's hidden prompt injection, the Kilo Desktop app for parallel coding agents, and Knuth on what Claude found in his books.' Intro built on open-source models (TRACE Act essay, OpenFace, Nvidia's Hugging Face warning) and GitLab's hidden prompt injection. Pull quote: 'Every customer that can switch models eventually will.'
 <!-- /longclaw:event -->
