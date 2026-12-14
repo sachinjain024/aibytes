@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-14
 created_at: 2026-12-13T18:30:17.436Z
-updated_at: 2026-12-14T03:27:00.803Z
+updated_at: 2026-12-14T03:57:44.869Z
 ---
 
 Weekly aiBytes_ Issue #22.
@@ -28,7 +28,7 @@ Checklist copied from Issue #21 (AIB-169y).
 - [x] Shortlist X posts for Viral on X <!-- longclaw:item=ck_8d10515b -->
 - [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_c2a798bc -->
 - [x] Publish the weekly gists to main <!-- longclaw:item=ck_abd2fb3b -->
-- [ ] Generate Weekly Content <!-- longclaw:item=ck_31730230 -->
+- [x] Generate Weekly Content <!-- longclaw:item=ck_31730230 -->
 - [ ] Update the Content <!-- longclaw:item=ck_fb36867e -->
 - [ ] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
 - [ ] Update Intro Content <!-- longclaw:item=ck_18c51ffa -->
@@ -142,4 +142,22 @@ changes:
 ### Claude Code updated this ticket
 
 Gists published in PR #102 (https://github.com/sachinjain024/aibytes/pull/102): 12 new (Nvidia 10-Q, Kilo Desktop, 10 X previews), 20 reused from earlier gists (incl. OpenAI revenue). Nvidia and Kilo pages 404 until the issue PR adds content/weekly/issues/issue-22.json, as with Issue #21. Fixed publish_gists.py so new launches keep full gists (commit c7db6b0).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_786444a4
+kind: update
+occurred_at: 2026-12-14T03:57:44.869Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_31730230.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Issue drafted: newsletter/issues/2026/week-51-Issue-22/ (issue HTML + Substack export). AI News 8 (story of the week: TRACE Act), Official Announcements 5, Viral on X 5, GitHub 5, Products 4, HN Deep 5. Draft title: ⚖️ The fight over open weights and OpenAI's revenue slowdown. Review artifact: https://claude.ai/artifact/74zRrY9gXnM8bKcet3Gmxo (slug 31257471-2fe8-4abb-9cab-7973236248ec).
 <!-- /longclaw:event -->
