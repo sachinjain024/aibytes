@@ -1,0 +1,127 @@
+---
+format: longclaw.ticket/v1
+id: 0de85b64-f7e1-4d36-a0ba-ca0094cffc25
+key: AIB-175n
+title: "Issue #22: 13 Dec 2026"
+status: in_progress
+priority: urgent
+type: newsletter
+due: 2026-12-14
+created_at: 2026-12-13T18:30:17.436Z
+updated_at: 2026-12-14T03:10:06.283Z
+---
+
+Weekly aiBytes_ Issue #22.
+
+- Send date: Monday 14 Dec 2026 (ISO week 51)
+- Branch: `issue-22` → PR against `main`
+- Source data: `newsletter/data/2026/12/weeks/week-50/` (ProductHunt, HackerNews, TechCrunch, GitHub, X)
+- Output: `newsletter/issues/2026/week-51-Issue-22/` (issue HTML, Substack export, thumbnails)
+- First step: import last week's web-signup subscribers into the Substack list (`packages/subscribers/subscribers.py export` → Substack import → `mark-imported`).
+
+Checklist copied from Issue #21 (AIB-169y).
+
+## Checklist
+
+- [x] Import last week's web-signup subscribers to the newsletter <!-- longclaw:item=ck_a117651a -->
+- [x] Fetch weekly sources (ProductHunt, HackerNews, TechCrunch, GitHub) <!-- longclaw:item=ck_5de49e2f -->
+- [x] Shortlist X posts for Viral on X <!-- longclaw:item=ck_8d10515b -->
+- [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_c2a798bc -->
+- [ ] Publish the weekly gists to main <!-- longclaw:item=ck_abd2fb3b -->
+- [ ] Generate Weekly Content <!-- longclaw:item=ck_31730230 -->
+- [ ] Update the Content <!-- longclaw:item=ck_fb36867e -->
+- [ ] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
+- [ ] Update Intro Content <!-- longclaw:item=ck_18c51ffa -->
+- [ ] Generate Thumbnail <!-- longclaw:item=ck_4682c6e4 -->
+- [ ] Create the Substack draft <!-- longclaw:item=ck_f83e93fc -->
+- [ ] Send the newsletter <!-- longclaw:item=ck_734ca45a -->
+- [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_549706f1 -->
+- [ ] Commit the issue output and open a PR against main <!-- longclaw:item=ck_1fb8ee32 -->
+
+## Activity
+
+<!-- longclaw:event
+id: evt_cbd30f3a
+kind: create
+occurred_at: 2026-12-13T18:30:17.436Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_93a52ea2
+kind: update
+occurred_at: 2026-12-13T18:36:24.616Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: in_progress
+  - field: checklist.ck_a117651a.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Subscriber import deferred at the publisher's call: 5 pending through 2026-12-13 (CSV in ~/Downloads, not marked imported). The publisher imports once the pending list reaches about 100.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_29d7453e
+kind: update
+occurred_at: 2026-12-13T18:39:45.143Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_5de49e2f.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Fetched into newsletter/data/2026/12/weeks/week-50/ (--date 2026-12-13): PH 6, HN 8, TC 7, GitHub 10. stablyai/orca repeats from a recent issue; the other 9 repos are new.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_53eeeaa1
+kind: comment
+occurred_at: 2026-12-13T18:50:51.979Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+GitHub picks (publisher): Niko1221/Strata, magnitudedev/magnitude, VoltAgent/awesome-design-md, langbot-app/LangBot, PurpleDoubleD/locally-uncensored. Written to week-50/github/gh_data.json.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_b2bc8f33
+kind: update
+occurred_at: 2026-12-14T03:10:06.283Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_8d10515b.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_c2a798bc.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+X shortlist recorded from x_review.md: 5 Viral on X insights (@gdb 🎨, @AndrewYNg 🧠, @genevieve__h 🍌, @akhileshutup 🧪, @muratcan 🗂️) and 5 Official Announcements (@OpenAI, @GoogleDeepMind, @claudeai, @ClaudeDevs, @Alibaba_Qwen). Warning noted: @claudeai and @ClaudeDevs are both Anthropic; kept per publisher's picks.
+<!-- /longclaw:event -->
