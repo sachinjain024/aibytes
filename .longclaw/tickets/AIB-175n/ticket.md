@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 0de85b64-f7e1-4d36-a0ba-ca0094cffc25
 key: AIB-175n
 title: "Issue #22: 13 Dec 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-12-14
 created_at: 2026-12-13T18:30:17.436Z
-updated_at: 2026-12-14T10:35:11.774Z
+updated_at: 2026-12-14T10:35:47.156Z
 ---
 
 Weekly aiBytes_ Issue #22.
@@ -36,7 +36,7 @@ Checklist copied from Issue #21 (AIB-169y).
 - [x] Create the Substack draft <!-- longclaw:item=ck_f83e93fc -->
 - [x] Send the newsletter <!-- longclaw:item=ck_734ca45a -->
 - [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_549706f1 -->
-- [ ] Commit the issue output and open a PR against main <!-- longclaw:item=ck_1fb8ee32 -->
+- [x] Commit the issue output and open a PR against main <!-- longclaw:item=ck_1fb8ee32 -->
 
 ## Activity
 
@@ -238,4 +238,25 @@ changes:
 ### Claude Code updated this ticket
 
 Sent by the publisher: https://newsletter.aibytes.io/publish/posts/detail/229251968
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_593b6ff9
+kind: update
+occurred_at: 2026-12-14T10:35:47.156Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_1fb8ee32.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Issue PR opened: https://github.com/sachinjain024/aibytes/pull/103 (content, data, thumbnails, content/weekly; publish_gists .env fix and one-line greeting as separate tooling commits). Merge it to put aibytes.io/weekly/issue-22 and the Nvidia 10-Q / Kilo Desktop gist pages live. Ticket closed at the publisher's request; the AI Learning Backlog item was not done and stays unticked.
 <!-- /longclaw:event -->
