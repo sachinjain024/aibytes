@@ -137,7 +137,7 @@ class TestConvert(unittest.TestCase):
         self.assertNotIn("0x0", self.body)
 
     def test_table_of_contents_follows_the_intro(self):
-        self.assertTrue(self.body.startswith("<p>Hello, AI enthusiasts 👋</p>"))
+        self.assertTrue(self.body.startswith("<p>Hello, and welcome back to your weekly dose of aiBytes_.</p>"))
         toc = re.search(r"<p><b>In this issue</b></p><ul>\n(.*?)\n</ul>", self.body, re.S).group(1)
         self.assertEqual(toc.splitlines()[:3], ["<li>AI News - 2 stories</li>",
                                                  "<li>Official announcements - Lab · Otherlab</li>",
@@ -313,7 +313,7 @@ class TestScript(unittest.TestCase):
             issue.write_text(issue_html(shortlisted_snapshot()), encoding="utf-8")
             run = subprocess.run([sys.executable, str(SCRIPT), "--issue", str(issue), "--body-only"],
                                  capture_output=True, text=True, check=True)
-            self.assertTrue(run.stdout.startswith("<p>Hello, AI enthusiasts 👋</p>"))
+            self.assertTrue(run.stdout.startswith("<p>Hello, and welcome back to your weekly dose of aiBytes_.</p>"))
             self.assertEqual([p.name for p in pathlib.Path(tmp).iterdir()], ["aiBytes-issue-17.html"])
 
 
