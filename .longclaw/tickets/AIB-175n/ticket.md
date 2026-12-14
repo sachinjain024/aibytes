@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-14
 created_at: 2026-12-13T18:30:17.436Z
-updated_at: 2026-12-14T03:10:06.283Z
+updated_at: 2026-12-14T03:27:00.803Z
 ---
 
 Weekly aiBytes_ Issue #22.
@@ -27,7 +27,7 @@ Checklist copied from Issue #21 (AIB-169y).
 - [x] Fetch weekly sources (ProductHunt, HackerNews, TechCrunch, GitHub) <!-- longclaw:item=ck_5de49e2f -->
 - [x] Shortlist X posts for Viral on X <!-- longclaw:item=ck_8d10515b -->
 - [x] Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_c2a798bc -->
-- [ ] Publish the weekly gists to main <!-- longclaw:item=ck_abd2fb3b -->
+- [x] Publish the weekly gists to main <!-- longclaw:item=ck_abd2fb3b -->
 - [ ] Generate Weekly Content <!-- longclaw:item=ck_31730230 -->
 - [ ] Update the Content <!-- longclaw:item=ck_fb36867e -->
 - [ ] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
@@ -124,4 +124,22 @@ changes:
 ### Claude Code updated this ticket
 
 X shortlist recorded from x_review.md: 5 Viral on X insights (@gdb 🎨, @AndrewYNg 🧠, @genevieve__h 🍌, @akhileshutup 🧪, @muratcan 🗂️) and 5 Official Announcements (@OpenAI, @GoogleDeepMind, @claudeai, @ClaudeDevs, @Alibaba_Qwen). Warning noted: @claudeai and @ClaudeDevs are both Anthropic; kept per publisher's picks.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_dbfba22c
+kind: update
+occurred_at: 2026-12-14T03:27:00.803Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_abd2fb3b.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Gists published in PR #102 (https://github.com/sachinjain024/aibytes/pull/102): 12 new (Nvidia 10-Q, Kilo Desktop, 10 X previews), 20 reused from earlier gists (incl. OpenAI revenue). Nvidia and Kilo pages 404 until the issue PR adds content/weekly/issues/issue-22.json, as with Issue #21. Fixed publish_gists.py so new launches keep full gists (commit c7db6b0).
 <!-- /longclaw:event -->
