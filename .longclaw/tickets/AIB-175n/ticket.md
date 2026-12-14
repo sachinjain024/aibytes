@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-14
 created_at: 2026-12-13T18:30:17.436Z
-updated_at: 2026-12-14T09:06:26.169Z
+updated_at: 2026-12-14T10:28:45.267Z
 ---
 
 Weekly aiBytes_ Issue #22.
@@ -33,7 +33,7 @@ Checklist copied from Issue #21 (AIB-169y).
 - [x] Finalize Title & Description <!-- longclaw:item=ck_5b238dbe -->
 - [x] Update Intro Content <!-- longclaw:item=ck_18c51ffa -->
 - [x] Generate Thumbnail <!-- longclaw:item=ck_4682c6e4 -->
-- [ ] Create the Substack draft <!-- longclaw:item=ck_f83e93fc -->
+- [x] Create the Substack draft <!-- longclaw:item=ck_f83e93fc -->
 - [ ] Send the newsletter <!-- longclaw:item=ck_734ca45a -->
 - [ ] Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_549706f1 -->
 - [ ] Commit the issue output and open a PR against main <!-- longclaw:item=ck_1fb8ee32 -->
@@ -202,4 +202,22 @@ changes:
 ### Claude Code updated this ticket
 
 Thumbnail: Antigravity (agy) variant, prepared to newsletter/issues/2026/week-51-Issue-22/thumbnails/issue-22-hero-agy.jpg (1456x819, 110KB); copied to ~/Downloads for upload. Original stays in .cache/thumbnails/issue-22/agy.png (main checkout), not committed.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5d198a49
+kind: update
+occurred_at: 2026-12-14T10:28:45.267Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_f83e93fc.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Substack draft: https://newsletter.aibytes.io/publish/post/229251968 (saved, unpublished, no email sent). Title and subtitle set; body pasted from the export: AI News 8, Official announcements 5, Viral on X 5, GitHub 5, Products 4, HN deep 5; pull quote as a pullquote block. Left for the publisher: hero thumbnail upload (~/Downloads/issue-22-hero-agy.jpg), subscribe button, merge the issue PR so aibytes.io/weekly/issue-22 is live, then send.
 <!-- /longclaw:event -->
