@@ -161,6 +161,28 @@ class TestPublish(unittest.TestCase):
         draft = run.ran("draft")[0]
         self.assertEqual(draft[draft.index("--data-root") + 1], str((self.repo / "newsletter" / "data").resolve()))
 
+    def test_draft_sees_this_checkouts_env(self):
+        # Without it, draft cannot read PH_API_KEY and new launches go brief.
+        (self.repo / ".env").write_text("PH_API_KEY=x\n")
+        seen = {}
+
+        class EnvRun(FakeRun):
+            def __call__(self, cmd, cwd=None):
+                if any("gists.py" in str(c) for c in cmd) and "draft" in cmd:
+                    env = pathlib.Path(cwd) / ".env"
+                    seen["target"] = env.resolve() if env.is_symlink() else None
+                return super().__call__(cmd, cwd)
+
+        run = EnvRun()
+        self.publish(run)
+        self.assertEqual(seen["target"], (self.repo / ".env").resolve())
+        self.assertEqual(run.ran("add", "--")[0][-1], "content/gists")
+
+    def test_no_env_is_fine(self):
+        run = FakeRun()
+        self.publish(run)
+        self.assertTrue(run.ran("draft"))
+
     def test_nothing_to_publish(self):
         run = FakeRun(gist_changes="")
         report = self.publish(run)
