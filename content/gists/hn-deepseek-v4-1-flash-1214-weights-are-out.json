@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-deepseek-v4-1-flash-1214-weights-are-out",
+  "kind": "hn",
+  "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "source_url": "https://news.ycombinator.com/item?id=50888693",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Open Source",
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "DeepSeek published MIT-licensed weights for V4.1-Flash-1214 on Hugging Face, claiming results on par with open models several times its size while still trailing the leading proprietary ones.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The checkpoint builds on V4.1-Flash and the October 1017 release, addressing limits found in both.",
+        "Parallel tool calling cuts round trips at a similar output length, shortening end-to-end tasks.",
+        "A Python reference encoder and a Jinja chat template ship with the weights, plus deepseek-recipe, Rust libraries with Python bindings for the prompt format.",
+        "An inference folder covers converting the weights and running the model locally."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Early readers find the reported scores against GPT 6.2 Sol and Claude Opus 5.5 impressive, though one notes Gemini Neon posted a similar Terminal-Bench number.",
+          "url": "https://news.ycombinator.com/item?id=50888844"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter points out the model is over 500B parameters, so hardly cheap to run despite the Flash name.",
+          "url": "https://news.ycombinator.com/item?id=50894092"
+        },
+        {
+          "stance": "theme",
+          "text": "People want quantized results, since Flash models are the ones run locally; a reply points to DeepSeek's own 8-bit weights.",
+          "url": "https://news.ycombinator.com/item?id=50890156"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters debate whether fewer tool round trips is a model gain or a harness concern; a reply says it is both.",
+          "url": "https://news.ycombinator.com/item?id=50889041"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "role": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://news.ycombinator.com/item?id=50888693"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-deepseek-v4-1-flash-1214-weights-are-out-2026-12-15",
+      "edition_date": "2026-12-15"
+    }
+  ],
+  "created_at": "2026-12-15T05:01:05Z",
+  "updated_at": "2026-12-15T05:01:05Z",
+  "stats": {
+    "points": 79,
+    "comments": 18,
+    "submitted_by": "bananaquant",
+    "posted_at": "2026-12-14T12:06:02Z"
+  },
+  "stats_as_of": "2026-12-15T04:57:41Z"
+}

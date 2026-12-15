@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-15",
+  "window": {
+    "after": "2026-12-14",
+    "before": "2026-12-16"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 13,
+  "poolCount": 54,
+  "stories": [
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "type": "story",
+      "points": 1983,
+      "num_comments": 856,
+      "author": "dares2573",
+      "created_at": "2026-12-14T12:40:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50889013",
+      "front_page": true
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "type": "story",
+      "points": 1217,
+      "num_comments": 1080,
+      "author": "amima",
+      "created_at": "2026-12-14T19:02:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50895017",
+      "front_page": true
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "type": "ask_hn",
+      "points": 598,
+      "num_comments": 682,
+      "author": "JacquesLRB",
+      "created_at": "2026-12-14T14:50:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50890747",
+      "front_page": false
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "type": "story",
+      "points": 572,
+      "num_comments": 790,
+      "author": "randycupertino",
+      "created_at": "2026-12-14T01:37:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50883914",
+      "front_page": false
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "type": "story",
+      "points": 470,
+      "num_comments": 232,
+      "author": "asdfologist",
+      "created_at": "2026-12-14T17:12:31Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50893169",
+      "front_page": true
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "type": "story",
+      "points": 317,
+      "num_comments": 146,
+      "author": "bigwheels",
+      "created_at": "2026-12-15T00:41:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50899404",
+      "front_page": true
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "type": "story",
+      "points": 171,
+      "num_comments": 64,
+      "author": "adamisnotroman",
+      "created_at": "2026-12-14T13:59:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50890044",
+      "front_page": false
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "type": "story",
+      "points": 125,
+      "num_comments": 136,
+      "author": "ilamont",
+      "created_at": "2026-12-14T18:25:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50894420",
+      "front_page": true
+    },
+    {
+      "title": "How AI is impacting Math 55 at Harvard",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "type": "story",
+      "points": 89,
+      "num_comments": 98,
+      "author": "jeffhwang",
+      "created_at": "2026-12-14T06:52:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50886353",
+      "front_page": false
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "type": "story",
+      "points": 79,
+      "num_comments": 18,
+      "author": "bananaquant",
+      "created_at": "2026-12-14T12:06:02Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50888693",
+      "front_page": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "tc-openais-skydive-offers-high-speed-voice",
+  "kind": "news",
+  "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+  "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "OpenAI",
+    "Agents",
+    "Voice / Speech",
+    "Launch"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
+  },
+  "depth": "full",
+  "lede": "Skydive, a new feature in the ChatGPT desktop app for Pro users, lets people control their computer by voice, combining OpenAI's computer-use and voice models at low latency.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "OpenAI says it runs 17x faster than its existing Voice offering, and its fastest mode can click 300 times a minute.",
+        "It is compute-heavy: the $100 plan covers about 5 hours a week, the $500 plan about 25.",
+        "A new two-stage safety system runs a probe on the model's internal activations and sends flagged actions to a second reasoning model.",
+        "The team says model, network and client all have to be fast, because one slow link drags the whole loop.",
+        "OpenAI highlights accessibility, showing an actor with muscular dystrophy editing video by voice."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Real-time agents leave no room for per-prompt safety checks; OpenAI's activation probe with a fast second-stage review is one concrete design for guarding low-latency computer use."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-openais-skydive-offers-high-speed-voice-2026-12-15",
+      "edition_date": "2026-12-15"
+    }
+  ],
+  "created_at": "2026-12-15T05:01:05Z",
+  "updated_at": "2026-12-15T05:01:05Z"
+}

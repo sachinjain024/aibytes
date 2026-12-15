@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:57:41Z",
+  "counts": {
+    "launches": 5,
+    "repos": 6,
+    "news": 6,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-own-page-2-0-2026-12-15",
+      "title": "own.page 2.0",
+      "summary": "Builds a bento-style link-in-bio page from one pasted social or site link, with widgets, traffic stats, email capture, custom domains, and edits via Claude or ChatGPT.",
+      "url": "https://www.producthunt.com/products/own-page",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/own-page",
+      "category": "launches",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 387,
+        "comments": 95
+      },
+      "published_at": "2026-12-14T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-own-page-2-0"
+    },
+    {
+      "id": "ph-pixverse-v7-2026-12-15",
+      "title": "PixVerse V7",
+      "summary": "AI video model that generates cinematic clips with native audio and precise creative controls, pitched on faster and cheaper production.",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pixverse",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Video",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 333,
+        "comments": 51
+      },
+      "published_at": "2026-12-14T08:01:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "ph-pixverse-v7"
+    },
+    {
+      "id": "ph-dfirst-2026-12-15",
+      "title": "DFIRST",
+      "summary": "Shared visual board where Firsty, a Claude Code-based agent on its own cloud machine, turns a website and one prompt into ads, banners, landing pages and short films using 60+ models.",
+      "url": "https://www.producthunt.com/products/dfirst",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/dfirst",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Claude Code",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/7bc103c9-d4ca-4cec-9dfe-c8c2239ac368.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 266,
+        "comments": 55
+      },
+      "published_at": "2026-12-14T08:01:00Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "ph-dfirst"
+    },
+    {
+      "id": "ph-monid-free-social-api-2026-12-15",
+      "title": "Monid: Free Social API",
+      "summary": "Pay-per-call tool marketplace for AI agents, now with free Reddit, TikTok and YouTube reads - posts, comments, profiles and transcripts - behind one Monid key, no platform keys.",
+      "url": "https://www.producthunt.com/products/monid",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/monid",
+      "category": "launches",
+      "tags": [
+        "API",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/0c2727aa-84c0-4edb-a0ef-670f31d2e58a.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 228,
+        "comments": 35
+      },
+      "published_at": "2026-12-14T08:01:00Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "ph-monid-free-social-api"
+    },
+    {
+      "id": "ph-jason-ai-2-0-2026-12-15",
+      "title": "Jason AI 2.0",
+      "summary": "Open-source harness that adds nine GTM specialist roles to Claude Code or Codex for prospect research and email/LinkedIn outreach, with per-message approval and local campaign memory.",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/reply-io",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/a422f0eb-bc3c-4e09-81ed-4fe46e0544bd.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 223,
+        "comments": 62
+      },
+      "published_at": "2026-12-14T08:01:00Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "ph-jason-ai-2-0"
+    },
+    {
+      "id": "gh-context-mode-2026-12-15",
+      "title": "mksglu/context-mode",
+      "summary": "Local plugin that sandboxes coding-agent tool output and indexes it in SQLite FTS5 so the agent searches it instead of loading it, for Claude Code, Codex, Gemini CLI and more.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mksglu.png?size=80"
+      },
+      "signals": {
+        "stars": 40507,
+        "stars_gained": 1527,
+        "forks": 2679
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-context-mode"
+    },
+    {
+      "id": "gh-hyperframes-2026-12-15",
+      "title": "heygen-com/hyperframes",
+      "summary": "HeyGen's video editor where clips are written as HTML and rendered to MP4, driven by Claude Code, Codex or its free Studio app to edit footage or remake videos.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "github",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/heygen-com.png?size=80"
+      },
+      "signals": {
+        "stars": 104824,
+        "stars_gained": 1514,
+        "forks": 9964
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 6,
+      "gist": "gh-hyperframes"
+    },
+    {
+      "id": "gh-shannon-2026-12-15",
+      "title": "KeygraphHQ/shannon",
+      "summary": "Autonomous pentesting agent that reads a web app's or API's source code, maps attack vectors, then runs real exploits to confirm each vulnerability before it ships.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KeygraphHQ.png?size=80"
+      },
+      "signals": {
+        "stars": 54184,
+        "stars_gained": 673,
+        "forks": 6640
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-shannon"
+    },
+    {
+      "id": "gh-free-claude-code-2026-12-15",
+      "title": "Alishahryar1/free-claude-code",
+      "summary": "Python tool for running Claude Code, Codex, OpenCode and other agent harnesses on free model tokens from the terminal, IDE, phone or browser, with voice support.",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "github",
+      "source_url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Alishahryar1.png?size=80"
+      },
+      "signals": {
+        "stars": 80144,
+        "stars_gained": 496,
+        "forks": 12463
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-free-claude-code"
+    },
+    {
+      "id": "gh-skills-2026-12-15",
+      "title": "openai/skills",
+      "summary": "OpenAI's official catalog of reusable skills for the Codex coding agent.",
+      "url": "https://github.com/openai/skills",
+      "source": "github",
+      "source_url": "https://github.com/openai/skills",
+      "category": "repos",
+      "tags": [
+        "OpenAI",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/openai.png?size=80"
+      },
+      "signals": {
+        "stars": 29963,
+        "stars_gained": 95,
+        "forks": 2236
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 20,
+      "gist": "gh-skills-2"
+    },
+    {
+      "id": "gh-openai-cookbook-2026-12-15",
+      "title": "openai/openai-cookbook",
+      "summary": "OpenAI's Jupyter notebooks of worked examples and guides for building on the OpenAI API.",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "github",
+      "source_url": "https://github.com/openai/openai-cookbook",
+      "category": "repos",
+      "tags": [
+        "Tutorial",
+        "API",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/openai.png?size=80"
+      },
+      "signals": {
+        "stars": 78212,
+        "stars_gained": 61,
+        "forks": 13260
+      },
+      "meta": {
+        "language": "Jupyter Notebook"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-openai-cookbook"
+    },
+    {
+      "id": "tc-oracle-thumbs-its-nose-at-ai-bears-says-its-2026-12-15",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "summary": "Oracle says its AI infrastructure spend is covered through 2030, though its remaining performance obligations still show capex running well ahead of revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-15T00:46:47Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-oracle-thumbs-its-nose-at-ai-bears-says-its"
+    },
+    {
+      "id": "tc-perplexity-raises-at-35b-valuation-with-2026-12-15",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "The round values the AI search company at $35B and follows a pivot toward enterprise AI that TechCrunch says is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-14T20:41:52Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-perplexity-raises-at-35b-valuation-with"
+    },
+    {
+      "id": "tc-openais-skydive-offers-high-speed-voice-2026-12-15",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Lets users operate their computer by speaking directly to OpenAI's models, a voice-first take on agentic computer use.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "Agents",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-14T19:38:11Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "tc-openais-skydive-offers-high-speed-voice"
+    },
+    {
+      "id": "tc-apple-says-siri-recap-and-live-rewind-wont-ship-2026-12-15",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple is holding back its Audio Intelligence features for more refinement while rolling out other new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "category": "news",
+      "tags": [
+        "Apple",
+        "Voice / Speech"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-14T19:32:28Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-apple-says-siri-recap-and-live-rewind-wont-ship"
+    },
+    {
+      "id": "tc-kara-raises-8-2m-to-cool-ai-chips-with-lab-2026-12-15",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "An early round for a startup attacking chip cooling, which TechCrunch calls one of AI hardware's most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
+      },
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-14T17:00:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "tc-kara-raises-8-2m-to-cool-ai-chips-with-lab"
+    },
+    {
+      "id": "tc-googles-new-gemini-agent-takes-on-muse-and-2026-12-15",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google's new Gemini agent rolls out first to users in the U.S., Canada, Australia and South Korea, aimed at rival agents Muse and Instinct.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-14T17:00:00Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "tc-googles-new-gemini-agent-takes-on-muse-and"
+    },
+    {
+      "id": "hn-deepseek-v4-1-flash-1214-2026-12-15",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "DeepSeek's API changelog entry for the v4.1 Flash 1214 release; its open weights are on Hugging Face and it is already listed on OpenRouter.",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50889013",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1983,
+        "comments": 856
+      },
+      "meta": {
+        "author": "dares2573"
+      },
+      "published_at": "2026-12-14T12:40:17Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-deepseek-v4-1-flash-1214"
+    },
+    {
+      "id": "hn-skydive-2026-12-15",
+      "title": "Skydive",
+      "summary": "OpenAI's announcement post for Skydive, which lets users control their computer by speaking directly to OpenAI's models.",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50895017",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Agents",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1217,
+        "comments": 1080
+      },
+      "meta": {
+        "author": "amima"
+      },
+      "published_at": "2026-12-14T19:02:44Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 5,
+      "gist": "hn-skydive"
+    },
+    {
+      "id": "hn-ask-hn-how-do-you-deal-with-ai-anxiety-2026-12-15",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "summary": "Ask HN thread collecting how readers cope with anxiety about AI.",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50890747",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 598,
+        "comments": 682
+      },
+      "meta": {
+        "author": "JacquesLRB"
+      },
+      "published_at": "2026-12-14T14:50:12Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "hn-ask-hn-how-do-you-deal-with-ai-anxiety"
+    },
+    {
+      "id": "hn-young-viewers-are-losing-interest-in-ai-made-2026-12-15",
+      "title": "Young viewers are losing interest in AI-made content",
+      "summary": "Kidscreen industry report on younger audiences rapidly losing interest in AI-generated video and content.",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50883914",
+      "category": "hn",
+      "tags": [
+        "Video"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 572,
+        "comments": 790
+      },
+      "meta": {
+        "author": "randycupertino"
+      },
+      "published_at": "2026-12-14T01:37:28Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "hn-young-viewers-are-losing-interest-in-ai-made"
+    },
+    {
+      "id": "hn-gemini-agent-2026-12-15",
+      "title": "Gemini Agent",
+      "summary": "Google's product page for Gemini Agent, now available to users in the U.S., Canada, Australia and South Korea.",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50893169",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 470,
+        "comments": 232
+      },
+      "meta": {
+        "author": "asdfologist"
+      },
+      "published_at": "2026-12-14T17:12:31Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 13,
+      "gist": "hn-gemini-agent"
+    },
+    {
+      "id": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and-2026-12-15",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "Simon Willison's hands-on post testing OpenAI's GPT-6.3 Astra on video generation and 3D modeling tasks.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50899404",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Multimodal",
+        "Video"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 317,
+        "comments": 146
+      },
+      "meta": {
+        "author": "bigwheels"
+      },
+      "published_at": "2026-12-15T00:41:50Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 16,
+      "gist": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and"
+    },
+    {
+      "id": "hn-deepseek-v4-1-flash-1214-after-an-hour-of-use-2026-12-15",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "summary": "First-hour impressions of DeepSeek v4.1 Flash 1214, linked to its OpenRouter listing where the model is available via API.",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50890044",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Eval"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 171,
+        "comments": 64
+      },
+      "meta": {
+        "author": "adamisnotroman"
+      },
+      "published_at": "2026-12-14T13:59:18Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "hn-deepseek-v4-1-flash-1214-after-an-hour-of-use"
+    },
+    {
+      "id": "hn-wait-till-ai-turns-its-attention-to-papers-in-2026-12-15",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "summary": "Paul Graham post on X predicting that AI scrutiny of humanities and social science papers is coming next.",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50894420",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 125,
+        "comments": 136
+      },
+      "meta": {
+        "author": "ilamont"
+      },
+      "published_at": "2026-12-14T18:25:33Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 22,
+      "gist": "hn-wait-till-ai-turns-its-attention-to-papers-in"
+    },
+    {
+      "id": "hn-how-ai-is-impacting-math-55-at-harvard-2026-12-15",
+      "title": "How AI is impacting Math 55 at Harvard",
+      "summary": "Wall Street Journal report on AI's effect on Harvard's Math 55 course.",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50886353",
+      "category": "hn",
+      "tags": [
+        "Reasoning"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 89,
+        "comments": 98
+      },
+      "meta": {
+        "author": "jeffhwang"
+      },
+      "published_at": "2026-12-14T06:52:28Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "hn-how-ai-is-impacting-math-55-at-harvard"
+    },
+    {
+      "id": "hn-deepseek-v4-1-flash-1214-weights-are-out-2026-12-15",
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "summary": "Hugging Face repo for DeepSeek's v4.1 Flash 1214 open weights, the same model that also landed on DeepSeek's API and OpenRouter.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50888693",
+      "category": "hn",
+      "tags": [
+        "Open Source",
+        "Model Release",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 79,
+        "comments": 18
+      },
+      "meta": {
+        "author": "bananaquant"
+      },
+      "published_at": "2026-12-14T12:06:02Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "hn-deepseek-v4-1-flash-1214-weights-are-out"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gemini-agent",
+  "kind": "hn",
+  "title": "Gemini Agent",
+  "url": "https://gemini.google/overview/agent/",
+  "source_url": "https://news.ycombinator.com/item?id=50893169",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Google",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google's product page introduces the new Gemini agent: one continuous conversation that runs tasks in the background across Gmail, Calendar and Drive, free for adults in four countries.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A morning brief draws on Gmail and Calendar, and Gemini flags conflicts, unpaid bills or urgent mail during the day.",
+        "Users can hand off several tasks at once, watch them progress and step in at any point.",
+        "Gemini asks for confirmation before it sends messages, edits the calendar, books or pays.",
+        "It is for personal accounts aged 18+ in the U.S., Canada, Australia and South Korea; business calls work in three of them, Google Pay checkout in the U.S."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters are tired of Google rebranding products every few months, and some say it keeps them from adopting its tools or APIs.",
+          "url": "https://news.ycombinator.com/item?id=50895114"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some doubt any AI company can be trusted to act in their name; a reply says having young kids changed that calculation.",
+          "url": "https://news.ycombinator.com/item?id=50897804"
+        },
+        {
+          "stance": "theme",
+          "text": "A recurring fear is that one agent misstep could get the whole Google account locked with no appeal.",
+          "url": "https://news.ycombinator.com/item?id=50894638"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One early user finds it surprisingly good at surfacing things they care about, like a delayed delivery or a new local shop.",
+          "url": "https://news.ycombinator.com/item?id=50894152"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "New Gemini agent — Proactive AI chat assistant",
+      "url": "https://gemini.google/overview/agent/"
+    },
+    {
+      "role": "discussion",
+      "title": "Gemini Agent",
+      "url": "https://news.ycombinator.com/item?id=50893169"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gemini-agent-2026-12-15",
+      "edition_date": "2026-12-15"
+    }
+  ],
+  "created_at": "2026-12-15T05:01:05Z",
+  "updated_at": "2026-12-15T05:01:05Z",
+  "stats": {
+    "points": 470,
+    "comments": 232,
+    "submitted_by": "asdfologist",
+    "posted_at": "2026-12-14T17:12:31Z"
+  },
+  "stats_as_of": "2026-12-15T04:57:41Z",
+  "front_page": true
+}

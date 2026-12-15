@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-deepseek-v4-1-flash-1214",
+  "kind": "hn",
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "source_url": "https://news.ycombinator.com/item?id=50889013",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "DeepSeek's API changelog announces V4.1-Flash-1214, trained on both Nvidia GPUs and Ascend 950DT chips, now serving the deepseek-flash model name at unchanged prices.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Reported scores include 61.1 on Terminal Bench 4.1, 13.1 on SWE-sweep and 83.3 on an offline OSWorld V2.1 subset.",
+        "Parallel tool calls cut time spent waiting on tools, shortening end-to-end tasks at a similar output length.",
+        "The release focuses on long-running computer use, callable from DeepSeek Harness, Codex, Claude Code and OpenCode.",
+        "Coding-agent scores were measured inside the Claude Code harness."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many report switching on cost; one says it matched Astra 6.3 on a code analysis task at twice the speed and a fraction of the price.",
+          "url": "https://news.ycombinator.com/item?id=50889518"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A medicinal chemist found it level with Gemini-4-Neon on data extraction, while a reply calls it mainly a coding model that trails frontier models elsewhere.",
+          "url": "https://news.ycombinator.com/item?id=50896933"
+        },
+        {
+          "stance": "disputed",
+          "text": "One commenter argues benchmarks undervalue flash models by ignoring cost and speed; a reply says what counts is whether they move the Pareto frontier.",
+          "url": "https://news.ycombinator.com/item?id=50893886"
+        },
+        {
+          "stance": "theme",
+          "text": "A vision benchmark maintainer saw F1 climb from 0.43 to 0.61 over the October Flash release.",
+          "url": "https://news.ycombinator.com/item?id=50890327"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "更新日志 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "role": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://news.ycombinator.com/item?id=50889013"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-deepseek-v4-1-flash-1214-2026-12-15",
+      "edition_date": "2026-12-15"
+    }
+  ],
+  "created_at": "2026-12-15T05:01:05Z",
+  "updated_at": "2026-12-15T05:01:05Z",
+  "stats": {
+    "points": 1983,
+    "comments": 856,
+    "submitted_by": "dares2573",
+    "posted_at": "2026-12-14T12:40:17Z"
+  },
+  "stats_as_of": "2026-12-15T04:57:41Z",
+  "front_page": true
+}

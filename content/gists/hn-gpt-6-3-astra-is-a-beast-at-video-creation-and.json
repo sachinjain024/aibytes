@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and",
+  "kind": "hn",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "source_url": "https://news.ycombinator.com/item?id=50899404",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "OpenAI",
+    "Multimodal",
+    "Video"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Simon Willison tests OpenAI's GPT-6.3 Astra and finds its standout skill is 2D and 3D animation, produced with code and static images rather than a video model.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Asked for a deliberately sloppy video, Astra generated six reference images and wrote a custom C++ animation engine for the 30-second clip.",
+        "Flite handled narration, FluidSynth the score and a Node script the captions, alongside 1,635 lines of C++.",
+        "A pelican cameo came from ChatGPT's memory feature quietly injecting personal context, which Willison dislikes.",
+        "In Codex it overhauled his Battle Drones RTS; a Blender kakapo had fine feathers but a face that moved apart from the body.",
+        "Ultra mode stays inside his $200 plan because 6.3 gets 3x the usage allowance of 6.2."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several builders say Astra now leads for 3D work; one finds it beats Claude Opus 5.5 on industrial models for far less of the monthly allowance.",
+          "url": "https://news.ycombinator.com/item?id=50899945"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A weekend animator says modeling is strong but body animation is weak, and without critics in the loop the model aims low.",
+          "url": "https://news.ycombinator.com/item?id=50899863"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters note that cheap code now gets used for everything, even a throwaway animation engine.",
+          "url": "https://news.ycombinator.com/item?id=50899537"
+        },
+        {
+          "stance": "disputed",
+          "text": "One compares it to digital cameras and predicts creative work stops paying; a reply notes professional photographers still exist.",
+          "url": "https://news.ycombinator.com/item?id=50900008"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "role": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://news.ycombinator.com/item?id=50899404"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and-2026-12-15",
+      "edition_date": "2026-12-15"
+    }
+  ],
+  "created_at": "2026-12-15T05:01:05Z",
+  "updated_at": "2026-12-15T05:01:05Z",
+  "stats": {
+    "points": 317,
+    "comments": 146,
+    "submitted_by": "bigwheels",
+    "posted_at": "2026-12-15T00:41:50Z"
+  },
+  "stats_as_of": "2026-12-15T04:57:41Z",
+  "front_page": true
+}
