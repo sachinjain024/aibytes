@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-scispace-api",
+  "kind": "launch",
+  "title": "SciSpace API",
+  "url": "https://www.producthunt.com/products/typeset",
+  "source_url": "https://www.producthunt.com/products/typeset",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "API",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/69943cbb-02f8-4837-b9dd-5e2b15165071.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "SciSpace has put its research agent behind an API, so an app can send one request that searches, reads, extracts and cites across papers, trials, patents and scientific databases.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The Search API takes a plain-language question and returns ranked papers with metadata from SciSpace's 300M+ index plus Google Scholar, PubMed and arXiv.",
+        "The Task API plans and runs a research task end to end, choosing its own sources and tools.",
+        "Supported tasks include literature reviews with citation checks, PRISMA systematic reviews screening up to 3,000 papers, and extraction tables filled from full text.",
+        "Outputs include cited reports in Markdown, Word or LaTeX with BibTeX, plus decks, posters and illustrations.",
+        "The team has published 16 example apps, among them a citation verifier, a claim checker and a prior-art search."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Pharma, biotech and healthcare firms, scientific publishers, universities, and product or consulting teams building evidence reviews and research features, per the launch comment."
+    },
+    {
+      "key": "pricing",
+      "text": "New users get $5 in free credits to try it."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "SciSpace API on Product Hunt",
+      "url": "https://www.producthunt.com/products/typeset"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-scispace-api-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "upvotes": 208,
+    "comments": 56
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z"
+}

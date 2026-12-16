@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-brazil-s-nubank-will-provide-an-mcp-server-for",
+  "kind": "hn",
+  "title": "Brazil's Nubank will provide an MCP server for AI agents",
+  "url": "https://nu-mcp.nubank.com.br/?lang=en",
+  "source_url": "https://news.ycombinator.com/item?id=50899739",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "MCP",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Nubank is preparing an MCP server that lets customers connect ChatGPT, Claude, Grok Bot or other MCP clients to their accounts to check balances and start payments, each approved in the bank's app.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Once the customer authorizes the link in the Nubank app, a connected assistant can read balance, transaction and card data.",
+        "Payments are limited for now to Pix purchases at online stores: no transfers to people, card payments or loans.",
+        "Customers set per-payment and daily caps, and every payment still needs confirmation with their password.",
+        "It is free and coming soon to individual customers in Brazil through a waitlist; Claude Code users add it with one claude mcp add command."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters want their own bank to offer this, treating MCP as a customer API by another name; Up in Australia and LHV in Estonia are cited as already doing it.",
+          "url": "https://news.ycombinator.com/item?id=50901778"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others warn of fraud and hallucinated payments at machine speed; a reply argues fintech MCPs should start read-only and asks who is liable when a user approves an agent's mistake.",
+          "url": "https://news.ycombinator.com/item?id=50903886"
+        },
+        {
+          "stance": "theme",
+          "text": "One builder says they dropped a Qonto MCP integration because even showing a balance can be regulated under PSD2 in Europe.",
+          "url": "https://news.ycombinator.com/item?id=50904392"
+        },
+        {
+          "stance": "theme",
+          "text": "A Brazilian user credits Nubank's frictionless app for its popularity but doubts they would use the MCP directly.",
+          "url": "https://news.ycombinator.com/item?id=50905566"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Nubank para IAs",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en"
+    },
+    {
+      "role": "discussion",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://news.ycombinator.com/item?id=50899739"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-brazil-s-nubank-will-provide-an-mcp-server-for-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "points": 126,
+    "comments": 61,
+    "submitted_by": "vilasa",
+    "posted_at": "2026-12-15T01:24:02Z"
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z"
+}

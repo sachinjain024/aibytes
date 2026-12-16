@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "ph-krisp-voice-isolation-api",
+  "kind": "launch",
+  "title": "Krisp Voice Isolation API",
+  "url": "https://www.producthunt.com/products/krisp",
+  "source_url": "https://www.producthunt.com/products/krisp",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "API",
+    "Voice / Speech",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/fd614514-5dc6-4c5a-82be-1eb069efbcd0.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Krisp has opened its voice isolation model as a standalone API that strips background speakers and noise from audio before it reaches a voice agent's speech-to-text step.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The model keeps only the primary speaker, which Krisp says yields cleaner transcripts and more reliable turn detection.",
+        "The same technology was previously reachable only through Krisp's SDK or as a built-in option on Vapi, LiveKit and Pipecat.",
+        "Krisp's published benchmark of 265 real recordings across 14 speech-to-text setups puts its VI 2.5 model at 5.82% word error rate, against 10.00% for the next model and 23.12% for raw audio.",
+        "The recordings and Krisp's outputs are on Hugging Face for non-commercial use, so the numbers can be checked."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers building voice AI agents on any stack whose transcripts and turn-taking break down when other voices are audible behind the caller."
+    },
+    {
+      "key": "pricing",
+      "text": "Every new account starts with $30 of free credit, which the team says covers roughly 166 hours of audio."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Krisp Voice Isolation API on Product Hunt",
+      "url": "https://www.producthunt.com/products/krisp"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-krisp-voice-isolation-api-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "upvotes": 271,
+    "comments": 30
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z"
+}

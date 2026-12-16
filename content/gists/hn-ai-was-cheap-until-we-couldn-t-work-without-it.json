@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-ai-was-cheap-until-we-couldn-t-work-without-it",
+  "kind": "hn",
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "source_url": "https://news.ycombinator.com/item?id=50911359",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Pricing"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A ThePricer essay argues AI subscriptions are drifting toward usage meters with no published capacity, so customers who now depend on the tools cannot tell how much work they are buying.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "By ThePricer's math from App Store prices, OpenAI's Skydive assistant can burn $18 to $20 of purchased credits a minute at its fastest setting.",
+        "OpenAI now pools advanced ChatGPT and Codex usage into one allowance, so a morning of coding can eat into afternoon research.",
+        "An Anthropic study found 31% of researchers given two free months of Claude Max later paid, against 14% of a control group.",
+        "None of the four services examined publishes a fixed weekly token budget for its advanced tier, unlike the message counts once listed.",
+        "The essay asks for a stated compute budget and visible per-task deductions."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Many expect competition and cheaper serving to push prices toward the cost of hardware and power; replies warn regulatory capture could leave only a handful of providers.",
+          "url": "https://news.ycombinator.com/item?id=50913726"
+        },
+        {
+          "stance": "theme",
+          "text": "Several readers found the piece hard to follow, and one says a detector flagged it as AI-written.",
+          "url": "https://news.ycombinator.com/item?id=50914263"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter backs the call for stated budgets but finds the existing usage meters in Claude and ChatGPT good enough.",
+          "url": "https://news.ycombinator.com/item?id=50912161"
+        },
+        {
+          "stance": "theme",
+          "text": "A GPT Pro subscriber regrets losing unlimited chat but says newer models barely dent the quota even on ambitious projects.",
+          "url": "https://news.ycombinator.com/item?id=50912068"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI Was Cheap Until We Couldn't Work Without It",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+    },
+    {
+      "role": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://news.ycombinator.com/item?id=50911359"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-ai-was-cheap-until-we-couldn-t-work-without-it-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "points": 112,
+    "comments": 162,
+    "submitted_by": "syntheticheart",
+    "posted_at": "2026-12-15T21:57:34Z"
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z",
+  "front_page": true
+}

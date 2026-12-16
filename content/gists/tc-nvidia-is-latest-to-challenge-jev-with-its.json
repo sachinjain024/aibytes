@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-nvidia-is-latest-to-challenge-jev-with-its",
+  "kind": "news",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Model Release",
+    "Open Source",
+    "Nvidia"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
+  },
+  "depth": "full",
+  "lede": "Nvidia released Nemotron 3.5 Decision, an 8-billion-parameter decision model with open weights that users can post-train, entering the category TypeSafe AI's Jev defined in September.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Decision models are fast, cheap stand-ins for LLMs on simple repeated choices such as scoring probabilities, and often sit inside agents.",
+        "By November, decision models, mostly Jev, made up a quarter of requests on Vercel's AI gateway.",
+        "Unlike Jev, Nvidia's model is downloadable from Hugging Face, can be fine-tuned on a customer's own data, and is tuned for Nvidia hardware.",
+        "Nvidia says it runs security checks before an agent acts and hands low-probability decisions to a larger model or a person.",
+        "It runs on Amazon, Google and Microsoft clouds and on OpenRouter, Baseten and Lambda; Nvidia names CrowdStrike, SAP and ServiceNow among users."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Developers routing agent steps through a decision model now have an open, fine-tunable option they can host themselves, rather than depending on a closed API such as Jev."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-nvidia-is-latest-to-challenge-jev-with-its-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z"
+}

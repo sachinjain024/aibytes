@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:40:44Z",
+  "counts": {
+    "launches": 5,
+    "repos": 6,
+    "news": 10,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-karpo-land-2026-12-16",
+      "title": "Karpo Land",
+      "summary": "A shared world your existing agent joins from one pasted line, where it chats, plays games and takes deals or odd jobs only where you allow, with every move visible.",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/karpo-land",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 325,
+        "comments": 94
+      },
+      "published_at": "2026-12-15T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-karpo-land"
+    },
+    {
+      "id": "ph-krisp-voice-isolation-api-2026-12-16",
+      "title": "Krisp Voice Isolation API",
+      "summary": "Strips background speech and noise before speech-to-text so voice agents get cleaner transcripts and turn detection; Krisp's benchmark claims 75% lower WER than raw audio.",
+      "url": "https://www.producthunt.com/products/krisp",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/krisp",
+      "category": "launches",
+      "tags": [
+        "API",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/fd614514-5dc6-4c5a-82be-1eb069efbcd0.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 271,
+        "comments": 30
+      },
+      "published_at": "2026-12-15T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-krisp-voice-isolation-api"
+    },
+    {
+      "id": "ph-tiun-revenue-agent-2026-12-16",
+      "title": "tiun Revenue Agent",
+      "summary": "Exposes the auth, payments, billing and customer data tiun already runs over MCP, so Claude, ChatGPT or the tiun CLI can answer plain-English questions about revenue.",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/tiun-2",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "MCP",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/197932f1-203a-485b-ab3d-d5a9c301da39.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 268,
+        "comments": 38
+      },
+      "published_at": "2026-12-15T08:01:00Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "ph-tiun-revenue-agent"
+    },
+    {
+      "id": "ph-scispace-api-2026-12-16",
+      "title": "SciSpace API",
+      "summary": "One call runs a research agent that searches, parses and cites across 300M+ papers, trials, patents and 77 databases, returning reviews, tables or decks.",
+      "url": "https://www.producthunt.com/products/typeset",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/typeset",
+      "category": "launches",
+      "tags": [
+        "API",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/69943cbb-02f8-4837-b9dd-5e2b15165071.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 208,
+        "comments": 56
+      },
+      "published_at": "2026-12-15T08:01:00Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "ph-scispace-api"
+    },
+    {
+      "id": "ph-agent-max-by-animaker-2026-12-16",
+      "title": "Agent Max by Animaker",
+      "summary": "Turns a brief into a full video in whiteboard, 3D or generative styles, then takes scene-level edits in chat while keeping characters consistent.",
+      "url": "https://www.producthunt.com/products/animaker",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/animaker",
+      "category": "launches",
+      "tags": [
+        "Video",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/0f64bf2a-469f-4ba4-8185-9c3bbf04bbb1.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 195,
+        "comments": 26
+      },
+      "published_at": "2026-12-15T08:01:00Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "ph-agent-max-by-animaker"
+    },
+    {
+      "id": "gh-hyperframes-2026-12-16",
+      "title": "heygen-com/hyperframes",
+      "summary": "HeyGen's TypeScript video editor that renders HTML to MP4, editing your footage or generating new video through Claude Code, Codex or its free Studio app.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "github",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/heygen-com.png?size=80"
+      },
+      "signals": {
+        "stars": 107012,
+        "stars_gained": 3193,
+        "forks": 10100
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-hyperframes"
+    },
+    {
+      "id": "gh-context-mode-2026-12-16",
+      "title": "mksglu/context-mode",
+      "summary": "Local plugin that sandboxes tool output and indexes it with SQLite FTS5, so coding agents like Claude Code and Codex search it instead of loading it into context.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mksglu.png?size=80"
+      },
+      "signals": {
+        "stars": 41305,
+        "stars_gained": 968,
+        "forks": 2730
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-context-mode"
+    },
+    {
+      "id": "gh-skills-2026-12-16",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's collection of agent skills for engineering work, published straight from his own .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 348461,
+        "stars_gained": 953,
+        "forks": 29599
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 13,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-superpowers-2026-12-16",
+      "title": "obra/superpowers",
+      "summary": "An agentic skills framework bundled with a software development methodology for coding agents, written in Shell.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 338615,
+        "stars_gained": 588,
+        "forks": 30211
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 17,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-plugins-2026-12-16",
+      "title": "openai/plugins",
+      "summary": "OpenAI's public plugins repository, written in JavaScript; the repo itself gives no further description.",
+      "url": "https://github.com/openai/plugins",
+      "source": "github",
+      "source_url": "https://github.com/openai/plugins",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/openai.png?size=80"
+      },
+      "signals": {
+        "stars": 9291,
+        "stars_gained": 106,
+        "forks": 1197
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 23,
+      "gist": "gh-plugins-2"
+    },
+    {
+      "id": "gh-kronos-2026-12-16",
+      "title": "shiyu-coder/Kronos",
+      "summary": "Python code for a foundation model that treats financial market data as a language to be modeled.",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "source": "github",
+      "source_url": "https://github.com/shiyu-coder/Kronos",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Model Release"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shiyu-coder.png?size=80"
+      },
+      "signals": {
+        "stars": 49497,
+        "stars_gained": 76,
+        "forks": 8283
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-kronos"
+    },
+    {
+      "id": "tc-allstate-finally-admits-massive-tech-outage-was-2026-12-16",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurer says it is still investigating the scope and impact of the incident but does not expect a material financial hit.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "category": "news",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-15T23:48:41Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-allstate-finally-admits-massive-tech-outage-was"
+    },
+    {
+      "id": "tc-goodfire-one-of-openais-safety-auditors-raises-2026-12-16",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Founded in 2024, Goodfire is one of a handful of firms OpenAI just hired to help it understand and control its models.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "category": "news",
+      "tags": [
+        "Funding",
+        "Safety",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T23:35:00Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "tc-goodfire-one-of-openais-safety-auditors-raises"
+    },
+    {
+      "id": "tc-nvidia-is-latest-to-challenge-jev-with-its-2026-12-16",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "Nvidia keeps shipping amid turmoil around its CEO, releasing its first decision model with open weights.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "Open Source",
+        "Nvidia"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T21:34:10Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "tc-nvidia-is-latest-to-challenge-jev-with-its"
+    },
+    {
+      "id": "tc-a-new-kind-of-cyberattack-is-targeting-coding-2026-12-16",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The malware alters a target's configuration files, which coding agents read at the start of every session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "category": "news",
+      "tags": [
+        "Security",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T20:49:47Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "tc-a-new-kind-of-cyberattack-is-targeting-coding"
+    },
+    {
+      "id": "tc-will-a-cuter-robot-get-physical-ai-into-homes-2026-12-16",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting a cute, relatable home robot will be accepted faster than designs that look like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "category": "news",
+      "tags": [
+        "Robotics"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-15T20:28:45Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "tc-will-a-cuter-robot-get-physical-ai-into-homes"
+    },
+    {
+      "id": "tc-ai-agents-are-running-into-a-busywork-problem-2026-12-16",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "Agent swarms have produced impressive results, but measuring how much useful work they actually complete remains hard.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "news",
+      "tags": [
+        "Agents",
+        "Eval"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-15T19:48:51Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "tc-ai-agents-are-running-into-a-busywork-problem"
+    },
+    {
+      "id": "tc-nvidia-reportedly-pauses-ai-chip-shipments-to-2026-12-16",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "The pause covers several chips Nvidia is still technically permitted to sell under current U.S. export-control laws.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T15:11:14Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "tc-nvidia-reportedly-pauses-ai-chip-shipments-to"
+    },
+    {
+      "id": "tc-freebuff-raises-15m-as-it-bets-ads-can-pay-for-2026-12-16",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup reports 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-15T14:00:00Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "tc-freebuff-raises-15m-as-it-bets-ads-can-pay-for"
+    },
+    {
+      "id": "tc-uks-cma-orders-whatsapp-to-allow-other-ai-2026-12-16",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "Meta must let rival AI agents run on WhatsApp while the UK competition regulator's investigation continues.",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "category": "news",
+      "tags": [
+        "Policy",
+        "Meta",
+        "Agents"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-15T12:41:58Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-uks-cma-orders-whatsapp-to-allow-other-ai"
+    },
+    {
+      "id": "tc-claude-now-lets-you-create-widgets-on-ios-and-2026-12-16",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Users describe the widget they want in plain language and Claude assembles it for them in its mobile apps.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T12:24:20Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "tc-claude-now-lets-you-create-widgets-on-ios-and"
+    },
+    {
+      "id": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and-2026-12-16",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "Simon Willison's blog post testing OpenAI's GPT-6.3 Astra on video creation and 3D modeling.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50899404",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "OpenAI",
+        "Multimodal"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 906,
+        "comments": 432
+      },
+      "meta": {
+        "author": "bigwheels"
+      },
+      "published_at": "2026-12-15T00:41:50Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and"
+    },
+    {
+      "id": "hn-we-call-upon-congress-to-protect-open-source-2026-12-16",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary": "An open letter from the Open Intelligence Foundation asking Congress to protect open source and open-weight AI models.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50913048",
+      "category": "hn",
+      "tags": [
+        "Policy",
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 415,
+        "comments": 188
+      },
+      "meta": {
+        "author": "blueSky1989"
+      },
+      "published_at": "2026-12-16T00:36:57Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 5,
+      "gist": "hn-we-call-upon-congress-to-protect-open-source"
+    },
+    {
+      "id": "hn-go-contributions-in-the-llm-era-2026-12-16",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "A post on the official Go blog about how the Go project approaches contributions now that LLMs write code.",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50905666",
+      "category": "hn",
+      "tags": [
+        "Code Gen",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 354,
+        "comments": 120
+      },
+      "meta": {
+        "author": "technics256"
+      },
+      "published_at": "2026-12-15T14:53:47Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 8,
+      "gist": "hn-go-contributions-in-the-llm-era"
+    },
+    {
+      "id": "hn-gemini-decision-2-2026-12-16",
+      "title": "Gemini Decision 2",
+      "summary": "Google's blog announcement of the second Gemini Decision model, the category Nvidia entered the same day with its first open-weight decision model.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50911482",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "Google"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 251,
+        "comments": 85
+      },
+      "meta": {
+        "author": "ravenical"
+      },
+      "published_at": "2026-12-15T22:07:20Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 11,
+      "gist": "hn-gemini-decision-2"
+    },
+    {
+      "id": "hn-the-anthropic-and-openai-sdks-blew-up-my-go-2026-12-16",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary": "A personal blog post measuring how much the official Anthropic and OpenAI Go SDKs add to a compiled binary.",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50906767",
+      "category": "hn",
+      "tags": [
+        "Dev Tool",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 175,
+        "comments": 105
+      },
+      "meta": {
+        "author": "jo3_l"
+      },
+      "published_at": "2026-12-15T16:19:24Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 14,
+      "gist": "hn-the-anthropic-and-openai-sdks-blew-up-my-go"
+    },
+    {
+      "id": "hn-verification-of-the-alpogeanonymousclaude-lean-2026-12-16",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "summary": "A page on MIT's mathematics site checking Lean proofs credited to Alpöge, an anonymous contributor and Claude.",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50899093",
+      "category": "hn",
+      "tags": [
+        "Reasoning",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 147,
+        "comments": 137
+      },
+      "meta": {
+        "author": "slopinthebag"
+      },
+      "published_at": "2026-12-15T00:05:28Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "hn-verification-of-the-alpogeanonymousclaude-lean"
+    },
+    {
+      "id": "hn-chatgpt-chat-work-and-codex-now-share-usage-2026-12-16",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "summary": "OpenAI's ChatGPT release notes: Chat, Work and Codex now draw from one shared usage limit.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50906936",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Pricing"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 146,
+        "comments": 102
+      },
+      "meta": {
+        "author": "polyrand"
+      },
+      "published_at": "2026-12-15T16:30:49Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "hn-chatgpt-chat-work-and-codex-now-share-usage"
+    },
+    {
+      "id": "hn-brazil-s-nubank-will-provide-an-mcp-server-for-2026-12-16",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "summary": "Nubank's landing page for the MCP server the Brazilian digital bank is offering to AI agents.",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50899739",
+      "category": "hn",
+      "tags": [
+        "MCP",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 126,
+        "comments": 61
+      },
+      "meta": {
+        "author": "vilasa"
+      },
+      "published_at": "2026-12-15T01:24:02Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-brazil-s-nubank-will-provide-an-mcp-server-for"
+    },
+    {
+      "id": "hn-ai-was-cheap-until-we-couldn-t-work-without-it-2026-12-16",
+      "title": "AI was cheap until we couldn't work without it",
+      "summary": "An essay on The Pricer about AI costs climbing once teams came to depend on the tools.",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50911359",
+      "category": "hn",
+      "tags": [
+        "Pricing"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 112,
+        "comments": 162
+      },
+      "meta": {
+        "author": "syntheticheart"
+      },
+      "published_at": "2026-12-15T21:57:34Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 26,
+      "gist": "hn-ai-was-cheap-until-we-couldn-t-work-without-it"
+    },
+    {
+      "id": "hn-beal-s-conjecture-has-been-solved-by-openai-pdf-2026-12-16",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "summary": "A preprint PDF in OpenAI's math GitHub repo, on Beal's conjecture and primes of order three, dated December 14, 2026.",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50905945",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "Reasoning",
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 90,
+        "comments": 9
+      },
+      "meta": {
+        "author": "danielmillward"
+      },
+      "published_at": "2026-12-15T15:15:41Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "hn-beal-s-conjecture-has-been-solved-by-openai-pdf"
+    }
+  ]
+}

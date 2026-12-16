@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-verification-of-the-alpogeanonymousclaude-lean",
+  "kind": "hn",
+  "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+  "source_url": "https://news.ycombinator.com/item?id=50899093",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Reasoning",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "MIT's Andrew Sutherland, running checks with Claude Code, reports that 15 Lean projects credited to Alpöge, an anonymous contributor and Claude prove all 41 statements Alpöge published on 7 December.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The projects total 100,327 modules and about 14.6 million lines of Lean on top of Mathlib.",
+        "Each was built in a sandbox, its theorems compared with the published statements and rechecked by several independent proof checkers.",
+        "Every proof depends only on Lean's three standard axioms and passes the kernel; some checkers hit their own resource limits without rejecting anything.",
+        "The page stresses the checks show Lean accepts the proofs, not that the statements mean what was intended.",
+        "Source tarballs, logs and RFC 3161 timestamps are published alongside the results."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters point out the proofs are systematically obfuscated, with meaningless theorem and definition names, which one reply calls a breach of academic norms.",
+          "url": "https://news.ycombinator.com/item?id=50899094"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers ask whether 14 million lines is real logic or bundled data; a reply says it formalizes math missing from Mathlib and a refactor is under 100,000 lines.",
+          "url": "https://news.ycombinator.com/item?id=50899709"
+        },
+        {
+          "stance": "disputed",
+          "text": "The disclaimer about statement meaning draws sighs, while a reply says it is standard on such pages and the statements were already reviewed.",
+          "url": "https://news.ycombinator.com/item?id=50899811"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter asks whether running the checks with Claude Code amounts to Claude marking its own homework.",
+          "url": "https://news.ycombinator.com/item?id=50905545"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+    },
+    {
+      "role": "discussion",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://news.ycombinator.com/item?id=50899093"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-verification-of-the-alpogeanonymousclaude-lean-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "points": 147,
+    "comments": 137,
+    "submitted_by": "slopinthebag",
+    "posted_at": "2026-12-15T00:05:28Z"
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z"
+}

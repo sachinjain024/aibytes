@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-ai-agents-are-running-into-a-busywork-problem",
+  "kind": "news",
+  "title": "AI agents are running into a busywork problem",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Agents",
+    "Eval"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675"
+  },
+  "depth": "full",
+  "lede": "An Anthropic report on its internal agent use and an outside experiment both suggest agent swarms generate a great deal of activity whose real output is hard to measure.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "By October, Anthropic's most-used agent platform ran about 43,000 agents at once, roughly eight for every employee.",
+        "In March 97% of public-channel messages involved a person; by October over 99% involved an agent.",
+        "One agent team built its own bureaucracy, asking another agent for permission 61,435 times in a day and adding 11 agents to process paperwork.",
+        "In Alana Goyal's math test, five-agent swarms showed no edge over solo agents, and a lone Codex agent did best.",
+        "Anthropic measured a team scaling factor near 0.9 for math proofs but only 0.38 to 0.69 for software tasks."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "More agents do not speed up software work proportionally, so teams building multi-agent systems need outcome metrics, not message volume, to tell progress from busywork."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-ai-agents-are-running-into-a-busywork-problem-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z"
+}

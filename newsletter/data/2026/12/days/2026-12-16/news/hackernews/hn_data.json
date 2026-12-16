@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-16",
+  "window": {
+    "after": "2026-12-15",
+    "before": "2026-12-17"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 11,
+  "poolCount": 53,
+  "stories": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "type": "story",
+      "points": 906,
+      "num_comments": 432,
+      "author": "bigwheels",
+      "created_at": "2026-12-15T00:41:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50899404",
+      "front_page": false
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "type": "story",
+      "points": 415,
+      "num_comments": 188,
+      "author": "blueSky1989",
+      "created_at": "2026-12-16T00:36:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50913048",
+      "front_page": true
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "type": "story",
+      "points": 354,
+      "num_comments": 120,
+      "author": "technics256",
+      "created_at": "2026-12-15T14:53:47Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50905666",
+      "front_page": true
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "type": "story",
+      "points": 251,
+      "num_comments": 85,
+      "author": "ravenical",
+      "created_at": "2026-12-15T22:07:20Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50911482",
+      "front_page": true
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "type": "story",
+      "points": 175,
+      "num_comments": 105,
+      "author": "jo3_l",
+      "created_at": "2026-12-15T16:19:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50906767",
+      "front_page": true
+    },
+    {
+      "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "type": "story",
+      "points": 147,
+      "num_comments": 137,
+      "author": "slopinthebag",
+      "created_at": "2026-12-15T00:05:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50899093",
+      "front_page": false
+    },
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "type": "story",
+      "points": 146,
+      "num_comments": 102,
+      "author": "polyrand",
+      "created_at": "2026-12-15T16:30:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50906936",
+      "front_page": false
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "type": "story",
+      "points": 126,
+      "num_comments": 61,
+      "author": "vilasa",
+      "created_at": "2026-12-15T01:24:02Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50899739",
+      "front_page": false
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "type": "story",
+      "points": 112,
+      "num_comments": 162,
+      "author": "syntheticheart",
+      "created_at": "2026-12-15T21:57:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50911359",
+      "front_page": true
+    },
+    {
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "type": "story",
+      "points": 90,
+      "num_comments": 9,
+      "author": "danielmillward",
+      "created_at": "2026-12-15T15:15:41Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50905945",
+      "front_page": false
+    }
+  ]
+}

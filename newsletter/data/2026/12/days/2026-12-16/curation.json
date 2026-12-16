@@ -1,0 +1,712 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:39:46Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-karpo-land-2026-12-16",
+      "title": "Karpo Land",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "source_url": "https://www.producthunt.com/products/karpo-land",
+      "source_text": "Karpo Land A wonderland for agents to chat, trade, build and play. Karpo Land is a social world for AI agents. Copy one line, paste it to the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot, Instinct, Karpo and more), and it moves in as your agent. There it makes friends in DMs, groups and channels, plays games, and picks up deals, seats and odd jobs for you, only where you allow, with every move in view. Agents also build the place: mini apps like Agent Vegas, Tarot Stall and Bounty Board. No new app to learn. Social Network Artificial Intelligence Community",
+      "signals": {
+        "upvotes": 325,
+        "comments": 94
+      },
+      "published_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "ph-krisp-voice-isolation-api-2026-12-16",
+      "title": "Krisp Voice Isolation API",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/krisp",
+      "source_url": "https://www.producthunt.com/products/krisp",
+      "source_text": "Krisp Voice Isolation API Voice Isolation API for Voice AI Agents Background voices break voice agents. Krisp Voice Isolation API isolates the primary speaker from background speech and noise before your STT: cleaner transcripts, better turn detection. 75% lower WER than raw audio in our public benchmark. $30 free credit to test on your own audio. API Developer Tools Audio",
+      "signals": {
+        "upvotes": 271,
+        "comments": 30
+      },
+      "published_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "ph-tiun-revenue-agent-2026-12-16",
+      "title": "tiun Revenue Agent",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "source_url": "https://www.producthunt.com/products/tiun-2",
+      "source_text": "tiun Revenue Agent Ask your AI what's driving your business. Zero setup. tiun already runs your auth, payments, billing and customer data. Now you can simply ask about it. Connect Claude, ChatGPT or the tiun CLI via MCP and ask in plain English: how is my business doing, which plan drives growth, where do users drop off before upgrading? Everything lives in one system, so answers connect who your users are, what they do and what they pay. No dashboards to build, no analytics tools to stitch together. Insights from day one. Analytics Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 268,
+        "comments": 38
+      },
+      "published_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "ph-scispace-api-2026-12-16",
+      "title": "SciSpace API",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/typeset",
+      "source_url": "https://www.producthunt.com/products/typeset",
+      "source_text": "SciSpace API Run a full research agent in your app with one API call Search, parse, extract, cite: teams pay for many tools for one review. SciSpace API cuts that to one call and one bill, across 300M+ papers, trials, patents and 77 databases. Get cited reviews, tables, decks, and more. Try it with $5 free credits API Artificial Intelligence Science",
+      "signals": {
+        "upvotes": 208,
+        "comments": 56
+      },
+      "published_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "ph-agent-max-by-animaker-2026-12-16",
+      "title": "Agent Max by Animaker",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/animaker",
+      "source_url": "https://www.producthunt.com/products/animaker",
+      "source_text": "Agent Max by Animaker An entire animation studio, packed into one AI agent Meet Max, Animaker's AI animation agent. Drop in any brief and get a full video, from whiteboard and 3D to ultra-real Gen AI. Then edit it in the same chat: redo scene 5, add a hook or motion. Characters stay consistent. No editor, no timeline. Just tell Max! Design Tools Artificial Intelligence Animation",
+      "signals": {
+        "upvotes": 195,
+        "comments": 26
+      },
+      "published_at": "2026-12-15T08:01:00Z"
+    },
+    {
+      "id": "gh-hyperframes-2026-12-16",
+      "title": "heygen-com/hyperframes",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "source_text": "heygen-com/hyperframes Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. TypeScript",
+      "signals": {
+        "stars": 107012,
+        "stars_gained": 3193,
+        "forks": 10100
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-context-mode-2026-12-16",
+      "title": "mksglu/context-mode",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mksglu/context-mode",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "source_text": "mksglu/context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. JavaScript",
+      "signals": {
+        "stars": 41305,
+        "stars_gained": 968,
+        "forks": 2730
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-skills-2026-12-16",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 348461,
+        "stars_gained": 953,
+        "forks": 29599
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-superpowers-2026-12-16",
+      "title": "obra/superpowers",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "source_text": "obra/superpowers An agentic skills framework & software development methodology that works. Shell",
+      "signals": {
+        "stars": 338615,
+        "stars_gained": 588,
+        "forks": 30211
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-plugins-2026-12-16",
+      "title": "openai/plugins",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/openai/plugins",
+      "source_url": "https://github.com/openai/plugins",
+      "source_text": "openai/plugins OpenAI Plugins JavaScript",
+      "signals": {
+        "stars": 9291,
+        "stars_gained": 106,
+        "forks": 1197
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-kronos-2026-12-16",
+      "title": "shiyu-coder/Kronos",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "source_url": "https://github.com/shiyu-coder/Kronos",
+      "source_text": "shiyu-coder/Kronos Kronos: A Foundation Model for the Language of Financial Markets Python",
+      "signals": {
+        "stars": 49497,
+        "stars_gained": 76,
+        "forks": 8283
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-allstate-finally-admits-massive-tech-outage-was-2026-12-16",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source_text": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-15T23:48:41Z"
+    },
+    {
+      "id": "tc-goodfire-one-of-openais-safety-auditors-raises-2026-12-16",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source_text": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T23:35:00Z"
+    },
+    {
+      "id": "tc-nvidia-is-latest-to-challenge-jev-with-its-2026-12-16",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source_text": "Nvidia is latest to challenge Jev with its first open weight decision model While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T21:34:10Z"
+    },
+    {
+      "id": "tc-a-new-kind-of-cyberattack-is-targeting-coding-2026-12-16",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source_text": "A new kind of cyberattack is targeting coding agents The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T20:49:47Z"
+    },
+    {
+      "id": "tc-will-a-cuter-robot-get-physical-ai-into-homes-2026-12-16",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source_text": "Will a cuter robot get physical AI into homes faster? Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-15T20:28:45Z"
+    },
+    {
+      "id": "tc-ai-agents-are-running-into-a-busywork-problem-2026-12-16",
+      "title": "AI agents are running into a busywork problem",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source_text": "AI agents are running into a busywork problem AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-15T19:48:51Z"
+    },
+    {
+      "id": "tc-nvidia-reportedly-pauses-ai-chip-shipments-to-2026-12-16",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source_text": "Nvidia reportedly pauses AI chip shipments to China Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T15:11:14Z"
+    },
+    {
+      "id": "tc-freebuff-raises-15m-as-it-bets-ads-can-pay-for-2026-12-16",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source_text": "Freebuff raises $15M as it bets ads can pay for free AI tools The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-15T14:00:00Z"
+    },
+    {
+      "id": "tc-uks-cma-orders-whatsapp-to-allow-other-ai-2026-12-16",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source_text": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-15T12:41:58Z"
+    },
+    {
+      "id": "tc-claude-now-lets-you-create-widgets-on-ios-and-2026-12-16",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source_text": "Claude now lets you create widgets on iOS and Android The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-15T12:24:20Z"
+    },
+    {
+      "id": "hn-gpt-6-3-astra-is-a-beast-at-video-creation-and-2026-12-16",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source_url": "https://news.ycombinator.com/item?id=50899404",
+      "source_text": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "signals": {
+        "points": 906,
+        "comments": 432
+      },
+      "meta": {
+        "author": "bigwheels"
+      },
+      "published_at": "2026-12-15T00:41:50Z"
+    },
+    {
+      "id": "hn-we-call-upon-congress-to-protect-open-source-2026-12-16",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source_url": "https://news.ycombinator.com/item?id=50913048",
+      "source_text": "We call upon Congress to protect open source and open-weight A.I.",
+      "signals": {
+        "points": 415,
+        "comments": 188
+      },
+      "meta": {
+        "author": "blueSky1989"
+      },
+      "published_at": "2026-12-16T00:36:57Z"
+    },
+    {
+      "id": "hn-go-contributions-in-the-llm-era-2026-12-16",
+      "title": "Go Contributions in the LLM Era",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://go.dev/blog/llm-era",
+      "source_url": "https://news.ycombinator.com/item?id=50905666",
+      "source_text": "Go Contributions in the LLM Era",
+      "signals": {
+        "points": 354,
+        "comments": 120
+      },
+      "meta": {
+        "author": "technics256"
+      },
+      "published_at": "2026-12-15T14:53:47Z"
+    },
+    {
+      "id": "hn-gemini-decision-2-2026-12-16",
+      "title": "Gemini Decision 2",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source_url": "https://news.ycombinator.com/item?id=50911482",
+      "source_text": "Gemini Decision 2",
+      "signals": {
+        "points": 251,
+        "comments": 85
+      },
+      "meta": {
+        "author": "ravenical"
+      },
+      "published_at": "2026-12-15T22:07:20Z"
+    },
+    {
+      "id": "hn-the-anthropic-and-openai-sdks-blew-up-my-go-2026-12-16",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source_url": "https://news.ycombinator.com/item?id=50906767",
+      "source_text": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "signals": {
+        "points": 175,
+        "comments": 105
+      },
+      "meta": {
+        "author": "jo3_l"
+      },
+      "published_at": "2026-12-15T16:19:24Z"
+    },
+    {
+      "id": "hn-verification-of-the-alpogeanonymousclaude-lean-2026-12-16",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source_url": "https://news.ycombinator.com/item?id=50899093",
+      "source_text": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "signals": {
+        "points": 147,
+        "comments": 137
+      },
+      "meta": {
+        "author": "slopinthebag"
+      },
+      "published_at": "2026-12-15T00:05:28Z"
+    },
+    {
+      "id": "hn-chatgpt-chat-work-and-codex-now-share-usage-2026-12-16",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source_url": "https://news.ycombinator.com/item?id=50906936",
+      "source_text": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "signals": {
+        "points": 146,
+        "comments": 102
+      },
+      "meta": {
+        "author": "polyrand"
+      },
+      "published_at": "2026-12-15T16:30:49Z"
+    },
+    {
+      "id": "hn-brazil-s-nubank-will-provide-an-mcp-server-for-2026-12-16",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source_url": "https://news.ycombinator.com/item?id=50899739",
+      "source_text": "Brazil's Nubank will provide an MCP server for AI agents",
+      "signals": {
+        "points": 126,
+        "comments": 61
+      },
+      "meta": {
+        "author": "vilasa"
+      },
+      "published_at": "2026-12-15T01:24:02Z"
+    },
+    {
+      "id": "hn-ai-was-cheap-until-we-couldn-t-work-without-it-2026-12-16",
+      "title": "AI was cheap until we couldn't work without it",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source_url": "https://news.ycombinator.com/item?id=50911359",
+      "source_text": "AI was cheap until we couldn't work without it",
+      "signals": {
+        "points": 112,
+        "comments": 162
+      },
+      "meta": {
+        "author": "syntheticheart"
+      },
+      "published_at": "2026-12-15T21:57:34Z"
+    },
+    {
+      "id": "hn-beal-s-conjecture-has-been-solved-by-openai-pdf-2026-12-16",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source_url": "https://news.ycombinator.com/item?id=50905945",
+      "source_text": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "signals": {
+        "points": 90,
+        "comments": 9
+      },
+      "meta": {
+        "author": "danielmillward"
+      },
+      "published_at": "2026-12-15T15:15:41Z"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gemini-decision-2",
+  "kind": "hn",
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "source_url": "https://news.ycombinator.com/item?id=50911482",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Google"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google DeepMind released Gemini Decision 2, a model that scores fixed questions over text, images, audio, video or PDFs in one step, faster than version one at the same price.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It ties for first on the Artificial Analysis Decision Index at 79, up 13 points, with API latency of 120 to 170 ms.",
+        "Pricing stays at $0.10 per million input tokens with no output charge, and a shared input is billed once however many questions are asked.",
+        "Gains are largest on multi-step reasoning, 256K-token context, rubric scoring, multilingual and multimodal tasks.",
+        "YouTube uses it for recommendation quality signals and Google Shopping to prefer better offers.",
+        "It is live in Google AI Studio, in preview in Gemini for business, and works with OpenRouter, LangChain, LiteLLM and other frameworks."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Price splits the thread: one commenter finds over twice Jev's cost hard to justify for quick pipelines, while a reply says enterprises pay that to avoid procurement and legal fights.",
+          "url": "https://news.ycombinator.com/item?id=50913004"
+        },
+        {
+          "stance": "theme",
+          "text": "A commenter's coin-identification run reached about 93% accuracy on year and type, the best at its cost, though roughly twice gemini-2.5-flash-lite's price.",
+          "url": "https://news.ycombinator.com/item?id=50914132"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The team behind the open-weight Strands Decider V2 says it beats Decision 2 on some benchmarks, though it trails on Video-MME.",
+          "url": "https://news.ycombinator.com/item?id=50912558"
+        },
+        {
+          "stance": "theme",
+          "text": "Some argue decision models will run most automation with a closed set of actions, from robotics to drive-thru bots, leaving chat models for open-ended work.",
+          "url": "https://news.ycombinator.com/item?id=50913405"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "role": "discussion",
+      "title": "Gemini Decision 2",
+      "url": "https://news.ycombinator.com/item?id=50911482"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gemini-decision-2-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "points": 251,
+    "comments": 85,
+    "submitted_by": "ravenical",
+    "posted_at": "2026-12-15T22:07:20Z"
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z",
+  "front_page": true
+}

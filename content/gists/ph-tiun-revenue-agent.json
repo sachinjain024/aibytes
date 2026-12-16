@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "slug": "ph-tiun-revenue-agent",
+  "kind": "launch",
+  "title": "tiun Revenue Agent",
+  "url": "https://www.producthunt.com/products/tiun-2",
+  "source_url": "https://www.producthunt.com/products/tiun-2",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Agents",
+    "MCP",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/197932f1-203a-485b-ab3d-d5a9c301da39.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "tiun, a backend that already handles auth, payments, billing and customer data, now lets founders query that data in plain English from Claude, ChatGPT or its own CLI over MCP.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Questions such as how the business did this week, which plan drives growth or where users stall before upgrading are answered from data tiun already holds.",
+        "Because identity, product activity and payments sit in one system, answers can tie user behaviour to revenue without joining separate tools.",
+        "The launch comment says a weekly health question returns revenue, new customers, conversion and trend, with a chart.",
+        "There are no dashboards to build and no analytics integrations to wire up before the first question."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Founders already running their product on tiun who would otherwise combine Stripe, an MRR tool like ChartMogul and product analytics like Mixpanel to see what drives revenue."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "tiun Revenue Agent on Product Hunt",
+      "url": "https://www.producthunt.com/products/tiun-2"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-tiun-revenue-agent-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "upvotes": 268,
+    "comments": 38
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z"
+}

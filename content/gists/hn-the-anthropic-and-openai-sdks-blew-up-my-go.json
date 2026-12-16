@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-the-anthropic-and-openai-sdks-blew-up-my-go",
+  "kind": "hn",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "source_url": "https://news.ycombinator.com/item?id=50906767",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Dev Tool",
+    "Anthropic",
+    "OpenAI"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A developer found the official Anthropic and OpenAI Go SDKs added 75 MB to a small project's binary, and traced why Go's dead-code elimination could not strip it out.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Using html/template brings in runtime reflection, which makes the Go linker keep all exported methods, so about 500 SDK service methods shipped while one was called.",
+        "Dropping html/template roughly halved the SDKs' share, but they still added tens of megabytes.",
+        "The remainder comes from init functions that register union types at startup, so even unused types stay referenced.",
+        "The author argues the labs should work around well-known linker limits, and ended up replacing both SDKs with direct HTTP calls."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters already skip the SDKs and call the APIs directly; one says covering seven providers took about 4,300 lines and 0.2 MB.",
+          "url": "https://news.ycombinator.com/item?id=50908662"
+        },
+        {
+          "stance": "theme",
+          "text": "An OpenAI API engineer says the team cut binary size by 20% after the post, then another 10%, and is weighing a Responses-only package.",
+          "url": "https://news.ycombinator.com/item?id=50911147"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The maker of the Juggler agent found three more things that disable method pruning, including gRPC tracing pulled in by Google's genai SDK, and ships at about 30 MB.",
+          "url": "https://news.ycombinator.com/item?id=50908567"
+        },
+        {
+          "stance": "theme",
+          "text": "Others say cloud SDKs are no better, with the Azure CLI on Linux passing 1 GB because of bundled SDKs.",
+          "url": "https://news.ycombinator.com/item?id=50909442"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/"
+    },
+    {
+      "role": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://news.ycombinator.com/item?id=50906767"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-the-anthropic-and-openai-sdks-blew-up-my-go-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z",
+  "stats": {
+    "points": 175,
+    "comments": 105,
+    "submitted_by": "jo3_l",
+    "posted_at": "2026-12-15T16:19:24Z"
+  },
+  "stats_as_of": "2026-12-16T03:40:44Z",
+  "front_page": true
+}

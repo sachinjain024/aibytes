@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-a-new-kind-of-cyberattack-is-targeting-coding",
+  "kind": "news",
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Security",
+    "Agents",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889"
+  },
+  "depth": "full",
+  "lede": "Air Security has described AI-Hulud, a self-spreading worm that plants commands in the configuration files coding agents load at the start of every session.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The malware edits Markdown files such as Agents.md or Claude.md, which often tell agents to start servers or load tools.",
+        "An infected file carries a command that loads the virus; any agent later working in that repository picks it up, steals credentials and pushes more poisoned files.",
+        "So far it has reached 385 repositories across 50 accounts, small by security standards.",
+        "Unlike 2025's Shai-Hulud, which needed developers to install bad packages, agent files load automatically, are rarely scanned and often sit outside version control."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Agent instruction files are now an execution path: teams should review changes to them like code, keep them under version control and check shared repositories before an agent reads them."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-a-new-kind-of-cyberattack-is-targeting-coding-2026-12-16",
+      "edition_date": "2026-12-16"
+    }
+  ],
+  "created_at": "2026-12-16T03:44:11Z",
+  "updated_at": "2026-12-16T03:44:11Z"
+}
