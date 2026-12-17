@@ -1,0 +1,698 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:00:35Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-kea-by-heard-labs-2026-12-17",
+      "title": "Kea by Heard Labs",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source_url": "https://www.producthunt.com/products/kea-by-heard-labs",
+      "source_text": "Kea by Heard Labs Agents that join your call and do the work while you talk Build agents that talk, see, hear, and work with you. Give each one a job, a voice and your team's tools, then bring it to your next meeting. It can pull the numbers, write the brief and chase the follow-ups. Productivity Meetings Artificial Intelligence",
+      "signals": {
+        "upvotes": 349,
+        "comments": 43
+      },
+      "published_at": "2026-12-16T08:01:00Z"
+    },
+    {
+      "id": "ph-layerpx-2026-12-17",
+      "title": "LayerPx",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "source_url": "https://www.producthunt.com/products/layer-4",
+      "source_text": "LayerPx From messy ideas to a plan tree for solo or team work LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan. Productivity SaaS Artificial Intelligence",
+      "signals": {
+        "upvotes": 328,
+        "comments": 120
+      },
+      "published_at": "2026-12-17T08:01:00Z"
+    },
+    {
+      "id": "ph-ateve-2026-12-17",
+      "title": "Ateve",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ateve",
+      "source_url": "https://www.producthunt.com/products/ateve",
+      "source_text": "Ateve Search built for AI Agents for a fraction of the cost of Exa Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost. Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content. API Artificial Intelligence Search",
+      "signals": {
+        "upvotes": 273,
+        "comments": 169
+      },
+      "published_at": "2026-12-17T08:01:00Z"
+    },
+    {
+      "id": "ph-willow-notetaker-2026-12-17",
+      "title": "Willow Notetaker",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "source_url": "https://www.producthunt.com/products/willow-voice",
+      "source_text": "Willow Notetaker Take meeting notes without inviting a bot Willow captures your meetings without a bot joining and gives you a transcript, summary, and action items. Ask what you missed, share notes in team folders, or bring them into Claude, ChatGPT, and Codex through MCP. When it’s time to follow up, Scribe uses the meeting notes to draft an email in your style. Meetings Artificial Intelligence Audio",
+      "signals": {
+        "upvotes": 246,
+        "comments": 37
+      },
+      "published_at": "2026-12-16T08:01:00Z"
+    },
+    {
+      "id": "hn-show-hn-i-m-80-and-built-a-wisdom-playground-2026-12-17",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "category": "launches",
+      "source": "hackernews",
+      "url": "https://wisdomtable.ai/",
+      "source_url": "https://news.ycombinator.com/item?id=50927560",
+      "source_text": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "signals": {
+        "points": 390,
+        "comments": 111
+      },
+      "meta": {
+        "author": "pmandelstein"
+      },
+      "published_at": "2026-12-16T23:02:25Z"
+    },
+    {
+      "id": "gh-skills-2026-12-17",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 350452,
+        "stars_gained": 1341,
+        "forks": 29720
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-claude-code-best-practice-2026-12-17",
+      "title": "shanraisshan/claude-code-best-practice",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source_text": "shanraisshan/claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect HTML",
+      "signals": {
+        "stars": 72084,
+        "stars_gained": 1270,
+        "forks": 7081
+      },
+      "meta": {
+        "language": "HTML"
+      }
+    },
+    {
+      "id": "gh-plugins-2026-12-17",
+      "title": "openai/plugins",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/openai/plugins",
+      "source_url": "https://github.com/openai/plugins",
+      "source_text": "openai/plugins OpenAI Plugins JavaScript",
+      "signals": {
+        "stars": 10861,
+        "stars_gained": 1238,
+        "forks": 1317
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-superpowers-2026-12-17",
+      "title": "obra/superpowers",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "source_text": "obra/superpowers An agentic skills framework & software development methodology that works. Shell",
+      "signals": {
+        "stars": 339556,
+        "stars_gained": 576,
+        "forks": 30236
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-passenger-2026-12-17",
+      "title": "Zaneris/passenger",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Zaneris/passenger",
+      "source_url": "https://github.com/Zaneris/passenger",
+      "source_text": "Zaneris/passenger An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. C#",
+      "signals": {
+        "stars": 2077,
+        "stars_gained": 388,
+        "forks": 148
+      },
+      "meta": {
+        "language": "C#"
+      }
+    },
+    {
+      "id": "gh-gemini-skills-2026-12-17",
+      "title": "google-gemini/gemini-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source_url": "https://github.com/google-gemini/gemini-skills",
+      "source_text": "google-gemini/gemini-skills Skills for the Gemini API, SDK and model/agent interactions Python",
+      "signals": {
+        "stars": 5746,
+        "stars_gained": 242,
+        "forks": 631
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-adobe-will-let-photoshop-and-lightroom-users-2026-12-17",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source_text": "Adobe will let Photoshop and Lightroom users turn off generative AI Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-16T14:00:00Z"
+    },
+    {
+      "id": "tc-how-higgsfield-built-a-fast-growing-business-2026-12-17",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source_text": "How Higgsfield built a fast-growing business around AI video Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "meta": {
+        "author": "Kate Park",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-17T04:53:24Z"
+    },
+    {
+      "id": "tc-lutnick-testifies-on-megaspeed-delay-as-2026-12-17",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source_text": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-17T14:30:22Z"
+    },
+    {
+      "id": "tc-metas-muse-can-now-make-images-and-videos-so-2026-12-17",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source_text": "Meta’s Muse can now make images and videos, so brace for holiday AI slop Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-17T01:09:22Z"
+    },
+    {
+      "id": "tc-former-ai-researchers-allege-openai-and-2026-12-17",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source_text": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-17T00:21:58Z"
+    },
+    {
+      "id": "tc-google-launches-titanium-its-first-dedicated-2026-12-17",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source_text": "Google launches Titanium, its first dedicated frontier cyber model Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-16T22:01:11Z"
+    },
+    {
+      "id": "tc-state-ags-say-they-dont-need-new-laws-to-rein-2026-12-17",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source_text": "State AGs say they don’t need new laws to rein in frontier AI Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-16T20:48:54Z"
+    },
+    {
+      "id": "tc-the-unfolding-jensen-huang-scandal-a-timeline-2026-12-17",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source_text": "The unfolding Jensen Huang scandal: a timeline Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "17 minutes"
+      },
+      "published_at": "2026-12-16T20:40:00Z"
+    },
+    {
+      "id": "tc-muse-arrives-on-meta-ai-glasses-in-the-us-2026-12-17",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source_text": "Muse arrives on Meta AI glasses in the US The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-16T20:38:07Z"
+    },
+    {
+      "id": "tc-cyera-a-cybersecurity-startup-focused-on-agent-2026-12-17",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source_text": "Cyera, a cybersecurity startup focused on agent safety, raises $1B Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-16T19:13:34Z"
+    },
+    {
+      "id": "hn-i-don-t-want-your-goddamn-claude-output-2026-12-17",
+      "title": "I don't want your goddamn Claude output",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source_url": "https://news.ycombinator.com/item?id=50927814",
+      "source_text": "I don't want your goddamn Claude output",
+      "signals": {
+        "points": 1686,
+        "comments": 758
+      },
+      "meta": {
+        "author": "pupppet"
+      },
+      "published_at": "2026-12-16T23:28:40Z"
+    },
+    {
+      "id": "hn-we-call-upon-congress-to-protect-open-source-2026-12-17",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source_url": "https://news.ycombinator.com/item?id=50913048",
+      "source_text": "We call upon Congress to protect open source and open-weight A.I.",
+      "signals": {
+        "points": 1198,
+        "comments": 400
+      },
+      "meta": {
+        "author": "blueSky1989"
+      },
+      "published_at": "2026-12-16T00:36:57Z"
+    },
+    {
+      "id": "hn-gemini-titanium-2026-12-17",
+      "title": "Gemini Titanium",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source_url": "https://news.ycombinator.com/item?id=50921547",
+      "source_text": "Gemini Titanium",
+      "signals": {
+        "points": 727,
+        "comments": 331
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-16T16:03:28Z"
+    },
+    {
+      "id": "hn-google-to-pay-1b-let-schools-opt-out-of-ai-mode-2026-12-17",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source_url": "https://news.ycombinator.com/item?id=50921426",
+      "source_text": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "signals": {
+        "points": 606,
+        "comments": 243
+      },
+      "meta": {
+        "author": "malshe"
+      },
+      "published_at": "2026-12-16T15:54:59Z"
+    },
+    {
+      "id": "hn-10-years-after-stop-training-radiologists-ai-2026-12-17",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source_url": "https://news.ycombinator.com/item?id=50917761",
+      "source_text": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "signals": {
+        "points": 574,
+        "comments": 346
+      },
+      "meta": {
+        "author": "mbekhit"
+      },
+      "published_at": "2026-12-16T11:02:32Z"
+    },
+    {
+      "id": "hn-opensky-open-source-alternative-to-openai-2026-12-17",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/saadkamal/opensky",
+      "source_url": "https://news.ycombinator.com/item?id=50920909",
+      "source_text": "Opensky – Open-source alternative to OpenAI Skydive",
+      "signals": {
+        "points": 568,
+        "comments": 149
+      },
+      "meta": {
+        "author": "alfanick"
+      },
+      "published_at": "2026-12-16T15:19:06Z"
+    },
+    {
+      "id": "hn-ai-undermines-decades-of-research-on-effective-2026-12-17",
+      "title": "AI undermines decades of research on effective problem solving",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source_url": "https://news.ycombinator.com/item?id=50921804",
+      "source_text": "AI undermines decades of research on effective problem solving",
+      "signals": {
+        "points": 563,
+        "comments": 234
+      },
+      "meta": {
+        "author": "eigenBasis"
+      },
+      "published_at": "2026-12-16T16:23:17Z"
+    },
+    {
+      "id": "hn-allstate-has-been-attacked-almost-continuously-2026-12-17",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source_url": "https://news.ycombinator.com/item?id=50921788",
+      "source_text": "Allstate has been attacked almost continuously by AI tools",
+      "signals": {
+        "points": 534,
+        "comments": 390
+      },
+      "meta": {
+        "author": "deroe"
+      },
+      "published_at": "2026-12-16T16:22:03Z"
+    },
+    {
+      "id": "hn-ai-attack-tools-are-making-margin-calls-on-tech-2026-12-17",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source_url": "https://news.ycombinator.com/item?id=50914441",
+      "source_text": "AI attack tools are making margin calls on tech debt",
+      "signals": {
+        "points": 510,
+        "comments": 296
+      },
+      "meta": {
+        "author": "notfried"
+      },
+      "published_at": "2026-12-16T03:26:39Z"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-ateve",
+  "kind": "launch",
+  "title": "Ateve",
+  "url": "https://www.producthunt.com/products/ateve",
+  "source_url": "https://www.producthunt.com/products/ateve",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "API",
+    "Agents",
+    "RAG",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Ateve is a web search API for agents that returns short, sourced snippets instead of whole pages, aiming to cut token use and latency when grounding answers.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Results come back as highlights: the exact passage an agent needs, such as a single table row and its footnote, rather than a full page dump.",
+        "It targets fast-changing data like fresh SDK docs and market filings, with provenance attached to each result.",
+        "Ranking is tuned for agents, and an MCP server plugs it into agent tool loops.",
+        "The team claims 95.19% on SimpleQA and pitches it as cheaper than Exa."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers building agents or RAG pipelines that need current web information without filling the context window with raw HTML."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment offers 2,000 free requests during the launch. The tagline claims a fraction of Exa's cost but lists no prices."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Ateve on Product Hunt",
+      "url": "https://www.producthunt.com/products/ateve"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-ateve-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "upvotes": 273,
+    "comments": 169
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}

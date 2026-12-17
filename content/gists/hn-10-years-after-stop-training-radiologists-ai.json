@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-10-years-after-stop-training-radiologists-ai",
+  "kind": "hn",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "source_url": "https://news.ycombinator.com/item?id=50917761",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Benchmark",
+    "Eval",
+    "Vision"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A radiologist built RadAIBench and found that frontier models scoring well on narrow scan checklists still make a major error in most full CT reports.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Each model got 70 chest and abdominal CTs as 48 axial slices, and Claude Opus 5.5 judged its reports against the originals.",
+        "GPT-6.3 Astra wrote 13 of 70 reports with no major actionable error; Claude Fable 5.2 managed 8, Gemini 4 Neon 5 and NVIDIA's 3D NV-Reason-CT 3.",
+        "Higher reasoning effort barely helped; full 16-bit 3D volumes lifted GPT-6.3 Astra to 19 of 70.",
+        "Emphysema stayed close to chance even with 3D access.",
+        "Speech-to-text clinical errors rose 10 to 20 times on real radiologist audio compared with clean synthetic dictation."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "An interventional radiologist calls the test unfair because real readers have prior scans and reports; a reply asks him to run that test himself.",
+          "url": "https://news.ycombinator.com/item?id=50918958"
+        },
+        {
+          "stance": "agreed",
+          "text": "Several note radiology AI usually means specialised models, so testing general LLMs says little.",
+          "url": "https://news.ycombinator.com/item?id=50917929"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters ask how human radiologists would score, given how often doctors disagree with each other.",
+          "url": "https://news.ycombinator.com/item?id=50918098"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter reads the per-finding sensitivity and specificity as solid progress, against the headline's framing.",
+          "url": "https://news.ycombinator.com/item?id=50919282"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Are Radiologists Out of a Job? I Tested 8 AI Models to Find Out — RadAIBench",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+    },
+    {
+      "role": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://news.ycombinator.com/item?id=50917761"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-10-years-after-stop-training-radiologists-ai-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "points": 574,
+    "comments": 346,
+    "submitted_by": "mbekhit",
+    "posted_at": "2026-12-16T11:02:32Z"
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}

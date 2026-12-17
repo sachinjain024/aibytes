@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "slug": "gh-claude-code-best-practice",
+  "kind": "repo",
+  "title": "shanraisshan/claude-code-best-practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Tutorial",
+    "Code Gen",
+    "Claude Code"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/shanraisshan.png?size=80"
+  },
+  "depth": "full",
+  "lede": "A large community reference for Claude Code that maps each feature to where it lives in a project and collects sourced tips on prompting, planning, context and skills.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A concepts table ties subagents, commands, skills, hooks, MCP servers, settings and memory to their file locations, such as .claude/agents and CLAUDE.md.",
+        "A 'Hot' table tracks newer features like Auto Mode, scheduled tasks, git worktrees and agent teams.",
+        "It compares popular workflow repos, including Superpowers, Spec Kit and BMAD-METHOD, which share a research, plan, execute, review, ship loop.",
+        "It lists ways to pair Claude Code with Codex, Gemini or local models through plugins, MCP or API routers.",
+        "84 tips with sources, for example keeping context usage low and rewinding rather than correcting a failed attempt."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Readers ask whether translated versions of the guide are planned.",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice/issues/48"
+        },
+        {
+          "text": "The sample agents may use allowedTools in frontmatter where tools is expected, affecting 11 of 12 agents.",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice/issues/172"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-claude-code-best-practice-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "stars": 72086,
+    "forks": 7081,
+    "language": "HTML",
+    "license": "MIT",
+    "created_on": "2025-10-31",
+    "contributors": 5,
+    "open_issues": 11,
+    "stars_gained": 1270
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}

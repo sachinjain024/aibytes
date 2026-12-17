@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-i-m-80-and-built-a-wisdom-playground",
+  "kind": "hn",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "url": "https://wisdomtable.ai/",
+  "source_url": "https://news.ycombinator.com/item?id=50927560",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Show HN",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "An 80-year-old non-programmer built Wisdom Table on an iPad by talking it through with Claude: pick up to ten voices from 79 thinkers and put a real question to them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Voices range from the Buddha and Marcus Aurelius to a hospice nurse or your grandmother, and users can add their own; they answer together, agreeing or differing.",
+        "Users can ask follow-ups, have one voice expand, or sum up where the table agrees and differs.",
+        "Replies are imagined from each figure's teachings rather than quoted, and the site says so.",
+        "It is one HTML page on GitHub Pages plus a small Cloudflare Worker calling Claude, with no accounts, ads or stored data; the author pays the AI costs."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The table filled up under HN traffic, and several commenters asked for the code so they could run it on their own AI subscriptions.",
+          "url": "https://news.ycombinator.com/item?id=50935904"
+        },
+        {
+          "stance": "agreed",
+          "text": "Many say the builder's age and enjoyment of a new tool matter more than the app itself.",
+          "url": "https://news.ycombinator.com/item?id=50930663"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls it imitation with no room for real philosophy, a sign of being carried away by a text generator.",
+          "url": "https://news.ycombinator.com/item?id=50931935"
+        },
+        {
+          "stance": "theme",
+          "text": "Suggestions for the guest list: more classical figures, random picks, and less of a Western lean.",
+          "url": "https://news.ycombinator.com/item?id=50932344"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://news.ycombinator.com/item?id=50927560"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-i-m-80-and-built-a-wisdom-playground-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "points": 390,
+    "comments": 111,
+    "submitted_by": "pmandelstein",
+    "posted_at": "2026-12-16T23:02:25Z"
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z",
+  "front_page": true
+}

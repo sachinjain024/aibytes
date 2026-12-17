@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gemini-titanium",
+  "kind": "hn",
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "source_url": "https://news.ycombinator.com/item?id=50921547",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Security",
+    "Google"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google DeepMind's announcement of Gemini Titanium, a cyber defense model open only to vetted partners through a new Fairwind Beacon tier, with results from Chrome, Wiz and Mandiant.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "On Chromium it found 140 previously unknown vulnerabilities, and Google says its patches beat other models in over 97% of cases.",
+        "Inside Wiz's Red Agent it went from a hidden JavaScript route to unauthenticated cloud access in 15 minutes.",
+        "Google reports 92.2% pass@1 on SEC-bench Pro and 99.2% on SRE-Bench.",
+        "Reverse engineering, enterprise security operations and AI red teaming are newly trained capabilities for a Gemini model."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "The main complaint is gating: commenters worry vetted-only access leaves independent developers and small teams behind.",
+          "url": "https://news.ycombinator.com/item?id=50921935"
+        },
+        {
+          "stance": "theme",
+          "text": "Startups ask whether these releases matter to them, or whether an audit with the best public model is enough.",
+          "url": "https://news.ycombinator.com/item?id=50921831"
+        },
+        {
+          "stance": "disputed",
+          "text": "One commenter questions treating reverse engineering as riskier than pentesting, since defenders use it to analyse malware.",
+          "url": "https://news.ycombinator.com/item?id=50923670"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A call to delist partner-only products drew the reply that enterprise security engineers read HN and can apply for access.",
+          "url": "https://news.ycombinator.com/item?id=50924423"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "role": "discussion",
+      "title": "Gemini Titanium",
+      "url": "https://news.ycombinator.com/item?id=50921547"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gemini-titanium-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "points": 727,
+    "comments": 331,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-16T16:03:28Z"
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}

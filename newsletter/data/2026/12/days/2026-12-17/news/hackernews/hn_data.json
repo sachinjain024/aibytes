@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-17",
+  "window": {
+    "after": "2026-12-16",
+    "before": "2026-12-18"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 23,
+  "poolCount": 75,
+  "stories": [
+    {
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "type": "ask_hn",
+      "points": 1686,
+      "num_comments": 758,
+      "author": "pupppet",
+      "created_at": "2026-12-16T23:28:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50927814",
+      "front_page": false
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "type": "story",
+      "points": 1198,
+      "num_comments": 400,
+      "author": "blueSky1989",
+      "created_at": "2026-12-16T00:36:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50913048",
+      "front_page": false
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "type": "story",
+      "points": 727,
+      "num_comments": 331,
+      "author": "acossta",
+      "created_at": "2026-12-16T16:03:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50921547",
+      "front_page": false
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "type": "story",
+      "points": 606,
+      "num_comments": 243,
+      "author": "malshe",
+      "created_at": "2026-12-16T15:54:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50921426",
+      "front_page": false
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "type": "story",
+      "points": 574,
+      "num_comments": 346,
+      "author": "mbekhit",
+      "created_at": "2026-12-16T11:02:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50917761",
+      "front_page": false
+    },
+    {
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "type": "story",
+      "points": 568,
+      "num_comments": 149,
+      "author": "alfanick",
+      "created_at": "2026-12-16T15:19:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50920909",
+      "front_page": true
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "type": "story",
+      "points": 563,
+      "num_comments": 234,
+      "author": "eigenBasis",
+      "created_at": "2026-12-16T16:23:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50921804",
+      "front_page": true
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "type": "story",
+      "points": 534,
+      "num_comments": 390,
+      "author": "deroe",
+      "created_at": "2026-12-16T16:22:03Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "front_page": true
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "type": "story",
+      "points": 510,
+      "num_comments": 296,
+      "author": "notfried",
+      "created_at": "2026-12-16T03:26:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
+      "front_page": false
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "type": "show_hn",
+      "points": 390,
+      "num_comments": 111,
+      "author": "pmandelstein",
+      "created_at": "2026-12-16T23:02:25Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50927560",
+      "front_page": true
+    }
+  ]
+}

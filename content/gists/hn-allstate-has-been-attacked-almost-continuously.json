@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-allstate-has-been-attacked-almost-continuously",
+  "kind": "hn",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "source_url": "https://news.ycombinator.com/item?id=50921788",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Allstate's CEO says the insurer has faced near-constant attacks from AI tools for weeks, forcing rolling system outages, and that it waived late fees and reinstated lapsed policies.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The notice, signed by CEO Tom Wilson, says the attacks came from AI tools built to break into or disable systems.",
+        "Defending required rolling outages, some of which hit systems behind customer service; backup plans kept claims running.",
+        "Allstate reversed late fees and reinstated expired policies even where unrelated to the outages, and promises to cover further customer losses.",
+        "It will push for AI regulation and expects elevated threats to continue."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters say every large company is seeing the same and credit Allstate for saying so plainly.",
+          "url": "https://news.ycombinator.com/item?id=50922338"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others note public servers have always been attacked nonstop; replies answer that the bots are now far smarter and the volume much higher.",
+          "url": "https://news.ycombinator.com/item?id=50924464"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters wonder whether customer protections like these will become required, as with airline disruptions.",
+          "url": "https://news.ycombinator.com/item?id=50922143"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some blame tech debt and underinvestment; others say nobody could have prepared for this jump in capability.",
+          "url": "https://news.ycombinator.com/item?id=50922552"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Service Update | Allstate",
+      "url": "https://www.allstate.com/serviceupdate"
+    },
+    {
+      "role": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://news.ycombinator.com/item?id=50921788"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-allstate-has-been-attacked-almost-continuously-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "points": 534,
+    "comments": 390,
+    "submitted_by": "deroe",
+    "posted_at": "2026-12-16T16:22:03Z"
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z",
+  "front_page": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gh-passenger",
+  "kind": "repo",
+  "title": "Zaneris/passenger",
+  "url": "https://github.com/Zaneris/passenger",
+  "source_url": "https://github.com/Zaneris/passenger",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Open Source",
+    "MCP"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Zaneris.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Passenger is a free, MIT-licensed IDE for C# and .NET on Windows, macOS and Linux, built on Avalonia, with its own debugger, a profiler and an MCP server agents can drive.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Every debug session records calls, so from any stop, including an unhandled exception, you can step backwards through arguments and return values.",
+        "Its own ICorDebug-based debugger applies Hot Reload while paused or running, and shows decompiled code for libraries without symbols.",
+        "A sampling profiler over EventPipe gives call trees, flame graphs and heap snapshot comparisons.",
+        "Claude Code, Codex, Copilot or any MCP agent can build, test, debug and profile through it.",
+        "It also covers XAML previews for Avalonia, WPF and MAUI, a database tool called DB Deck, container and Aspire debugging, and Godot 4 games."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Users want an option to run programs in an external terminal such as Windows Terminal.",
+          "url": "https://github.com/Zaneris/passenger/issues/2609"
+        },
+        {
+          "text": "Accepted editor requests include an optional minimap, indentation guides and a long-line column marker.",
+          "url": "https://github.com/Zaneris/passenger/issues/3112"
+        },
+        {
+          "text": "The Problems list can keep stale errors with no sign it is checking and no way to refresh.",
+          "url": "https://github.com/Zaneris/passenger/issues/3173"
+        },
+        {
+          "text": "Support for F# and VB.NET is requested.",
+          "url": "https://github.com/Zaneris/passenger/issues/1552"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-passenger-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "stars": 2077,
+    "forks": 148,
+    "language": "C#",
+    "license": "MIT",
+    "created_on": "2026-10-11",
+    "contributors": 29,
+    "last_release": {
+      "tag": "v0.5.7",
+      "published_on": "2026-12-16"
+    },
+    "open_issues": 168,
+    "stars_gained": 388
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}

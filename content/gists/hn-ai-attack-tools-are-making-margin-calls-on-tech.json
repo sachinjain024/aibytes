@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-ai-attack-tools-are-making-margin-calls-on-tech",
+  "kind": "hn",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "source_url": "https://news.ycombinator.com/item?id=50914441",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Krebs on Security reports that ARTEX and its open-source forks let low-skill attackers chain old misconfigurations, leaked keys and unpatched systems into breaches at scale.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "ARTEX, an AI pentesting tool released on GitHub in July 2026, was pulled in October but survives in dozens of forks such as Cairn and CyberStrikeAI.",
+        "Attackers state a goal in plain language, and the platform launches agents that probe the target and its suppliers for weaknesses and exposed secrets.",
+        "The FBI says it favours neglected peripheral systems like partner portals, mobile backends and legacy services.",
+        "One actor planted web shells on 81 U.S. government servers within 13 hours, using a flaw Microsoft had patched a day earlier.",
+        "Hunt Intelligence estimates 5 to 10% of targets are breached; defenders are told to watch for fast, noisy bursts of activity."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters ask whether the only long-term answer is less exposure: air gaps, on-prem systems and fewer connected devices.",
+          "url": "https://news.ycombinator.com/item?id=50915926"
+        },
+        {
+          "stance": "agreed",
+          "text": "Several say attacks are automated while response is still manual, and their own teams have been firefighting.",
+          "url": "https://news.ycombinator.com/item?id=50915088"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reply argues defensive tooling already exists and the real problem is labs gating their models from whitehat use.",
+          "url": "https://news.ycombinator.com/item?id=50915426"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether AI-written code created the debt; a reply notes most major recent exploits predate LLMs.",
+          "url": "https://news.ycombinator.com/item?id=50916012"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "role": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://news.ycombinator.com/item?id=50914441"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-ai-attack-tools-are-making-margin-calls-on-tech-2026-12-17",
+      "edition_date": "2026-12-17"
+    }
+  ],
+  "created_at": "2026-12-17T15:05:37Z",
+  "updated_at": "2026-12-17T15:05:37Z",
+  "stats": {
+    "points": 510,
+    "comments": 296,
+    "submitted_by": "notfried",
+    "posted_at": "2026-12-16T03:26:39Z"
+  },
+  "stats_as_of": "2026-12-17T15:01:12Z"
+}
