@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "hn-mistral-5-nano-and-flash",
+  "kind": "hn",
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "source_url": "https://news.ycombinator.com/item?id=50940325",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Mistral",
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Mistral previewed two open-weight mixture-of-experts models built with Nvidia: Nano at 95B parameters with 7B active, and Flash at 422B with 24B active, pitched as the best intelligence per parameter among open models.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Nano runs on a single Hopper GPU; Mistral says it ties the top open score on the defensive tasks of the Artificial Analysis Cyber Index.",
+        "Flash scores 40.4 on the AA Intelligence Index and is said to match the latest DeepSeek, GLM and Qwen models.",
+        "On 200 held-out PRs from Mistral's own monorepo, Flash solves 77% of tasks, up from 60% for Mistral Large 4.",
+        "Preview API pricing: Flash $0.21 in and $0.60 out per million tokens; Nano half that.",
+        "Weights use a modified MIT licence that is free unless you are a large company or model host."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Nano's cyber score makes commenters picture cheap security scans on every commit, run locally on a DGX Spark or Strix Halo class machine.",
+          "url": "https://news.ycombinator.com/item?id=50940616"
+        },
+        {
+          "stance": "agreed",
+          "text": "Independent evals from commenters back the jump: one data analytics exam put Flash on its price-performance frontier, far above Mistral's October models.",
+          "url": "https://news.ycombinator.com/item?id=50942112"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some say recent Mistral releases missed their benchmarks and DeepSeek's Flash is faster and smarter; a reply notes DeepSeek's model is far larger.",
+          "url": "https://news.ycombinator.com/item?id=50939587"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter argues that per task, a frontier closed model using far fewer output tokens costs only modestly more, so Mistral is still off the Pareto frontier.",
+          "url": "https://news.ycombinator.com/item?id=50943839"
+        },
+        {
+          "stance": "theme",
+          "text": "A thread on whether open models are now good enough and cheap enough to replace a Claude subscription, with pushback that they still run slow.",
+          "url": "https://news.ycombinator.com/item?id=50944576"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "role": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://news.ycombinator.com/item?id=50940325"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-mistral-5-nano-and-flash-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "points": 1522,
+    "comments": 365,
+    "submitted_by": "terramex",
+    "posted_at": "2026-12-17T18:33:57Z"
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z",
+  "front_page": true
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-lies-damned-lies-and-ai-benchmarks",
+  "kind": "hn",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "source_url": "https://news.ycombinator.com/item?id=50948647",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Benchmark",
+    "Eval"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Hamel Husain argues public AI benchmarks are too flawed to base business decisions on, and shows how reading a handful of agent traces in a custom viewer exposes their problems within minutes.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Audits cited in the post found impossible tasks, grader errors and answer-key bugs; one benchmark scored nearly the same with its images removed.",
+        "Stating hidden requirements lifted the same model from 63% to 89% on Terminal-Bench 4.",
+        "The post warns of a commercial benchmark industry, with single tasks selling for up to $10,000.",
+        "Rules for picking traces: read failures on near-saturated benchmarks, high-variance tasks, outliers and runs that hit limits.",
+        "A DeepSWE task described as short and behaviour-focused turned out to carry a long, interface-heavy prompt."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters agree that today's models are too uneven for a single score; you learn their strengths by using them.",
+          "url": "https://news.ycombinator.com/item?id=50949328"
+        },
+        {
+          "stance": "theme",
+          "text": "Benchmarks favour tasks with checkable answers and skip turning vague requirements into criteria, the real engineering work.",
+          "url": "https://news.ycombinator.com/item?id=50952203"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Distrusting benchmarks just means building your own, one commenter warns, and that is as hard to get right.",
+          "url": "https://news.ycombinator.com/item?id=50951683"
+        },
+        {
+          "stance": "theme",
+          "text": "Several share private tests where cheaper or lower-ranked models beat leaderboard leaders on their own tasks.",
+          "url": "https://news.ycombinator.com/item?id=50951422"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Lies, Damned Lies, and AI Benchmarks – Hamel’s Blog",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "role": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50948647"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-lies-damned-lies-and-ai-benchmarks-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "points": 245,
+    "comments": 92,
+    "submitted_by": "matt_d",
+    "posted_at": "2026-12-18T08:44:07Z"
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z",
+  "front_page": true
+}

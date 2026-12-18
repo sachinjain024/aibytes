@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-18",
+  "window": {
+    "after": "2026-12-17",
+    "before": "2026-12-19"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 13,
+  "poolCount": 75,
+  "stories": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "type": "story",
+      "points": 1522,
+      "num_comments": 365,
+      "author": "terramex",
+      "created_at": "2026-12-17T18:33:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50940325",
+      "front_page": true
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "type": "story",
+      "points": 636,
+      "num_comments": 376,
+      "author": "acossta",
+      "created_at": "2026-12-17T17:05:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50938868",
+      "front_page": true
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "type": "story",
+      "points": 448,
+      "num_comments": 195,
+      "author": "attels33",
+      "created_at": "2026-12-17T16:45:43Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50938539",
+      "front_page": false
+    },
+    {
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "type": "story",
+      "points": 325,
+      "num_comments": 349,
+      "author": "sega_sai",
+      "created_at": "2026-12-17T04:20:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50930674",
+      "front_page": false
+    },
+    {
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "type": "story",
+      "points": 309,
+      "num_comments": 9,
+      "author": "m0do1",
+      "created_at": "2026-12-17T16:05:10Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50937919",
+      "front_page": false
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "type": "story",
+      "points": 245,
+      "num_comments": 92,
+      "author": "matt_d",
+      "created_at": "2026-12-18T08:44:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "front_page": true
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "type": "story",
+      "points": 189,
+      "num_comments": 92,
+      "author": "bigwhite",
+      "created_at": "2026-12-18T05:30:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50947359",
+      "front_page": true
+    },
+    {
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "type": "story",
+      "points": 156,
+      "num_comments": 419,
+      "author": "tosh",
+      "created_at": "2026-12-17T13:40:46Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50935626",
+      "front_page": false
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "type": "story",
+      "points": 139,
+      "num_comments": 200,
+      "author": "coryalthoff",
+      "created_at": "2026-12-17T21:33:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50943084",
+      "front_page": false
+    },
+    {
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "type": "story",
+      "points": 134,
+      "num_comments": 26,
+      "author": "iamronaldo",
+      "created_at": "2026-12-17T15:30:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50937281",
+      "front_page": false
+    }
+  ]
+}

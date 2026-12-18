@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-google-suspended-our-whole-gcp-project-on-a",
+  "kind": "hn",
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "source_url": "https://news.ycombinator.com/item?id=50938539",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Google",
+    "Policy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A two-person Riga startup that runs AI phone agents for parking gates lost its entire Google Cloud project overnight over a suspected Gemini terms breach, and rebuilt on Azure in a day before Google restored it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Google cited section 17 of its AI terms, which bars using its models to build a competing product, without saying what triggered it.",
+        "Cloud Run, Firestore, Firebase Auth, Storage and Secret Manager all failed, not just Gemini access.",
+        "Calls returned 72 minutes after the founder woke, via the backend container on Azure and a Firestore emulator in production.",
+        "Customer logins could not be recovered and were replaced with emailed six-digit codes.",
+        "After the HN post a Google employee got in touch and the project came back; the cause is still unknown."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters say they keep their model vendor separate from everything else so one flagged prompt cannot take down email or infrastructure.",
+          "url": "https://news.ycombinator.com/item?id=50939543"
+        },
+        {
+          "stance": "theme",
+          "text": "Developers route Gemini through OpenRouter, fearing a user's bad request to a moderation endpoint could get their own account banned.",
+          "url": "https://news.ycombinator.com/item?id=50940088"
+        },
+        {
+          "stance": "agreed",
+          "text": "Automated takedowns that can end a business should need a human to approve them, commenters argue.",
+          "url": "https://news.ycombinator.com/item?id=50939323"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One engineer who has worked across GCP, AWS and Azure says the other hyperscalers behave just as badly.",
+          "url": "https://news.ycombinator.com/item?id=50940548"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Sometimes everything just breaks. That is the price to play this game.",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    },
+    {
+      "role": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://news.ycombinator.com/item?id=50938539"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-google-suspended-our-whole-gcp-project-on-a-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "points": 448,
+    "comments": 195,
+    "submitted_by": "attels33",
+    "posted_at": "2026-12-17T16:45:43Z"
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z"
+}

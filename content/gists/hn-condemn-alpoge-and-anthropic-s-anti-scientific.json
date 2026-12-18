@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-condemn-alpoge-and-anthropic-s-anti-scientific",
+  "kind": "hn",
+  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+  "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+  "source_url": "https://news.ycombinator.com/item?id=50930674",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "UConn professor Álvaro Lozano-Robledo asks mathematicians to condemn Anthropic's Levent Alpöge for announcing Claude's claimed proofs via tweets and releasing them as obfuscated Lean code.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The post objects to a 14.5M-line Lean release for ABC, Vojta, ERH and other results, with theorem and file names replaced by random strings.",
+        "It says the earlier Riemann hypothesis proof arrived as unsimplified Lean that others cut to about 70K lines within days.",
+        "It accuses Alpöge of under-crediting prior work and racing OpenAI for priority on model-produced results.",
+        "It asks mathematicians to stop collaborating with him and the Lean community to refuse obfuscated code.",
+        "Alpöge's stated reason, that programmatic renaming allowed a faster release, is read as Anthropic hiding details of an unreleased model."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Readers split on whether a claimed Riemann proof should have been held back until it was cleaned up, or released as soon as possible.",
+          "url": "https://news.ycombinator.com/item?id=50931527"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls the letter a witch hunt, saying Alpöge is releasing what his employer allows while facing death wishes online.",
+          "url": "https://news.ycombinator.com/item?id=50932178"
+        },
+        {
+          "stance": "agreed",
+          "text": "A working mathematician joins others who care far more that a Millennium problem fell than about how it was presented.",
+          "url": "https://news.ycombinator.com/item?id=50931507"
+        },
+        {
+          "stance": "theme",
+          "text": "Speculation that Anthropic or security concerns about cryptography, not Alpöge, are behind the obfuscation.",
+          "url": "https://news.ycombinator.com/item?id=50931744"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Condemn Alpöge and Anthropic’s anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+    },
+    {
+      "role": "discussion",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://news.ycombinator.com/item?id=50930674"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-condemn-alpoge-and-anthropic-s-anti-scientific-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "points": 325,
+    "comments": 349,
+    "submitted_by": "sega_sai",
+    "posted_at": "2026-12-17T04:20:49Z"
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z"
+}

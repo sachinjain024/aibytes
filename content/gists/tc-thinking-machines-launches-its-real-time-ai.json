@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-thinking-machines-launches-its-real-time-ai",
+  "kind": "news",
+  "title": "Thinking Machines launches its real-time AI model in limited preview",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Thinking Machines Lab opened a free US web demo of Inkling Interaction, a voice, video and screen-sharing model that listens and talks at once and decides for itself when to interrupt.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The model runs continuously and can pass harder jobs to background agents while the conversation goes on.",
+        "It is about 410 billion parameters, up from 276 billion when the lab first showed it in May.",
+        "By the company's own numbers it edges Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, but takes longer to start speaking.",
+        "Known limits: it often waits for the user to finish before starting a task, and the demo samples video once per second.",
+        "Developers must join a waitlist; wider access is promised in the coming months."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Full-duplex models that judge when to speak and delegate to agents change how voice apps are built, away from strict turn-taking. API access is still gated, so builders can only test the behaviour in the demo for now."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-thinking-machines-launches-its-real-time-ai-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z"
+}

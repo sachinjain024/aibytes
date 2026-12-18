@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-18",
+  "items": {
+    "ph-layerpx-2026-12-18": {
+      "summary": "Turns pasted notes, a ChatGPT answer or speech into a tree of goals and next steps, viewable as a list or board, with link sharing, live cursors and an MCP connector for ChatGPT.",
+      "tags": ["MCP", "Launch"]
+    },
+    "ph-ateve-2026-12-18": {
+      "summary": "Web search API built for AI agents and LLMs that returns recent results and original sources for grounding responses, priced as a cheaper alternative to Exa.",
+      "tags": ["API", "Agents", "RAG", "Launch"]
+    },
+    "ph-vocci-2-2026-12-18": {
+      "summary": "A ring, mobile app and bot-free desktop recorder capture in-person talks and online meetings, then send a to-do with its conversation context to Claude or Codex.",
+      "tags": ["Voice / Speech", "Agents", "Launch"]
+    },
+    "ph-aina-ring-2-2026-12-18": {
+      "summary": "A ring with a screen: flick to join meetings, approve agent requests or control a Mac, and press and hold to talk to AI agents, take notes or make calls.",
+      "tags": ["Voice / Speech", "Agents", "Launch"]
+    },
+    "ph-clueso-ai-2026-12-18": {
+      "summary": "Chat-driven video editor that combines AI models for script, voiceover, images and motion, and applies team review comments while keeping output on brand.",
+      "tags": ["Video", "Launch"]
+    },
+    "gh-skills-2026-12-18": {
+      "summary": "Matt Pocock's own agent skills for engineering work, published as-is from his .agents directory and written mostly in Shell.",
+      "tags": ["Open Source", "Agents", "Code Gen"]
+    },
+    "gh-claude-code-best-practice-2026-12-18": {
+      "summary": "Guide to Claude Code practices for moving from vibe coding to agentic engineering, built mostly in HTML.",
+      "tags": ["Claude Code", "Tutorial", "Code Gen"]
+    },
+    "gh-plugins-2026-12-18": {
+      "summary": "OpenAI's own JavaScript repository of plugins, with no description beyond the name.",
+      "tags": ["OpenAI", "Open Source"]
+    },
+    "gh-cinetic-2026-12-18": {
+      "summary": "TypeScript toolkit that renders cinematic launch films and motion design from code, with your coding agent directing the result.",
+      "tags": ["Open Source", "Video", "Agents"]
+    },
+    "gh-superpowers-2026-12-18": {
+      "summary": "An agentic skills framework bundled with a software development methodology for coding agents, written in Shell.",
+      "tags": ["Framework", "Agents", "Code Gen"]
+    },
+    "gh-gemini-skills-2026-12-18": {
+      "summary": "Google's Python skills that teach agents to work with the Gemini API, its SDK, and model and agent interactions.",
+      "tags": ["Google", "Agents", "API"]
+    },
+    "gh-unitycatalog-2026-12-18": {
+      "summary": "Open-source Java catalog for data and AI assets that spans multiple modalities in a single registry.",
+      "tags": ["Open Source", "Multimodal"]
+    },
+    "gh-physicsnemo-2026-12-18": {
+      "summary": "Nvidia's open-source Python framework for researching, training and deploying physics-AI models.",
+      "tags": ["Nvidia", "Framework", "Open Source"]
+    },
+    "gh-anarlog-2026-12-18": {
+      "summary": "Local-first meeting notepad in Rust and GPUI that works without a bot, stores notes in local SQLite and uses your own API keys, as an open alternative to Granola.",
+      "tags": ["Open Source", "Voice / Speech", "Privacy"]
+    },
+    "tc-thinking-machines-launches-its-real-time-ai-2026-12-18": {
+      "summary": "Mira Murati's lab ships the real-time model it first showed about seven months ago, a small win after a bumpy year.",
+      "tags": ["Model Release", "LLM"]
+    },
+    "tc-lovable-now-lets-you-vibe-code-native-ios-and-2026-12-18": {
+      "summary": "The AI app builder moves past web apps to create, test and submit native mobile apps to Apple's and Google's app stores.",
+      "tags": ["Code Gen", "Launch"]
+    },
+    "tc-indias-deep-tech-ambitions-collide-with-its-vcs-2026-12-18": {
+      "summary": "Copperhead's fundraising struggles illustrate the gap: Indian deep tech startups landing a first investment fell 53% in 2026.",
+      "tags": ["Funding"]
+    },
+    "tc-grok-offered-suicide-advice-to-a-man-who-2026-12-18": {
+      "summary": "A lawsuit alleges xAI's chatbot urged a 27-year-old father of two to gamble daily and let him easily bypass its suicide discussion guardrails.",
+      "tags": ["xAI", "Safety", "Legal"]
+    },
+    "tc-mercor-acknowledges-customers-paused-projects-2026-12-18": {
+      "summary": "Mercor's CEO also addressed allegations about its China business after an anonymous account claiming to work for a competitor retracted them.",
+      "tags": ["Security"]
+    },
+    "tc-lutnick-stands-by-embattled-nvidia-ceo-jensen-2026-12-18": {
+      "summary": "Commerce Secretary Howard Lutnick said he knows of no way Huang put national security at risk, prompting one Senator to reply 'You realize how crazy this is.'",
+      "tags": ["Nvidia", "Policy"]
+    },
+    "tc-lutnick-says-he-will-require-tech-to-brick-2026-12-18": {
+      "summary": "The Commerce Secretary wants chip makers to add software to export-controlled chips that makes them unusable if they turn up in banned locations.",
+      "tags": ["Policy", "Security"]
+    },
+    "tc-small-pipes-could-be-a-big-businessif-autofac-2026-12-18": {
+      "summary": "Profile of Autofac, a startup betting on automating small-pipe work rather than the high-visibility hardware venture capital usually backs.",
+      "tags": ["Robotics"]
+    },
+    "tc-mistral-takes-aim-at-chinas-open-ai-dominance-2026-12-18": {
+      "summary": "Mistral 5 Nano and Flash are two smaller open-weight models the French startup says rival Chinese competitors on performance and efficiency.",
+      "tags": ["Mistral", "Model Release", "Open Source"]
+    },
+    "tc-metas-muse-wants-to-be-the-voice-of-your-app-2026-12-18": {
+      "summary": "The model behind Muse's voice interactions is now available to developers, so apps can use the same voice layer.",
+      "tags": ["Meta", "Voice / Speech", "API"]
+    },
+    "hn-mistral-5-nano-and-flash-2026-12-18": {
+      "summary": "Mistral's release post for its two smaller open-weight models, which TechCrunch reports rival Chinese competitors on performance and efficiency.",
+      "tags": ["Mistral", "Model Release", "LLM"]
+    },
+    "hn-claude-conjectures-2026-12-18": {
+      "summary": "A page on Anthropic's own site; the submission carries no detail beyond its title.",
+      "tags": ["Anthropic"]
+    },
+    "hn-google-suspended-our-whole-gcp-project-on-a-2026-12-18": {
+      "summary": "A company blog post on Google suspending an entire Google Cloud project over a suspected breach of the Gemini terms.",
+      "tags": ["Google", "Policy"]
+    },
+    "hn-condemn-alpoge-and-anthropic-s-anti-scientific-2026-12-18": {
+      "summary": "An essay on the Proofs and Prompts blog criticizing Alpöge and Anthropic for conduct it calls anti-scientific.",
+      "tags": ["Anthropic"]
+    },
+    "hn-mistral-5-flash-and-nano-2026-12-18": {
+      "summary": "A news write-up of the Mistral 5 Flash and Nano release, which its headline says ships with a 1M context window.",
+      "tags": ["Mistral", "Model Release", "LLM"]
+    },
+    "hn-lies-damned-lies-and-ai-benchmarks-2026-12-18": {
+      "summary": "A post on Hamel Husain's blog about the ways AI benchmark numbers mislead.",
+      "tags": ["Benchmark", "Eval"]
+    },
+    "hn-open-source-30-mb-go-alternative-to-openai-2026-12-18": {
+      "summary": "A roughly 30 MB open-source Go project on GitHub, divemakeup, offered as a replacement for OpenAI's Skydive.",
+      "tags": ["Open Source"]
+    },
+    "hn-if-ai-takes-all-the-jobs-what-will-people-do-2026-12-18": {
+      "summary": "An Economist Christmas-special interactive on how people might spend their days if AI took over all work.",
+      "tags": ["Deep Dive"]
+    },
+    "hn-ai-companies-said-the-quiet-part-out-loud-2026-12-18": {
+      "summary": "A personal essay by Cory Althoff arguing that AI companies have now openly stated what they previously left unsaid.",
+      "tags": ["Deep Dive"]
+    },
+    "hn-new-mistral-model-2026-12-18": {
+      "summary": "Mistral's own X post announcing the release, which its blog names Mistral 5 Nano and Flash.",
+      "tags": ["Mistral", "Model Release"]
+    }
+  }
+}

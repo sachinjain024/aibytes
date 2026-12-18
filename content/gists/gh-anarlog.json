@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-anarlog",
+  "kind": "repo",
+  "title": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "source_url": "https://github.com/fastrepl/anarlog",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Voice / Speech",
+    "Privacy"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/fastrepl.png?size=80"
+  },
+  "depth": "full",
+  "lede": "anarlog is an open-source meeting notepad that captures your device audio instead of sending a bot into the call, can transcribe on your machine, and keeps notes in a local SQLite database.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Positions itself as an open alternative to Granola, written in Rust with the GPUI toolkit.",
+        "Bring your own keys for model providers, or use a local transcription server.",
+        "Live on-device transcription needs an Apple Silicon Mac; built-in Whisper models transcribe in batches on Apple Silicon, Windows and Linux.",
+        "Stable on macOS 15 and later; Windows and Linux builds are in beta, with a signed APT repository for Debian and Ubuntu.",
+        "Each release on GitHub lists a SHA-256 checksum per build."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "brew install --cask anarlog"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-anarlog-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "stars": 10327,
+    "forks": 878,
+    "language": "Rust",
+    "license": "MIT",
+    "created_on": "2024-12-09",
+    "contributors": 51,
+    "last_release": {
+      "tag": "desktop_v2.0.19",
+      "published_on": "2026-12-17"
+    },
+    "open_issues": 8,
+    "stars_gained": 16
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z"
+}

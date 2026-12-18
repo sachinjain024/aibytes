@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "gh-unitycatalog",
+  "kind": "repo",
+  "title": "unitycatalog/unitycatalog",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "source_url": "https://github.com/unitycatalog/unitycatalog",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Multimodal"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/unitycatalog.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Unity Catalog is an open-source catalog that governs tables, files, functions, models, agents and MCP servers through one interface, with APIs compatible with the Hive metastore and the Iceberg REST catalog.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Supports Delta Lake, Apache Iceberg, Hudi via UniForm, Parquet, JSON and CSV, readable by many compute engines.",
+        "Apache 2.0 licensed with an OpenAPI spec; a sandbox project at the LF AI and Data Foundation.",
+        "Unity Ontology, a prototype on the ontology branch due in 1.0, adds governed business definitions, synced knowledge snippets and RDF/OWL import.",
+        "Ontology ships a built-in MCP endpoint, and results returned to agents are filtered to tables the caller may read.",
+        "The quickstart runs a local server, a CLI and DuckDB queries against sample Delta tables."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "bin/start-uc-server"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-unitycatalog-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "stars": 3837,
+    "forks": 745,
+    "language": "Java",
+    "license": "Apache-2.0",
+    "created_on": "2024-06-13",
+    "contributors": 154,
+    "last_release": {
+      "tag": "v0.8.0",
+      "published_on": "2026-12-10"
+    },
+    "open_issues": 332,
+    "stars_gained": 137
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z"
+}

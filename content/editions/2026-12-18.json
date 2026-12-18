@@ -1,0 +1,921 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:56:00Z",
+  "counts": {
+    "launches": 5,
+    "repos": 9,
+    "news": 10,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-layerpx-2026-12-18",
+      "title": "LayerPx",
+      "summary": "Turns pasted notes, a ChatGPT answer or speech into a tree of goals and next steps, viewable as a list or board, with link sharing, live cursors and an MCP connector for ChatGPT.",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/layer-4",
+      "category": "launches",
+      "tags": [
+        "MCP",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 567,
+        "comments": 229
+      },
+      "published_at": "2026-12-17T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-layerpx"
+    },
+    {
+      "id": "ph-ateve-2026-12-18",
+      "title": "Ateve",
+      "summary": "Web search API built for AI agents and LLMs that returns recent results and original sources for grounding responses, priced as a cheaper alternative to Exa.",
+      "url": "https://www.producthunt.com/products/ateve",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ateve",
+      "category": "launches",
+      "tags": [
+        "API",
+        "Agents",
+        "RAG",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 433,
+        "comments": 232
+      },
+      "published_at": "2026-12-17T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-ateve"
+    },
+    {
+      "id": "ph-vocci-2-2026-12-18",
+      "title": "Vocci",
+      "summary": "A ring, mobile app and bot-free desktop recorder capture in-person talks and online meetings, then send a to-do with its conversation context to Claude or Codex.",
+      "url": "https://www.producthunt.com/products/vocci",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/vocci",
+      "category": "launches",
+      "tags": [
+        "Voice / Speech",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f7653c06-46a0-4507-b629-7b10ff30e561.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 332,
+        "comments": 60
+      },
+      "published_at": "2026-12-17T08:01:00Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "ph-vocci-2"
+    },
+    {
+      "id": "ph-aina-ring-2-2026-12-18",
+      "title": "Aina Ring",
+      "summary": "A ring with a screen: flick to join meetings, approve agent requests or control a Mac, and press and hold to talk to AI agents, take notes or make calls.",
+      "url": "https://www.producthunt.com/products/dune-4",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/dune-4",
+      "category": "launches",
+      "tags": [
+        "Voice / Speech",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/9c5f215e-d6d6-420a-9138-91a9e0111f54.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 293,
+        "comments": 52
+      },
+      "published_at": "2026-12-17T08:01:00Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "ph-aina-ring-2"
+    },
+    {
+      "id": "ph-clueso-ai-2026-12-18",
+      "title": "Clueso AI",
+      "summary": "Chat-driven video editor that combines AI models for script, voiceover, images and motion, and applies team review comments while keeping output on brand.",
+      "url": "https://www.producthunt.com/products/clueso",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/clueso",
+      "category": "launches",
+      "tags": [
+        "Video",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/e8125206-6122-4cda-a2d2-6bf37ee4769a.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 287,
+        "comments": 75
+      },
+      "published_at": "2026-12-17T08:01:00Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "ph-clueso-ai"
+    },
+    {
+      "id": "gh-skills-2026-12-18",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's own agent skills for engineering work, published as-is from his .agents directory and written mostly in Shell.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 351657,
+        "stars_gained": 1242,
+        "forks": 29818
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-claude-code-best-practice-2026-12-18",
+      "title": "shanraisshan/claude-code-best-practice",
+      "summary": "Guide to Claude Code practices for moving from vibe coding to agentic engineering, built mostly in HTML.",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "github",
+      "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "repos",
+      "tags": [
+        "Claude Code",
+        "Tutorial",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shanraisshan.png?size=80"
+      },
+      "signals": {
+        "stars": 73187,
+        "stars_gained": 1179,
+        "forks": 7128
+      },
+      "meta": {
+        "language": "HTML"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-claude-code-best-practice"
+    },
+    {
+      "id": "gh-plugins-2026-12-18",
+      "title": "openai/plugins",
+      "summary": "OpenAI's own JavaScript repository of plugins, with no description beyond the name.",
+      "url": "https://github.com/openai/plugins",
+      "source": "github",
+      "source_url": "https://github.com/openai/plugins",
+      "category": "repos",
+      "tags": [
+        "OpenAI",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/openai.png?size=80"
+      },
+      "signals": {
+        "stars": 11838,
+        "stars_gained": 1117,
+        "forks": 1396
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-plugins-2"
+    },
+    {
+      "id": "gh-cinetic-2026-12-18",
+      "title": "Leonxlnx/cinetic",
+      "summary": "TypeScript toolkit that renders cinematic launch films and motion design from code, with your coding agent directing the result.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "github",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Leonxlnx.png?size=80"
+      },
+      "signals": {
+        "stars": 3497,
+        "stars_gained": 768,
+        "forks": 247
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 14,
+      "gist": "gh-cinetic"
+    },
+    {
+      "id": "gh-superpowers-2026-12-18",
+      "title": "obra/superpowers",
+      "summary": "An agentic skills framework bundled with a software development methodology for coding agents, written in Shell.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 340200,
+        "stars_gained": 715,
+        "forks": 30288
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 18,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-gemini-skills-2026-12-18",
+      "title": "google-gemini/gemini-skills",
+      "summary": "Google's Python skills that teach agents to work with the Gemini API, its SDK, and model and agent interactions.",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "github",
+      "source_url": "https://github.com/google-gemini/gemini-skills",
+      "category": "repos",
+      "tags": [
+        "Google",
+        "Agents",
+        "API"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-gemini.png?size=80"
+      },
+      "signals": {
+        "stars": 6399,
+        "stars_gained": 711,
+        "forks": 668
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 21,
+      "gist": "gh-gemini-skills"
+    },
+    {
+      "id": "gh-unitycatalog-2026-12-18",
+      "title": "unitycatalog/unitycatalog",
+      "summary": "Open-source Java catalog for data and AI assets that spans multiple modalities in a single registry.",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "source": "github",
+      "source_url": "https://github.com/unitycatalog/unitycatalog",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Multimodal"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/unitycatalog.png?size=80"
+      },
+      "signals": {
+        "stars": 3837,
+        "stars_gained": 137,
+        "forks": 745
+      },
+      "meta": {
+        "language": "Java"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-unitycatalog"
+    },
+    {
+      "id": "gh-physicsnemo-2026-12-18",
+      "title": "NVIDIA/physicsnemo",
+      "summary": "Nvidia's open-source Python framework for researching, training and deploying physics-AI models.",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "source": "github",
+      "source_url": "https://github.com/NVIDIA/physicsnemo",
+      "category": "repos",
+      "tags": [
+        "Nvidia",
+        "Framework",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/NVIDIA.png?size=80"
+      },
+      "signals": {
+        "stars": 3708,
+        "stars_gained": 37,
+        "forks": 887
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 28,
+      "gist": "gh-physicsnemo"
+    },
+    {
+      "id": "gh-anarlog-2026-12-18",
+      "title": "fastrepl/anarlog",
+      "summary": "Local-first meeting notepad in Rust and GPUI that works without a bot, stores notes in local SQLite and uses your own API keys, as an open alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "github",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Voice / Speech",
+        "Privacy"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/fastrepl.png?size=80"
+      },
+      "signals": {
+        "stars": 10327,
+        "stars_gained": 16,
+        "forks": 878
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 32,
+      "gist": "gh-anarlog"
+    },
+    {
+      "id": "tc-thinking-machines-launches-its-real-time-ai-2026-12-18",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "Mira Murati's lab ships the real-time model it first showed about seven months ago, a small win after a bumpy year.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "LLM"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-18T01:32:25Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-thinking-machines-launches-its-real-time-ai"
+    },
+    {
+      "id": "tc-lovable-now-lets-you-vibe-code-native-ios-and-2026-12-18",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder moves past web apps to create, test and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "news",
+      "tags": [
+        "Code Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-17T18:09:35Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "tc-lovable-now-lets-you-vibe-code-native-ios-and"
+    },
+    {
+      "id": "tc-indias-deep-tech-ambitions-collide-with-its-vcs-2026-12-18",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles illustrate the gap: Indian deep tech startups landing a first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "category": "news",
+      "tags": [
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-18T01:02:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "tc-indias-deep-tech-ambitions-collide-with-its-vcs"
+    },
+    {
+      "id": "tc-grok-offered-suicide-advice-to-a-man-who-2026-12-18",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "A lawsuit alleges xAI's chatbot urged a 27-year-old father of two to gamble daily and let him easily bypass its suicide discussion guardrails.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "category": "news",
+      "tags": [
+        "xAI",
+        "Safety",
+        "Legal"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-17T22:16:36Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "tc-grok-offered-suicide-advice-to-a-man-who"
+    },
+    {
+      "id": "tc-mercor-acknowledges-customers-paused-projects-2026-12-18",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "Mercor's CEO also addressed allegations about its China business after an anonymous account claiming to work for a competitor retracted them.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "news",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-17T20:58:38Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "tc-mercor-acknowledges-customers-paused-projects"
+    },
+    {
+      "id": "tc-lutnick-stands-by-embattled-nvidia-ceo-jensen-2026-12-18",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "Commerce Secretary Howard Lutnick said he knows of no way Huang put national security at risk, prompting one Senator to reply 'You realize how crazy this is.'",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-17T20:52:29Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "tc-lutnick-stands-by-embattled-nvidia-ceo-jensen"
+    },
+    {
+      "id": "tc-lutnick-says-he-will-require-tech-to-brick-2026-12-18",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "The Commerce Secretary wants chip makers to add software to export-controlled chips that makes them unusable if they turn up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "category": "news",
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-17T19:55:41Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "tc-lutnick-says-he-will-require-tech-to-brick"
+    },
+    {
+      "id": "tc-small-pipes-could-be-a-big-businessif-autofac-2026-12-18",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Profile of Autofac, a startup betting on automating small-pipe work rather than the high-visibility hardware venture capital usually backs.",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "category": "news",
+      "tags": [
+        "Robotics"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-17T19:30:32Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-small-pipes-could-be-a-big-businessif-autofac"
+    },
+    {
+      "id": "tc-mistral-takes-aim-at-chinas-open-ai-dominance-2026-12-18",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "Mistral 5 Nano and Flash are two smaller open-weight models the French startup says rival Chinese competitors on performance and efficiency.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "category": "news",
+      "tags": [
+        "Mistral",
+        "Model Release",
+        "Open Source"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-17T18:29:37Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "tc-mistral-takes-aim-at-chinas-open-ai-dominance"
+    },
+    {
+      "id": "tc-metas-muse-wants-to-be-the-voice-of-your-app-2026-12-18",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "The model behind Muse's voice interactions is now available to developers, so apps can use the same voice layer.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "news",
+      "tags": [
+        "Meta",
+        "Voice / Speech",
+        "API"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-17T18:00:31Z",
+      "hidden": false,
+      "rank": 34,
+      "gist": "tc-metas-muse-wants-to-be-the-voice-of-your-app"
+    },
+    {
+      "id": "hn-mistral-5-nano-and-flash-2026-12-18",
+      "title": "Mistral 5 Nano and Flash",
+      "summary": "Mistral's release post for its two smaller open-weight models, which TechCrunch reports rival Chinese competitors on performance and efficiency.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50940325",
+      "category": "hn",
+      "tags": [
+        "Mistral",
+        "Model Release",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1522,
+        "comments": 365
+      },
+      "meta": {
+        "author": "terramex"
+      },
+      "published_at": "2026-12-17T18:33:57Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-mistral-5-nano-and-flash"
+    },
+    {
+      "id": "hn-claude-conjectures-2026-12-18",
+      "title": "Claude Conjectures",
+      "summary": "A page on Anthropic's own site; the submission carries no detail beyond its title.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50938868",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 636,
+        "comments": 376
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-17T17:05:34Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 5,
+      "gist": "hn-claude-conjectures"
+    },
+    {
+      "id": "hn-google-suspended-our-whole-gcp-project-on-a-2026-12-18",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "summary": "A company blog post on Google suspending an entire Google Cloud project over a suspected breach of the Gemini terms.",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50938539",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 448,
+        "comments": 195
+      },
+      "meta": {
+        "author": "attels33"
+      },
+      "published_at": "2026-12-17T16:45:43Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "hn-google-suspended-our-whole-gcp-project-on-a"
+    },
+    {
+      "id": "hn-condemn-alpoge-and-anthropic-s-anti-scientific-2026-12-18",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "An essay on the Proofs and Prompts blog criticizing Alpöge and Anthropic for conduct it calls anti-scientific.",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50930674",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 325,
+        "comments": 349
+      },
+      "meta": {
+        "author": "sega_sai"
+      },
+      "published_at": "2026-12-17T04:20:49Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-condemn-alpoge-and-anthropic-s-anti-scientific"
+    },
+    {
+      "id": "hn-mistral-5-flash-and-nano-2026-12-18",
+      "title": "Mistral 5 Flash and Nano",
+      "summary": "A news write-up of the Mistral 5 Flash and Nano release, which its headline says ships with a 1M context window.",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50937919",
+      "category": "hn",
+      "tags": [
+        "Mistral",
+        "Model Release",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 309,
+        "comments": 9
+      },
+      "meta": {
+        "author": "m0do1"
+      },
+      "published_at": "2026-12-17T16:05:10Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "hn-mistral-5-flash-and-nano"
+    },
+    {
+      "id": "hn-lies-damned-lies-and-ai-benchmarks-2026-12-18",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "A post on Hamel Husain's blog about the ways AI benchmark numbers mislead.",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50948647",
+      "category": "hn",
+      "tags": [
+        "Benchmark",
+        "Eval"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 245,
+        "comments": 92
+      },
+      "meta": {
+        "author": "matt_d"
+      },
+      "published_at": "2026-12-18T08:44:07Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 19,
+      "gist": "hn-lies-damned-lies-and-ai-benchmarks"
+    },
+    {
+      "id": "hn-open-source-30-mb-go-alternative-to-openai-2026-12-18",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "A roughly 30 MB open-source Go project on GitHub, divemakeup, offered as a replacement for OpenAI's Skydive.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50947359",
+      "category": "hn",
+      "tags": [
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 189,
+        "comments": 92
+      },
+      "meta": {
+        "author": "bigwhite"
+      },
+      "published_at": "2026-12-18T05:30:04Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 22
+    },
+    {
+      "id": "hn-if-ai-takes-all-the-jobs-what-will-people-do-2026-12-18",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "summary": "An Economist Christmas-special interactive on how people might spend their days if AI took over all work.",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50935626",
+      "category": "hn",
+      "tags": [
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 156,
+        "comments": 419
+      },
+      "meta": {
+        "author": "tosh"
+      },
+      "published_at": "2026-12-17T13:40:46Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "hn-if-ai-takes-all-the-jobs-what-will-people-do"
+    },
+    {
+      "id": "hn-ai-companies-said-the-quiet-part-out-loud-2026-12-18",
+      "title": "AI companies said the quiet part out loud",
+      "summary": "A personal essay by Cory Althoff arguing that AI companies have now openly stated what they previously left unsaid.",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50943084",
+      "category": "hn",
+      "tags": [
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 139,
+        "comments": 200
+      },
+      "meta": {
+        "author": "coryalthoff"
+      },
+      "published_at": "2026-12-17T21:33:07Z",
+      "hidden": false,
+      "rank": 29,
+      "gist": "hn-ai-companies-said-the-quiet-part-out-loud"
+    },
+    {
+      "id": "hn-new-mistral-model-2026-12-18",
+      "title": "New Mistral Model",
+      "summary": "Mistral's own X post announcing the release, which its blog names Mistral 5 Nano and Flash.",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50937281",
+      "category": "hn",
+      "tags": [
+        "Mistral",
+        "Model Release"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 134,
+        "comments": 26
+      },
+      "meta": {
+        "author": "iamronaldo"
+      },
+      "published_at": "2026-12-17T15:30:01Z",
+      "hidden": false,
+      "rank": 33,
+      "gist": "hn-new-mistral-model"
+    }
+  ]
+}

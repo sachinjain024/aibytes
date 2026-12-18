@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-claude-conjectures",
+  "kind": "hn",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "source_url": "https://news.ycombinator.com/item?id=50938868",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic published Claude Conjectures, an open catalog of several hundred biology leads found by teams of Claude agents mining public genomic data, backed by up to $100 million in grants for scientists to test them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agents generated tens of thousands of candidates; human scientists refined the strongest into conjectures with evidence and suggested experiments.",
+        "Examples include genetic codes read more than three letters at a time, natural gene editors and a possible new shark smell-receptor family.",
+        "Anthropic's own lab reports preliminary support for four, including a new RNA-guided DNA-cutting enzyme family it calls FRIDGE.",
+        "It is releasing VIA-align, an open-source protein shape matcher, and a public connector to its mgdb protein database.",
+        "Grants offer $120,000 in cash plus $100,000 in Claude credits per conjecture."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters stress that data centers cannot run wet-lab experiments, so physical lab capacity becomes the bottleneck.",
+          "url": "https://news.ycombinator.com/item?id=50939858"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some question the motive, reading the grants as a way to have academics validate Claude for pharma customers rather than charity.",
+          "url": "https://news.ycombinator.com/item?id=50940240"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A lab scientist says $120,000 per conjecture is thin once mass spectrometry and sequencing costs are counted.",
+          "url": "https://news.ycombinator.com/item?id=50940184"
+        },
+        {
+          "stance": "theme",
+          "text": "Worry that frontier labs will come to control scientific discovery and may stop publishing what their models find.",
+          "url": "https://news.ycombinator.com/item?id=50939297"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "role": "discussion",
+      "title": "Claude Conjectures",
+      "url": "https://news.ycombinator.com/item?id=50938868"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-claude-conjectures-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "points": 636,
+    "comments": 376,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-17T17:05:34Z"
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z",
+  "front_page": true
+}

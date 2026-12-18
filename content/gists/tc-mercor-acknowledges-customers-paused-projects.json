@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-mercor-acknowledges-customers-paused-projects",
+  "kind": "news",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Mercor CEO Brendan Foody confirmed that a security incident led some customers to pause projects with the AI data-labeling startup, and said most should resume as early as this week.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Foody says the incident touched limited parts of Mercor's infrastructure and was contained within 24 hours.",
+        "He did not say what happened or what data, if any, was exposed, and named no affected customers.",
+        "Forbes had reported that Google and Anthropic paused work, linking it to a late-November cyberattack that may also have hit OpenAI.",
+        "Foody denied distilling models for Chinese labs after an anonymous accuser retracted and said it worked for a competitor.",
+        "Mercor is still ending China sales this month and is hiring in security operations, working with Palo Alto Networks and Mandiant."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Labs send training work and model access to labeling vendors, so a breach at one supplier can halt projects at several frontier labs at once. Vendor security is part of the model supply chain."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-mercor-acknowledges-customers-paused-projects-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z"
+}

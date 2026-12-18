@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-lutnick-says-he-will-require-tech-to-brick",
+  "kind": "news",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Policy",
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+  },
+  "depth": "full",
+  "lede": "Commerce Secretary Howard Lutnick told senators his department is drafting a rule that would make chip makers track export-restricted GPUs and disable them in software if they turn up in China.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Lutnick likened it to a GPS in the chip's software and said the rule could appear within a month.",
+        "He named Nvidia but said it would apply to chip companies generally; Intel and AMD have not discussed location tracking publicly.",
+        "Nvidia already requires non-US neoclouds to run its Fleet Intelligence software, which can report hardware location for audits.",
+        "TechCrunch notes false positives would be costly and that vendors may not want buyers to know chips can be switched off remotely."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "A remote kill switch on accelerators would make GPU availability depend on location checks and US policy, a dependency risk for any team buying or renting export-controlled hardware outside the US."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-lutnick-says-he-will-require-tech-to-brick-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z"
+}

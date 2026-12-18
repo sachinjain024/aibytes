@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-cinetic",
+  "kind": "repo",
+  "title": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "source_url": "https://github.com/Leonxlnx/cinetic",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Video",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Leonxlnx.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Cinetic is a motion design skill for coding agents: given a brief for a launch film, demo or explainer, the agent writes the script, animates the artwork, cuts to music and checks the export, and you keep the source code.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Version 3 adds Cinetic Studio, which ships as a standalone skill and as Codex and Claude Code plugins alongside the older Remotion kit.",
+        "Studio gives the agent script rehearsal, measured lettering, eight compositing effects, a local listening room for music and a pace review.",
+        "Output defaults to 1920 by 1080 at 60 fps; the brief can set another size or length.",
+        "Bundled local tools need Python 3.10+ and FFmpeg; an eval script tests an isolated copy of Studio."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Phrase grouping assumes words are split by spaces, so lines in Chinese, Japanese or Thai cannot be grouped.",
+          "url": "https://github.com/Leonxlnx/cinetic/issues/25"
+        },
+        {
+          "text": "A user shares field notes from producing a short product film with the 1.0 release.",
+          "url": "https://github.com/Leonxlnx/cinetic/issues/5"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-cinetic-2026-12-18",
+      "edition_date": "2026-12-18"
+    }
+  ],
+  "created_at": "2026-12-18T14:58:31Z",
+  "updated_at": "2026-12-18T14:58:31Z",
+  "stats": {
+    "stars": 3498,
+    "forks": 247,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-09-28",
+    "contributors": 3,
+    "last_release": {
+      "tag": "v3.0.0",
+      "published_on": "2026-12-16"
+    },
+    "open_issues": 2,
+    "stars_gained": 768
+  },
+  "stats_as_of": "2026-12-18T14:56:00Z"
+}
