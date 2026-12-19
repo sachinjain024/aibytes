@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-agentic-awesome-skills",
+  "kind": "repo",
+  "title": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Claude Code"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/sickn33.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Agentic Awesome Skills, formerly Antigravity Awesome Skills, is a community catalog of more than 3,800 SKILL.md playbooks for coding agents, plus AAS Core for choosing and checking which to install.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Each skill is a SKILL.md file that gives an agent a repeatable procedure, such as reviewing a pull request or planning a migration.",
+        "Works with Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot, Kiro, OpenCode and others.",
+        "AAS Core lets the agent search the catalog, pick skill IDs and validate a stack manifest; Core itself does not rank or recommend.",
+        "aas stack validate and aas stack plan preview changes before install; apply and recovery remain experimental.",
+        "Skills install one at a time through GitHub CLI, pinned to a release tag, or as themed plugin packs for Claude Code and Codex."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.7.0"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-agentic-awesome-skills-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "stars": 51873,
+    "forks": 7581,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-01-14",
+    "contributors": 587,
+    "last_release": {
+      "tag": "v22.7.0",
+      "published_on": "2026-12-18"
+    },
+    "open_issues": 1,
+    "stars_gained": 83
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

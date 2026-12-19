@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:03:06Z",
+  "counts": {
+    "launches": 6,
+    "repos": 10,
+    "news": 4,
+    "hn": 9
+  },
+  "items": [
+    {
+      "id": "ph-agentcall-7-2026-12-19",
+      "title": "Agentcall",
+      "summary": "Joins Google Meet, Zoom or Teams as a live participant for your agent, speaking 90+ languages and sharing its screen; installs as a skill in Claude Code, Codex or Cursor.",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/agentcall-3",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 395,
+        "comments": 120
+      },
+      "published_at": "2026-12-18T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-agentcall-7"
+    },
+    {
+      "id": "ph-revolte-2-0-3-2026-12-19",
+      "title": "Revolte 2.0",
+      "summary": "Runs agent workflows for backlog engineering work like framework upgrades, security fixes and flaky tests, with approval gates where you choose and a pickable model per step.",
+      "url": "https://www.producthunt.com/products/revolte",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/revolte",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Code Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 388,
+        "comments": 70
+      },
+      "published_at": "2026-12-18T08:01:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "ph-revolte-2-0-3"
+    },
+    {
+      "id": "ph-inflow-ai-4-2026-12-19",
+      "title": "Inflow AI",
+      "summary": "Mac and Windows app that indexes your work context so one key fills any text field with the right names and dates; it also serves that context to Claude and ChatGPT over MCP.",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/meridian-16",
+      "category": "launches",
+      "tags": [
+        "LLM",
+        "MCP",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 341,
+        "comments": 94
+      },
+      "published_at": "2026-12-18T08:01:00Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "ph-inflow-ai-4"
+    },
+    {
+      "id": "ph-wandeo-2026-12-19",
+      "title": "Wandeo",
+      "summary": "Reads your website, GitHub repo or docs, scripts and records a product demo, then adds voiceover, music, lip-synced dubbing and translated captions; built on GPT-6.3 Astra.",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/wandeo",
+      "category": "launches",
+      "tags": [
+        "Video",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/d562f75e-1c78-4e7b-9451-8d40923b35f9.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 296,
+        "comments": 37
+      },
+      "published_at": "2026-12-18T08:01:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "ph-wandeo"
+    },
+    {
+      "id": "ph-openqodex-2026-12-19",
+      "title": "OpenQodex",
+      "summary": "Open-source code reviewer that runs on your existing ChatGPT or Claude plan or your own key, checks downstream code your change touches, and runs locally or on GitHub and GitLab.",
+      "url": "https://www.producthunt.com/products/openqodex",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/openqodex",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Code Gen",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/f23ee730-96e1-4047-9351-2509d2112eb9.svg?auto=format"
+      },
+      "signals": {
+        "upvotes": 279,
+        "comments": 99
+      },
+      "published_at": "2026-12-18T08:01:00Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "ph-openqodex"
+    },
+    {
+      "id": "hn-show-hn-107-9-tok-s-on-one-rtx-3090-with-2026-12-19",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "chonk.cpp, an open-source GitHub project for running the 95B Mistral 5 Nano locally on a single consumer RTX 3090.",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50956530",
+      "category": "launches",
+      "tags": [
+        "Show HN",
+        "Local LLM",
+        "Inference",
+        "Mistral"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 354,
+        "comments": 105
+      },
+      "meta": {
+        "author": "V3sr"
+      },
+      "published_at": "2026-12-18T19:57:18Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 20,
+      "gist": "hn-show-hn-107-9-tok-s-on-one-rtx-3090-with"
+    },
+    {
+      "id": "gh-cinetic-2026-12-19",
+      "title": "Leonxlnx/cinetic",
+      "summary": "TypeScript toolkit for producing launch films and motion graphics as code, with a coding agent writing and directing the scenes.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "github",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Leonxlnx.png?size=80"
+      },
+      "signals": {
+        "stars": 4743,
+        "stars_gained": 1319,
+        "forks": 308
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-cinetic"
+    },
+    {
+      "id": "gh-skills-2026-12-19",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's agent skills for software engineering work, published straight from his own .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 352667,
+        "stars_gained": 1170,
+        "forks": 29908
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-hexstrike-ai-2026-12-19",
+      "title": "0x4m4/hexstrike-ai",
+      "summary": "Python MCP server that lets agents such as Claude, GPT and Copilot drive 150+ offensive security tools for pentesting, vulnerability discovery and bug bounty work.",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "github",
+      "source_url": "https://github.com/0x4m4/hexstrike-ai",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "MCP",
+        "Security",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/0x4m4.png?size=80"
+      },
+      "signals": {
+        "stars": 15466,
+        "stars_gained": 654,
+        "forks": 3246
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-hexstrike-ai"
+    },
+    {
+      "id": "gh-anarlog-2026-12-19",
+      "title": "fastrepl/anarlog",
+      "summary": "Local-first, bot-free meeting notepad in native Rust and GPUI that stores notes in local SQLite and uses your own model keys, positioned against Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "github",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM",
+        "Privacy"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/fastrepl.png?size=80"
+      },
+      "signals": {
+        "stars": 10865,
+        "stars_gained": 598,
+        "forks": 894
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-anarlog"
+    },
+    {
+      "id": "gh-gemini-skills-2026-12-19",
+      "title": "google-gemini/gemini-skills",
+      "summary": "Google's official agent skills for working with the Gemini API, its SDKs, and model and agent interactions.",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "github",
+      "source_url": "https://github.com/google-gemini/gemini-skills",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "API",
+        "Google"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-gemini.png?size=80"
+      },
+      "signals": {
+        "stars": 6863,
+        "stars_gained": 464,
+        "forks": 700
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 13,
+      "gist": "gh-gemini-skills"
+    },
+    {
+      "id": "gh-physicsnemo-2026-12-19",
+      "title": "NVIDIA/physicsnemo",
+      "summary": "Nvidia's open-source Python framework covering research, training and deployment of physics-AI models.",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "source": "github",
+      "source_url": "https://github.com/NVIDIA/physicsnemo",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Open Source",
+        "Nvidia"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/NVIDIA.png?size=80"
+      },
+      "signals": {
+        "stars": 3979,
+        "stars_gained": 305,
+        "forks": 903
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 16,
+      "gist": "gh-physicsnemo"
+    },
+    {
+      "id": "gh-agentic-awesome-skills-2026-12-19",
+      "title": "sickn33/agentic-awesome-skills",
+      "summary": "A catalog of 3,823+ agent skills for Claude Code, Codex, Cursor and Gemini CLI, with AAS Core adding local discovery, agent-side selection and plan preview via CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "github",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/sickn33.png?size=80"
+      },
+      "signals": {
+        "stars": 51872,
+        "stars_gained": 83,
+        "forks": 7581
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-agentic-awesome-skills"
+    },
+    {
+      "id": "gh-ds4-2026-12-19",
+      "title": "antirez/ds4",
+      "summary": "antirez's C inference engine for running DeepSeek 4 Flash and PRO locally on Metal, CUDA and ROCm.",
+      "url": "https://github.com/antirez/ds4",
+      "source": "github",
+      "source_url": "https://github.com/antirez/ds4",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Local LLM",
+        "Inference"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/antirez.png?size=80"
+      },
+      "signals": {
+        "stars": 24772,
+        "stars_gained": 75,
+        "forks": 2445
+      },
+      "meta": {
+        "language": "C"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-ds4"
+    },
+    {
+      "id": "gh-vibe-trading-2026-12-19",
+      "title": "HKUDS/Vibe-Trading",
+      "summary": "A personal trading agent written in Python, from the HKUDS group.",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "github",
+      "source_url": "https://github.com/HKUDS/Vibe-Trading",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/HKUDS.png?size=80"
+      },
+      "signals": {
+        "stars": 40390,
+        "stars_gained": 62,
+        "forks": 6556
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-vibe-trading"
+    },
+    {
+      "id": "gh-knolo-core-2026-12-19",
+      "title": "HiveForensics-AI/knolo-core",
+      "summary": "Packs knowledge into a portable Knowledge Image that agents pin by digest and mount locally over MCP, with proof of what was used and no vector database required.",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "github",
+      "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents",
+        "MCP",
+        "RAG"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/HiveForensics-AI.png?size=80"
+      },
+      "signals": {
+        "stars": 313,
+        "stars_gained": 12,
+        "forks": 247
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 28,
+      "gist": "gh-knolo-core"
+    },
+    {
+      "id": "tc-a16z-star-martin-casado-on-why-we-shouldnt-fear-2026-12-19",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's Martin Casado says cybersecurity is not among his AI worries, even though he keeps a list of other concerns about the technology.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "category": "news",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-18T23:43:27Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-a16z-star-martin-casado-on-why-we-shouldnt-fear"
+    },
+    {
+      "id": "tc-eff-calls-on-google-to-let-everyone-turn-off-ai-2026-12-19",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The free EFF extension strips AI-generated summaries from both Google and Bing results, alongside the digital rights group's push for a universal opt-out.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "category": "news",
+      "tags": [
+        "Policy",
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-18T22:19:44Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "tc-eff-calls-on-google-to-let-everyone-turn-off-ai"
+    },
+    {
+      "id": "tc-anthropic-wants-to-pace-ai-development-wall-2026-12-19",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Analysts project trillion-dollar revenues for Anthropic while the company, safety researchers and lawmakers push to restrict how fast more powerful models are developed.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "category": "news",
+      "tags": [
+        "Anthropic",
+        "Policy",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-18T20:48:26Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "tc-anthropic-wants-to-pace-ai-development-wall"
+    },
+    {
+      "id": "tc-openai-adds-live-video-chat-to-chatgpt-2026-12-19",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "ChatGPT users can point their phone camera at their surroundings and get answers based on what it sees, shipping the same day as OpenAI's GPT-Live-1.2 post.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "Multimodal",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+      },
+      "meta": {
+        "author": "Ivan Mehta",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-18T16:00:00Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "tc-openai-adds-live-video-chat-to-chatgpt"
+    },
+    {
+      "id": "hn-gemini-helium-2026-12-19",
+      "title": "Gemini Helium",
+      "summary": "Google's announcement post on its blog introducing Helium, a new model in the Gemini family.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50953587",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "Google",
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 746,
+        "comments": 611
+      },
+      "meta": {
+        "author": "_hmj"
+      },
+      "published_at": "2026-12-18T16:33:12Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-gemini-helium"
+    },
+    {
+      "id": "hn-anthropic-s-rattle-language-2026-12-19",
+      "title": "Anthropic's Rattle Language",
+      "summary": "A programming language from Anthropic, published as a GitHub repo; a separate post in this edition reports three bugs in its formally verified parser.",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50953345",
+      "category": "hn",
+      "tags": [
+        "Open Source",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 720,
+        "comments": 404
+      },
+      "meta": {
+        "author": "guybedo"
+      },
+      "published_at": "2026-12-18T16:15:01Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-anthropic-s-rattle-language"
+    },
+    {
+      "id": "hn-expanding-our-safeguards-on-ai-research-2026-12-19",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "Anthropic's own announcement post on expanding the safeguards it applies to AI research.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50960304",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 600,
+        "comments": 621
+      },
+      "meta": {
+        "author": "surprisetalk"
+      },
+      "published_at": "2026-12-19T01:45:19Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 8,
+      "gist": "hn-expanding-our-safeguards-on-ai-research"
+    },
+    {
+      "id": "hn-lies-damned-lies-and-ai-benchmarks-2026-12-19",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "summary": "An essay on hamel.dev, Hamel Husain's blog, about the ways AI benchmark numbers mislead.",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50948647",
+      "category": "hn",
+      "tags": [
+        "Benchmark",
+        "Eval"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 534,
+        "comments": 188
+      },
+      "meta": {
+        "author": "matt_d"
+      },
+      "published_at": "2026-12-18T08:44:07Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-lies-damned-lies-and-ai-benchmarks"
+    },
+    {
+      "id": "hn-three-bugs-in-anthropic-s-verified-rattle-parser-2026-12-19",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "A write-up on modulovalue.com detailing three bugs found in the formally verified parser for Rattle, the language Anthropic published on GitHub.",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50958822",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 510,
+        "comments": 129
+      },
+      "meta": {
+        "author": "modulovalue"
+      },
+      "published_at": "2026-12-18T23:17:24Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 14,
+      "gist": "hn-three-bugs-in-anthropic-s-verified-rattle-parser"
+    },
+    {
+      "id": "hn-gptlive1-2-with-full-duplex-video-2026-12-19",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "OpenAI's release post for the newest GPT-Live model, which listens and responds over video at the same time; ChatGPT gained live video chat the same day.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50953208",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "OpenAI",
+        "Multimodal",
+        "Voice / Speech"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 454,
+        "comments": 203
+      },
+      "meta": {
+        "author": "ilkkao"
+      },
+      "published_at": "2026-12-18T16:04:39Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 17,
+      "gist": "hn-gptlive1-2-with-full-duplex-video"
+    },
+    {
+      "id": "hn-open-source-30-mb-go-alternative-to-openai-2026-12-19",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "divemakeup, an open-source Go project on GitHub that reimplements OpenAI Skydive as a binary of roughly 30 MB.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50947359",
+      "category": "hn",
+      "tags": [
+        "Open Source",
+        "Dev Tool"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 291,
+        "comments": 123
+      },
+      "meta": {
+        "author": "bigwhite"
+      },
+      "published_at": "2026-12-18T05:30:04Z",
+      "hidden": false,
+      "rank": 23
+    },
+    {
+      "id": "hn-ask-hn-what-is-the-point-of-licence-in-the-ai-2026-12-19",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "summary": "An Ask HN thread questioning whether software licences still carry weight once AI models can absorb and reproduce code.",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50954030",
+      "category": "hn",
+      "tags": [
+        "Legal",
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 182,
+        "comments": 258
+      },
+      "meta": {
+        "author": "p-o"
+      },
+      "published_at": "2026-12-18T16:59:32Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "hn-ask-hn-what-is-the-point-of-licence-in-the-ai"
+    },
+    {
+      "id": "hn-i-resigned-from-google-today-i-ran-the-ai-2026-12-19",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "summary": "Neel Nanda announces on X that he has left Google after three years leading its AI interpretability team.",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50956920",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 154,
+        "comments": 237
+      },
+      "meta": {
+        "author": "notRobot"
+      },
+      "published_at": "2026-12-18T20:30:37Z",
+      "hidden": false,
+      "rank": 29,
+      "gist": "hn-i-resigned-from-google-today-i-ran-the-ai"
+    }
+  ]
+}

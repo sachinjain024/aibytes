@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-19",
+  "window": {
+    "after": "2026-12-18",
+    "before": "2026-12-20"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 15,
+  "poolCount": 60,
+  "stories": [
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "type": "story",
+      "points": 746,
+      "num_comments": 611,
+      "author": "_hmj",
+      "created_at": "2026-12-18T16:33:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "type": "story",
+      "points": 720,
+      "num_comments": 404,
+      "author": "guybedo",
+      "created_at": "2026-12-18T16:15:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953345",
+      "front_page": true
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "type": "story",
+      "points": 600,
+      "num_comments": 621,
+      "author": "surprisetalk",
+      "created_at": "2026-12-19T01:45:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "front_page": true
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "type": "story",
+      "points": 534,
+      "num_comments": 188,
+      "author": "matt_d",
+      "created_at": "2026-12-18T08:44:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "front_page": false
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "type": "story",
+      "points": 510,
+      "num_comments": 129,
+      "author": "modulovalue",
+      "created_at": "2026-12-18T23:17:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50958822",
+      "front_page": true
+    },
+    {
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "type": "story",
+      "points": 454,
+      "num_comments": 203,
+      "author": "ilkkao",
+      "created_at": "2026-12-18T16:04:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953208",
+      "front_page": true
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "type": "show_hn",
+      "points": 354,
+      "num_comments": 105,
+      "author": "V3sr",
+      "created_at": "2026-12-18T19:57:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50956530",
+      "front_page": true
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "type": "story",
+      "points": 291,
+      "num_comments": 123,
+      "author": "bigwhite",
+      "created_at": "2026-12-18T05:30:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50947359",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "type": "ask_hn",
+      "points": 182,
+      "num_comments": 258,
+      "author": "p-o",
+      "created_at": "2026-12-18T16:59:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50954030",
+      "front_page": false
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "type": "story",
+      "points": 154,
+      "num_comments": 237,
+      "author": "notRobot",
+      "created_at": "2026-12-18T20:30:37Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50956920",
+      "front_page": false
+    }
+  ]
+}

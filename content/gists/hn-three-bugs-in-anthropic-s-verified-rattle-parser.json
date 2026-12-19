@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-three-bugs-in-anthropic-s-verified-rattle-parser",
+  "kind": "hn",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "source_url": "https://news.ycombinator.com/item?id=50958822",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Modestas Valauskas found three syntax bugs in Rattle's formally verified parser: the proof holds, but the grammar it proves against rejects programs its authors almost certainly meant to allow.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "An attribute hint before a char, string or byte literal in a match arm makes the file fail; before a number it is accepted.",
+        "A trait whose last bound is named spec is rejected, because the parser treats contract words followed by { as a clause.",
+        "A for target clause after impl bounds is read as a higher-ranked bound; checking for a following < would fix it.",
+        "Each bug comes with a near-identical control program that parses.",
+        "The point: verification shows a parser follows its spec, not that the spec captures intent."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Commenters agree software specs are long and fuzzy, so bugs in the specification itself are far likelier than in maths.",
+          "url": "https://news.ycombinator.com/item?id=50959538"
+        },
+        {
+          "stance": "theme",
+          "text": "Several warn that specs generated from the same code or prompt amount to validation, not verification.",
+          "url": "https://news.ycombinator.com/item?id=50959386"
+        },
+        {
+          "stance": "disputed",
+          "text": "Readers split on whether the parser counts as verified: one cites the README trusting the frontend, a reply links the parser's formal proof.",
+          "url": "https://news.ycombinator.com/item?id=50959895"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter notes every bug wrongly rejects valid code, the safer side for a parser to err on.",
+          "url": "https://news.ycombinator.com/item?id=50961114"
+        },
+        {
+          "stance": "theme",
+          "text": "A Rattle author agreed that capturing intent is an open problem, and a reply suggests a parse-print round-trip property.",
+          "url": "https://news.ycombinator.com/item?id=50962427"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+      "role": "discussion",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://news.ycombinator.com/item?id=50958822"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-three-bugs-in-anthropic-s-verified-rattle-parser-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "points": 510,
+    "comments": 129,
+    "submitted_by": "modulovalue",
+    "posted_at": "2026-12-18T23:17:24Z"
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z",
+  "front_page": true
+}

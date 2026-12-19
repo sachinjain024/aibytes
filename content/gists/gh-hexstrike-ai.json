@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "gh-hexstrike-ai",
+  "kind": "repo",
+  "title": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "source_url": "https://github.com/0x4m4/hexstrike-ai",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "MCP",
+    "Security",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/0x4m4.png?size=80"
+  },
+  "depth": "full",
+  "lede": "HexStrike AI is a Python MCP server that lets Claude, GPT, Copilot and other MCP clients drive a large kit of offensive security tools for pentesting, bug bounty and CTF work.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Wraps more than 150 tools, from nmap and nuclei to sqlmap, hashcat, Ghidra and cloud scanners such as Prowler and Trivy.",
+        "A decision engine picks tools and parameters per target, and the README lists a dozen-plus agents for bug bounty, CTF, CVE research and exploit generation.",
+        "Includes a Selenium-driven headless Chrome agent for DOM, header and network inspection.",
+        "Runs as a local server with a health endpoint; Claude Desktop, Cursor, VS Code Copilot and Roo Code connect through a stdio bridge.",
+        "The security tools themselves are installed separately; the repo ships the server and the MCP bridge."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "python3 hexstrike_server.py --port 8888"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Installation is the main pain point, from Apple silicon Macs on the newest macOS to requests for scripts that install the tools.",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/32"
+        },
+        {
+          "text": "A user reports remote code execution through command injection in the server itself.",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/124"
+        },
+        {
+          "text": "Users want to switch off some of the many tools an agent sees at once.",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/119"
+        },
+        {
+          "text": "Connecting from Google Antigravity fails for several users.",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/116"
+        },
+        {
+          "text": "A proposal offers official Docker packaging for a reproducible setup.",
+          "url": "https://github.com/0x4m4/hexstrike-ai/issues/93"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-hexstrike-ai-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "stars": 15469,
+    "forks": 3246,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2025-07-10",
+    "contributors": 2,
+    "open_issues": 70,
+    "stars_gained": 654
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

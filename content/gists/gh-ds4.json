@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ds4",
+  "kind": "repo",
+  "title": "antirez/ds4",
+  "url": "https://github.com/antirez/ds4",
+  "source_url": "https://github.com/antirez/ds4",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Local LLM",
+    "Inference"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/antirez.png?size=80"
+  },
+  "depth": "full",
+  "lede": "DwarfStar (ds4) is antirez's deliberately narrow C inference engine for running a handful of large open-weight models, led by DeepSeek V4 Flash, on hardware people can own.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Metal on Macs with 96 GB or more is the main target, with CUDA (DGX Spark, multi-GPU Ada cards) and ROCm on Strix Halo also supported.",
+        "Beyond DeepSeek it runs Mistral 5, GLM 5.x, Qwen3.8 Flash Next and Qwen4-35B-A3B, using only GGUF files the project itself produces.",
+        "SSD streaming lets smaller machines run models that do not fit in RAM, and two Macs over RDMA can split a model with tensor parallelism.",
+        "Ships a CLI, an HTTP server for clients such as Claude Code or Codex CLI, and a native coding agent that keeps model state and history together.",
+        "The README says it was built with heavy help from AI coding agents and credits llama.cpp and GGML as its foundation."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "git clone https://github.com/antirez/ds4.git"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "AMD support is the busiest thread, a long-running discussion of ROCm on Strix Halo.",
+          "url": "https://github.com/antirez/ds4/issues/16"
+        },
+        {
+          "text": "Users are measuring how the 2-bit quant scores on SWE-Bench Verified.",
+          "url": "https://github.com/antirez/ds4/issues/389"
+        },
+        {
+          "text": "Requests track new model variants such as DeepSeek V4 Flash 0731 and DSpark.",
+          "url": "https://github.com/antirez/ds4/issues/635"
+        },
+        {
+          "text": "Volunteers are wanted to test Kimi K3 with SSD streaming on Apple Silicon.",
+          "url": "https://github.com/antirez/ds4/issues/1354"
+        },
+        {
+          "text": "A bug report says the DSpark speculative scheduler loses time on Metal because it ignores replay cost.",
+          "url": "https://github.com/antirez/ds4/issues/695"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ds4-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "stars": 24773,
+    "forks": 2445,
+    "language": "C",
+    "license": "MIT",
+    "created_on": "2026-05-06",
+    "contributors": 79,
+    "open_issues": 344,
+    "stars_gained": 75
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

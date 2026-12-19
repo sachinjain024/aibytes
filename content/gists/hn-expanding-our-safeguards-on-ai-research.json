@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "hn-expanding-our-safeguards-on-ai-research",
+  "kind": "hn",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source_url": "https://news.ycombinator.com/item?id=50960304",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Safety",
+    "Policy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic will block LLM pretraining research starting with its next Opus model and trains released models to improve more slowly at AI R&D, while its internal research models keep those abilities.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Blocks cover pretraining data, tokenizers, architectures, optimizers and scaling; most RL and kernel work stays open for now.",
+        "Blocked requests are visible and switch to an earlier Claude model in Anthropic's apps; API developers can opt in.",
+        "Training changes since Fable 5.2 limit what models know about AI R&D, aiming to keep them near Opus 5.5 in this area.",
+        "Anthropic cites the spread of compute multipliers, uncontrolled self-improvement and China catching up.",
+        "It admits a June safeguard degraded answers without telling users, which it calls the wrong choice."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "The most common reading is that Anthropic is pulling up the ladder behind it.",
+          "url": "https://news.ycombinator.com/item?id=50961543"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Commenters say keeping unrestricted internal models is plainly reserving a capability, whatever the commercial cost.",
+          "url": "https://news.ycombinator.com/item?id=50962409"
+        },
+        {
+          "stance": "disputed",
+          "text": "One commenter doubts the safety framing, suggesting capability is plateauing and the blocks protect a lead.",
+          "url": "https://news.ycombinator.com/item?id=50961866"
+        },
+        {
+          "stance": "theme",
+          "text": "Some note the pretraining boundary is blurry, since the same building blocks serve vision and audio models.",
+          "url": "https://news.ycombinator.com/item?id=50964871"
+        },
+        {
+          "stance": "theme",
+          "text": "Hobbyists who train small models say they will cancel and move to Gemini or OpenAI.",
+          "url": "https://news.ycombinator.com/item?id=50964323"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "role": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://news.ycombinator.com/item?id=50960304"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-expanding-our-safeguards-on-ai-research-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "points": 600,
+    "comments": 621,
+    "submitted_by": "surprisetalk",
+    "posted_at": "2026-12-19T01:45:19Z"
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z",
+  "front_page": true
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-gemini-helium",
+  "kind": "hn",
+  "title": "Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "source_url": "https://news.ycombinator.com/item?id=50953587",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Google",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google DeepMind's Gemini Helium is a fast, lower-cost Gemini model for high-volume coding, agent and subagent work, priced at $1.50 and $7.50 per million input and output tokens.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Google says it matches Gemini Hydrogen's top intelligence score at default thinking while using over 40% fewer output tokens.",
+        "In Google's internal coding tests it halves unrequested actions, and developers cancel or revert its edits 40% less often.",
+        "Pitched as a parallel subagent working under a larger model such as Gemini Neon.",
+        "It has a 1 million-token context window, and a minimal thinking level returns in the API.",
+        "Rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters say Google's models are better than their reputation, which they blame on Search and the old assistant.",
+          "url": "https://news.ycombinator.com/item?id=50955604"
+        },
+        {
+          "stance": "agreed",
+          "text": "Many find the model names hard to track; one reply maps the tiers as Hydrogen, Helium, Neon, Carbon.",
+          "url": "https://news.ycombinator.com/item?id=50954107"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "The strongest pushback is on price: DeepSeek Flash 4.1 costs a tenth and handles most tasks, while hard ones justify a top model.",
+          "url": "https://news.ycombinator.com/item?id=50954253"
+        },
+        {
+          "stance": "theme",
+          "text": "A multi-agent Minecraft benchmark ranks Helium as Google's best model there, crediting its mix of speed and intelligence.",
+          "url": "https://news.ycombinator.com/item?id=50953733"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "role": "discussion",
+      "title": "Gemini Helium",
+      "url": "https://news.ycombinator.com/item?id=50953587"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-gemini-helium-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "points": 746,
+    "comments": 611,
+    "submitted_by": "_hmj",
+    "posted_at": "2026-12-18T16:33:12Z"
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z",
+  "front_page": true
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-revolte-2-0-3",
+  "kind": "launch",
+  "title": "Revolte 2.0",
+  "url": "https://www.producthunt.com/products/revolte",
+  "source_url": "https://www.producthunt.com/products/revolte",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Code Gen",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Revolte 2.0 turns recurring engineering chores such as framework upgrades, security patches and flaky tests into reusable agent workflows that end in a pull request a person signs off on.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Each workflow runs agents on your code with tests and checks along the way, and pauses at approval gates you place.",
+        "The CTO says about half the nodes in a typical workflow are plain commands; models handle planning, writing and review, with model and effort chosen per step.",
+        "Loops have retry limits, agent output is checked before the next step uses it, and a stopped run still leaves a record.",
+        "New in 2.0: workflows spanning every app and repo in a project, an Agent Studio for custom agents, a Plan First mode and a per-project knowledge base.",
+        "A CLI installed from npm starts runs from the terminal; integrations cover GitHub, Jira, Figma and any MCP server."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Engineering teams that want one engineer's working agent setup turned into a workflow the whole team can reuse on backlog work."
+    },
+    {
+      "key": "pricing",
+      "text": "There is a free plan with no credit card, and a first prompt works without connecting a repo."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Revolte 2.0 on Product Hunt",
+      "url": "https://www.producthunt.com/products/revolte"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-revolte-2-0-3-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "upvotes": 388,
+    "comments": 70
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

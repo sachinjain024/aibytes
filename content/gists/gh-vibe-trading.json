@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "gh-vibe-trading",
+  "kind": "repo",
+  "title": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "source_url": "https://github.com/HKUDS/Vibe-Trading",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/HKUDS.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Vibe-Trading, from the HKUDS group, is an open-source Python agent for trading research: it backtests strategies, runs paper and shadow accounts, and exposes its tools over MCP.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Backtests across markets with simulated fills, fees, slippage and volume caps, and an Alpha Zoo for ranking factors.",
+        "Paper accounts track a strategy going forward and shadow accounts compare it with your own trade journal; neither sends orders to a broker.",
+        "Desk runs multi-agent research, with a lead agent assigning specialists under one shared token budget.",
+        "Memory is plain files under ~/.vibe-trading, including one thesis per instrument reviewed after 1, 3 and 6 months.",
+        "v0.1.21 rebuilds the research and trading engine and reopens the repo to outside pull requests."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "pip install -U vibe-trading-ai==0.1.21"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Broker coverage dominates, with a tracker setting out what a new connector needs before support.",
+          "url": "https://github.com/HKUDS/Vibe-Trading/issues/1367"
+        },
+        {
+          "text": "Users want Robinhood options orders, bounded by explicit trading limits.",
+          "url": "https://github.com/HKUDS/Vibe-Trading/issues/1435"
+        },
+        {
+          "text": "A roadmap item aims to make paper-trade and options research reproducible and exportable.",
+          "url": "https://github.com/HKUDS/Vibe-Trading/issues/2202"
+        },
+        {
+          "text": "Desk cannot yet run on CLI or Copilot SDK providers that lack output limits and usage reporting.",
+          "url": "https://github.com/HKUDS/Vibe-Trading/issues/2563"
+        },
+        {
+          "text": "Contributors ask for more markets in alpha benchmarks, such as NIFTY 100 and Hang Seng.",
+          "url": "https://github.com/HKUDS/Vibe-Trading/issues/2351"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-vibe-trading-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "stars": 40394,
+    "forks": 6557,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-04-01",
+    "contributors": 223,
+    "last_release": {
+      "tag": "v0.1.21",
+      "published_on": "2026-12-18"
+    },
+    "open_issues": 11,
+    "stars_gained": 62
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

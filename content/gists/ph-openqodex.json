@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-openqodex",
+  "kind": "launch",
+  "title": "OpenQodex",
+  "url": "https://www.producthunt.com/products/openqodex",
+  "source_url": "https://www.producthunt.com/products/openqodex",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Code Gen",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/f23ee730-96e1-4047-9351-2509d2112eb9.svg?auto=format"
+  },
+  "depth": "full",
+  "lede": "OpenQodex is an open-source code reviewer that runs on the ChatGPT or Claude plan you already pay for, so the model reviewing a change need not be the one that wrote it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Swap the review model without changing workflow, for example writing in Claude Code and reviewing with GPT-6.3 Astra via Codex.",
+        "Uses an existing ChatGPT or Claude subscription, or your own model key, with no separate account.",
+        "Scanners and a map of dependent code tell the reviewer what a change could break, without the chat that produced it.",
+        "The team's test of four models on 35 pull requests found each caught issues others missed, so several reviewers can run on one change.",
+        "Install by pasting a prompt into Codex or Claude Code, or run npx openqodex init."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers using coding agents who want a second opinion from a different model before pushing; commenters ask about GitHub Actions and TypeScript support."
+    },
+    {
+      "key": "pricing",
+      "text": "Running it locally is free; hosted reviews are offered on GitHub and GitLab.com."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "OpenQodex on Product Hunt",
+      "url": "https://www.producthunt.com/products/openqodex"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-openqodex-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "upvotes": 279,
+    "comments": 99
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

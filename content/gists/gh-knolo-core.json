@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "slug": "gh-knolo-core",
+  "kind": "repo",
+  "title": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Framework",
+    "Agents",
+    "MCP",
+    "RAG"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/HiveForensics-AI.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Knolo packs a knowledge base into a portable, verifiable Knowledge Image that another agent can pin by digest, mount locally over MCP and query with a receipt of what was used.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Images carry SHA-256 roots and a commit history, and an agent checks a mounted image against its pin.",
+        "Retrieval is deterministic and lexical, with no vector database, and Knolo never calls a model itself.",
+        "Version 6 adds KAR, which fetches the minimum evidence a declared plan needs and reports whether its requirements were met, not whether a claim is true.",
+        "Packages include a TypeScript core, a CLI with a pack Hub, MCP tools, LangChain and LlamaIndex adapters, and Rust and Python verifiers.",
+        "Older V4 packs stay readable and migrate deterministically into V5 images."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx create-knolo-app my-knowledge-app"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "An open-source challenge with a prize pool draws most of the activity.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294"
+        },
+        {
+          "text": "A build plan for portable packs on agent hosts, covering pinning, mounting and receipts, awaits human review.",
+          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/278"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-knolo-core-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "stars": 315,
+    "forks": 248,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "created_on": "2025-08-24",
+    "contributors": 76,
+    "last_release": {
+      "tag": "v5.5.1",
+      "published_on": "2026-10-10"
+    },
+    "open_issues": 27,
+    "stars_gained": 12
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-107-9-tok-s-on-one-rtx-3090-with",
+  "kind": "hn",
+  "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+  "url": "https://github.com/V3sr/chonk.cpp",
+  "source_url": "https://news.ycombinator.com/item?id=50956530",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Show HN",
+    "Local LLM",
+    "Inference",
+    "Mistral"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "chonk.cpp patches llama.cpp so sparse mixture-of-experts models larger than GPU memory run fast on one card, decoding a 95B model at over 100 tokens/s on a 24 GB RTX 3090.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Caches frequently used experts in VRAM and overlaps PCIe expert transfers with computation.",
+        "Adds MTP-2 speculative decoding with a compact rollback of recurrent state.",
+        "Ships prebuilt CUDA 12.8 and Vulkan binaries for Linux and Windows, under the MIT licence like upstream.",
+        "Dense models are untouched; the optimisations switch on only for sparse MoE models that exceed VRAM.",
+        "Batching concurrent requests cuts PCIe traffic per token from about 162 MiB to 48 MiB."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The author returned with v1.1 numbers: at 32K context, prefill roughly quadrupled to about 1,625 tokens/s and decode rose to about 79.",
+          "url": "https://news.ycombinator.com/item?id=50957952"
+        },
+        {
+          "stance": "agreed",
+          "text": "Many frame it as frontier-class capability on a gaming PC, and one estimates a busy local GPU pays off against API prices.",
+          "url": "https://news.ycombinator.com/item?id=50957610"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter argues the usable context is too small for real work.",
+          "url": "https://news.ycombinator.com/item?id=50963935"
+        },
+        {
+          "stance": "disputed",
+          "text": "Owners of 24 GB cards compare options, with replies pointing to Qwen MoE models and other runtimes as faster on AMD and 4090 hardware.",
+          "url": "https://news.ycombinator.com/item?id=50957316"
+        },
+        {
+          "stance": "theme",
+          "text": "Some ask why Nvidia, which helped pre-train Mistral 5, has not shipped such a runtime; a reply says Mistral did the later training alone.",
+          "url": "https://news.ycombinator.com/item?id=50957062"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - V3sr/chonk.cpp: CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference.",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://news.ycombinator.com/item?id=50956530"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-107-9-tok-s-on-one-rtx-3090-with-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "points": 354,
+    "comments": 105,
+    "submitted_by": "V3sr",
+    "posted_at": "2026-12-18T19:57:18Z"
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z",
+  "front_page": true
+}

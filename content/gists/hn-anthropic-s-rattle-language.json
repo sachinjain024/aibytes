@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-anthropic-s-rattle-language",
+  "kind": "hn",
+  "title": "Anthropic's Rattle Language",
+  "url": "https://github.com/anthropics/rattle",
+  "source_url": "https://news.ycombinator.com/item?id=50953345",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Open Source",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic published Rattle as a research preview: a Rust-like language whose contracts let programs be verified end to end, down to the bytes of an x86 Linux executable.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Functions carry requires and ensures contracts written in AnTT, Anthropic's proof assistant built on cubical type theory.",
+        "A verified, self-hosted O3 backend aims to rival LLVM; the frontend from source to MIR is trusted, not proved.",
+        "Demos include a verified zlib, a verified ray tracer and a formal x86 model that boots Linux.",
+        "AnTT carries nearly all of Lean's Mathlib, over 230,000 theorems.",
+        "It is unmaintained, not security audited, and ships agent skills for writing proofs with AI help."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The authors joined to answer questions, calling it an early research artifact; a reply asks why they did not target an ISA with an existing formal model.",
+          "url": "https://news.ycombinator.com/item?id=50954454"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A verification researcher found the assumptions behind the refinement theorem hard to pin down, and a reply says the deeper docs read like LLM output.",
+          "url": "https://news.ycombinator.com/item?id=50954121"
+        },
+        {
+          "stance": "disputed",
+          "text": "Readers split on ergonomics: some welcome stronger guarantees, others say contracts suit models but not humans.",
+          "url": "https://news.ycombinator.com/item?id=50954197"
+        },
+        {
+          "stance": "theme",
+          "text": "One thread asks whether formal verification is a bet against model progress; a reply argues checking will always be cheaper than reasoning.",
+          "url": "https://news.ycombinator.com/item?id=50954314"
+        },
+        {
+          "stance": "theme",
+          "text": "Type theory fans note the guide shows statically checked assertions but not the dependent types promised.",
+          "url": "https://news.ycombinator.com/item?id=50954357"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "role": "discussion",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://news.ycombinator.com/item?id=50953345"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-anthropic-s-rattle-language-2026-12-19",
+      "edition_date": "2026-12-19"
+    }
+  ],
+  "created_at": "2026-12-19T14:07:07Z",
+  "updated_at": "2026-12-19T14:07:07Z",
+  "stats": {
+    "points": 720,
+    "comments": 404,
+    "submitted_by": "guybedo",
+    "posted_at": "2026-12-18T16:15:01Z"
+  },
+  "stats_as_of": "2026-12-19T14:03:06Z",
+  "front_page": true
+}
