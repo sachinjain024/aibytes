@@ -1,0 +1,617 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:21:44Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-polystatus-dev-2026-12-20",
+      "title": "polystatus.dev",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source_url": "https://www.producthunt.com/products/polylane",
+      "source_text": "polystatus.dev A free status page for your site in seconds Enter your domain to get a free status page. We’ll find your services, match your brand, and check uptime. Claim your page to use your own domain. API Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 215,
+        "comments": 10
+      },
+      "published_at": "2026-12-19T08:01:00Z"
+    },
+    {
+      "id": "ph-botato-3-2026-12-20",
+      "title": "Botato",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/botato-2",
+      "source_url": "https://www.producthunt.com/products/botato-2",
+      "source_text": "Botato Bring your AI agent (Instinct, Hermes etc) to the meeting Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call. Productivity Meetings Artificial Intelligence",
+      "signals": {
+        "upvotes": 202,
+        "comments": 39
+      },
+      "published_at": "2026-12-19T08:01:00Z"
+    },
+    {
+      "id": "ph-agentrail-2-2026-12-20",
+      "title": "Agentrail",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/agentrail-2",
+      "source_url": "https://www.producthunt.com/products/agentrail-2",
+      "source_text": "Agentrail Analytics, Evals & Gateway for AI Agent Users Agentrail is the platform for products used by AI agents. Trace live journeys across web, docs, API, CLI, MCP, WebMCP, A2A, and Poppy, run sandbox evals across 9 harnesses, and govern runtime access with Actor Trust and the Agent Gateway. Open-source core (Apache-2.0). Open Source Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 156,
+        "comments": 34
+      },
+      "published_at": "2026-12-19T08:01:00Z"
+    },
+    {
+      "id": "ph-helix-gtm-2026-12-20",
+      "title": "Helix GTM",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/helix-gtm",
+      "source_url": "https://www.producthunt.com/products/helix-gtm",
+      "source_text": "Helix GTM Each GTM task as an AI tool For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web. Marketing Growth Hacking Artificial Intelligence",
+      "signals": {
+        "upvotes": 151,
+        "comments": 22
+      },
+      "published_at": "2026-12-19T08:01:00Z"
+    },
+    {
+      "id": "ph-muse-realtime-voice-2026-12-20",
+      "title": "Muse Realtime Voice",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/meta-ai",
+      "source_url": "https://www.producthunt.com/products/meta-ai",
+      "source_text": "Muse Realtime Voice Meta's real-time voice model with 200+ preset voices Muse Realtime Voice is Meta's speech-to-speech model for voice agents, now open to developers through the Meta Model API, LiveKit and Pipecat. It hands harder work to a text backend while the conversation continues, and offers 200+ preset voices and 70+ trained languages. Per Artificial Analysis, it scores 87 on its speech-to-speech index at $1.41 per hour of input audio. Artificial Intelligence",
+      "signals": {
+        "upvotes": 150,
+        "comments": 3
+      },
+      "published_at": "2026-12-19T08:01:00Z"
+    },
+    {
+      "id": "gh-cinetic-2026-12-20",
+      "title": "Leonxlnx/cinetic",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "source_text": "Leonxlnx/cinetic Cinematic launch films and motion design from code, directed by your coding agent. TypeScript",
+      "signals": {
+        "stars": 6191,
+        "stars_gained": 1368,
+        "forks": 404
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-agentic-awesome-skills-2026-12-20",
+      "title": "sickn33/agentic-awesome-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source_text": "sickn33/agentic-awesome-skills 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Python",
+      "signals": {
+        "stars": 52504,
+        "stars_gained": 613,
+        "forks": 7627
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-anarlog-2026-12-20",
+      "title": "fastrepl/anarlog",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "source_text": "fastrepl/anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. Rust",
+      "signals": {
+        "stars": 11406,
+        "stars_gained": 532,
+        "forks": 918
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-knolo-core-2026-12-20",
+      "title": "HiveForensics-AI/knolo-core",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source_text": "HiveForensics-AI/knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. JavaScript",
+      "signals": {
+        "stars": 636,
+        "stars_gained": 326,
+        "forks": 298
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-ds4-2026-12-20",
+      "title": "antirez/ds4",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/antirez/ds4",
+      "source_url": "https://github.com/antirez/ds4",
+      "source_text": "antirez/ds4 DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm C",
+      "signals": {
+        "stars": 24968,
+        "stars_gained": 202,
+        "forks": 2454
+      },
+      "meta": {
+        "language": "C"
+      }
+    },
+    {
+      "id": "gh-claude-red-2026-12-20",
+      "title": "SnailSploit/Claude-Red",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "source_url": "https://github.com/SnailSploit/Claude-Red",
+      "source_text": "SnailSploit/Claude-Red claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. Python",
+      "signals": {
+        "stars": 12769,
+        "stars_gained": 191,
+        "forks": 1832
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-jcode-2026-12-20",
+      "title": "1jehuang/jcode",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/1jehuang/jcode",
+      "source_url": "https://github.com/1jehuang/jcode",
+      "source_text": "1jehuang/jcode High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows Rust",
+      "signals": {
+        "stars": 22890,
+        "stars_gained": 180,
+        "forks": 2710
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "tc-faa-whistleblower-says-ai-rollout-is-leaving-2026-12-20",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source_text": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-19T20:43:28Z"
+    },
+    {
+      "id": "tc-is-anthropic-restricting-ai-research-for-safety-2026-12-20",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source_text": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? Anthropic said, \"We expect this approach to be unpopular.\"",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-19T20:05:57Z"
+    },
+    {
+      "id": "hn-anthropic-is-becoming-one-of-the-greatest-2026-12-20",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source_url": "https://news.ycombinator.com/item?id=50965083",
+      "source_text": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "signals": {
+        "points": 2614,
+        "comments": 879
+      },
+      "meta": {
+        "author": "fauigerzigerk"
+      },
+      "published_at": "2026-12-19T14:06:24Z"
+    },
+    {
+      "id": "hn-mit-no-claude-license-mitnc-1-0-2026-12-20",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/the-shop/mitnc",
+      "source_url": "https://news.ycombinator.com/item?id=50966598",
+      "source_text": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "signals": {
+        "points": 1994,
+        "comments": 475
+      },
+      "meta": {
+        "author": "grej"
+      },
+      "published_at": "2026-12-19T16:14:51Z"
+    },
+    {
+      "id": "hn-don-t-pay-claude-api-rates-2026-12-20",
+      "title": "Don't pay Claude API rates",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source_url": "https://news.ycombinator.com/item?id=50971112",
+      "source_text": "Don't pay Claude API rates",
+      "signals": {
+        "points": 850,
+        "comments": 394
+      },
+      "meta": {
+        "author": "lukasschwab"
+      },
+      "published_at": "2026-12-19T22:47:07Z"
+    },
+    {
+      "id": "hn-expanding-our-safeguards-on-ai-research-2026-12-20",
+      "title": "Expanding our safeguards on AI research",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source_url": "https://news.ycombinator.com/item?id=50960304",
+      "source_text": "Expanding our safeguards on AI research",
+      "signals": {
+        "points": 789,
+        "comments": 804
+      },
+      "meta": {
+        "author": "surprisetalk"
+      },
+      "published_at": "2026-12-19T01:45:19Z"
+    },
+    {
+      "id": "hn-cheapest-fastest-uncensored-deepseek-v4-1-1214-2026-12-20",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source_url": "https://news.ycombinator.com/item?id=50972876",
+      "source_text": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "signals": {
+        "points": 460,
+        "comments": 215
+      },
+      "meta": {
+        "author": "ethicsNotFound"
+      },
+      "published_at": "2026-12-20T02:44:21Z"
+    },
+    {
+      "id": "hn-claudnt-a-chatbot-that-refuses-every-request-2026-12-20",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source_url": "https://news.ycombinator.com/item?id=50972693",
+      "source_text": "Claudnt: A chatbot that refuses every request",
+      "signals": {
+        "points": 353,
+        "comments": 66
+      },
+      "meta": {
+        "author": "brian-bfz"
+      },
+      "published_at": "2026-12-20T02:16:33Z"
+    },
+    {
+      "id": "hn-former-employees-say-openai-and-anthropic-2026-12-20",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source_url": "https://news.ycombinator.com/item?id=50964854",
+      "source_text": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "signals": {
+        "points": 340,
+        "comments": 216
+      },
+      "meta": {
+        "author": "pseudolus"
+      },
+      "published_at": "2026-12-19T13:39:22Z"
+    },
+    {
+      "id": "hn-block-anthropic-traffic-from-your-websites-2026-12-20",
+      "title": "Block Anthropic traffic from your websites",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source_url": "https://news.ycombinator.com/item?id=50976255",
+      "source_text": "Block Anthropic traffic from your websites",
+      "signals": {
+        "points": 327,
+        "comments": 173
+      },
+      "meta": {
+        "author": "ashbreaker"
+      },
+      "published_at": "2026-12-20T12:37:23Z"
+    },
+    {
+      "id": "hn-cancel-claude-and-keep-ai-research-open-2026-12-20",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://dumpclaude.com/",
+      "source_url": "https://news.ycombinator.com/item?id=50970379",
+      "source_text": "Cancel Claude and Keep AI Research Open",
+      "signals": {
+        "points": 267,
+        "comments": 63
+      },
+      "meta": {
+        "author": "xains"
+      },
+      "published_at": "2026-12-19T21:29:21Z"
+    },
+    {
+      "id": "hn-claude-conjectures-copies-unpublished-results-2026-12-20",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "source_url": "https://news.ycombinator.com/item?id=50964415",
+      "source_text": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "signals": {
+        "points": 92,
+        "comments": 15
+      },
+      "meta": {
+        "author": "u1hcw9nx"
+      },
+      "published_at": "2026-12-19T12:36:06Z"
+    }
+  ]
+}

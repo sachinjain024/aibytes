@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-muse-realtime-voice",
+  "kind": "launch",
+  "title": "Muse Realtime Voice",
+  "url": "https://www.producthunt.com/products/meta-ai",
+  "source_url": "https://www.producthunt.com/products/meta-ai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Voice / Speech",
+    "Meta"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/1a722ed7-03af-40d6-86ca-8d70e0602a17.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Meta has opened Muse Realtime Voice, the speech-to-speech model behind voice in Muse, to developers building voice agents.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Available through the Meta Model API, with LiveKit and Pipecat support from launch.",
+        "Harder questions go to a text backend, a Muse text model or your own agent, while the call continues; the answer lands at the next response.",
+        "A short reasoning pass runs before it speaks; Meta claims gains here but published no numbers.",
+        "Developers can set personality and policy instructions, carry history across sessions, choose what gets delegated and tune endpointing.",
+        "More than 200 preset voices and 70+ trained languages, of which 11 are extensively verified and recommended for now."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams building voice agents that must keep talking while a slower agent does the heavy work, and that watch per-hour cost."
+    },
+    {
+      "key": "pricing",
+      "text": "$1.41 per hour of input audio, split as $1.20 for voice and $0.21 for Muse Ember 1.0 tokens, according to the launch comment."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Muse Realtime Voice on Product Hunt",
+      "url": "https://www.producthunt.com/products/meta-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-muse-realtime-voice-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "upvotes": 150,
+    "comments": 3
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z"
+}

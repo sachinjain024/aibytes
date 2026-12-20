@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "hn-mit-no-claude-license-mitnc-1-0",
+  "kind": "hn",
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "url": "https://github.com/the-shop/mitnc",
+  "source_url": "https://news.ycombinator.com/item?id=50966598",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Legal",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "MITNC-1.0 is an MIT-derived license that grants the usual permissions to everyone except Anthropic, written in response to the company's new limits on public AI research.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It excludes Anthropic, its affiliates, staff acting for it, its crawlers, its training and evaluation pipelines, its products and its internal models.",
+        "It reserves text-and-data-mining rights, citing Article 4(3) of the EU DSM Directive.",
+        "The README admits it is source-available rather than OSI open source, since the Open Source Definition bars targeting named parties.",
+        "It supplies a LicenseRef-MITNC-1.0 SPDX identifier, package metadata snippets and a robots.txt block for Anthropic crawlers."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "The top comment says singling out one company breaks the OSI rules against discriminating by person or field; a reply notes the README already says so.",
+          "url": "https://news.ycombinator.com/item?id=50976580"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters argue over whether the OSD clause on persons covers an AI system at all, as opposed to Anthropic and its staff.",
+          "url": "https://news.ycombinator.com/item?id=50969816"
+        },
+        {
+          "stance": "agreed",
+          "text": "Several read it as a statement more than an enforceable tool, likening it to Douglas Crockford's good-not-evil clause.",
+          "url": "https://news.ycombinator.com/item?id=50966988"
+        },
+        {
+          "stance": "theme",
+          "text": "Some push copyleft instead, though a reply says GPL code has not kept AI labs away either.",
+          "url": "https://news.ycombinator.com/item?id=50967647"
+        },
+        {
+          "stance": "theme",
+          "text": "A side thread asks whether licenses still bind when an agent can read a repo and write a fresh implementation.",
+          "url": "https://news.ycombinator.com/item?id=50966943"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "role": "discussion",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://news.ycombinator.com/item?id=50966598"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-mit-no-claude-license-mitnc-1-0-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "points": 1994,
+    "comments": 475,
+    "submitted_by": "grej",
+    "posted_at": "2026-12-19T16:14:51Z"
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-don-t-pay-claude-api-rates",
+  "kind": "hn",
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source_url": "https://news.ycombinator.com/item?id=50971112",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Pricing"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Lukas Schwab argues that, measured by cost per task on Artificial Analysis's Intelligence Index, Anthropic's API costs far more than rivals that score as well or better.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Only Fable 5.2 sits on the index's cost-intelligence Pareto frontier, and only because it posts the top score.",
+        "He replots cost per task on a linear axis, arguing log scales hide how large the price gaps are.",
+        "Fable and Astra carry the same per-token prices; Claude costs more per task because it spends many more tokens.",
+        "By his figures, Fable 5.2 gains 0.74 index points over GPT-6.3 Astra at 4.3 times the price.",
+        "He concedes rivals may be subsidised and that other indexes, such as Vals, rank Claude more favourably."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several commenters say subscription plans are far cheaper than usage pricing, with one stacking monthly plans to avoid API rates.",
+          "url": "https://news.ycombinator.com/item?id=50971450"
+        },
+        {
+          "stance": "disputed",
+          "text": "Others say teams pay API rates out of necessity, after hitting team-plan seat limits, because Opus 5.5 leads at coding.",
+          "url": "https://news.ycombinator.com/item?id=50974489"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says cost per benchmark question misses real work, which is multi-turn, uneven in length and out of sample.",
+          "url": "https://news.ycombinator.com/item?id=50971540"
+        },
+        {
+          "stance": "theme",
+          "text": "A recurring view is that intelligence is a commodity: most tasks need a model that is good enough, not the best.",
+          "url": "https://news.ycombinator.com/item?id=50971894"
+        },
+        {
+          "stance": "theme",
+          "text": "Cost tactics come up, such as starting a task on an expensive model and finishing it on a cheap one in the same context.",
+          "url": "https://news.ycombinator.com/item?id=50973407"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Don’t Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+      "role": "discussion",
+      "title": "Don't pay Claude API rates",
+      "url": "https://news.ycombinator.com/item?id=50971112"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-don-t-pay-claude-api-rates-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "points": 850,
+    "comments": 394,
+    "submitted_by": "lukasschwab",
+    "posted_at": "2026-12-19T22:47:07Z"
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z",
+  "front_page": true
+}

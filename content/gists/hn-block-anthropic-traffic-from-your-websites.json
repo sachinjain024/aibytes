@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-block-anthropic-traffic-from-your-websites",
+  "kind": "hn",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "source_url": "https://news.ycombinator.com/item?id=50976255",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Open Source",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "robotic is a small GitHub project that blocks traffic from Anthropic's registered networks and published crawler addresses, using nftables on a host or a Cloudflare WAF rule.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The nftables file loads as its own table and drops all inbound traffic from listed addresses, leaving other rules untouched.",
+        "For Cloudflare it ships an inline WAF expression, plus a CSV for an account-level IP list when the inline rule is too large.",
+        "An update script refreshes the address data from recorded sources and regenerates both exports without changing any firewall.",
+        "Its stated reason repeats the MITNC license's objection to Anthropic's new limits on public AI research."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether site owners want AI visibility; several say being invisible to AI agents would cost them readers or business.",
+          "url": "https://news.ycombinator.com/item?id=50976482"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter notes Claude already identifies itself and honours robots.txt, and would rather target unlabelled bots.",
+          "url": "https://news.ycombinator.com/item?id=50976371"
+        },
+        {
+          "stance": "theme",
+          "text": "A warning that the block hits bystanders too, including people using Claude Code and Anthropic's hosted fetch and agent tools.",
+          "url": "https://news.ycombinator.com/item?id=50977139"
+        },
+        {
+          "stance": "theme",
+          "text": "Some suggest licence terms and lawsuits instead; a reply notes that suing a trillion-dollar company is no casual step.",
+          "url": "https://news.ycombinator.com/item?id=50977068"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - LEXUGE/robotic: Block known Anthropic source networks",
+      "url": "https://github.com/LEXUGE/robotic"
+    },
+    {
+      "role": "discussion",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://news.ycombinator.com/item?id=50976255"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-block-anthropic-traffic-from-your-websites-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "points": 327,
+    "comments": 173,
+    "submitted_by": "ashbreaker",
+    "posted_at": "2026-12-20T12:37:23Z"
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z",
+  "front_page": true
+}

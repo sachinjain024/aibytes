@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-20",
+  "window": {
+    "after": "2026-12-19",
+    "before": "2026-12-21"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 15,
+  "poolCount": 54,
+  "stories": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "type": "story",
+      "points": 2614,
+      "num_comments": 879,
+      "author": "fauigerzigerk",
+      "created_at": "2026-12-19T14:06:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "front_page": true
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "type": "story",
+      "points": 1994,
+      "num_comments": 475,
+      "author": "grej",
+      "created_at": "2026-12-19T16:14:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "front_page": false
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "type": "story",
+      "points": 850,
+      "num_comments": 394,
+      "author": "lukasschwab",
+      "created_at": "2026-12-19T22:47:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "front_page": true
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "type": "story",
+      "points": 789,
+      "num_comments": 804,
+      "author": "surprisetalk",
+      "created_at": "2026-12-19T01:45:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "front_page": false
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "type": "story",
+      "points": 460,
+      "num_comments": 215,
+      "author": "ethicsNotFound",
+      "created_at": "2026-12-20T02:44:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50972876",
+      "front_page": false
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "type": "story",
+      "points": 353,
+      "num_comments": 66,
+      "author": "brian-bfz",
+      "created_at": "2026-12-20T02:16:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50972693",
+      "front_page": false
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "type": "story",
+      "points": 340,
+      "num_comments": 216,
+      "author": "pseudolus",
+      "created_at": "2026-12-19T13:39:22Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50964854",
+      "front_page": false
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "type": "story",
+      "points": 327,
+      "num_comments": 173,
+      "author": "ashbreaker",
+      "created_at": "2026-12-20T12:37:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "front_page": true
+    },
+    {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "type": "story",
+      "points": 267,
+      "num_comments": 63,
+      "author": "xains",
+      "created_at": "2026-12-19T21:29:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50970379",
+      "front_page": false
+    },
+    {
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "type": "story",
+      "points": 92,
+      "num_comments": 15,
+      "author": "u1hcw9nx",
+      "created_at": "2026-12-19T12:36:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50964415",
+      "front_page": false
+    }
+  ]
+}

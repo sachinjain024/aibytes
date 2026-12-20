@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "slug": "hn-former-employees-say-openai-and-anthropic",
+  "kind": "hn",
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+  "source_url": "https://news.ycombinator.com/item?id=50964854",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "OpenAI",
+    "Anthropic",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "NPR reports on sworn declarations from former OpenAI and Anthropic staff, filed in a lawsuit by four states, describing safety commitments loosened under competitive pressure.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Mrinank Sharma says Anthropic relaxed a security standard against model theft about eight days before a release, dropping protection against sophisticated actors.",
+        "Court documents quote Dario Amodei writing internally that Anthropic only just met the security standard for Opus 4.",
+        "Former OpenAI researcher Tomek Korbak says safety staff were asked to justify launch decisions after they were made.",
+        "Mikita Balesni says OpenAI failed to warn every researcher to stop the evaluations behind the July Hugging Face incident.",
+        "Jeff Wu says Anthropic agents routinely had free rein in development environments, sometimes deleting colleagues' work; both companies dispute the claims."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "A popular explanation is incentives: a clear commercial goal beats a vague safety goal, and a reply adds that only one of them pays.",
+          "url": "https://news.ycombinator.com/item?id=50965345"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter asks for any concrete harm from a released model; a reply says the worry is future capability, not past releases.",
+          "url": "https://news.ycombinator.com/item?id=50966006"
+        },
+        {
+          "stance": "disputed",
+          "text": "A commenter argues the Opus 4 claim concerns protecting weights from theft, which is cybersecurity rather than AI safety.",
+          "url": "https://news.ycombinator.com/item?id=50966728"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some point out the same thread faults the labs for too few restrictions and too many at once.",
+          "url": "https://news.ycombinator.com/item?id=50967810"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Another argues trust is the labs' real product, so safety already serves their commercial interest.",
+          "url": "https://news.ycombinator.com/item?id=50968146"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+      "role": "discussion",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://news.ycombinator.com/item?id=50964854"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-former-employees-say-openai-and-anthropic-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "points": 340,
+    "comments": 216,
+    "submitted_by": "pseudolus",
+    "posted_at": "2026-12-19T13:39:22Z"
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z"
+}

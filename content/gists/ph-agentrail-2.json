@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-agentrail-2",
+  "kind": "launch",
+  "title": "Agentrail",
+  "url": "https://www.producthunt.com/products/agentrail-2",
+  "source_url": "https://www.producthunt.com/products/agentrail-2",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Eval",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/77f51f68-e1c5-4fec-b855-d05714645cc2.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Agentrail is an open-source platform for products whose users include AI agents: it traces how agents move through your docs, API and other surfaces, tests them in sandboxes, and gates their access.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Traces cover web, docs, API, CLI, MCP, WebMCP, A2A and Poppy, reconstructing an agent's journey end to end.",
+        "Sandbox evals run real agents against your product across 9 harnesses to measure how often they finish a task.",
+        "Actor Trust and the Agent Gateway decide at runtime which agents get in, aimed at free-tier abuse.",
+        "The focus is agents using your product, not observability for agents you build yourself.",
+        "The core is Apache-2.0 and free to self-host; the team says it drew on more than 18.4M agent sessions."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "SaaS founders and devtools or infrastructure companies that want agents to sign up, authenticate and complete tasks in their product."
+    },
+    {
+      "key": "pricing",
+      "text": "The core is free to self-host and the launch comment offers a free trial of the hosted product; no paid tiers are named."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Agentrail on Product Hunt",
+      "url": "https://www.producthunt.com/products/agentrail-2"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-agentrail-2-2026-12-20",
+      "edition_date": "2026-12-20"
+    }
+  ],
+  "created_at": "2026-12-20T14:24:45Z",
+  "updated_at": "2026-12-20T14:24:45Z",
+  "stats": {
+    "upvotes": 156,
+    "comments": 34
+  },
+  "stats_as_of": "2026-12-20T14:22:41Z"
+}

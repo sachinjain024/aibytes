@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-20",
+  "items": {
+    "ph-polystatus-dev-2026-12-20": {
+      "summary": "Enter a domain and it detects your services, styles a status page to your brand and monitors uptime; free, with your own domain once you claim the page.",
+      "tags": ["Dev Tool", "Launch"]
+    },
+    "ph-botato-3-2026-12-20": {
+      "summary": "Brings an agent you already run, such as Hermes or Grok Bot, into Google Meet and Teams calls; it answers by chat, voice or screen share, translates, and sends notes.",
+      "tags": ["Agents", "Voice / Speech", "Launch"]
+    },
+    "ph-agentrail-2-2026-12-20": {
+      "summary": "Traces how AI agents use your web, docs, API, CLI and MCP surfaces, runs sandbox evals across 9 harnesses, and gates runtime access through a gateway; Apache-2.0 core.",
+      "tags": ["Open Source", "Agents", "Eval", "Launch"]
+    },
+    "ph-helix-gtm-2026-12-20": {
+      "summary": "Market sizing, positioning and paid-payback checks for B2B founders as deterministic tools inside Claude, ChatGPT or the browser - fixed rules in code, free, no sign-in.",
+      "tags": ["Launch"]
+    },
+    "ph-muse-realtime-voice-2026-12-20": {
+      "summary": "Speech-to-speech model for voice agents via the Meta Model API, LiveKit and Pipecat; hands hard turns to a text backend mid-call, 70+ languages, $1.41 per hour of input audio.",
+      "tags": ["Model Release", "Voice / Speech", "Meta"]
+    },
+    "gh-cinetic-2026-12-20": {
+      "summary": "TypeScript toolkit for producing launch films and motion graphics as code, with your coding agent directing the scenes.",
+      "tags": ["Open Source", "Video", "Code Gen"]
+    },
+    "gh-agentic-awesome-skills-2026-12-20": {
+      "summary": "Catalog of 3,823+ agent skills for Claude Code, Codex, Cursor and Gemini CLI, with local discovery, agent-side selection and plan preview via CLI, MCP or plugins.",
+      "tags": ["Open Source", "Agents", "Claude Code"]
+    },
+    "gh-anarlog-2026-12-20": {
+      "summary": "Rust and GPUI meeting notepad that works without a bot, keeps notes in local SQLite and runs on your own API keys; an open-source alternative to Granola.",
+      "tags": ["Open Source", "Privacy"]
+    },
+    "gh-knolo-core-2026-12-20": {
+      "summary": "JavaScript framework that packs agent knowledge into digest-pinned, verifiable Knowledge Images mounted locally over MCP, as a deterministic alternative to a vector DB.",
+      "tags": ["Framework", "Agents", "MCP", "RAG"]
+    },
+    "gh-ds4-2026-12-20": {
+      "summary": "C inference engine from antirez that runs DeepSeek 4 Flash and PRO locally on Apple Metal, CUDA and ROCm.",
+      "tags": ["Open Source", "Local LLM", "Inference"]
+    },
+    "gh-claude-red-2026-12-20": {
+      "summary": "Library of SKILL.md files that prime Claude with offensive security methodology, from SQL injection and shellcode to EDR evasion and exploit development.",
+      "tags": ["Open Source", "Security"]
+    },
+    "gh-jcode-2026-12-20": {
+      "summary": "Coding agent harness written in Rust and aimed at running many agents in parallel on heavy dev workflows.",
+      "tags": ["Open Source", "Code Gen", "Agents"]
+    },
+    "tc-faa-whistleblower-says-ai-rollout-is-leaving-2026-12-20": {
+      "summary": "An FAA air traffic controller says the tool at issue is the SMART system, and blames its hasty integration into controllers' work.",
+      "tags": ["Policy"]
+    },
+    "tc-is-anthropic-restricting-ai-research-for-safety-2026-12-20": {
+      "summary": "TechCrunch on Anthropic's expanded AI research safeguards, which Anthropic said it expects to be unpopular, and whether they serve safety or hobble competitors.",
+      "tags": ["Anthropic", "Policy", "Safety"]
+    },
+    "hn-anthropic-is-becoming-one-of-the-greatest-2026-12-20": {
+      "summary": "A post on X arguing Anthropic's research restrictions endanger scientific freedom, part of the reaction to its expanded safeguards on AI research.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-mit-no-claude-license-mitnc-1-0-2026-12-20": {
+      "summary": "A GitHub repo publishing a variant of the MIT license with an added clause aimed at Claude.",
+      "tags": ["Legal", "Anthropic"]
+    },
+    "hn-don-t-pay-claude-api-rates-2026-12-20": {
+      "summary": "A personal blog post by Lukas Schwab arguing against paying Anthropic's per-token Claude API rates.",
+      "tags": ["Anthropic", "Pricing"]
+    },
+    "hn-expanding-our-safeguards-on-ai-research-2026-12-20": {
+      "summary": "Anthropic's own announcement of the policy behind today's backlash; TechCrunch reports Anthropic said it expects the approach to be unpopular.",
+      "tags": ["Anthropic", "Policy", "Safety"]
+    },
+    "hn-cheapest-fastest-uncensored-deepseek-v4-1-1214-2026-12-20": {
+      "summary": "A compute.cheap model page selling hosted access to an uncensored DeepSeek v4.1 Flash build, pitched on price and throughput.",
+      "tags": ["Inference", "LLM", "API"]
+    },
+    "hn-claudnt-a-chatbot-that-refuses-every-request-2026-12-20": {
+      "summary": "A parody research preview on daniellitt.com of a chatbot whose only behaviour is refusal.",
+      "tags": ["LLM", "Safety"]
+    },
+    "hn-former-employees-say-openai-and-anthropic-2026-12-20": {
+      "summary": "NPR report in which former OpenAI and Anthropic staff describe the two labs putting competition ahead of safety work.",
+      "tags": ["OpenAI", "Anthropic", "Safety"]
+    },
+    "hn-block-anthropic-traffic-from-your-websites-2026-12-20": {
+      "summary": "A GitHub project, LEXUGE/robotic, for keeping Anthropic's traffic off sites you run.",
+      "tags": ["Open Source", "Anthropic"]
+    },
+    "hn-cancel-claude-and-keep-ai-research-open-2026-12-20": {
+      "summary": "A campaign site at dumpclaude.com urging users to drop Claude subscriptions in protest at Anthropic's new limits on AI research.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-claude-conjectures-copies-unpublished-results-2026-12-20": {
+      "summary": "A post on X alleging that Anthropic's Claude Conjectures reproduces unpublished research results without attribution.",
+      "tags": ["Anthropic"]
+    }
+  }
+}
