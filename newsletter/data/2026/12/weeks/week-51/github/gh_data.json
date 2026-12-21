@@ -1,0 +1,79 @@
+{
+  "source": "github-trending",
+  "section": "trending-repos",
+  "fetched_at": "2026-12-20",
+  "query_params": {
+    "since": "weekly",
+    "languages": [
+      "all",
+      "python",
+      "typescript",
+      "jupyter-notebook",
+      "rust",
+      "go",
+      "javascript"
+    ],
+    "count": 40,
+    "topic": "ai",
+    "ranking": "period_stars,total_stars"
+  },
+  "totalCount": 49,
+  "poolCount": 99,
+  "repos": [
+    {
+      "name": "monid-ai/monid",
+      "url": "https://github.com/monid-ai/monid",
+      "description": "OpenRouter for agent tools: one base URL and one key give an agent 2,000+ tools across 72+ providers, from web search and scraping to enrichment and video generation, metered per call.",
+      "language": "TypeScript",
+      "stars": 6050,
+      "forks": 828,
+      "period_stars": 493,
+      "video_url": "https://www.youtube.com/shorts/46ZxGtDc4Rk"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 43416,
+      "forks": 2862,
+      "period_stars": 4725
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 74560,
+      "forks": 7220,
+      "period_stars": 4495
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 7492,
+      "forks": 487,
+      "period_stars": 4287
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 54987,
+      "forks": 6467,
+      "period_stars": 1771
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "A learner-focused course that builds a production RAG system step by step: an arXiv paper curator with FastAPI, OpenSearch BM25 search, Airflow pipelines and an agentic layer on top.",
+      "language": "Python",
+      "stars": 11313,
+      "forks": 2419,
+      "period_stars": 807
+    }
+  ]
+}

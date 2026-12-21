@@ -1,0 +1,141 @@
+{
+  "source": "techcrunch",
+  "section": "ai-news",
+  "fetched_at": "2026-12-20",
+  "window": {
+    "after": "2026-12-13",
+    "before": "2026-12-21"
+  },
+  "query_params": {
+    "category": "artificial-intelligence",
+    "count": 10,
+    "ranking": "hackernews_points,recency"
+  },
+  "totalCount": 61,
+  "articles": [
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "published_at": "2026-12-16T14:00:00Z",
+      "author": "Ivan Mehta",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
+      "reading_time": "3 minutes",
+      "hackernews": {
+        "points": 6,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50920004"
+      }
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "description": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published_at": "2026-12-15T20:49:47Z",
+      "author": "Russell Brandom",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+      "reading_time": "2 minutes",
+      "hackernews": {
+        "points": 3,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50919743"
+      }
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published_at": "2026-12-18T01:32:25Z",
+      "author": "Connie Loizos",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+      "reading_time": "3 minutes",
+      "hackernews": {
+        "points": 2,
+        "num_comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50950139"
+      }
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they\u2019re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published_at": "2026-12-15T19:48:51Z",
+      "author": "Russell Brandom",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+      "reading_time": "4 minutes",
+      "hackernews": {
+        "points": 2,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50915812"
+      }
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published_at": "2026-12-17T18:09:35Z",
+      "author": "Sarah Perez",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "reading_time": "3 minutes",
+      "hackernews": {
+        "points": 1,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50942530"
+      }
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "description": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published_at": "2026-12-17T04:53:24Z",
+      "author": "Kate Park",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yerzat_dulat-Higghsfiled-CTO-cofounder-.webp?w=1200",
+      "reading_time": "5 minutes",
+      "hackernews": {
+        "points": 1,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50933817"
+      }
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published_at": "2026-12-21T01:00:00Z",
+      "author": "Jagmeet Singh",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+      "reading_time": "5 minutes",
+      "hackernews": null
+    },
+    {
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published_at": "2026-12-20T21:48:42Z",
+      "author": "Anthony Ha",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "reading_time": "2 minutes",
+      "hackernews": null
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "description": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-20T21:05:06Z",
+      "author": "Anthony Ha",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "reading_time": "1 minute",
+      "hackernews": null
+    },
+    {
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_at": "2026-12-20T17:26:34Z",
+      "author": "Anthony Ha",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+      "reading_time": "2 minutes",
+      "hackernews": null
+    }
+  ]
+}
