@@ -421,3 +421,17 @@ changes:
 
 Design picked: option 2 (One-liners), ink headers. Template: .claude/skills/generate-newsletter-content/assets/link-list-template.html (logos in assets/logos/). Filled preview with this week's rows: newsletter/issues/2026/week-52-Issue-23/aiBytes-issue-23-link-list-preview.html (gist links are placeholders; title, description and intro are draft copy). Rules in references/substack-link-list-layout.md.
 <!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f9685c4a
+kind: comment
+occurred_at: 2026-12-21T11:09:31.287Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Draft PR opened: https://github.com/sachinjain024/aibytes/pull/104 (3 tooling commits, week-51 data + design preview, ticket). Full suite: 4 failures in test_design_system.ProseLinkTests, also failing on origin/main.
+<!-- /longclaw:event -->
