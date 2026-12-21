@@ -45,7 +45,7 @@ body, sans headings, and orange links, blockquote bar and buttons.
 
 ## Body, in order
 
-1. `Hello, AI enthusiasts 👋`, then the welcome and hook paragraph, then the `<b>`-led
+1. `Hello, and welcome back to your weekly dose of aiBytes_.`, then the hook paragraph, then the `<b>`-led
    storyline, as in step 3.
 2. `<p><b>In this issue</b></p>` and a `<ul>` with one item per section
    present: `{Section name} - {count}` (`AI News - 5 stories`). No emoji and no

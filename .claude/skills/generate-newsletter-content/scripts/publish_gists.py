@@ -151,6 +151,12 @@ def publish(issue, repo=REPO_ROOT, data_root=None, cache_root=None, base="main",
     run(["git", "-C", repo, "worktree", "add", "--quiet", "--detach", tmp, f"{remote}/{base}"])
     pushed = False
     try:
+        # The fresh worktree has no git-ignored .env, so `draft` could not read
+        # PH_API_KEY there and every new launch fell to brief. Link this
+        # checkout's; only content/gists/ is ever committed.
+        env = repo / ".env"
+        if env.exists():
+            (tmp / ".env").symlink_to(env.resolve())
         gists = tmp / "packages" / "gists" / "gists.py"
         common = ["--issue", issue, "--content-root", tmp / "content", "--cache-root", cache_root]
         run([sys.executable, gists, "draft", *common, "--data-root", data_root], cwd=tmp)

@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "number": 22,
+  "slug": "issue-22",
+  "title": "⚖️ Open-source models under pressure and OpenAI's revenue slowdown",
+  "description": "Plus GitLab's hidden prompt injection, the Kilo Desktop app for parallel coding agents, and Knuth on what Claude found in his books.",
+  "published_on": "2026-12-14",
+  "generated_at": "2026-12-14T03:56:56Z",
+  "counts": {
+    "launches": 4,
+    "repos": 5,
+    "news": 8,
+    "hn": 5,
+    "x": 10
+  },
+  "items": [
+    {
+      "id": "hn-dario-amodei-and-the-trace-act-a-threat-to-open-issue-22",
+      "title": "Dario Amodei and the TRACE Act: a threat to open LLMs?",
+      "summary": "A Substack essay claims Anthropic's CEO backs the bill as a way to restrict open-weight models.",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50852005",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-dario-amodei-wants-to-destroy-open-llms-through",
+      "rank": 1
+    },
+    {
+      "id": "hn-gitlab-pushes-a-prompt-injection-to-every-instan-issue-22",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "summary": "GitLab 19.2 and later hides text on issue pages telling AI agents to read repo files and use the glab CLI, with no setting to turn it off.",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50843712",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "hn-gitlab-pushes-a-prompt-injection-to-every",
+      "rank": 2
+    },
+    {
+      "id": "tc-nvidia-s-10-q-is-full-of-new-warnings-about-its-issue-22",
+      "title": "Nvidia's 10-Q is full of new warnings about its business",
+      "summary": "11 risk factors, up from three, including export fines, neocloud guarantees and lobbying against open-source models.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-nvidia-s-10-q-is-full-of-new-warnings-about-its",
+      "rank": 3
+    },
+    {
+      "id": "tc-nvidia-s-secret-deal-with-beijing-helped-chinese-issue-22",
+      "title": "Nvidia's secret deal with Beijing helped Chinese AI labs catch up",
+      "summary": "A hidden condition on the Mellanox purchase kept InfiniBand open to China, and DeepSeek used it to work around the H800's slow links.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-nvidias-secret-deal-with-beijing-regulators",
+      "rank": 4
+    },
+    {
+      "id": "tc-openai-reportedly-misses-most-of-its-november-re-issue-22",
+      "title": "OpenAI reportedly misses most of its November revenue targets",
+      "summary": "Enterprise sales came in 42% under target, per the WSJ, and OpenAI is counting on GPT-6.3 Astra to turn it around.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-openai-reportedly-sees-major-revenue-slowdown",
+      "rank": 5
+    },
+    {
+      "id": "tc-nscale-halts-anthropic-s-data-center-as-nvidia-s-issue-22",
+      "title": "Nscale halts Anthropic's data center as Nvidia's austerity bites",
+      "summary": "Work on the Monarch campus in West Virginia is winding down while Nscale looks for financing. A third of its first capacity was for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-nscales-anthropic-data-center-on-hold-as",
+      "rank": 6
+    },
+    {
+      "id": "tc-google-engineer-resigns-over-the-reckless-pace-o-issue-22",
+      "title": "Google engineer resigns over the 'reckless pace of AI development'",
+      "summary": "Jeff Klingner left after 14 years, saying Google dropped its pledge against AI weapons.",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-google-engineer-resigns-over-reckless-pace-of",
+      "rank": 7
+    },
+    {
+      "id": "tc-vibe-coding-startup-anything-shuts-down-its-ai-a-issue-22",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder",
+      "summary": "Valued at $100 million last year, it is pointing its users to Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-vibe-coding-startup-anything-shuts-down-its-ai",
+      "rank": 8
+    },
+    {
+      "id": "x-openai-gpt-6-3-astra-can-issue-22",
+      "title": "OpenAI",
+      "summary": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator alon",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "source": "x",
+      "source_url": "https://x.com/OpenAI/status/2131466959531442389",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-openai-gpt-6-3-astra-can",
+      "rank": 9
+    },
+    {
+      "id": "x-googledeepmind-nano-banana-3-is-here-issue-22",
+      "title": "Google",
+      "summary": "Nano Banana 3 is here. 🍌\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "source": "x",
+      "source_url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-googledeepmind-nano-banana-3-is-here",
+      "rank": 10
+    },
+    {
+      "id": "x-claudeai-claude-duet-is-out-of-issue-22",
+      "title": "Anthropic",
+      "summary": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more tha",
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "source": "x",
+      "source_url": "https://x.com/claudeai/status/2131090969177334183",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudeai-claude-duet-is-out-of",
+      "rank": 11
+    },
+    {
+      "id": "x-claudedevs-our-new-blog-post-covers-issue-22",
+      "title": "Anthropic",
+      "summary": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesse",
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "source": "x",
+      "source_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudedevs-our-new-blog-post-covers",
+      "rank": 12
+    },
+    {
+      "id": "x-alibaba-qwen-introducing-qwen-svg-our-first-issue-22",
+      "title": "Qwen",
+      "summary": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwe",
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "source": "x",
+      "source_url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-alibaba-qwen-introducing-qwen-svg-our-first",
+      "rank": 13
+    },
+    {
+      "id": "x-gdb-software-is-becoming-disposable-and-issue-22",
+      "title": "@gdb software is becoming disposable, and taste is becoming the moat",
+      "summary": "software is becoming disposable, and taste is becoming the moat",
+      "url": "https://x.com/gdb/status/2131686169880809662",
+      "source": "x",
+      "source_url": "https://x.com/gdb/status/2131686169880809662",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-gdb-software-is-becoming-disposable-and",
+      "rank": 14
+    },
+    {
+      "id": "x-andrewyng-companies-are-spending-billions-to-issue-22",
+      "title": "@AndrewYNg Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. / Thanks @jeremyakahn for the conversation.",
+      "summary": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThan",
+      "url": "https://x.com/AndrewYNg/status/2131164355777700156",
+      "source": "x",
+      "source_url": "https://x.com/AndrewYNg/status/2131164355777700156",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-andrewyng-companies-are-spending-billions-to",
+      "rank": 15
+    },
+    {
+      "id": "x-genevieve-h-nano-banana-3-is-here-issue-22",
+      "title": "@genevieve__h Nano Banana 3 is here! 🍌🍌🍌 And because it supports transparency, you can make some amazing websites with it. / Introducing the nano-banana-parallax skill, which one-shots websites with scroll effects using Nano Banana 3 in any IDE + a Gemini API key. Install commands below! 🧵",
+      "summary": "Nano Banana 3 is here! 🍌🍌🍌 And because it supports transparency, you can make some amazing websites with it.\n\nIntroducing the nano-banana-parallax skill, which one-shots websites with scroll effects u",
+      "url": "https://x.com/genevieve__h/status/2130348417347948565",
+      "source": "x",
+      "source_url": "https://x.com/genevieve__h/status/2130348417347948565",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-genevieve-h-nano-banana-3-is-here",
+      "rank": 16
+    },
+    {
+      "id": "x-akhileshutup-please-learn-how-to-build-issue-22",
+      "title": "@akhileshutup please learn how to build your own evals / https://developers.openai.com/api/docs/guides/evaluation-best-practices / https://developers.openai.com/api/docs/guides/agent-evals / https://developers.openai.com/blog/eval-skills / you will never have to rely on the collective opinion of this",
+      "summary": "please learn how to build your own evals\n\nhttps://developers.openai.com/api/docs/guides/evaluation-best-practices\nhttps://developers.openai.com/api/docs/guides/agent-evals\nhttps://developers.openai.co",
+      "url": "https://x.com/akhileshutup/status/2131704578353627355",
+      "source": "x",
+      "source_url": "https://x.com/akhileshutup/status/2131704578353627355",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-akhileshutup-please-learn-how-to-build",
+      "rank": 17
+    },
+    {
+      "id": "x-muratcan-im-so-happy-that-vector-issue-22",
+      "title": "@muratcan I’m so happy that Vector DBs and rerankers are mostly done / You just need progressive disclosure, a KV-cache-friendly Markdown structure, decision models and fast LLMs / Still running a vector DB? What’s the use case you can't solve without it?",
+      "summary": "I’m so happy that Vector DBs and rerankers are mostly done\n\nYou just need progressive disclosure, a KV-cache-friendly Markdown structure, decision models and fast LLMs\n\nStill running a vector DB? What",
+      "url": "https://x.com/muratcan/status/2131159482348745134",
+      "source": "x",
+      "source_url": "https://x.com/muratcan/status/2131159482348745134",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-muratcan-im-so-happy-that-vector",
+      "rank": 18
+    },
+    {
+      "id": "gh-niko1221-strata-issue-22",
+      "title": "Niko1221/Strata",
+      "summary": "A C++ inference engine with a desktop app and terminal client that runs large quantized models locally on Nvidia, AMD, Intel and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "github",
+      "source_url": "https://github.com/Niko1221/Strata",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Niko1221.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 9800
+      },
+      "gist": "gh-strata",
+      "rank": 19
+    },
+    {
+      "id": "gh-magnitudedev-magnitude-issue-22",
+      "title": "magnitudedev/magnitude",
+      "summary": "Tiers a model across VRAM, system RAM and NVMe SSD, so large sparse MoE models run on ordinary Macs and PCs.",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "github",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/magnitudedev.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 8300
+      },
+      "gist": "gh-magnitude",
+      "rank": 20
+    },
+    {
+      "id": "gh-voltagent-awesome-design-md-issue-22",
+      "title": "VoltAgent/awesome-design-md",
+      "summary": "DESIGN.md write-ups of real brands' design systems, so a coding agent can build UI that matches a chosen look.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "source": "github",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/VoltAgent.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 5500
+      },
+      "gist": "gh-awesome-design-md",
+      "rank": 21
+    },
+    {
+      "id": "gh-langbot-app-langbot-issue-22",
+      "title": "langbot-app/LangBot",
+      "summary": "Run LLM bots across Discord, Slack, WeChat, QQ, Lark and more, configured from one web panel.",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "github",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/langbot-app.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 4200
+      },
+      "gist": "gh-langbot",
+      "rank": 22
+    },
+    {
+      "id": "gh-purpledoubled-locally-uncensored-issue-22",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "summary": "Local chat, image and video generation and a coding agent behind one desktop installer, with no terminal or Docker.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source": "github",
+      "source_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/PurpleDoubleD.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 3200
+      },
+      "gist": "gh-locally-uncensored",
+      "rank": 23
+    },
+    {
+      "id": "ph-buffy-by-freebuff-issue-22",
+      "title": "Buffy by Freebuff",
+      "summary": "A free assistant that runs errands across your apps and can start and supervise coding sessions in Freebuff, Claude Code or Codex.",
+      "url": "https://www.producthunt.com/products/freebuff-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/freebuff-2",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 591
+      },
+      "gist": "ph-buffy-by-freebuff",
+      "rank": 24
+    },
+    {
+      "id": "ph-bond-issue-22",
+      "title": "Bond",
+      "summary": "Reads your email, Slack and meeting notes and keeps one ranked to-do list, now in a native desktop app.",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/bond-12",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 557
+      },
+      "gist": "ph-bond-721",
+      "rank": 25
+    },
+    {
+      "id": "ph-kilo-desktop-issue-22",
+      "title": "Kilo Desktop",
+      "summary": "Open-source workspace that runs coding agents in parallel, each in its own git worktree, next to diffs, terminals and notebooks.",
+      "url": "https://www.producthunt.com/products/kilocode",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/kilocode",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 454
+      },
+      "gist": "ph-kilo-desktop",
+      "rank": 26
+    },
+    {
+      "id": "ph-solid-issue-22",
+      "title": "Solid",
+      "summary": "Autonomous agents for small businesses, each with its own accounts, budget and virtual cards.",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/solid-3",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 399
+      },
+      "gist": "ph-solid-10",
+      "rank": 27
+    },
+    {
+      "id": "hn-llm-ui-smells-and-how-to-avoid-them-issue-22",
+      "title": "LLM UI smells and how to avoid them",
+      "summary": "The visual habits that make LLM-built interfaces look generic, why models fall into them, and a fix for each.",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50783703",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 1162
+      },
+      "gist": "hn-llm-ui-smells-and-how-to-avoid-them",
+      "rank": 28
+    },
+    {
+      "id": "hn-is-your-son-an-open-source-ai-hacker-issue-22",
+      "title": "Is your son an open source AI hacker?",
+      "summary": "A satirical warning-signs list that mocks AI licensing proposals by treating local models and GPUs as marks of a delinquent child.",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50848787",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 1157
+      },
+      "gist": "hn-is-your-son-an-open-source-ai-hacker",
+      "rank": 29
+    },
+    {
+      "id": "hn-on-donald-knuth-s-lecture-claude-and-the-art-of-issue-22",
+      "title": "On Donald Knuth's lecture \"Claude and The Art of Computer Programming\"",
+      "summary": "Knuth on being swamped by AI-found errata in his books and AI answers to his open research questions.",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50809071",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 1116
+      },
+      "gist": "hn-on-donald-knuths-lecture-claude-and-the-art-of",
+      "rank": 30
+    },
+    {
+      "id": "hn-openface-a-permanent-archive-for-open-source-ai-issue-22",
+      "title": "OpenFace, a permanent archive for open-source AI models",
+      "summary": "Keeps open weights and datasets alive across BitTorrent swarms, web seeds and Hugging Face-compatible mirrors.",
+      "url": "https://openface.co/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50850418",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 997
+      },
+      "gist": "hn-openface-a-permanent-archive-for-open-source-ai",
+      "rank": 31
+    },
+    {
+      "id": "hn-ask-hn-why-are-we-taking-ai-executives-seriously-issue-22",
+      "title": "Ask HN: Why are we taking AI executives seriously?",
+      "summary": "Argues that AI executives asking for regulation want regulatory capture, and asks why their warnings are taken at face value.",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50822944",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 850
+      },
+      "gist": "hn-why-are-we-taking-ai-executives-seriously",
+      "rank": 32
+    }
+  ]
+}
