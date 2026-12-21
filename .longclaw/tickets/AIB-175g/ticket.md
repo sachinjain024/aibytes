@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-21
 created_at: 2026-12-21T07:08:14.878Z
-updated_at: 2026-12-21T14:30:19.739Z
+updated_at: 2026-12-21T14:51:04.813Z
 ---
 
 Weekly aiBytes_ Issue #23.
@@ -37,9 +37,9 @@ Checklist copied from Issue #22 (AIB-175n), numbered.
 - [x] 9. Finalize Title & Description <!-- longclaw:item=ck_e009c04d -->
 - [x] 10. Update Intro Content <!-- longclaw:item=ck_3ce1d6d8 -->
 - [x] 11. Generate Thumbnail <!-- longclaw:item=ck_3644cd3a -->
-- [ ] 12. Create the Substack draft <!-- longclaw:item=ck_ecbc610a -->
-- [ ] 13. Send the newsletter <!-- longclaw:item=ck_4dc5a9a7 -->
-- [ ] 14. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3ca958f6 -->
+- [x] 12. Create the Substack draft <!-- longclaw:item=ck_ecbc610a -->
+- [x] 13. Send the newsletter <!-- longclaw:item=ck_4dc5a9a7 -->
+- [x] 14. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3ca958f6 -->
 - [ ] 15. Commit the issue output and open a PR against main <!-- longclaw:item=ck_faf3221c -->
 
 ## Attachments
@@ -557,4 +557,58 @@ changes:
 ### grok updated this ticket
 
 Intro is fixed. The hook is the publisher's copy: a new type of cyberattack that targets coding agents, the config-file malware, and the close about needing better tools for the agentic internet. The storyline still covers Skydive and the MITNC license.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_38cd66e6
+kind: update
+occurred_at: 2026-12-21T14:47:39.437Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_ecbc610a.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Substack draft created (unpublished, no email): https://newsletter.aibytes.io/publish/post/230306463. Body from link_list_export.py: 7 sections, 38 rows, 38 Summary links to live gists with UTM tags, no images.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_a606cc16
+kind: update
+occurred_at: 2026-12-21T14:49:15.104Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_4dc5a9a7.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Sent: https://aibytesnewsletter.substack.com/p/cyberattack-on-coding-agents
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_56e7b7f0
+kind: update
+occurred_at: 2026-12-21T14:51:04.813Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_3ca958f6.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Skipped this week, per the publisher.
 <!-- /longclaw:event -->

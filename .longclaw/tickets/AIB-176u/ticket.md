@@ -7,7 +7,7 @@ status: in_progress
 priority: p1
 type: feature
 created_at: 2026-12-21T12:00:49.153Z
-updated_at: 2026-12-21T13:17:00.430Z
+updated_at: 2026-12-21T14:47:39.459Z
 ---
 
 A second newsletter design for Substack, built beside the v3 ranked-lists layout (which stays as the fallback). Started on Issue #23 (AIB-175g), branch `issue-23`, PR #104.
@@ -39,8 +39,8 @@ A second newsletter design for Substack, built beside the v3 ranked-lists layout
 - [x] 18. Headings: AI News, Frontier Labs, Worth Reading on X, GitHub Projects, New AI Products, Hacker News <!-- longclaw:item=ck_633ed2b3 -->
 - [x] 19. Hacker News rows: a short reason to care, then Summary · HN Thread <!-- longclaw:item=ck_39ebdf93 -->
 - [x] 20. Update the skill everywhere relevant (SKILL.md, layout reference) and the design template + preview <!-- longclaw:item=ck_1cae4c71 -->
-- [ ] 21. Substack export for the link-list layout (paste test for logos in headings first) <!-- longclaw:item=ck_d1f78acb -->
-- [ ] 22. Tests for the link-list export <!-- longclaw:item=ck_cd2dbab7 -->
+- [x] 21. Substack export for the link-list layout (paste test for logos in headings first) <!-- longclaw:item=ck_d1f78acb -->
+- [x] 22. Tests for the link-list export <!-- longclaw:item=ck_cd2dbab7 -->
 - [ ] 23. Decision record in newsletter/artifacts/ <!-- longclaw:item=ck_33cbb281 -->
 
 ## Activity
@@ -145,4 +145,36 @@ changes:
 ### Claude Code updated this ticket
 
 Second round applied to the template, the preview and the skill (SKILL.md + references/substack-link-list-layout.md). 13: Substack can't mute, lighten or shrink links (no style, class or <small> survives a paste); the layout keeps the orange small instead, with two short link words per row and bold, unlinked titles. Summary · Source pairs use non-breaking spaces so they don't split across lines. The 3 picks in the preview are Claude's suggestions, for the publisher to replace. Company emoji table for Frontier Labs is in the layout reference.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_3c92227f
+kind: update
+occurred_at: 2026-12-21T14:34:05.296Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_cd2dbab7.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_2823f93c
+kind: update
+occurred_at: 2026-12-21T14:47:39.459Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_d1f78acb.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
 <!-- /longclaw:event -->
