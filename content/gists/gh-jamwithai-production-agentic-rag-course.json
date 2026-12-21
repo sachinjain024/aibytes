@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gh-jamwithai-production-agentic-rag-course",
+  "kind": "repo",
+  "title": "jamwithai/production-agentic-rag-course",
+  "url": "https://github.com/jamwithai/production-agentic-rag-course",
+  "source_url": "https://github.com/jamwithai/production-agentic-rag-course",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/jamwithai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "A seven-week, hands-on course that builds an arXiv research assistant, starting from keyword search and ending with an agentic RAG system you can query from Telegram.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Week 1 sets up Docker, FastAPI, PostgreSQL, OpenSearch, Airflow and Ollama; week 2 fetches and parses arXiv papers with Docling.",
+        "It teaches BM25 keyword search first, then adds chunking and hybrid vector search on top.",
+        "Week 5 wires a local LLM with streaming answers into a Gradio chat; week 6 adds Langfuse tracing and Redis caching.",
+        "Week 7 moves to LangGraph agents that grade retrieved documents, rewrite weak queries and refuse out-of-domain questions.",
+        "Each week ships as a tagged release with its own blog post and notebook."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "docker compose up --build -d"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Setup steps trip people up: the health check and the clone-and-cd step both fail for some learners.",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course/issues/5"
+        },
+        {
+          "text": "The week 1 Airflow health check calls an endpoint the installed Airflow version no longer has.",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course/issues/23"
+        },
+        {
+          "text": "The README's endpoint table and week 6 compose file are out of step with the code.",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course/issues/58"
+        },
+        {
+          "text": "A learner asks how the pipeline should handle tables inside papers.",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course/issues/16"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-jamwithai-production-agentic-rag-course-issue-23",
+      "issue_slug": "issue-23"
+    }
+  ],
+  "created_at": "2026-12-21T13:57:03Z",
+  "updated_at": "2026-12-21T13:57:03Z",
+  "stats": {
+    "stars": 11321,
+    "forks": 2420,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2025-08-06",
+    "contributors": 6,
+    "last_release": {
+      "tag": "week7.0",
+      "published_on": "2025-11-26"
+    },
+    "open_issues": 14,
+    "stars_gained": 807
+  },
+  "stats_as_of": "2026-12-21T13:57:03Z"
+}
