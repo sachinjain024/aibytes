@@ -8,6 +8,15 @@ headers** on the options page (`https://claude.ai/artifact/69Aze1MDAzgMkogYVbdFP
 then reshaped it in a second round (21 Dec 2026).
 
 - Template: `assets/link-list-template.html`, logos in `assets/logos/`.
+- Export: `scripts/link_list_export.py --issue <issue.html>` writes
+  `aiBytes-substack-export-issue-{num}.html` beside the issue, in the same
+  shell as the ranked-lists export. It drops the h1, subtitle, meta lines and
+  comments, swaps each header logo for its emoji (`HEADER_EMOJI`: 🏛️ Frontier
+  Labs, 𝕏 Worth Reading on X, 🐙 GitHub Projects, 🚀 New AI Products, 🧵 Hacker
+  News), and points every `Summary` link at the row's gist with the three UTM
+  tags, found in `content/gists/index.json` by the row's source link. A row
+  with no gist keeps its link and the script exits 1 with a warning. Publish
+  the gists first.
 - Background: the publication theme's cream, `#fff7ed`.
 - The content rules in `SKILL.md` still apply (voice, hook and storyline,
   clean source URLs, gist UTM tags, single hyphens: the publisher's example
