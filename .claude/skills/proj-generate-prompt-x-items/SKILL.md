@@ -48,10 +48,14 @@ the `week-NN` folder. Use the same date as that issue's other snapshots.
    - `save` also writes `x_review.md` beside `x_data.json`.
 4. **Re-file misplaced posts** with `move`. The script re-ranks both buckets
    and refreshes `x_review.md`.
-5. **Title the long posts.** Any post over 600 characters needs a 2-line
-   `newsletter_title` (a headline, not a paraphrase of the whole tweet). Set
-   it with `title`. The newsletter row shows that title; `text` stays
-   verbatim in the snapshot and the gist.
+5. **Title every post.** Every post, insight or announcement, short or long,
+   gets a 1-2 line `newsletter_title`: what the post says, in plain words,
+   with the concrete detail (the number, the product, the result), not the
+   tweet restated. Set it with `title`. The newsletter row shows that title;
+   `text` stays verbatim in the snapshot and the gist. A post over 600
+   characters must have one before it's picked; the rest must have one by the
+   time they're shortlisted (`render` warns otherwise). Publisher's call on
+   Issue 23 (AIB-175g).
 6. **Hand the publisher `x_review.md`.** They pick 5 insights (one per
    account, at most 2 company) and 3–5 announcements (one launch per
    company). Tick their in-progress picks with `review --insight URL...`
