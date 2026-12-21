@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-morgen-mcp",
+  "kind": "launch",
+  "title": "Morgen MCP",
+  "url": "https://www.producthunt.com/products/morgen",
+  "source_url": "https://www.producthunt.com/products/morgen",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "MCP",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Morgen MCP gives Claude, ChatGPT, Cursor and other MCP clients one connection to every calendar and task list a user has linked in Morgen, so an assistant can plan a week across all of them at once.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Reads and edits events across Google, Outlook, iCloud, Fastmail and CalDAV calendars through a single MCP server.",
+        "Reads tasks from Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do, so scheduling can weigh open work.",
+        "Requests like rearranging a week around priorities or reserving morning focus time land as real changes in Morgen.",
+        "The team says no API key is needed, and that the server went out a month before this official launch.",
+        "Commenters ask how it handles recurring meetings, events with other attendees, and checking free time across every calendar."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who already plan with an AI assistant but keep several personal and work calendars, plus tasks split across tools like Notion and Linear."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says new Morgen users get a 14-day free trial with the MCP server included."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Morgen MCP on Product Hunt",
+      "url": "https://www.producthunt.com/products/morgen"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-morgen-mcp-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "upvotes": 213,
+    "comments": 26
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

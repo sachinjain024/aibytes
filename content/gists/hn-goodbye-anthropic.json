@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "slug": "hn-goodbye-anthropic",
+  "kind": "hn",
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "source_url": "https://news.ycombinator.com/item?id=50983207",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A heavy Claude subscriber explains why they cancelled every plan and deleted their data after Anthropic's move to restrict what Claude will help with on LLM pretraining.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The author says they have spent close to $6,000 on Claude since March 2024 and still rate it best for front-end design.",
+        "They had tolerated friction before, but object to a company deciding which topics users may work on.",
+        "They expect the decision to change nothing at Anthropic, and frame leaving as personal rather than tactical."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "The top comment argues the post ignores Anthropic's stated security rationale; a reply asks whether the move hides a lack of any real lead.",
+          "url": "https://news.ycombinator.com/item?id=50984833"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split over Dario Amodei's view that only Anthropic can be trusted with safe AI, with one calling it less unreasonable than it sounds.",
+          "url": "https://news.ycombinator.com/item?id=50984603"
+        },
+        {
+          "stance": "theme",
+          "text": "Open-weight models come up as the escape route, though commenters disagree on whether they trail the frontier by months or years.",
+          "url": "https://news.ycombinator.com/item?id=50985789"
+        },
+        {
+          "stance": "theme",
+          "text": "Some question the author's motives, noting their profile lists an NVIDIA job, while others tire of near-identical posts on the same story.",
+          "url": "https://news.ycombinator.com/item?id=50985708"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Goodbye, Anthropic — verne.sh",
+      "url": "https://verne.sh/goodbye-anthropic/"
+    },
+    {
+      "role": "discussion",
+      "title": "Goodbye, Anthropic",
+      "url": "https://news.ycombinator.com/item?id=50983207"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-goodbye-anthropic-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "points": 1650,
+    "comments": 862,
+    "submitted_by": "v_e_r_n_e",
+    "posted_at": "2026-12-20T23:50:36Z"
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

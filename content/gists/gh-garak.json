@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "slug": "gh-garak",
+  "kind": "repo",
+  "title": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "source_url": "https://github.com/NVIDIA/garak",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "LLM",
+    "Security",
+    "Nvidia"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/NVIDIA.png?size=80"
+  },
+  "depth": "full",
+  "lede": "garak is NVIDIA's command-line red-teaming tool for LLMs: it fires batteries of adversarial prompts at a model or an LLM-backed app and reports which kinds of failure it could trigger.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Over 190 probes cover jailbreaks, prompt injection, data leakage, hallucination, toxicity, misinformation and attacks on downstream systems.",
+        "A plugin design splits the work into generators (the target), probes, detectors, buffs that rewrite prompts, harnesses and evaluators.",
+        "Targets range from local Hugging Face, Ollama and llama.cpp models to hosted APIs, LangChain apps and any REST or WebSocket endpoint.",
+        "Probes carry tags from OWASP LLM Top 10, AVID, CWE and the EU AI Act, so a scan can be scoped and grouped by taxonomy.",
+        "Each run writes a JSONL report and a hit log of the attempts that produced a failure."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "python -m pip install -U garak"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-garak-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "stars": 11604,
+    "forks": 1799,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2023-05-10",
+    "contributors": 180,
+    "last_release": {
+      "tag": "v0.18.0",
+      "published_on": "2026-12-04"
+    },
+    "open_issues": 374,
+    "stars_gained": 647
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

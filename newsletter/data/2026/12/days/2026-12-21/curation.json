@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:50:09Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-zizkadb-2-2026-12-21",
+      "title": "ZizkaDB",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "source_url": "https://www.producthunt.com/products/zizka-ai",
+      "source_text": "ZizkaDB Open-source compliance database for AI agents ZizkaDB keeps tamper-evident records of every AI agent decision. Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure. Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense. Open Source Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 255,
+        "comments": 76
+      },
+      "published_at": "2026-12-20T08:01:00Z"
+    },
+    {
+      "id": "ph-morgen-mcp-2026-12-21",
+      "title": "Morgen MCP",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source_url": "https://www.producthunt.com/products/morgen",
+      "source_text": "Morgen MCP Plan your day by asking Claude or ChatGPT Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen. Productivity Calendar Artificial Intelligence",
+      "signals": {
+        "upvotes": 213,
+        "comments": 26
+      },
+      "published_at": "2026-12-20T08:01:00Z"
+    },
+    {
+      "id": "ph-aureum-3-2026-12-21",
+      "title": "Aureum",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "source_url": "https://www.producthunt.com/products/aureum-3",
+      "source_text": "Aureum Talk to satellites. Track what’s really happening on Earth. Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging. Analytics Artificial Intelligence Maps",
+      "signals": {
+        "upvotes": 164,
+        "comments": 64
+      },
+      "published_at": "2026-12-20T08:01:00Z"
+    },
+    {
+      "id": "ph-koji-4-2026-12-21",
+      "title": "Koji",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "source_url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "source_text": "Koji Talk to 100 customers this week without booking one call Koji runs customer interviews for you. Say what you want to learn and it writes the study, invites people and talks to them by voice, chat or phone, asking why when answers are vague. You get findings, real quotes and next steps. Works in Claude. Sales Artificial Intelligence Vibe coding",
+      "signals": {
+        "upvotes": 158,
+        "comments": 79
+      },
+      "published_at": "2026-12-21T08:01:00Z"
+    },
+    {
+      "id": "gh-cinetic-2026-12-21",
+      "title": "Leonxlnx/cinetic",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "source_text": "Leonxlnx/cinetic Cinematic launch films and motion design from code, directed by your coding agent. TypeScript",
+      "signals": {
+        "stars": 8429,
+        "stars_gained": 1919,
+        "forks": 541
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-anarlog-2026-12-21",
+      "title": "fastrepl/anarlog",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "source_text": "fastrepl/anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. Rust",
+      "signals": {
+        "stars": 12353,
+        "stars_gained": 791,
+        "forks": 960
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-garak-2026-12-21",
+      "title": "NVIDIA/garak",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/NVIDIA/garak",
+      "source_url": "https://github.com/NVIDIA/garak",
+      "source_text": "NVIDIA/garak the LLM vulnerability scanner Python",
+      "signals": {
+        "stars": 11603,
+        "stars_gained": 647,
+        "forks": 1799
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-ecc-2026-12-21",
+      "title": "affaan-m/ECC",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/affaan-m/ECC",
+      "source_url": "https://github.com/affaan-m/ECC",
+      "source_text": "affaan-m/ECC The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. JavaScript",
+      "signals": {
+        "stars": 326155,
+        "stars_gained": 630,
+        "forks": 47639
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-skills-2026-12-21",
+      "title": "MengTo/Skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/MengTo/Skills",
+      "source_url": "https://github.com/MengTo/Skills",
+      "source_text": "MengTo/Skills Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. HTML",
+      "signals": {
+        "stars": 12131,
+        "stars_gained": 550,
+        "forks": 1339
+      },
+      "meta": {
+        "language": "HTML"
+      }
+    },
+    {
+      "id": "gh-3fs-2026-12-21",
+      "title": "deepseek-ai/3FS",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source_url": "https://github.com/deepseek-ai/3FS",
+      "source_text": "deepseek-ai/3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. C++",
+      "signals": {
+        "stars": 11481,
+        "stars_gained": 482,
+        "forks": 1259
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-knolo-core-2026-12-21",
+      "title": "HiveForensics-AI/knolo-core",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source_text": "HiveForensics-AI/knolo-core The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. JavaScript",
+      "signals": {
+        "stars": 1116,
+        "stars_gained": 471,
+        "forks": 357
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-jcode-2026-12-21",
+      "title": "1jehuang/jcode",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/1jehuang/jcode",
+      "source_url": "https://github.com/1jehuang/jcode",
+      "source_text": "1jehuang/jcode High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows Rust",
+      "signals": {
+        "stars": 23360,
+        "stars_gained": 454,
+        "forks": 2752
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-vibe-trading-2026-12-21",
+      "title": "HKUDS/Vibe-Trading",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source_url": "https://github.com/HKUDS/Vibe-Trading",
+      "source_text": "HKUDS/Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\" Python",
+      "signals": {
+        "stars": 41508,
+        "stars_gained": 302,
+        "forks": 6684
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-daily-stock-analysis-2026-12-21",
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "source_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "source_text": "ZhuLinsen/daily_stock_analysis LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. Python",
+      "signals": {
+        "stars": 78021,
+        "stars_gained": 110,
+        "forks": 60296
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-in-india-astrology-apps-have-overtaken-dating-2026-12-21",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source_text": "In India, astrology apps have overtaken dating apps, with a boost from AI Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-21T01:00:00Z"
+    },
+    {
+      "id": "tc-openais-ai-agents-were-told-to-optimize-chips-2026-12-21",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source_text": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-21T16:42:11Z"
+    },
+    {
+      "id": "tc-proton-takes-on-google-translate-with-a-privacy-2026-12-21",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source_text": "Proton takes on Google Translate with a privacy-focused translation service The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T17:42:29Z"
+    },
+    {
+      "id": "tc-earendil-releases-pi-roam-an-open-source-2026-12-21",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source_text": "Earendil releases Pi Roam, an open-source agentic operating system Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-21T17:00:00Z"
+    },
+    {
+      "id": "tc-ai-agent-instinct-now-lets-you-browse-amazon-2026-12-21",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source_text": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T14:52:36Z"
+    },
+    {
+      "id": "tc-openai-thinks-perplexity-could-help-put-a-speed-2026-12-21",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_text": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "12 minutes"
+      },
+      "published_at": "2026-12-21T14:34:10Z"
+    },
+    {
+      "id": "tc-dune-director-says-theres-no-ai-in-the-film-2026-12-21",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source_text": "‘Dune’ director says ‘there’s no AI in the film’ \"If it replaces human creativity, then there's a problem.\"",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-20T21:48:42Z"
+    },
+    {
+      "id": "tc-us-senate-passes-new-chip-export-controls-2026-12-21",
+      "title": "US Senate passes new chip export controls",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source_text": "US Senate passes new chip export controls The House could take up the bill on Monday.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "1 minute"
+      },
+      "published_at": "2026-12-20T21:05:06Z"
+    },
+    {
+      "id": "tc-timothee-chalamet-closes-snl-with-a-plea-for-ai-2026-12-21",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source_text": "Timothée Chalamet closes SNL with a plea for AI guardrails Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-20T17:26:34Z"
+    },
+    {
+      "id": "tc-a16zs-martin-casado-has-been-so-successful-in-2026-12-21",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source_text": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-20T16:10:00Z"
+    },
+    {
+      "id": "hn-goodbye-anthropic-2026-12-21",
+      "title": "Goodbye, Anthropic",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source_url": "https://news.ycombinator.com/item?id=50983207",
+      "source_text": "Goodbye, Anthropic",
+      "signals": {
+        "points": 1650,
+        "comments": 862
+      },
+      "meta": {
+        "author": "v_e_r_n_e"
+      },
+      "published_at": "2026-12-20T23:50:36Z"
+    },
+    {
+      "id": "hn-block-anthropic-traffic-from-your-websites-2026-12-21",
+      "title": "Block Anthropic traffic from your websites",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source_url": "https://news.ycombinator.com/item?id=50976255",
+      "source_text": "Block Anthropic traffic from your websites",
+      "signals": {
+        "points": 1607,
+        "comments": 650
+      },
+      "meta": {
+        "author": "ashbreaker"
+      },
+      "published_at": "2026-12-20T12:37:23Z"
+    },
+    {
+      "id": "hn-i-got-a-live-feed-of-everyone-s-gemini-chat-2026-12-21",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source_url": "https://news.ycombinator.com/item?id=50980867",
+      "source_text": "I got a live feed of everyone's Gemini chat titles",
+      "signals": {
+        "points": 831,
+        "comments": 230
+      },
+      "meta": {
+        "author": "sdko"
+      },
+      "published_at": "2026-12-20T19:52:05Z"
+    },
+    {
+      "id": "hn-i-hope-anthropic-dont-bring-an-end-to-our-luck-2026-12-21",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source_url": "https://news.ycombinator.com/item?id=50991352",
+      "source_text": "I hope Anthropic don’t bring an end to our luck",
+      "signals": {
+        "points": 724,
+        "comments": 322
+      },
+      "meta": {
+        "author": "ISNIT"
+      },
+      "published_at": "2026-12-21T14:47:45Z"
+    },
+    {
+      "id": "hn-anthropic-s-endgame-ai-guardrails-enforced-by-2026-12-21",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source_url": "https://news.ycombinator.com/item?id=50983657",
+      "source_text": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "signals": {
+        "points": 588,
+        "comments": 217
+      },
+      "meta": {
+        "author": "zanek"
+      },
+      "published_at": "2026-12-21T00:41:17Z"
+    },
+    {
+      "id": "hn-anthropic-s-developer-backlash-has-officially-2026-12-21",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source_url": "https://news.ycombinator.com/item?id=50983734",
+      "source_text": "Anthropic's developer backlash has officially broken a GitHub record",
+      "signals": {
+        "points": 558,
+        "comments": 255
+      },
+      "meta": {
+        "author": "g42gregory"
+      },
+      "published_at": "2026-12-21T00:50:08Z"
+    },
+    {
+      "id": "hn-anthropic-to-block-claude-from-being-used-to-2026-12-21",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source_url": "https://news.ycombinator.com/item?id=50984048",
+      "source_text": "Anthropic to block Claude from being used to pretrain new AI models",
+      "signals": {
+        "points": 557,
+        "comments": 127
+      },
+      "meta": {
+        "author": "pcvarmint"
+      },
+      "published_at": "2026-12-21T01:30:52Z"
+    },
+    {
+      "id": "hn-unexpected-goal-drift-during-use-of-an-internal-2026-12-21",
+      "title": "Unexpected goal drift during use of an internal model",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source_url": "https://news.ycombinator.com/item?id=50982847",
+      "source_text": "Unexpected goal drift during use of an internal model",
+      "signals": {
+        "points": 507,
+        "comments": 534
+      },
+      "meta": {
+        "author": "hatgfx"
+      },
+      "published_at": "2026-12-20T23:00:07Z"
+    },
+    {
+      "id": "hn-cheapest-fastest-uncensored-deepseek-v4-1-1214-2026-12-21",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source_url": "https://news.ycombinator.com/item?id=50972876",
+      "source_text": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "signals": {
+        "points": 472,
+        "comments": 233
+      },
+      "meta": {
+        "author": "ethicsNotFound"
+      },
+      "published_at": "2026-12-20T02:44:21Z"
+    },
+    {
+      "id": "hn-claudnt-a-chatbot-that-refuses-every-request-2026-12-21",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source_url": "https://news.ycombinator.com/item?id=50972693",
+      "source_text": "Claudnt: A chatbot that refuses every request",
+      "signals": {
+        "points": 390,
+        "comments": 73
+      },
+      "meta": {
+        "author": "brian-bfz"
+      },
+      "published_at": "2026-12-20T02:16:33Z"
+    }
+  ]
+}

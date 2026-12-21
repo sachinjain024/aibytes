@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-21",
+  "window": {
+    "after": "2026-12-20",
+    "before": "2026-12-22"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 21,
+  "poolCount": 62,
+  "stories": [
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "type": "story",
+      "points": 1650,
+      "num_comments": 862,
+      "author": "v_e_r_n_e",
+      "created_at": "2026-12-20T23:50:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50983207",
+      "front_page": false
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "type": "story",
+      "points": 1607,
+      "num_comments": 650,
+      "author": "ashbreaker",
+      "created_at": "2026-12-20T12:37:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "front_page": false
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "type": "story",
+      "points": 831,
+      "num_comments": 230,
+      "author": "sdko",
+      "created_at": "2026-12-20T19:52:05Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50980867",
+      "front_page": false
+    },
+    {
+      "title": "I hope Anthropic don\u2019t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "type": "story",
+      "points": 724,
+      "num_comments": 322,
+      "author": "ISNIT",
+      "created_at": "2026-12-21T14:47:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50991352",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "type": "story",
+      "points": 588,
+      "num_comments": 217,
+      "author": "zanek",
+      "created_at": "2026-12-21T00:41:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50983657",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "type": "story",
+      "points": 558,
+      "num_comments": 255,
+      "author": "g42gregory",
+      "created_at": "2026-12-21T00:50:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50983734",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "type": "story",
+      "points": 557,
+      "num_comments": 127,
+      "author": "pcvarmint",
+      "created_at": "2026-12-21T01:30:52Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50984048",
+      "front_page": false
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "type": "story",
+      "points": 507,
+      "num_comments": 534,
+      "author": "hatgfx",
+      "created_at": "2026-12-20T23:00:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50982847",
+      "front_page": true
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "type": "story",
+      "points": 472,
+      "num_comments": 233,
+      "author": "ethicsNotFound",
+      "created_at": "2026-12-20T02:44:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50972876",
+      "front_page": false
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "type": "story",
+      "points": 390,
+      "num_comments": 73,
+      "author": "brian-bfz",
+      "created_at": "2026-12-20T02:16:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50972693",
+      "front_page": false
+    }
+  ]
+}

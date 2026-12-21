@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "gh-skills-3",
+  "kind": "repo",
+  "title": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "source_url": "https://github.com/MengTo/Skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Code Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/MengTo.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Meng To, who runs the DesignCode courses, has published the agent skills behind his landing pages, browser games and short films as plain SKILL.md folders that Codex, Claude Code or Cursor can load.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Skills are grouped by project, each pairing a finished page or game with the techniques used to build it.",
+        "Much of the catalogue is Three.js work: refractive glass, rain and snow, particle dissolves, terrain, sky rendering and 3D scene tours.",
+        "Game skills cover boss fights, procedural dungeons, spell effects, character rigging and pixel-art shaders, many with runnable examples.",
+        "Workflow skills turn screen recordings or existing HTML into detailed prompts, keep a project history file, and plan tutorial videos.",
+        "The README explains how to load a skill in Codex, Claude Code, Cursor and other agents: read the narrowest matching one first."
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-skills-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "stars": 12132,
+    "forks": 1339,
+    "language": "HTML",
+    "license": "MIT",
+    "created_on": "2026-02-03",
+    "contributors": 3,
+    "last_release": {
+      "tag": "bw",
+      "published_on": "2026-12-01"
+    },
+    "open_issues": 9,
+    "stars_gained": 550
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

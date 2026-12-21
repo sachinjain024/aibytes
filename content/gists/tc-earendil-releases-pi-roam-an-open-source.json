@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "tc-earendil-releases-pi-roam-an-open-source",
+  "kind": "news",
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Funding",
+    "Launch"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+  },
+  "depth": "full",
+  "lede": "Earendil, the Vienna company behind the open-source Pi agent harness, released Pi Roam, a shared space where several people can build, run and use long-running agents together, and raised a $25 million seed round.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Pi is a minimal, customizable harness created by Mario Zechner; OpenClaw was built on it, and DeepSeek, Cloudflare, Vercel and Hugging Face build on it too.",
+        "Pi Durable, released in October for long-running agents, is downloaded 2.4 million times a week, according to the CEO.",
+        "Pi Roam adds remote, multi-user access with roles and permissions, and can spin up throwaway tools such as a shared glyph editor.",
+        "The round was led by USV, Accel and Balderton; revenue will come from Radius, a paid inference and infrastructure service.",
+        "TechCrunch cites a study finding Claude Code cost twice as much as Pi for the same coding tasks on the same model."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "A funded, open-source harness that is model-agnostic gives teams a way to run shared agents without tying their tooling to one lab's coding assistant."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-earendil-releases-pi-roam-an-open-source-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z"
+}

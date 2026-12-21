@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-i-got-a-live-feed-of-everyone-s-gemini-chat",
+  "kind": "hn",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "source_url": "https://news.ycombinator.com/item?id=50980867",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Security",
+    "Privacy",
+    "Google"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Security researcher Paul Koeck found that a Gemini notification channel would stream other users' chat titles, tied to stable pseudonymous IDs, to anyone who asked, even with no sign-in.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Gemini uses Google's Punctual service to push task updates; the browser's subscription filtered by user ID, but dropping that filter was accepted.",
+        "The per-user notifications were marked public, so the ID only matched events and never restricted who received them.",
+        "Each event carried the generated chat title in its object path, often while the task was still running.",
+        "A stable first path value let titles be grouped by user, though full prompts and replies were not exposed.",
+        "Reported on September 7 and marked fixed after 70 days; Koeck urges fix checks that also confirm the owner still receives updates."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters are surprised such a basic access-control bug, an IDOR, reached production at Google.",
+          "url": "https://news.ycombinator.com/item?id=50987223"
+        },
+        {
+          "stance": "theme",
+          "text": "The 70-day fix time draws criticism, with replies pointing to large-company process and long internal backlogs.",
+          "url": "https://news.ycombinator.com/item?id=50983200"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters argue over the $31,337 bounty, some calling it generous and others saying it has not kept pace with the stakes.",
+          "url": "https://news.ycombinator.com/item?id=50980927"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reply suggests the culprit is less inexperience than engineers rushed to ship while Google is seen as behind in AI.",
+          "url": "https://news.ycombinator.com/item?id=50982345"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "role": "discussion",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://news.ycombinator.com/item?id=50980867"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-i-got-a-live-feed-of-everyone-s-gemini-chat-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "points": 831,
+    "comments": 230,
+    "submitted_by": "sdko",
+    "posted_at": "2026-12-20T19:52:05Z"
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

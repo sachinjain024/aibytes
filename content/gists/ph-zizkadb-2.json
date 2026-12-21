@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "ph-zizkadb-2",
+  "kind": "launch",
+  "title": "ZizkaDB",
+  "url": "https://www.producthunt.com/products/zizka-ai",
+  "source_url": "https://www.producthunt.com/products/zizka-ai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "ZizkaDB is an open-source store for AI agent activity that links every logged decision into a hash chain, so an auditor can check that no record was altered and replay what an agent did.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Each agent event is cryptographically chained to the one before it, with verifiable timestamps, making edits to the log detectable.",
+        "Sessions can be replayed step by step alongside the evidence behind each decision, and exported as audit-ready evidence packs.",
+        "Record-keeping targets the EU AI Act, DORA and GDPR, including erasure requests, retention rules and legal holds.",
+        "Ships Python and TypeScript SDKs, and the launch comment says agents can connect to it over MCP.",
+        "Runs self-hosted from the open-source code, or as a managed cloud hosted in the EU."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams deploying agents in regulated sectors; the description names banking, healthcare and defense, and the launch comment also invites CTOs and CISOs weighing enterprise AI adoption."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "ZizkaDB on Product Hunt",
+      "url": "https://www.producthunt.com/products/zizka-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-zizkadb-2-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "upvotes": 255,
+    "comments": 76
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

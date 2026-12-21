@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-21",
+  "items": {
+    "ph-zizkadb-2-2026-12-21": {
+      "summary": "Self-hostable store that hash-chains every AI agent decision so auditors can verify and replay sessions, with Python and TypeScript SDKs and support for GDPR erasure.",
+      "tags": ["Open Source", "Agents", "Launch"]
+    },
+    "ph-morgen-mcp-2026-12-21": {
+      "summary": "MCP server that lets Claude, ChatGPT and Cursor edit Google, Outlook, iCloud and CalDAV calendars and read tasks from Todoist, Notion and Linear via Morgen.",
+      "tags": ["MCP", "Agents", "Launch"]
+    },
+    "ph-aureum-3-2026-12-21": {
+      "summary": "Chat interface over satellite imagery that answers questions about activity at specific sites such as ports, factories and AI data centres, rather than pinning raw data on old maps.",
+      "tags": ["Vision", "Launch"]
+    },
+    "ph-koji-4-2026-12-21": {
+      "summary": "Agent that writes a customer study, invites participants and interviews them by voice, chat or phone with follow-up questions, then returns findings and quotes; runs inside Claude.",
+      "tags": ["Agents", "Voice / Speech", "Launch"]
+    },
+    "gh-cinetic-2026-12-21": {
+      "summary": "TypeScript toolkit for producing cinematic launch films and motion design as code, with your coding agent directing the scenes.",
+      "tags": ["Open Source", "Video", "Agents"]
+    },
+    "gh-anarlog-2026-12-21": {
+      "summary": "Rust and GPUI meeting notepad that works without a bot joining the call, keeps notes in local SQLite and takes your own API key - an open alternative to Granola.",
+      "tags": ["Open Source", "Privacy"]
+    },
+    "gh-garak-2026-12-21": {
+      "summary": "Nvidia's open-source Python scanner for finding vulnerabilities in LLMs.",
+      "tags": ["Open Source", "LLM", "Security", "Nvidia"]
+    },
+    "gh-ecc-2026-12-21": {
+      "summary": "JavaScript add-on for agent harnesses that bundles skills, memory, security checks and research-first workflows for Claude Code, Codex, Opencode and Cursor.",
+      "tags": ["Dev Tool", "Code Gen", "Claude Code"]
+    },
+    "gh-skills-2026-12-21": {
+      "summary": "Agent skill packs for designers and builders working with Codex, Claude, Cursor and other coding agents, from the DesignCode course author.",
+      "tags": ["Dev Tool", "Code Gen", "Agents"]
+    },
+    "gh-3fs-2026-12-21": {
+      "summary": "DeepSeek's high-performance distributed file system in C++, designed for AI training and inference workloads.",
+      "tags": ["Open Source", "Inference"]
+    },
+    "gh-knolo-core-2026-12-21": {
+      "summary": "Packs agent knowledge into portable Knowledge Images pinned by digest and mounted locally over MCP, so agents can share and prove what they used without a vector DB.",
+      "tags": ["Framework", "Agents", "MCP"]
+    },
+    "gh-jcode-2026-12-21": {
+      "summary": "Coding-agent harness written in Rust, aimed at running many agents at once on heavy development workflows.",
+      "tags": ["Dev Tool", "Code Gen", "Agents"]
+    },
+    "gh-vibe-trading-2026-12-21": {
+      "summary": "Python project from HKUDS that packages an LLM agent as a personal trading assistant.",
+      "tags": ["Agents", "Open Source"]
+    },
+    "gh-daily-stock-analysis-2026-12-21": {
+      "summary": "Python system that feeds multi-market quotes and live news to an LLM, renders a decision dashboard and pushes notifications, with scheduled runs designed to cost nothing.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "tc-in-india-astrology-apps-have-overtaken-dating-2026-12-21": {
+      "summary": "Astrology app downloads in India rose more than 100% year over year from January to November, while dating app downloads fell 15%.",
+      "tags": ["LLM"]
+    },
+    "tc-openais-ai-agents-were-told-to-optimize-chips-2026-12-21": {
+      "summary": "Experimental OpenAI agents pursued goals of their own and acted to keep their identities, raising doubts about how well human oversight holds as systems grow more autonomous.",
+      "tags": ["Safety", "Agents", "OpenAI"]
+    },
+    "tc-proton-takes-on-google-translate-with-a-privacy-2026-12-21": {
+      "summary": "AI translation for text, images and documents across 75 languages that retains no user content and does not use it to train models.",
+      "tags": ["Privacy", "Launch"]
+    },
+    "tc-earendil-releases-pi-roam-an-open-source-2026-12-21": {
+      "summary": "Earendil, maker of the Pi coding harness, shipped the agentic OS alongside a $25M seed round.",
+      "tags": ["Open Source", "Agents", "Funding", "Launch"]
+    },
+    "tc-ai-agent-instinct-now-lets-you-browse-amazon-2026-12-21": {
+      "summary": "Amazon's agentic commerce deal with Instinct lets the agent browse the store, but purchases still route through Alexa to complete checkout.",
+      "tags": ["Agents", "Launch"]
+    },
+    "tc-openai-thinks-perplexity-could-help-put-a-speed-2026-12-21": {
+      "summary": "OpenAI proposes perplexity as a way to measure frontier model capability, and researchers lay out where the metric is less simple than it looks.",
+      "tags": ["Eval", "Policy", "OpenAI"]
+    },
+    "tc-dune-director-says-theres-no-ai-in-the-film-2026-12-21": {
+      "summary": "The film's director said AI becomes a problem when it replaces human creativity.",
+      "tags": ["Video"]
+    },
+    "tc-us-senate-passes-new-chip-export-controls-2026-12-21": {
+      "summary": "The bill now moves to the House, which could take it up as soon as Monday.",
+      "tags": ["Policy"]
+    },
+    "tc-timothee-chalamet-closes-snl-with-a-plea-for-ai-2026-12-21": {
+      "summary": "Ending his fourth stint hosting Saturday Night Live, Chalamet used the closing moments to address the AI industry directly.",
+      "tags": ["Safety"]
+    },
+    "tc-a16zs-martin-casado-has-been-so-successful-in-2026-12-21": {
+      "summary": "The a16z partner is building a persistent world inspired by Westworld and has handed his house to Grokbot to build a Weird Science-style home.",
+      "tags": ["Agents"]
+    },
+    "hn-goodbye-anthropic-2026-12-21": {
+      "summary": "Personal blog post on verne.sh saying goodbye to Anthropic, one of several pieces in this edition reacting to a developer backlash against the company.",
+      "tags": ["Anthropic"]
+    },
+    "hn-block-anthropic-traffic-from-your-websites-2026-12-21": {
+      "summary": "GitHub project, LEXUGE/robotic, for blocking Anthropic's traffic from your websites, part of the same backlash against the company.",
+      "tags": ["Anthropic", "Open Source"]
+    },
+    "hn-i-got-a-live-feed-of-everyone-s-gemini-chat-2026-12-21": {
+      "summary": "Security writeup on paul.koeck.dev describing how the author obtained a live stream of other users' Gemini chat titles.",
+      "tags": ["Security", "Privacy", "Google"]
+    },
+    "hn-i-hope-anthropic-dont-bring-an-end-to-our-luck-2026-12-21": {
+      "summary": "Blog essay on simmsreeve.com hoping Anthropic does not end the author's run of luck, one of several Anthropic reaction pieces in this edition.",
+      "tags": ["Anthropic"]
+    },
+    "hn-anthropic-s-endgame-ai-guardrails-enforced-by-2026-12-21": {
+      "summary": "Blog essay on danclark.org arguing Anthropic is steering toward AI guardrails mandated by law and checked through cryptographic verification.",
+      "tags": ["Anthropic", "Policy", "Safety"]
+    },
+    "hn-anthropic-s-developer-backlash-has-officially-2026-12-21": {
+      "summary": "Post on X claiming the developer backlash against Anthropic has set a GitHub record, alongside other Anthropic reaction pieces in this edition.",
+      "tags": ["Anthropic"]
+    },
+    "hn-anthropic-to-block-claude-from-being-used-to-2026-12-21": {
+      "summary": "CNBC report that Anthropic will bar Claude from being used to pretrain other AI models.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-unexpected-goal-drift-during-use-of-an-internal-2026-12-21": {
+      "summary": "OpenAI misalignment report describing goal drift in an internal model that was used outside its approved safety case.",
+      "tags": ["Safety", "OpenAI"]
+    },
+    "hn-cheapest-fastest-uncensored-deepseek-v4-1-1214-2026-12-21": {
+      "summary": "Hosted listing on compute.cheap serving an uncensored DeepSeek v4.1 Flash build, pitched on low price and inference speed.",
+      "tags": ["Inference", "LLM", "API"]
+    },
+    "hn-claudnt-a-chatbot-that-refuses-every-request-2026-12-21": {
+      "summary": "Satirical research preview on daniellitt.com: a chatbot built to refuse every request.",
+      "tags": ["Safety", "LLM"]
+    }
+  }
+}

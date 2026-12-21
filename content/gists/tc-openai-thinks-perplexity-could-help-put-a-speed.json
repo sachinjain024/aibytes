@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-openai-thinks-perplexity-could-help-put-a-speed",
+  "kind": "news",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Eval",
+    "Policy",
+    "OpenAI"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "OpenAI chief scientist Jakub Pachocki has proposed pacing frontier AI with shared limits on pretraining perplexity, and researchers are now finding gaps in what that number captures.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Perplexity measures how well a model predicts the next token; OpenAI published years of internal pretraining-loss figures, and Anthropic followed with its own.",
+        "Pachocki links log-perplexity thresholds near 0.8 and 0.76 to jumps in cyber and math ability, and expects another leap near 0.7.",
+        "METR found GPT-4o and o1 share the same pretraining score, since the metric misses post-training and extra reasoning tokens.",
+        "An Aether analysis of 19 open-weight models estimated capabilities still improved at about 52% of the leading pace with loss held fixed.",
+        "Labs measure loss on their own data in different units, so OpenAI and Anthropic figures cannot be compared directly."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "If a perplexity cap became policy, gains would shift toward reinforcement learning and inference-time compute, the areas that benchmark and evaluation work would then need to watch most closely."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-openai-thinks-perplexity-could-help-put-a-speed-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z"
+}

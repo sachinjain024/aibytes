@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-proton-takes-on-google-translate-with-a-privacy",
+  "kind": "news",
+  "title": "Proton takes on Google Translate with a privacy-focused translation service",
+  "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Privacy",
+    "Launch"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602"
+  },
+  "depth": "full",
+  "lede": "Proton has launched Proton Translate, a translator for text, images and documents in 75 languages that runs on its Lumo assistant and keeps no logs or training data from requests.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Handles text, images and files including PDF, Word, PowerPoint, TXT and Markdown, with layouts rebuilt in the browser using temporary memory.",
+        "Offers a fast mode and a slower, more accurate Careful mode, plus literal, informal or neutral styles.",
+        "Content is encrypted in the browser, decrypted on Proton's server only to translate, then encrypted again for the return trip.",
+        "Free use allows 2,000 characters per request without an account, 5,000 with one, and 10,000 on any paid Proton plan.",
+        "A Proton Translate API lets developers add the service to their own sites and apps."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "An API that promises no retention or training use gives developers an option for translating contracts, medical or financial documents, though the server still sees plaintext while it translates."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-proton-takes-on-google-translate-with-a-privacy-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z"
+}

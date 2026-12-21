@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-anthropic-s-endgame-ai-guardrails-enforced-by",
+  "kind": "hn",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source_url": "https://news.ycombinator.com/item?id=50983657",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Policy",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Dan Clark reads six months of Anthropic announcements as one plan: frontier AI rules written into law, checked by outside auditors, and proven with zero-knowledge cryptography through its FlashProve project.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "FlashProve can prove which model is running and that required safety checks ran, without revealing weights; it cannot show the checks worked.",
+        "Amodei's policy asks include mandatory risk assessments, independent testing, embedded evaluators and waiting periods on AI-assisted AI development.",
+        "A $1 billion-plus Accenture partnership aims to build an independent AI evaluation industry, which the author compares to financial auditing.",
+        "Restricting public Claude on pretraining while internal models stay unrestricted points, he argues, toward tiered access to intelligence.",
+        "He concludes the resulting compliance costs would favour labs that have already paid them."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Some say enforcement is impossible because hardware vendors already sell open-weight rigs; others doubt antitrust would stop it.",
+          "url": "https://news.ycombinator.com/item?id=50985071"
+        },
+        {
+          "stance": "agreed",
+          "text": "One commenter expects it to arrive as procurement rules, such as audited models for SEC-regulated work, rather than bans.",
+          "url": "https://news.ycombinator.com/item?id=50987279"
+        },
+        {
+          "stance": "theme",
+          "text": "A developer notes FlashProve is open source and describes a fork that lets clients supply their own probes for open-weight models.",
+          "url": "https://news.ycombinator.com/item?id=50985045"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Others dismiss the essay as AI-written and say the author's other output undermines it.",
+          "url": "https://news.ycombinator.com/item?id=50985879"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    {
+      "role": "discussion",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://news.ycombinator.com/item?id=50983657"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-anthropic-s-endgame-ai-guardrails-enforced-by-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "points": 588,
+    "comments": 217,
+    "submitted_by": "zanek",
+    "posted_at": "2026-12-21T00:41:17Z"
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

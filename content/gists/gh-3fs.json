@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-3fs",
+  "kind": "repo",
+  "title": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "source_url": "https://github.com/deepseek-ai/3FS",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Inference"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/deepseek-ai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "3FS is DeepSeek's distributed file system for AI clusters, pooling thousands of SSDs over RDMA into one shared store for dataloading, checkpointing and inference-time KVCache.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A disaggregated design lets applications read and write without caring which storage node holds the data.",
+        "Chain Replication with Apportioned Queries keeps strong consistency; metadata lives in stateless services over a transactional store like FoundationDB.",
+        "Access is through FUSE, a user-space ring-based I/O interface, or native filesystem and blob clients.",
+        "The vnext branch adds erasure coding and a KVCache client that talks to the chunk API directly instead of storing cache as files.",
+        "DeepSeek reports a dedicated 300-node instance holding about 100 PiB of KVCache for its production model serving."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Getting a minimal single-node setup running for study is the most-discussed request.",
+          "url": "https://github.com/deepseek-ai/3FS/issues/39"
+        },
+        {
+          "text": "Building and deploying is a recurring hurdle, from Docker build guides to compile errors on openEuler and CentOS.",
+          "url": "https://github.com/deepseek-ai/3FS/issues/78"
+        },
+        {
+          "text": "The hard dependency on RDMA blocks trial deployments; users ask for a virtualised network option.",
+          "url": "https://github.com/deepseek-ai/3FS/issues/98"
+        },
+        {
+          "text": "Cluster management errors, such as intermittent node listing and routing info not ready, come up repeatedly.",
+          "url": "https://github.com/deepseek-ai/3FS/issues/255"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-3fs-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "stars": 11481,
+    "forks": 1259,
+    "language": "C++",
+    "license": "MIT",
+    "created_on": "2025-02-27",
+    "contributors": 4,
+    "open_issues": 139,
+    "stars_gained": 482
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}

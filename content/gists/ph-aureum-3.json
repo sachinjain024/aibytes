@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "slug": "ph-aureum-3",
+  "kind": "launch",
+  "title": "Aureum",
+  "url": "https://www.producthunt.com/products/aureum-3",
+  "source_url": "https://www.producthunt.com/products/aureum-3",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Vision",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Aureum answers plain-English questions about a physical place, such as a port, mine or data centre construction site, by pulling recent satellite imagery, analysing it and replying in writing with the dated images attached.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A question about a location triggers a fetch of the latest imagery, an analysis pass, and a written answer with the source images for checking.",
+        "More than 100 live trackers follow assets like tankers, mines, lithium ponds and AI data centre sites, refreshing when a new image arrives.",
+        "The team says computer-vision models analyse each image and compare it against earlier captures to detect change.",
+        "For cloud cover it filters for the latest clear optical image, and can lean on radar (SAR) and multispectral imagery instead.",
+        "Commenters asked how far back the archive goes and whether a file of coordinates can be tracked over time."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Individuals and small teams who want satellite answers without GIS licences or analysts: people checking news claims, following industrial activity, or curious about a nearby site."
+    },
+    {
+      "key": "pricing",
+      "text": "The launch comment says a free tier will stay free, and a Pro plan with more advanced features costs $35 a month."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Aureum on Product Hunt",
+      "url": "https://www.producthunt.com/products/aureum-3"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-aureum-3-2026-12-21",
+      "edition_date": "2026-12-21"
+    }
+  ],
+  "created_at": "2026-12-21T17:53:34Z",
+  "updated_at": "2026-12-21T17:53:34Z",
+  "stats": {
+    "upvotes": 164,
+    "comments": 64
+  },
+  "stats_as_of": "2026-12-21T17:51:21Z"
+}
