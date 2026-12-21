@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Draft title for Issue #23 (written at step 9)</title>
-<meta name="description" content="Plus the draft description, written at step 9.">
+<title>🔓 Cyberattack on coding agents</title>
+<meta name="description" content="Plus Mira Murati&#x27;s real-time model, Meta&#x27;s local 30B, and Lovable for native apps.">
 <!--
   aiBytes_ link-list design (AIB-176u, from Issue 23): option 2, "One-liners",
   with ink headers. The rules are in references/substack-link-list-layout.md.
@@ -44,29 +44,19 @@
 </head>
 <body>
 <article class="post">
-  <p class="meta" style="background:#f0e8df;padding:10px 14px;border-radius:6px">Design preview of the link-list template with this week's rows. Gist links are placeholders until the gists are written (step 5). The title, intro and the three picks are draft copy for the publisher to replace.</p>
+  <p class="meta" style="background:#f0e8df;padding:10px 14px;border-radius:6px">Design preview of the link-list template with this week's rows. Gist links are placeholders until the gists are written (step 5).</p>
   <!-- Title and subtitle go into Substack's own fields, not the body. -->
-  <h1>Draft title for Issue #23 (written at step 9)</h1>
-  <p class="sub">Plus the draft description, written at step 9.</p>
+  <h1>🔓 Cyberattack on coding agents</h1>
+  <p class="sub">Plus Mira Murati&#x27;s real-time model, Meta&#x27;s local 30B, and Lovable for native apps.</p>
   <p class="meta">aiBytes_ #23 · <time datetime="2026-12-21">Dec 21, 2026</time></p>
 
   <!-- Body starts here. No greeting and no welcome line: the intro opens
-       straight on the hook, then the storyline, then In this issue.
-       Never a comment, upvote, star or like count in the intro. -->
+       straight on the hook, then the storyline. My picks this week follows.
+       No "In this issue" list. Never a comment, upvote, star or like count
+       in the intro. -->
   <div class="intro">
-    <p>I did not expect the week's scariest story to be about config files. A new kind of malware rewrites the files a coding agent reads every time it starts, so each fresh session takes orders from the attacker 🦠</p>
-    <p><b>Builders are also turning on Anthropic.</b> In one week the HN front page carried a license that keeps Claude out of your code, a script to block Anthropic's traffic from your site, and a post titled Goodbye, Anthropic.</p>
-    <p><b>In this issue</b></p>
-    <!-- One <li> per section present, in body order: `{Section} - {count}`. -->
-    <ul class="toc">
-      <li>My picks this week - 3 picks</li>
-    <li>AI News - 6 stories</li>
-    <li>Frontier Labs - 5 posts</li>
-    <li>Worth Reading on X - 8 posts</li>
-    <li>GitHub Projects - 6 repos</li>
-    <li>New AI Products - 5 launches</li>
-    <li>Hacker News - 5 stories</li>
-    </ul>
+    <p>This week's biggest and scariest story is about a new type of cyberattack that targets coding agents. The malware alters the config files that agents read on every startup, so each new session contains the attacker's instructions. We definitely need better tools now to secure ourselves from the dangers of the agentic internet. 🔓</p>
+    <p><b>Two other stories I liked this week.</b> OpenAI brought Skydive to the ChatGPT app on Windows, with up to an hour a week free for Plus users. And builders are pushing back on Anthropic: a Hacker News front page story was about a new type of license, MITNC (MIT + No Claude), that grants MIT rights to everyone except Anthropic.</p>
   </div>
 
   <!-- Section headers: emoji or logo + name, then a rule. Leave out a section
@@ -78,9 +68,9 @@
        usual context. The items also stay in their own sections.
        <li><b>{title}</b> - {why it's a pick} <a href="{gist}">Summary</a> · <a href="{source}">{Source}</a></li> -->
   <ul>
-    <li><b>Anthropic will block LLM pretraining research on the next Opus</b> - The week's biggest policy shift for anyone doing AI research on Claude. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/Sam_McCandlish/status/2134118897267728668">X&nbsp;Post</a></li>
     <li><b>A new kind of cyberattack is targeting coding agents</b> - If your agent reads config files at startup, this one is about you. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/">TechCrunch</a></li>
-    <li><b>Muse Glimmer 1.5</b> - A 30B open-weights coding model that runs on one consumer GPU, under Apache 2.0. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/AIatMeta/status/2134035004175028414">X&nbsp;Post</a></li>
+    <li><b>Skydive comes to the ChatGPT app on Windows</b> - Plus users get up to an hour a week free until January 2, so it costs nothing to try. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ChatGPT/status/2134029835479499198">X&nbsp;Post</a></li>
+    <li><b>MIT + NO CLAUDE License (MITNC-1.0)</b> - The sharpest sign of the builder pushback on Anthropic: open source for everyone except Claude. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=50966598">HN&nbsp;Thread</a></li>
   </ul>
 
   <h2>📰 AI News</h2><hr>
@@ -98,15 +88,16 @@
 
   <!-- Header logo: the lab behind the week's biggest announcement. -->
   <h2><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIj48cGF0aCBmaWxsPSIjMDAwMDAwIiBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPgo=" alt="">Frontier Labs</h2><hr>
-  <!-- Per shortlisted announcement: the company's emoji (table in the layout
-       reference), no handle, the post's 1-2 line newsletter_title, then links.
-       <li>{company emoji} {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
+  <!-- Per shortlisted announcement: the company's name in bold, no handle,
+       the post's 1-2 line newsletter_title, then links. No inline logo:
+       Substack splits it into its own block.
+       <li><b>{Company}</b> - {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
   <ul>
-    <li>⚫ Skydive comes to the ChatGPT app on Windows, and Plus users get up to an hour a week free until January 2. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ChatGPT/status/2134029835479499198">X&nbsp;Post</a></li>
-    <li>⚫ GPT-Live-1.2, a voice model that listens, speaks and sees at once with live video, screen sharing and 15 new voices. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/OpenAI/status/2133960979360985268">X&nbsp;Post</a></li>
-    <li>🟠 Anthropic will block LLM pretraining research on the next Opus, and slow public models. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/Sam_McCandlish/status/2134118897267728668">X&nbsp;Post</a></li>
-    <li>🔵 Muse Glimmer 1.5, a 30B model you can run locally, under Apache 2.0. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/AIatMeta/status/2134035004175028414">X&nbsp;Post</a></li>
-    <li>🟠 /eval-builder turns your past PRs into a code-review eval and shows which known bugs /code-review caught or missed. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ClaudeDevs/status/2132635379463537078">X&nbsp;Post</a></li>
+    <li><b>OpenAI</b> - Skydive comes to the ChatGPT app on Windows, and Plus users get up to an hour a week free until January 2. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ChatGPT/status/2134029835479499198">X&nbsp;Post</a></li>
+    <li><b>OpenAI</b> - GPT-Live-1.2, a voice model that listens, speaks and sees at once with live video, screen sharing and 15 new voices. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/OpenAI/status/2133960979360985268">X&nbsp;Post</a></li>
+    <li><b>Anthropic</b> - The next Opus will block LLM pretraining research, and public models will slow. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/Sam_McCandlish/status/2134118897267728668">X&nbsp;Post</a></li>
+    <li><b>Meta</b> - Muse Glimmer 1.5, a 30B model you can run locally, under Apache 2.0. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/AIatMeta/status/2134035004175028414">X&nbsp;Post</a></li>
+    <li><b>Anthropic</b> - /eval-builder turns your past PRs into a code-review eval and shows which known bugs /code-review caught or missed. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ClaudeDevs/status/2132635379463537078">X&nbsp;Post</a></li>
   </ul>
 
   <h2><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIj48cGF0aCBmaWxsPSIjMURBMUYyIiBkPSJNMjEuNTQzIDcuMTA0Yy4wMTUuMjExLjAxNS40MjMuMDE1LjYzNiAwIDYuNTA3LTQuOTU0IDE0LjAxLTE0LjAxIDE0LjAxdi0uMDAzQTEzLjk0MCAxMy45NDAgMCAwIDEgMCAxOS41MzlhOS44ODAgOS44ODAgMCAwIDAgNy4yODctMi4wNDEgNC45MzAgNC45MzAgMCAwIDEtNC42LTMuNDIwIDQuOTE2IDQuOTE2IDAgMCAwIDIuMjIzLS4wODRBNC45MjYgNC45MjYgMCAwIDEgLjk2IDkuMTY3di0uMDYyYTQuODg3IDQuODg3IDAgMCAwIDIuMjM1LjYxNkE0LjkyOCA0LjkyOCAwIDAgMSAxLjY3IDMuMTQ4IDEzLjk4MCAxMy45ODAgMCAwIDAgMTEuODIwIDguMjkyYTQuOTI5IDQuOTI5IDAgMCAxIDguMzkwLTQuNDkwIDkuODY4IDkuODY4IDAgMCAwIDMuMTI4LTEuMTk2IDQuOTQxIDQuOTQxIDAgMCAxLTIuMTY1IDIuNzI0QTkuODI4IDkuODI4IDAgMCAwIDI0IDQuNTU1YTEwLjAxOSAxMC4wMTkgMCAwIDEtMi40NTcgMi41NDl6Ii8+PC9zdmc+Cg==" alt="">Worth Reading on X</h2><hr>
@@ -128,7 +119,7 @@
   <!-- <li><b>{owner/repo}</b> - {description} <a href="{gist}">Summary</a> · <a href="{repo}">GitHub</a></li>
        plus · <a href="{video_url}">YouTube Short</a> when the repo has a video_url. -->
   <ul>
-    <li><b>monid-ai/monid</b> - OpenRouter for agent tools: one key reaches 2,000+ tools across 72+ providers. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/monid-ai/monid">GitHub</a>&nbsp;·&nbsp;<a href="https://www.youtube.com/shorts/46ZxGtDc4Rk">YouTube&nbsp;Short</a></li>
+    <li><b>monid-ai/monid</b> - OpenRouter for agent tools: one key reaches 2,000+ tools across 72+ providers like Reddit, LinkedIn and more. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/monid-ai/monid">GitHub</a>&nbsp;·&nbsp;<a href="https://www.youtube.com/shorts/46ZxGtDc4Rk">Video</a></li>
     <li><b>mksglu/context-mode</b> - A local plugin that keeps tool output out of your coding agent&#x27;s context window. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/mksglu/context-mode">GitHub</a></li>
     <li><b>shanraisshan/claude-code-best-practice</b> - From vibe coding to agentic engineering: practices for Claude Code. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/shanraisshan/claude-code-best-practice">GitHub</a></li>
     <li><b>Leonxlnx/cinetic</b> - Cinematic launch films and motion design from code, directed by your coding agent. <a href="#gist-pending">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/Leonxlnx/cinetic">GitHub</a></li>
