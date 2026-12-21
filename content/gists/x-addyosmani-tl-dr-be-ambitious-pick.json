@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "slug": "x-addyosmani-tl-dr-be-ambitious-pick",
+  "kind": "x_post",
+  "title": "Addy Osmani: TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, like letting it run the app and try it. When Claud",
+  "url": "https://x.com/addyosmani/status/2132737146096353512",
+  "source_url": "https://x.com/addyosmani/status/2132737146096353512",
+  "tags": [],
+  "image": {
+    "type": "none"
+  },
+  "depth": "preview",
+  "sections": [],
+  "preview": {
+    "bucket": "insight",
+    "author_name": "Addy Osmani",
+    "author_handle": "@addyosmani",
+    "posted_on": "2026-12-15",
+    "text": "TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, like letting it run the app and try it. When Claude gets stuck, ask what it was missing and fix that, so next time it can go further without you.\nI just built a Christmas snowboarding game with Claude Code, called Shred The Halls. I wanted to take this as an opportunity to walk you through one of the ways I use Claude for building apps. Hopefully some of the advice helps.\n \nIn the game, you ride down a sunny peak as Clawd, the Claude Code mascot, jump a moving train, grind through an ice cave, then land in a village beneath the aurora, all within a browser tab.\n \nThe coolest part of the game for me is Claude gave itself the ability to play it. This is part of my verification loop. \nFor this post, it made 36 runs down the mountain, taking about 10 seconds total, and discovered that two of the four riders can win the race by just holding the up arrow. Normally I'd have to discover this myself and then send a second message.\nIf a session needs a prompt every five minutes, you can run two or three. If it's a couple times a day, you can run dozens. So whenever I do need to jump in, I ask myself, “What was Claude missing?” and do my best to provide that the next time.\nHere are 10 tips for the terminal and desktop app, local and cloud. I'll be using this side project as the example, as I'm able to share everything in it. The workflow is slightly different for each person on our team, so please take what’s helpful.\n1. Be ambitious and ask for the whole build\nMost people ask Claude for a fraction of what it can actually do. \nI've written about being more ambitious with agents before. When models were weaker, we figured out how to break work into small pieces, and it’s stuck. Shred The Halls has four riders, three modes, and three kilometers of mountain. But rather than going back and forth 50 times for that, I’d start out with a paragraph like this:\n \nNotice there’s no mention of frameworks or physics engines. \nThe prompt just describes the feeling of playing, and a feeling is a collection of many small decisions. When you go off the biggest jumps, the game slows to about half speed, the camera zooms out, and the music gets muffled. When you describe your priorities to Claude, it can make decisions like this on its own. You can use the same technique in a 10-year-old codebase:\n \nI like prompting for a recording, because Claude is forced to use the app to capture it. \nThe Shred The Halls trailer, for example, uses the physics and renderer of the actual game. So you can’t capture the train jump without jumping the train.\nI would also try to ask for more than you think is possible. When I built Shred The Halls, I told Claude that once it was finished, I wanted it to make the game 5-10 times better. Try that on something you think is good but could be great:\n \nCan’t write that first paragraph yet? Ask Claude to interview you about it and have it write up the answers. The questions you can’t answer are the ones worth sorting out before it builds anything.\nNote: Really good games require intentionality - character/world/level design, especially if you want it to be worth playing more than once. The ideas here are compatible with this, but it just depends on how much upfront time you want to invest to improve the outcome.\n2. Talk to a Claude and let it run the others\nWhen you build something more complex, put it in a Claude project. Projects are a long-running conversation with a coordinator. The coordinator delegates to threads, each of which is a full Claude Code session, by default on a separate cloud machine. It reads their reports and stays available to respond to you.\nThis allows you to be a bit more chaotic. To give you an example you can run the game a few times, notice issues (like the the avalanche stutter, the aurora being too dim) and then decide the fix (e.g. do you want to race your own ghost) ",
+    "media": "none"
+  },
+  "links": [
+    {
+      "role": "discussion",
+      "title": "The post on X",
+      "url": "https://x.com/addyosmani/status/2132737146096353512"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "x-addyosmani-tl-dr-be-ambitious-pick-issue-23",
+      "issue_slug": "issue-23"
+    }
+  ],
+  "created_at": "2026-12-21T13:57:03Z",
+  "updated_at": "2026-12-21T13:57:03Z",
+  "stats": {
+    "likes": 5043,
+    "reposts": 539,
+    "replies": 206,
+    "views": 721444
+  },
+  "stats_as_of": "2026-12-21T13:57:03Z"
+}
