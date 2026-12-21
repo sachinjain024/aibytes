@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-21
 created_at: 2026-12-21T07:08:14.878Z
-updated_at: 2026-12-21T10:07:15.569Z
+updated_at: 2026-12-21T14:30:19.739Z
 ---
 
 Weekly aiBytes_ Issue #23.
@@ -26,21 +26,38 @@ Checklist copied from Issue #22 (AIB-175n), numbered.
 - [x] 2. Fetch weekly sources (ProductHunt, HackerNews, TechCrunch, GitHub) <!-- longclaw:item=ck_267e7fee -->
 - [x] 3. Shortlist X posts for Viral on X <!-- longclaw:item=ck_0709c9a7 -->
 - [x] 4. Decide whether to include the Official Announcements section from X <!-- longclaw:item=ck_0188c66c -->
-- [ ] 5. Publish the weekly gists to main <!-- longclaw:item=ck_fb19d81e -->
+- [x] 5. Publish the weekly gists to main <!-- longclaw:item=ck_fb19d81e -->
 - [ ] 6. Newsletter design iteration: a new Substack-friendly template (hashtag section headers, clean link lists), kept beside the current one so we can switch back <!-- longclaw:item=ck_e8c72efd -->
-- [ ] 6.1 Drop counts/stars/likes/points from the published issue; keep them only for internal ranking and picking <!-- longclaw:item=ck_c0f867b0 -->
+- [x] 6.1 Drop counts/stars/likes/points from the published issue; keep them only for internal ranking and picking <!-- longclaw:item=ck_c0f867b0 -->
 - [x] 6.2 Numbered design variations in an artifact, rendered as Substack will show them; publisher picks <!-- longclaw:item=ck_d4fdba61 -->
 - [ ] 6.3 Build the picked design as a second template + Substack export, selectable per issue (current v3 stays as the fallback) <!-- longclaw:item=ck_414e62f9 -->
 - [ ] 6.4 Update the generate-newsletter-content skill, tests and the decision record <!-- longclaw:item=ck_bdf5fa8b -->
 - [ ] 7. Generate Weekly Content (in the new design) <!-- longclaw:item=ck_d5ba2ccb -->
 - [ ] 8. Update the Content <!-- longclaw:item=ck_497b51a1 -->
-- [ ] 9. Finalize Title & Description <!-- longclaw:item=ck_e009c04d -->
-- [ ] 10. Update Intro Content <!-- longclaw:item=ck_3ce1d6d8 -->
-- [ ] 11. Generate Thumbnail <!-- longclaw:item=ck_3644cd3a -->
+- [x] 9. Finalize Title & Description <!-- longclaw:item=ck_e009c04d -->
+- [x] 10. Update Intro Content <!-- longclaw:item=ck_3ce1d6d8 -->
+- [x] 11. Generate Thumbnail <!-- longclaw:item=ck_3644cd3a -->
 - [ ] 12. Create the Substack draft <!-- longclaw:item=ck_ecbc610a -->
 - [ ] 13. Send the newsletter <!-- longclaw:item=ck_4dc5a9a7 -->
 - [ ] 14. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3ca958f6 -->
 - [ ] 15. Commit the issue output and open a PR against main <!-- longclaw:item=ck_faf3221c -->
+
+## Attachments
+
+<!-- longclaw:attachment
+id: att_cc9bf67d
+file: attachments/att_cc9bf67d-issue-23-cover
+name: Issue 23 cover
+media_type: image/png
+size: 69871
+added_at: 2026-12-21T14:18:42.816Z
+added_by:
+  type: agent
+  id: grok
+  name: grok
+-->
+[Issue 23 cover](./attachments/att_cc9bf67d-issue-23-cover)
+<!-- /longclaw:attachment -->
 
 ## Activity
 
@@ -448,4 +465,96 @@ actor:
 ### Claude Code commented
 
 Design work moved to its own ticket, AIB-176u (template, Substack export, skill), on this branch. Item 6.x here tracks it.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_4b4ffb49
+kind: update
+occurred_at: 2026-12-21T13:53:30.249Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_c0f867b0.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_910a4b43
+kind: update
+occurred_at: 2026-12-21T14:07:56.819Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_fb19d81e.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Gists published: PR #105 (16 new, 20 updated), all live on aibytes.io/gists. monid's gist lacks the video link until the links_for change reaches main; rerun publish_gists.py then.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9c6fd8a9
+kind: update
+occurred_at: 2026-12-21T14:18:42.816Z
+actor:
+  type: agent
+  id: grok
+  name: grok
+changes:
+  - field: attachments.att_cc9bf67d.added
+    to: Issue 23 cover
+-->
+### grok updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_53db6a83
+kind: update
+occurred_at: 2026-12-21T14:18:46.197Z
+actor:
+  type: agent
+  id: grok
+  name: grok
+changes:
+  - field: checklist.ck_e009c04d.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_3644cd3a.checked
+    from: "false"
+    to: "true"
+-->
+### grok updated this ticket
+
+Title, description and cover image are fixed.
+
+Title: 🔓 Cyberattack on coding agents
+Description: Plus Mira Murati's real-time model, Meta's local 30B, and Lovable for native apps.
+Cover: [Issue 23 cover](./attachments/att_cc9bf67d-issue-23-cover) — the aiBytes_ icon, "aiBytes_ | Weekly Issue #23", and "Cyberattack on Coding agents" on one line, on the cream background with a few coloured dots. File: newsletter/issues/2026/week-52-Issue-23/thumbnails/issue-23-cover.png
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_62166cad
+kind: update
+occurred_at: 2026-12-21T14:30:19.739Z
+actor:
+  type: agent
+  id: grok
+  name: grok
+changes:
+  - field: checklist.ck_3ce1d6d8.checked
+    from: "false"
+    to: "true"
+-->
+### grok updated this ticket
+
+Intro is fixed. The hook is the publisher's copy: a new type of cyberattack that targets coding agents, the config-file malware, and the close about needing better tools for the agentic internet. The storyline still covers Skydive and the MITNC license.
 <!-- /longclaw:event -->

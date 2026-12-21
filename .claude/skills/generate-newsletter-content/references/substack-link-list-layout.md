@@ -17,10 +17,14 @@ then reshaped it in a second round (21 Dec 2026).
 
 1. **Intro, no greeting.** No `Hello, AI enthusiasts 👋` and no `Welcome back
    to your weekly dose of aiBytes_.` The body opens straight on the hook
-   ("I did not expect the week's scariest story to be about config files."),
-   then the storyline, then `<p><b>In this issue</b></p>` and the bulleted
-   contents with counts (`AI News - 6 stories`). No counts of stars, votes or
-   comments anywhere in the intro.
+   ("This week's biggest and scariest story is about config files."), then
+   the storyline: a bold lead and the other stories the publisher liked
+   (Issue 23: "Two other stories I liked this week." then Skydive and the
+   builder pushback on Anthropic). No counts of stars, votes or comments
+   anywhere in the intro.
+1a. **My picks this week.** The picks follow the intro: the hook's story and
+   the storyline's stories. No "In this issue" list. The publisher cut it
+   on Issue 23.
 2. **Sections**, each an `<h2>` with an emoji or a logo, a rule under it, then
    one `<ul>` with a bullet per row. Leave out a section with no rows.
 
@@ -35,10 +39,9 @@ then reshaped it in a second round (21 Dec 2026).
    | Hacker News | HN (Y Combinator) | 🧵 HN deep stories |
 
    Frontier Labs: Claude picks the lab and says which in the issue ticket;
-   the publisher can swap it (Issue 23: OpenAI, for GPT-Live-1.2). Substack's
-   editor may not keep an image inside a heading; test a paste before the
-   export is built, and if it drops it, put the logo as a small image on its
-   own line above the header.
+   the publisher can swap it (Issue 23: OpenAI, for GPT-Live-1.2). The paste
+   test on Issue 23 showed Substack splits an image out of a heading into its
+   own large centred block under it; see "What Substack can't do".
 3. `<hr>` and the sign-off, as before.
 
 ## Rows
@@ -54,9 +57,9 @@ and keeps only the source.
 |---|---|
 | My picks this week | `<b>{title}</b> - {why it's a pick} Summary · {Source}` |
 | AI News | `<b>{title}</b> - {context} Summary · {Publication}` (`TechCrunch`, `The Verge`) |
-| Frontier Labs | `{company emoji} {newsletter_title} Summary · X Post` |
+| Frontier Labs | `<b>{Company}</b> - {newsletter_title} Summary · X Post` |
 | Worth Reading on X | `{newsletter_title} (@{handle}) Summary · X Post` |
-| GitHub Projects | `<b>{owner/repo}</b> - {description} Summary · GitHub`, plus ` · YouTube Short` when the repo has a `video_url` |
+| GitHub Projects | `<b>{owner/repo}</b> - {description} Summary · GitHub`, plus ` · Video` when the repo has a `video_url` |
 | New AI Products | `<b>{name}</b> - {tagline} Summary · Product Hunt` |
 | Hacker News | `<b>{title}</b> - {a short reason to care} Summary · HN Thread` |
 
@@ -64,28 +67,18 @@ and keeps only the source.
   issue, each with one line on why. Ask the publisher for the three; Claude
   may suggest, never choose. The items stay in their own sections too.
 - **Frontier Labs**: no handle and no handle link. The row opens with the
-  company's emoji, then the post's 1-2 line `newsletter_title`. All of a
-  company's accounts share its emoji:
-
-  | Company | Emoji | Accounts |
-  |---|---|---|
-  | Anthropic | 🟠 | @AnthropicAI, @claudeai, @ClaudeDevs, staff such as @Sam_McCandlish |
-  | OpenAI | ⚫ | @OpenAI, @ChatGPT, @OpenAIDevs, staff |
-  | Meta | 🔵 | @AIatMeta |
-  | Google | 🔷 | @Google, @GoogleDeepMind, @GeminiApp, @OfficialLoganK |
-  | xAI | ✖️ | @xai, @SpaceXAI |
-  | Mistral | 🟧 | @MistralAI |
-  | DeepSeek | 🐋 | @deepseek_ai |
-  | Alibaba (Qwen) | 🟣 | @Alibaba_Qwen |
-  | NVIDIA | 🟩 | @nvidia, @NVIDIAAIDev |
-
-  Add a company here before its first post ships; the publisher can change
-  any emoji.
+  company's name in bold, then ` - ` and the post's 1-2 line
+  `newsletter_title`, written so it doesn't repeat the company's name
+  (`<b>OpenAI</b> - Skydive comes to the ChatGPT app on Windows.`). All of a
+  company's accounts share its name: OpenAI for @OpenAI, @ChatGPT and
+  @OpenAIDevs; Anthropic for @AnthropicAI, @claudeai, @ClaudeDevs and staff
+  such as @Sam_McCandlish; Meta for @AIatMeta; Google for @GoogleDeepMind and
+  @GeminiApp; xAI, Mistral, DeepSeek, Qwen, NVIDIA likewise.
 - **Worth Reading on X**: the summary, then the author in brackets, not
   linked (`(@addyosmani)`), then the links. The row emoji from `x_items.py
   emoji` is not printed in this layout.
 - **GitHub Projects**: a repo with a `video_url` (a YouTube Short we made,
-  monid on Issue 23) adds ` · YouTube Short`; the gist lists the short under
+  monid on Issue 23) adds ` · Video`; the gist lists the short under
   its links too. The publisher may move such a repo to the top.
 - **Hacker News**: the title, then one short line on why a builder should
   care ("An open-source licensing experiment that grants MIT rights to
@@ -101,13 +94,21 @@ Links are always the accent orange at the body's size and weight, underlined
 only on hover. Substack keeps no `style`, `class`, `<small>` or colour on a
 paste, so links can't be muted, lighter or smaller. The layout keeps the
 orange small instead: two short link words per row, and bold ink titles that
-aren't links. No stats anywhere in the email: no stars, votes, points, likes
+aren't links.
+
+No inline images. Pasted into the editor (Issue 23 test), a logo inside an
+`<h2>` and a logo at the start of a list row each became a separate, large,
+centred image block, and the row lost its bullet. Emoji survive in headings
+and rows, so icons are emoji and company names are bold text. No stats anywhere in the email: no stars, votes, points, likes
 or comment counts. They stay in the snapshots for ranking and picking.
 
 ## Tried and replaced (Issue 23)
 
 - Hashtag headers, then logo headers for every section (AI News's TechCrunch
   logo became 📰).
+- Frontier Labs rows opening with a company emoji (🟠 Anthropic, ⚫ OpenAI),
+  then with the company logo inline: the logo pasted as a large separate
+  block, so the row opens with the company name in bold.
 - Titles linked to the gist with a bracketed source, `(TechCrunch)`.
 - X rows: a linked summary, then `(Gist) (X Post)`, then `(Gist, Post)`, then
   the @handle linked to the gist with `(X Post)`.
@@ -115,3 +116,4 @@ or comment counts. They stay in the snapshots for ranking and picking.
 - Headings: Latest from Frontier Labs, Viral on X, Cool Github Projects, AI
   Product Launches, HackerNews Front Page Stories.
 - The greeting and welcome line, kept in the first round.
+- The "In this issue" list under My picks. The publisher cut it on Issue 23.

@@ -50,16 +50,12 @@
   <p class="meta">aiBytes_ #{{ISSUE_NUM}} · <time datetime="{{DATE_ISO}}">{{DATE_LABEL}}</time></p>
 
   <!-- Body starts here. No greeting and no welcome line: the intro opens
-       straight on the hook, then the storyline, then In this issue.
-       Never a comment, upvote, star or like count in the intro. -->
+       straight on the hook, then the storyline. My picks this week follows.
+       No "In this issue" list. Never a comment, upvote, star or like count
+       in the intro. -->
   <div class="intro">
     <p>{{INTRO_HOOK}}</p>
     <p><b>{{INTRO_STORYLINE_LEAD}}</b> {{INTRO_STORYLINE}}</p>
-    <p><b>In this issue</b></p>
-    <!-- One <li> per section present, in body order: `{Section} - {count}`. -->
-    <ul class="toc">
-      {{TOC_ROWS}}
-    </ul>
   </div>
 
   <!-- Section headers: emoji or logo + name, then a rule. Leave out a section
@@ -84,9 +80,10 @@
 
   <!-- Header logo: the lab behind the week's biggest announcement. -->
   <h2><img src="logos/{{FRONTIER_LOGO}}.svg" alt="">Frontier Labs</h2><hr>
-  <!-- Per shortlisted announcement: the company's emoji (table in the layout
-       reference), no handle, the post's 1-2 line newsletter_title, then links.
-       <li>{company emoji} {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
+  <!-- Per shortlisted announcement: the company's name in bold, no handle,
+       the post's 1-2 line newsletter_title, then links. No inline logo:
+       Substack splits it into its own block.
+       <li><b>{Company}</b> - {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
   <ul>
     {{ANNOUNCEMENT_ROWS}}
   </ul>
