@@ -8,7 +8,7 @@ priority: urgent
 type: newsletter
 due: 2026-12-21
 created_at: 2026-12-21T07:08:14.878Z
-updated_at: 2026-12-21T14:51:04.813Z
+updated_at: 2026-12-21T14:52:15.744Z
 ---
 
 Weekly aiBytes_ Issue #23.
@@ -40,7 +40,7 @@ Checklist copied from Issue #22 (AIB-175n), numbered.
 - [x] 12. Create the Substack draft <!-- longclaw:item=ck_ecbc610a -->
 - [x] 13. Send the newsletter <!-- longclaw:item=ck_4dc5a9a7 -->
 - [x] 14. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3ca958f6 -->
-- [ ] 15. Commit the issue output and open a PR against main <!-- longclaw:item=ck_faf3221c -->
+- [x] 15. Commit the issue output and open a PR against main <!-- longclaw:item=ck_faf3221c -->
 
 ## Attachments
 
@@ -611,4 +611,22 @@ changes:
 ### Claude Code updated this ticket
 
 Skipped this week, per the publisher.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_712994ab
+kind: update
+occurred_at: 2026-12-21T14:52:15.744Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_faf3221c.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Issue output committed to PR #104 and squash-merged.
 <!-- /longclaw:event -->
