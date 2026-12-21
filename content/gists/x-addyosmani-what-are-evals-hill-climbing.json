@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "slug": "x-addyosmani-what-are-evals-hill-climbing",
+  "kind": "x_post",
+  "title": "Addy Osmani: What are evals, hill climbing and how can Claude Code help you with them?",
+  "url": "https://x.com/addyosmani/status/2132929517748642068",
+  "source_url": "https://x.com/addyosmani/status/2132929517748642068",
+  "tags": [],
+  "image": {
+    "type": "none"
+  },
+  "depth": "preview",
+  "sections": [],
+  "preview": {
+    "bucket": "insight",
+    "author_name": "Addy Osmani",
+    "author_handle": "@addyosmani",
+    "posted_on": "2026-12-15",
+    "text": "What are evals, hill climbing and how can Claude Code help you with them?\n\nAn eval is just a collection of real work samples and a definition of what success looks like for each one. If you were reviewing code, it might be 20 examples of pull requests that have known bugs. Success is just \"did the reviewer find these bugs?\"\n\nWithout an eval, you might change your prompt a bit and then see how it works on a few examples and then decide based on a gut feeling if the change is good or not. With an eval, you can see if the change actually improved things, broke things, and even get your whole team aligned on the definition of success (I think 50% of the benefit of evals is just that).\n\nIf you're new to this, the eval is the scoreboard and hill climbing is how you improve it. You make a change, evaluate, keep it if you're better, revert it if you're worse, rinse and repeat. Claude can do this for you!\n\nYour evals need to be built first, since hill climbing will only be as good as the eval you have.\n\nAnd you'll also want to reserve a few test cases that you don't use while you're making changes. If you're only improving on the examples you tuned on but not improving on anything else, then you're not actually improving anything.\n\nThe hard part here is usually building a good eval. \n\nIf you have an app that uses the Claude API, you can run /claude-api build-eval in Claude Code and it will build one inside your codebase with you. You check the examples and you check the grading. Then run /claude-api hillclimb to improve your app against it, one change at a time. It keeps some examples held out, so it can catch you (or itself!) overfitting.\n\nFor code review, the /eval-builder command is a great way to build an eval from actual bugs in the codebase that you shipped and then fixed. It will find the pull requests that introduced the bug, you confirm it's correct, and then it will run /code-review on those pull requests and let you see what the review found, what it didn't find, and how noisy it was on similar PRs with no known bugs.\n\nOnce you have that, try and find one of the bugs it didn't find, write a rule to REVIEW.md for that kind of bug, and then run the eval again to see if the rule is worth it.",
+    "media": "none"
+  },
+  "links": [
+    {
+      "role": "discussion",
+      "title": "The post on X",
+      "url": "https://x.com/addyosmani/status/2132929517748642068"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "x-addyosmani-what-are-evals-hill-climbing-issue-23",
+      "issue_slug": "issue-23"
+    }
+  ],
+  "created_at": "2026-12-21T13:57:03Z",
+  "updated_at": "2026-12-21T13:57:03Z",
+  "stats": {
+    "likes": 1467,
+    "reposts": 112,
+    "replies": 129,
+    "views": 108431
+  },
+  "stats_as_of": "2026-12-21T13:57:03Z"
+}

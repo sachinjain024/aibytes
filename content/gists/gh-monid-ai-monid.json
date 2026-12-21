@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "gh-monid-ai-monid",
+  "kind": "repo",
+  "title": "monid-ai/monid",
+  "url": "https://github.com/monid-ai/monid",
+  "source_url": "https://github.com/monid-ai/monid",
+  "source": "github",
+  "category": "repos",
+  "tags": [],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/monid-ai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Monid gives an agent one base URL and one key for 2,000+ tools from 72+ providers, and this repo is its open connector layer: each API is a declarative file a coding agent can write.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The catalog covers search, scraping, enrichment of people and companies, social and review data, and media generation from video to voice.",
+        "A discover call ranks every endpoint for the job, with price, live health and p50 and p95 latency, so the tool is picked per call rather than hardcoded.",
+        "Billing is per call and settled on the raw response; vendor errors and empty matches cost nothing.",
+        "A connector is a provider file plus endpoint files in TypeScript, and adding one is a pull request.",
+        "Tests replay recorded fixtures, so the suite runs with no network and no vendor keys."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "deno task check && deno task test"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "monid-ai/monid",
+      "url": "https://github.com/monid-ai/monid"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-monid-ai-monid-issue-23",
+      "issue_slug": "issue-23"
+    }
+  ],
+  "created_at": "2026-12-21T13:57:03Z",
+  "updated_at": "2026-12-21T13:57:03Z",
+  "stats": {
+    "stars": 6057,
+    "forks": 828,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-08-26",
+    "contributors": 32,
+    "last_release": {
+      "tag": "catalog-v0.0.5",
+      "published_on": "2026-11-03"
+    },
+    "open_issues": 19,
+    "stars_gained": 493
+  },
+  "stats_as_of": "2026-12-21T13:57:03Z"
+}
