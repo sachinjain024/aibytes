@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{EMAIL_SUBJECT}}</title>
+<meta name="description" content="{{EMAIL_DESCRIPTION}}">
+<!--
+  aiBytes_ link-list design (AIB-176u, from Issue 23): option 2, "One-liners",
+  with ink headers. The rules are in references/substack-link-list-layout.md.
+  The v3 design in template.html is kept as the fallback.
+
+  Built only from blocks Substack keeps on a paste: h2, p, b, a, ul, li, hr.
+  The CSS only previews how the publication theme will show it: cream #fff7ed,
+  Spectral body, sans headings, orange links underlined on hover. Substack
+  can't make links muted, lighter or smaller, so the row links are kept to two
+  short words (Summary · Source) to keep the orange small.
+  No stats anywhere: no stars, votes, points, likes or comment counts.
+
+  Every row ends in its links: <a>Summary</a>&nbsp;·&nbsp;<a>{Source}</a>, joined
+  with non-breaking spaces so the pair never splits across lines. "Summary" is
+  the gist (with the three UTM tags); the source link is clean. Titles are
+  bold, not linked. Single hyphens only, never an em or en dash.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#fff7ed;color:#363737;font:18px/1.6 Spectral,Georgia,serif}
+  .post{max-width:680px;margin:0 auto;padding:40px 20px 64px}
+  .meta{font:14px Inter,system-ui,sans-serif;color:#777;margin:0 0 28px}
+  h1{font:700 32px/1.2 Inter,system-ui,sans-serif;color:#222;margin:0 0 8px}
+  .sub{font-size:20px;color:#555;margin:0 0 12px}
+  h2{font:700 22px/1.3 Inter,system-ui,sans-serif;color:#222;margin:36px 0 8px;display:flex;align-items:center;gap:10px}
+  h2 img{width:22px;height:22px;flex:none}
+  hr{border:0;border-top:1px solid #ddd6cd;margin:0 0 14px}
+  hr.close{margin:40px 0 16px}
+  p{margin:0 0 16px}
+  ul{margin:0 0 16px;padding-left:24px}
+  li{margin:0 0 10px}
+  b{color:#222}
+  a{color:#ff6719;text-decoration:none}
+  a:hover{text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<article class="post">
+  <!-- Title and subtitle go into Substack's own fields, not the body. -->
+  <h1>{{EMAIL_SUBJECT}}</h1>
+  <p class="sub">{{EMAIL_DESCRIPTION}}</p>
+  <p class="meta">aiBytes_ #{{ISSUE_NUM}} · <time datetime="{{DATE_ISO}}">{{DATE_LABEL}}</time></p>
+
+  <!-- Body starts here. No greeting and no welcome line: the intro opens
+       straight on the hook, then the storyline. My picks this week follows.
+       No "In this issue" list. Never a comment, upvote, star or like count
+       in the intro. -->
+  <div class="intro">
+    <p>{{INTRO_HOOK}}</p>
+    <p><b>{{INTRO_STORYLINE_LEAD}}</b> {{INTRO_STORYLINE}}</p>
+  </div>
+
+  <!-- Section headers: emoji or logo + name, then a rule. Leave out a section
+       with no rows, header and rule included. -->
+
+  <h2>⭐ My picks this week</h2><hr>
+  <!-- The publisher's best 3 items from anywhere in the issue. Each keeps its
+       own row shape, with the publisher's one line on why in place of the
+       usual context. The items also stay in their own sections.
+       <li><b>{title}</b> - {why it's a pick} <a href="{gist}">Summary</a> · <a href="{source}">{Source}</a></li> -->
+  <ul>
+    {{PICK_ROWS}}
+  </ul>
+
+  <h2>📰 AI News</h2><hr>
+  <!-- News can come from any publication, so the header is the news emoji.
+       Per story, the story of the week first:
+       <li><b>{title}</b> - {context} <a href="{gist}">Summary</a> · <a href="{article}">{Publication}</a></li> -->
+  <ul>
+    {{NEWS_ROWS}}
+  </ul>
+
+  <!-- Header logo: the lab behind the week's biggest announcement. -->
+  <h2><img src="logos/{{FRONTIER_LOGO}}.svg" alt="">Frontier Labs</h2><hr>
+  <!-- Per shortlisted announcement: the company's name in bold, no handle,
+       the post's 1-2 line newsletter_title, then links. No inline logo:
+       Substack splits it into its own block.
+       <li><b>{Company}</b> - {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
+  <ul>
+    {{ANNOUNCEMENT_ROWS}}
+  </ul>
+
+  <h2><img src="logos/x.svg" alt="">Worth Reading on X</h2><hr>
+  <!-- Per shortlisted insight: the summary, the author in brackets (not
+       linked), then links.
+       <li>{summary} (@{handle}) <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
+  <ul>
+    {{X_ROWS}}
+  </ul>
+
+  <h2><img src="logos/github.svg" alt="">GitHub Projects</h2><hr>
+  <!-- <li><b>{owner/repo}</b> - {description} <a href="{gist}">Summary</a> · <a href="{repo}">GitHub</a></li>
+       plus · <a href="{video_url}">YouTube Short</a> when the repo has a video_url. -->
+  <ul>
+    {{REPO_ROWS}}
+  </ul>
+
+  <h2><img src="logos/producthunt.svg" alt="">New AI Products</h2><hr>
+  <!-- <li><b>{name}</b> - {tagline} <a href="{gist}">Summary</a> · <a href="{launch}">Product Hunt</a></li>
+       The launch page URL is clean: no utm_* from the API. -->
+  <ul>
+    {{LAUNCH_ROWS}}
+  </ul>
+
+  <h2><img src="logos/hackernews.svg" alt="">Hacker News</h2><hr>
+  <!-- Title, a short reason to care, then links:
+       <li><b>{title}</b> - {why it matters} <a href="{gist}">Summary</a> · <a href="{thread}">HN Thread</a></li> -->
+  <ul>
+    {{HN_ROWS}}
+  </ul>
+
+  <hr class="close">
+  <p>Made for builders who ship with AI. See you next week. ✌️</p>
+</article>
+</body>
+</html>

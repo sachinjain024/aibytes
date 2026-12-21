@@ -107,7 +107,7 @@ examples live only in the dated snapshots.
 | `why_it_matters` | string | yes | One line from Grok on why a developer or founder should care. The main input for the skill's own context line, but it is also Grok's claim, so check it first. |
 | `also_covered` | string[] | no | Other qualifying posts about the same story or point that Grok merged into this one. The skill uses them to dedupe. |
 | `emoji` | string | no | Shortlisted insights only. The emoji the post's Viral on X row opens with. Set with `x_items.py emoji`. It is ours, not the author's, so it never goes into `text`. |
-| `newsletter_title` | string | no | Two-line headline for a long post (`text` over 600 characters). Viral on X prints this instead of excerpting `text`. Set with `x_items.py title`. Never a substitute for `text` in the snapshot. |
+| `newsletter_title` | string | no in a paste, yes once shortlisted | The 1-2 line summary the newsletter prints for the post, in both Viral on X and Latest from Frontier Labs (Official Announcements). Required for a long post (`text` over 600 characters) and, from Issue 23, for every shortlisted post. Set with `x_items.py title`. Never a substitute for `text` in the snapshot. |
 
 ## Shortlisting
 
@@ -151,10 +151,12 @@ round.
   The skill never edits those fields. Official Announcements still prints
   `text` (trimmed past 600 characters). Viral on X prints `newsletter_title`
   when it is set, otherwise the opening words of `text` (280 characters).
-- **Long posts get a title.** A post over 600 characters is too long for a
-  newsletter row. Give it a 2-line `newsletter_title` (a headline such as
-  "A funny but realistic story of How PRs were merged in 2022 vs 2026"), not
-  the tweet restated. The full `text` stays in the snapshot and the gist.
+- **Every post gets a title.** Give each post a 1-2 line `newsletter_title`
+  (such as "A funny but realistic story of How PRs were merged in 2022 vs
+  2026"), not the tweet restated. A long post (over 600 characters) needs one
+  before it can be picked; from Issue 23 every shortlisted post needs one,
+  announcements included. The full `text` stays in the snapshot and the
+  gist.
 - **Nothing is invented.** A field Grok could not fill is left `null`, never
   guessed. Every URL must be a post that was actually retrieved. Where
   Grok's `text` or `posted_at` differs from X, it is corrected to what X

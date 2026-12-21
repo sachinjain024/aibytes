@@ -298,10 +298,11 @@ def render(snapshot, fmt="html", number="0x02", gist_urls=None):
     warnings = [f"{p['author_handle']}: no company on file, labelled {p['author_name']!r}; add it to x_render.COMPANIES"
                 for p in oa if not company(p)[1] and p["author_type"] == "person"]
     warnings += [f"{p['url']}: no emoji; set one with x_items.py emoji" for p in xs if not p.get("emoji")]
+    # Every shortlisted post carries a 1-2 line newsletter_title (Issue 23 on).
     warnings += [
-        f"{p['url']}: long post with no newsletter_title; "
-        f"the row will excerpt `text` — set a 2-line title with x_items.py title"
-        for p in xs if len(p.get("text") or "") > LONG_POST and not (p.get("newsletter_title") or "").strip()
+        f"{p['url']}: no newsletter_title; "
+        f"set a 1-2 line title with x_items.py title"
+        for p in oa + xs if not (p.get("newsletter_title") or "").strip()
     ]
     if fmt == "html":
         out = {"announcements": "\n".join(announcement_html(p, _gist_of(p, gist_urls)) for p in oa),

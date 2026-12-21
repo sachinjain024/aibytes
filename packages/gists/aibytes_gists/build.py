@@ -71,8 +71,21 @@ def _host(url):
 
 
 def links_for(kind, item, facts):
-    """Destination first, then discussion (contract: Links)."""
-    facts = facts or {}
+    """Destination first, then discussion (contract: Links), then our own video.
+
+    A weekly row can carry `video_url`, a YouTube Short we made about the item
+    (monid on Issue 23). The gist lists it as a source link, so the page links
+    the short as well as the newsletter row.
+    """
+    links = _base_links(kind, item, facts or {})
+    video = item.get("video_url")
+    if video and video not in {link["url"] for link in links}:
+        links.append({"role": "source", "title": f"{item['title']}: the aiBytes_ YouTube Short",
+                      "url": video})
+    return links
+
+
+def _base_links(kind, item, facts):
     title = item["title"]
     if kind == "hn":
         links = []

@@ -283,6 +283,11 @@ def shortlisted_snapshot():
     return snap
 
 
+def without_title_warnings(warnings):
+    """The fixture posts carry no newsletter_title; drop that warning to test the others."""
+    return [w for w in warnings if "no newsletter_title" not in w]
+
+
 def untag(fragment):
     """Text a reader sees in a rendered post: paragraphs and <br>s back to newlines."""
     fragment = re.sub(r"</p>\s*<p[^>]*>", "\n\n", fragment)
@@ -425,7 +430,18 @@ class TestRender(unittest.TestCase):
     def test_missing_emoji_warns(self):
         del self.by_url["https://x.com/bob/status/4"]["emoji"]
         _, warnings = x_render.render(self.snap)
-        self.assertEqual(warnings, ["https://x.com/bob/status/4: no emoji; set one with x_items.py emoji"])
+        self.assertEqual(without_title_warnings(warnings),
+                         ["https://x.com/bob/status/4: no emoji; set one with x_items.py emoji"])
+
+    def test_every_shortlisted_post_needs_a_title(self):
+        # Issue 23 on: insights and announcements alike print a 1-2 line newsletter_title.
+        _, warnings = x_render.render(self.snap)
+        missing = sorted(w.split(":")[0] + ":" + w.split(":")[1] for w in warnings if "no newsletter_title" in w)
+        self.assertEqual(missing, sorted(self.snap["shortlist"]["insight"] + self.snap["shortlist"]["announcement"]))
+        for url in missing:
+            x_paste.set_newsletter_title(self.snap, url, "A line\nand a second")
+        _, warnings = x_render.render(self.snap)
+        self.assertEqual([w for w in warnings if "newsletter_title" in w], [])
 
     def test_emoji_only_for_shortlisted_insights(self):
         with self.assertRaises(ValueError):
@@ -525,7 +541,7 @@ class TestRender(unittest.TestCase):
         blocks, warnings = x_render.render(self.snap)
         order = [blocks["viral"].find(f"/{h}/status/") for h in ("alice", "bob", "carol", "dave", "erin")]
         self.assertEqual(order, sorted(order))
-        self.assertEqual(warnings, [])
+        self.assertEqual(without_title_warnings(warnings), [])
 
     def test_unknown_staff_account_warns(self):
         self.by_url["https://x.com/lab/status/1"]["author_type"] = "person"

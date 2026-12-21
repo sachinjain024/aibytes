@@ -487,6 +487,16 @@ class TestBuild(unittest.TestCase):
         self.assertEqual(gist["links"][-1], {"role": "discussion", "title": f"{ph['title']} on Product Hunt",
                                              "url": ph["source_url"]})
 
+    def test_a_video_url_becomes_a_source_link(self):
+        item = {"title": "monid-ai/monid", "url": "https://github.com/monid-ai/monid",
+                "source_url": "https://github.com/monid-ai/monid",
+                "video_url": "https://www.youtube.com/shorts/46ZxGtDc4Rk"}
+        links = build_mod.links_for("repo", item, {})
+        self.assertEqual([link["role"] for link in links], ["destination", "source"])
+        self.assertEqual(links[-1]["url"], "https://www.youtube.com/shorts/46ZxGtDc4Rk")
+        del item["video_url"]
+        self.assertEqual([link["role"] for link in build_mod.links_for("repo", item, {})], ["destination"])
+
     def fails_with(self, change, expected):
         entry = next(e for e in self.tree.new if e["kind"] == "hn")
         item_id = entry["item_id"]

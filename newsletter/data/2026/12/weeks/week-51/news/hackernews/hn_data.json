@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-20",
+  "window": {
+    "after": "2026-12-13",
+    "before": "2026-12-21"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 98,
+  "poolCount": 471,
+  "stories": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "type": "story",
+      "points": 2887,
+      "num_comments": 943,
+      "author": "fauigerzigerk",
+      "created_at": "2026-12-19T14:06:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "front_page": false
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "type": "story",
+      "points": 2372,
+      "num_comments": 1015,
+      "author": "dares2573",
+      "created_at": "2026-12-14T12:40:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50889013",
+      "front_page": false
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "type": "story",
+      "points": 2105,
+      "num_comments": 510,
+      "author": "grej",
+      "created_at": "2026-12-19T16:14:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "front_page": false
+    },
+    {
+      "title": "I don't want your Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "type": "ask_hn",
+      "points": 1912,
+      "num_comments": 849,
+      "author": "pupppet",
+      "created_at": "2026-12-16T23:28:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50927814",
+      "front_page": false
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "type": "story",
+      "points": 1703,
+      "num_comments": 1479,
+      "author": "amima",
+      "created_at": "2026-12-14T19:02:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50895017",
+      "front_page": false
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "type": "story",
+      "points": 1691,
+      "num_comments": 398,
+      "author": "terramex",
+      "created_at": "2026-12-17T18:33:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50940325",
+      "front_page": false
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "type": "story",
+      "points": 1517,
+      "num_comments": 615,
+      "author": "ashbreaker",
+      "created_at": "2026-12-20T12:37:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "front_page": true
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "type": "story",
+      "points": 1245,
+      "num_comments": 410,
+      "author": "blueSky1989",
+      "created_at": "2026-12-16T00:36:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50913048",
+      "front_page": false
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "type": "story",
+      "points": 1120,
+      "num_comments": 533,
+      "author": "v_e_r_n_e",
+      "created_at": "2026-12-20T23:50:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50983207",
+      "front_page": true
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "type": "story",
+      "points": 971,
+      "num_comments": 438,
+      "author": "lukasschwab",
+      "created_at": "2026-12-19T22:47:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50971112",
+      "front_page": false
+    }
+  ]
+}

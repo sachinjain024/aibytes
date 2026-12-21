@@ -64,10 +64,14 @@ land at `newsletter/data/{yyyy}/{mm}/weeks/week-NN/x/x_data.json` and
    `grok-prompt.md` specifies, write it to a scratch file, and run `save`.
    Report errors (nothing saved) or warnings (file written). Run `move` on
    anything in the wrong bucket.
-6. **Title long posts.** Every post over 600 characters gets a 2-line
-   `newsletter_title` — a headline the newsletter can print, not the tweet
-   restated. Example: "A funny but realistic story of How PRs were merged in
-   2022 vs 2026". Set with `title`. Never edit `text`.
+6. **Title every post.** Every post you save, insight or announcement, short
+   or long, gets a 1-2 line `newsletter_title`: a line the newsletter can
+   print, with the concrete detail, not the tweet restated. Examples: "A
+   funny but realistic story of How PRs were merged in 2022 vs 2026";
+   "Codex threads now start about 75% faster / (3.34s to 0.87s on macOS),
+   thanks to smarter prewarming". Set with `title`. Never edit `text`.
+   (Long posts only until Issue 23; the publisher asked for every post on
+   AIB-175g.)
 7. **Hand over `x_review.md`.** `save` already wrote it. Point the publisher
    at that file: two tables (Insights, Announcements), columns Pick / # /
    Author + likes / What, full tweet in What. They pick from the tables.
