@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "number": 23,
+  "slug": "issue-23",
+  "title": "🦠 Malware hijacks coding agents and Skydive lands on Windows",
+  "description": "Plus builders pushing back on Anthropic, Meta's open Muse Glimmer 1.5, and an OpenRouter for agent tools.",
+  "published_on": "2026-12-21",
+  "generated_at": "2026-12-21T14:17:17Z",
+  "counts": {
+    "launches": 5,
+    "repos": 6,
+    "news": 6,
+    "hn": 5,
+    "x": 13
+  },
+  "items": [
+    {
+      "id": "tc-a-new-kind-of-cyberattack-is-targeting-coding-ag-issue-23",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The malware alters the config files an AI agent reads every time it starts, so each new session carries the attacker's instructions.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-a-new-kind-of-cyberattack-is-targeting-coding",
+      "rank": 1
+    },
+    {
+      "id": "tc-thinking-machines-launches-its-real-time-ai-mode-issue-23",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "Mira Murati's lab ships its first real-time model, to a small group first.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-thinking-machines-launches-its-real-time-ai",
+      "rank": 2
+    },
+    {
+      "id": "tc-lovable-now-lets-you-vibe-code-native-ios-and-an-issue-23",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The app builder moves past the web: build, test and submit native mobile apps.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-lovable-now-lets-you-vibe-code-native-ios-and",
+      "rank": 3
+    },
+    {
+      "id": "tc-adobe-will-let-photoshop-and-lightroom-users-tur-issue-23",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "A new setting switches off features like Generative Fill.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-adobe-will-let-photoshop-and-lightroom-users",
+      "rank": 4
+    },
+    {
+      "id": "tc-us-senate-passes-new-chip-export-controls-issue-23",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-us-senate-passes-new-chip-export-controls",
+      "rank": 5
+    },
+    {
+      "id": "tc-ai-agents-are-running-into-a-busywork-problem-issue-23",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "Agent swarms do a lot, but it's hard to tell how much of it is real work.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "news",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "tc-ai-agents-are-running-into-a-busywork-problem",
+      "rank": 6
+    },
+    {
+      "id": "x-chatgpt-skydive-into-the-chatgpt-desktop-issue-23",
+      "title": "ChatGPT",
+      "summary": "Skydive comes to the ChatGPT app on Windows, and Plus users get up to an hour a week free until January 2",
+      "url": "https://x.com/ChatGPT/status/2134029835479499198",
+      "source": "x",
+      "source_url": "https://x.com/ChatGPT/status/2134029835479499198",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-chatgpt-skydive-into-the-chatgpt-desktop",
+      "rank": 7
+    },
+    {
+      "id": "x-openai-a-voice-model-that-can-issue-23",
+      "title": "OpenAI",
+      "summary": "GPT-Live-1.2, a voice model that listens, speaks and sees at once with live video, screen sharing and 15 new voices",
+      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "source": "x",
+      "source_url": "https://x.com/OpenAI/status/2133960979360985268",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-openai-a-voice-model-that-can",
+      "rank": 8
+    },
+    {
+      "id": "x-sam-mccandlish-were-expanding-our-safeguards-on-issue-23",
+      "title": "Sam McCandlish",
+      "summary": "The next Opus will block LLM pretraining research, and public models will slow",
+      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "source": "x",
+      "source_url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-sam-mccandlish-were-expanding-our-safeguards-on",
+      "rank": 9
+    },
+    {
+      "id": "x-aiatmeta-today-were-releasing-muse-glimmer-issue-23",
+      "title": "AI at Meta",
+      "summary": "Muse Glimmer 1.5, a 30B model you can run locally, under Apache 2.0",
+      "url": "https://x.com/AIatMeta/status/2134035004175028414",
+      "source": "x",
+      "source_url": "https://x.com/AIatMeta/status/2134035004175028414",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-aiatmeta-today-were-releasing-muse-glimmer",
+      "rank": 10
+    },
+    {
+      "id": "x-claudedevs-we-re-making-it-easier-issue-23",
+      "title": "ClaudeDevs",
+      "summary": "/eval-builder turns your past PRs into a code-review eval and shows which known bugs /code-review caught or missed",
+      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "source": "x",
+      "source_url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudedevs-we-re-making-it-easier",
+      "rank": 11
+    },
+    {
+      "id": "x-claudedevs-as-the-models-get-better-issue-23",
+      "title": "ClaudeDevs",
+      "summary": "How to set up your repo so you can trust what a long Claude Code session hands back",
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "source": "x",
+      "source_url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudedevs-as-the-models-get-better",
+      "rank": 12
+    },
+    {
+      "id": "x-wthagi-in-light-of-this-i-issue-23",
+      "title": "Sudhendra | thelightningemperor ⚡",
+      "summary": "A public index of pretraining methods so an agent does not have to rediscover them",
+      "url": "https://x.com/wthagi/status/2134453677985280379",
+      "source": "x",
+      "source_url": "https://x.com/wthagi/status/2134453677985280379",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-wthagi-in-light-of-this-i",
+      "rank": 13
+    },
+    {
+      "id": "x-addyosmani-tl-dr-be-ambitious-pick-issue-23",
+      "title": "Addy Osmani",
+      "summary": "Ask Claude for the whole build, then give it a way to play the result and check itself",
+      "url": "https://x.com/addyosmani/status/2132737146096353512",
+      "source": "x",
+      "source_url": "https://x.com/addyosmani/status/2132737146096353512",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-addyosmani-tl-dr-be-ambitious-pick",
+      "rank": 14
+    },
+    {
+      "id": "x-claudedevs-our-engineers-who-migrated-the-issue-23",
+      "title": "ClaudeDevs",
+      "summary": "Engineers who barely knew Rust moved the Messages API to it by giving Claude a goal, the logs and telemetry to check itself",
+      "url": "https://x.com/ClaudeDevs/status/2133294172589232285",
+      "source": "x",
+      "source_url": "https://x.com/ClaudeDevs/status/2133294172589232285",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudedevs-our-engineers-who-migrated-the",
+      "rank": 15
+    },
+    {
+      "id": "x-claudedevs-if-youre-building-a-few-issue-23",
+      "title": "ClaudeDevs",
+      "summary": "Have Claude review and fix its own changes for up to three rounds before you read the diff",
+      "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "source": "x",
+      "source_url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-claudedevs-if-youre-building-a-few",
+      "rank": 16
+    },
+    {
+      "id": "x-charliermarsh-we-reduced-thread-start-latency-issue-23",
+      "title": "Charlie Marsh",
+      "summary": "Codex threads now start about 75% faster (3.34s to 0.87s on macOS), thanks to smarter prewarming",
+      "url": "https://x.com/charliermarsh/status/2132941377189110236",
+      "source": "x",
+      "source_url": "https://x.com/charliermarsh/status/2132941377189110236",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-charliermarsh-we-reduced-thread-start-latency",
+      "rank": 17
+    },
+    {
+      "id": "x-addyosmani-what-are-evals-hill-climbing-issue-23",
+      "title": "Addy Osmani",
+      "summary": "Build a code-review eval from real bugs then hill-climb it without overfitting",
+      "url": "https://x.com/addyosmani/status/2132929517748642068",
+      "source": "x",
+      "source_url": "https://x.com/addyosmani/status/2132929517748642068",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-addyosmani-what-are-evals-hill-climbing",
+      "rank": 18
+    },
+    {
+      "id": "x-addyosmani-the-path-to-an-ai-issue-23",
+      "title": "Addy Osmani",
+      "summary": "The path to an AI-native SDLC: merged PRs to Claude Code more than doubled while the revert share fell by over 40%",
+      "url": "https://x.com/addyosmani/status/2133626124265816114",
+      "source": "x",
+      "source_url": "https://x.com/addyosmani/status/2133626124265816114",
+      "category": "x",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "gist": "x-addyosmani-the-path-to-an-ai",
+      "rank": 19
+    },
+    {
+      "id": "gh-mksglu-context-mode-issue-23",
+      "title": "mksglu/context-mode",
+      "summary": "A local plugin that keeps tool output out of your coding agent's context window.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mksglu.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 4725
+      },
+      "gist": "gh-context-mode",
+      "rank": 20
+    },
+    {
+      "id": "gh-shanraisshan-claude-code-best-practice-issue-23",
+      "title": "shanraisshan/claude-code-best-practice",
+      "summary": "From vibe coding to agentic engineering: practices for Claude Code.",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "github",
+      "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shanraisshan.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 4495
+      },
+      "gist": "gh-claude-code-best-practice",
+      "rank": 21
+    },
+    {
+      "id": "gh-leonxlnx-cinetic-issue-23",
+      "title": "Leonxlnx/cinetic",
+      "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "github",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Leonxlnx.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 4287
+      },
+      "gist": "gh-cinetic",
+      "rank": 22
+    },
+    {
+      "id": "gh-keygraphhq-shannon-issue-23",
+      "title": "KeygraphHQ/shannon",
+      "summary": "An AI pentester that reads your source code, then attacks your web app to prove what it finds.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KeygraphHQ.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 1771
+      },
+      "gist": "gh-shannon",
+      "rank": 23
+    },
+    {
+      "id": "gh-jamwithai-production-agentic-rag-course-issue-23",
+      "title": "jamwithai/production-agentic-rag-course",
+      "summary": "A course that builds a production RAG system step by step, with an agentic layer on top.",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "source": "github",
+      "source_url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/jamwithai.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 807
+      },
+      "gist": "gh-jamwithai-production-agentic-rag-course",
+      "rank": 24
+    },
+    {
+      "id": "gh-monid-ai-monid-issue-23",
+      "title": "monid-ai/monid",
+      "summary": "OpenRouter for agent tools: one key reaches 2,000+ tools across 72+ providers like Reddit, LinkedIn and more.",
+      "url": "https://github.com/monid-ai/monid",
+      "source": "github",
+      "source_url": "https://github.com/monid-ai/monid",
+      "category": "repos",
+      "tags": [],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/monid-ai.png?size=80"
+      },
+      "hidden": false,
+      "signals": {
+        "stars_gained": 493
+      },
+      "gist": "gh-monid-ai-monid",
+      "rank": 25
+    },
+    {
+      "id": "ph-layerpx-issue-23",
+      "title": "LayerPx",
+      "summary": "From messy ideas to a plan tree for solo or team work.",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/layer-4",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 634
+      },
+      "gist": "ph-layerpx",
+      "rank": 26
+    },
+    {
+      "id": "ph-pixverse-v7-issue-23",
+      "title": "PixVerse V7",
+      "summary": "A flagship AI video model for fast, precise production.",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pixverse",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 507
+      },
+      "gist": "ph-pixverse-v7",
+      "rank": 27
+    },
+    {
+      "id": "ph-ateve-issue-23",
+      "title": "Ateve",
+      "summary": "Search built for AI agents, at a fraction of Exa's cost.",
+      "url": "https://www.producthunt.com/products/ateve",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ateve",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 457
+      },
+      "gist": "ph-ateve",
+      "rank": 28
+    },
+    {
+      "id": "ph-own-page-2-0-issue-23",
+      "title": "own.page 2.0",
+      "summary": "Paste one link and AI builds your bento link-in-bio.",
+      "url": "https://www.producthunt.com/products/own-page",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/own-page",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 436
+      },
+      "gist": "ph-own-page-2-0",
+      "rank": 29
+    },
+    {
+      "id": "ph-agentcall-issue-23",
+      "title": "Agentcall",
+      "summary": "Your AI agents join meetings and speak 90+ languages.",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/agentcall-3",
+      "category": "launches",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "upvotes": 415
+      },
+      "gist": "ph-agentcall-7",
+      "rank": 30
+    },
+    {
+      "id": "hn-deepseek-v4-1-flash-1214-issue-23",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "DeepSeek's V4.1 Flash update, built for longer and more complex agent tasks.",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50889013",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 2372
+      },
+      "gist": "hn-deepseek-v4-1-flash-1214",
+      "rank": 31
+    },
+    {
+      "id": "hn-mit-no-claude-license-mitnc-1-0-issue-23",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "An open-source licensing experiment that grants MIT rights to everyone except Anthropic.",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50966598",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 2105
+      },
+      "gist": "hn-mit-no-claude-license-mitnc-1-0",
+      "rank": 32
+    },
+    {
+      "id": "hn-i-don-t-want-your-claude-output-issue-23",
+      "title": "I don't want your Claude output",
+      "summary": "An Ask HN rant about coworkers pasting walls of Claude text and asking others to check it.",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50927814",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 1912
+      },
+      "gist": "hn-i-don-t-want-your-goddamn-claude-output",
+      "rank": 33
+    },
+    {
+      "id": "hn-mistral-5-nano-and-flash-issue-23",
+      "title": "Mistral 5 Nano and Flash",
+      "summary": "Mistral's new small open-weight models, trained with NVIDIA.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50940325",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 1691
+      },
+      "gist": "hn-mistral-5-nano-and-flash",
+      "rank": 34
+    },
+    {
+      "id": "hn-don-t-pay-claude-api-rates-issue-23",
+      "title": "Don't pay Claude API rates",
+      "summary": "A developer dropped Claude from their benchmark because the API cost too much for the results.",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50971112",
+      "category": "hn",
+      "tags": [],
+      "image": {
+        "type": "none"
+      },
+      "hidden": false,
+      "signals": {
+        "points": 971
+      },
+      "gist": "hn-don-t-pay-claude-api-rates",
+      "rank": 35
+    }
+  ]
+}
