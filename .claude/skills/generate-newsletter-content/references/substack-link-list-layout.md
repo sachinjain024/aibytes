@@ -1,62 +1,117 @@
 # Substack layout: link lists (Issue 23 on)
 
 A second Substack layout, built beside the ranked-lists layout in
-`substack-layout.md`, which stays as the fallback. It was started on Issue 23
-(AIB-175g) after a link-digest newsletter the publisher liked: a section
-header with a rule under it, then plain link rows. The options page is
-`https://claude.ai/artifact/69Aze1MDAzgMkogYVbdFPk`. The publisher picked
-**option 2, "One-liners", with ink headers** (21 Dec 2026). The template is
-`assets/link-list-template.html`, with the section logos in `assets/logos/`.
+`substack-layout.md`, which stays as the fallback. Started on Issue 23
+(AIB-175g) after a link-digest newsletter the publisher liked; the design work
+is ticket AIB-176u. The publisher picked **option 2, "One-liners", with ink
+headers** on the options page (`https://claude.ai/artifact/69Aze1MDAzgMkogYVbdFPk`),
+then reshaped it in a second round (21 Dec 2026).
 
-The content rules in `SKILL.md` still apply (voice, intro beats, F2 links,
-clean source URLs, gist UTM tags, single hyphens). What this layout changes:
+- Template: `assets/link-list-template.html`, logos in `assets/logos/`.
+- Background: the publication theme's cream, `#fff7ed`.
+- The content rules in `SKILL.md` still apply (voice, hook and storyline,
+  clean source URLs, gist UTM tags, single hyphens: the publisher's example
+  rows used an en dash, and the template uses ` - `).
 
-## Decided so far
+## Body, in order
 
-- **No stats in the email.** No stars, votes, points, likes or comment
-  counts on any row. They stay in the snapshots for ranking and picking only.
-- **Intro and In this issue stay as they are**: greeting, welcome and hook,
-  storyline, then `<p><b>In this issue</b></p>` and the bulleted contents
-  with counts (`AI News - 6 stories`), using the section names below.
-- **Background** matches the publication theme, `#fff7ed` (the web post's
-  cream), so the design is drawn on that colour.
-- **Section headers**, in this order, each with its source's logo instead of
-  an emoji, and a rule under the header:
+1. **Intro, no greeting.** No `Hello, AI enthusiasts 👋` and no `Welcome back
+   to your weekly dose of aiBytes_.` The body opens straight on the hook
+   ("I did not expect the week's scariest story to be about config files."),
+   then the storyline, then `<p><b>In this issue</b></p>` and the bulleted
+   contents with counts (`AI News - 6 stories`). No counts of stars, votes or
+   comments anywhere in the intro.
+2. **Sections**, each an `<h2>` with an emoji or a logo, a rule under it, then
+   one `<ul>` with a bullet per row. Leave out a section with no rows.
 
-  | Header | Logo | Was |
+   | Header | Icon | Was (ranked lists) |
+   |---|---|---|
+   | My picks this week | ⭐ | (new; the retired Favourite Picks card comes back in this shape) |
+   | AI News | 📰 (news comes from any publication) | 🌍 AI News |
+   | Frontier Labs | logo of the lab with the week's biggest announcement | 📣 Official announcements |
+   | Worth Reading on X | X (the Twitter bird) | 🔥 Viral on X |
+   | GitHub Projects | Octocat | ⭐ Trending GitHub projects |
+   | New AI Products | Product Hunt | 🚀 New AI products |
+   | Hacker News | HN (Y Combinator) | 🧵 HN deep stories |
+
+   Frontier Labs: Claude picks the lab and says which in the issue ticket;
+   the publisher can swap it (Issue 23: OpenAI, for GPT-Live-1.2). Substack's
+   editor may not keep an image inside a heading; test a paste before the
+   export is built, and if it drops it, put the logo as a small image on its
+   own line above the header.
+3. `<hr>` and the sign-off, as before.
+
+## Rows
+
+Every row ends in its links: `<a href="{gist}">Summary</a> · <a href="{source}">{Source}</a>`,
+joined with non-breaking spaces (`&nbsp;·&nbsp;`, and inside a two-word
+source such as `Product&nbsp;Hunt`) so the pair never splits across lines.
+"Summary" is the gist, with the three UTM tags; the source link is clean.
+Titles are **bold and not linked**. A row whose gist failed drops `Summary`
+and keeps only the source.
+
+| Section | Row |
+|---|---|
+| My picks this week | `<b>{title}</b> - {why it's a pick} Summary · {Source}` |
+| AI News | `<b>{title}</b> - {context} Summary · {Publication}` (`TechCrunch`, `The Verge`) |
+| Frontier Labs | `{company emoji} {newsletter_title} Summary · X Post` |
+| Worth Reading on X | `{newsletter_title} (@{handle}) Summary · X Post` |
+| GitHub Projects | `<b>{owner/repo}</b> - {description} Summary · GitHub`, plus ` · YouTube Short` when the repo has a `video_url` |
+| New AI Products | `<b>{name}</b> - {tagline} Summary · Product Hunt` |
+| Hacker News | `<b>{title}</b> - {a short reason to care} Summary · HN Thread` |
+
+- **My picks this week**: the publisher's best 3 items from anywhere in the
+  issue, each with one line on why. Ask the publisher for the three; Claude
+  may suggest, never choose. The items stay in their own sections too.
+- **Frontier Labs**: no handle and no handle link. The row opens with the
+  company's emoji, then the post's 1-2 line `newsletter_title`. All of a
+  company's accounts share its emoji:
+
+  | Company | Emoji | Accounts |
   |---|---|---|
-  | AI News | TechCrunch | 🌍 AI News |
-  | Latest from Frontier Labs | the lab with the week's biggest announcement | 📣 Official announcements |
-  | Viral on X | X (the Twitter bird) | 🔥 Viral on X |
-  | Cool Github Projects | Octocat | ⭐ Trending GitHub projects |
-  | AI Product Launches | Product Hunt | 🚀 New AI products |
-  | HackerNews Front Page Stories | HN (Y Combinator) | 🧵 HN deep stories |
+  | Anthropic | 🟠 | @AnthropicAI, @claudeai, @ClaudeDevs, staff such as @Sam_McCandlish |
+  | OpenAI | ⚫ | @OpenAI, @ChatGPT, @OpenAIDevs, staff |
+  | Meta | 🔵 | @AIatMeta |
+  | Google | 🔷 | @Google, @GoogleDeepMind, @GeminiApp, @OfficialLoganK |
+  | xAI | ✖️ | @xai, @SpaceXAI |
+  | Mistral | 🟧 | @MistralAI |
+  | DeepSeek | 🐋 | @deepseek_ai |
+  | Alibaba (Qwen) | 🟣 | @Alibaba_Qwen |
+  | NVIDIA | 🟩 | @nvidia, @NVIDIAAIDev |
 
-  **Latest from Frontier Labs takes one lab's logo**, not the X bird: the
-  lab behind the week's biggest announcement on the shortlist. Claude picks
-  it and says which in the issue ticket; the publisher can swap it. Issue 23:
-  OpenAI, for GPT-Live-1.2. Substack's editor may not keep an image inside a
-  heading; test a paste before building, and if it drops it, put the logo as
-  a small image on its own line above the header.
-- **Rows end in the source's name in brackets.** In AI News, Cool Github
-  Projects and AI Product Launches the title links to the gist, so the
-  bracket holds only the source, never a second (Gist) link (publisher's
-  call, Issue 23). The title links to the
-  gist; the bracketed name links to the source: `(TechCrunch)`, `(GitHub)`,
-  `(Product Hunt)`, `(HN)`, `(X Post)`. For news the name is the publication
-  (`(TechCrunch)`, `(The Verge)`). A row can carry one extra bracketed link
-  when we have one, such as `(YouTube Short)` for a short we made about the
-  item (monid on Issue 23, stored as `video_url` on the repo).
-- **X rows print `newsletter_title`**, the 1-2 line summary every shortlisted
-  post now carries, in both X sections:
-  `<b><a href="{gist}">@handle</a></b> {summary} (<a href="{post}">X Post</a>)`.
-  The @handle links to the gist, as in the ranked-lists layout; the summary
-  is plain text; the bracket links to the post. (Tried on Issue 23 and
-  replaced: a linked summary, then `(Gist) (X Post)`, then `(Gist, Post)`.)
-  Latest from Frontier Labs no longer prints the whole post; the full text
-  stays on the gist.
-- **Every row is a bullet**, in every section: each section's rows are one
-  `<ul>`, one `<li>` per row (publisher's call on Issue 23).
-- **HackerNews rows are plain titles too**, like the X rows:
-  `{title} (Gist, HN Thread)`, both words linked in one bracket (publisher's
-  call on Issue 23).
+  Add a company here before its first post ships; the publisher can change
+  any emoji.
+- **Worth Reading on X**: the summary, then the author in brackets, not
+  linked (`(@addyosmani)`), then the links. The row emoji from `x_items.py
+  emoji` is not printed in this layout.
+- **GitHub Projects**: a repo with a `video_url` (a YouTube Short we made,
+  monid on Issue 23) adds ` · YouTube Short`; the gist lists the short under
+  its links too. The publisher may move such a repo to the top.
+- **Hacker News**: the title, then one short line on why a builder should
+  care ("An open-source licensing experiment that grants MIT rights to
+  everyone except Anthropic."), written from the article and the thread,
+  never from the comment count.
+- Every shortlisted X post carries a 1-2 line `newsletter_title` (see
+  `proj-generate-prompt-x-items/references/x-data.md`); the full post stays on
+  the gist.
+
+## What Substack can't do
+
+Links are always the accent orange at the body's size and weight, underlined
+only on hover. Substack keeps no `style`, `class`, `<small>` or colour on a
+paste, so links can't be muted, lighter or smaller. The layout keeps the
+orange small instead: two short link words per row, and bold ink titles that
+aren't links. No stats anywhere in the email: no stars, votes, points, likes
+or comment counts. They stay in the snapshots for ranking and picking.
+
+## Tried and replaced (Issue 23)
+
+- Hashtag headers, then logo headers for every section (AI News's TechCrunch
+  logo became 📰).
+- Titles linked to the gist with a bracketed source, `(TechCrunch)`.
+- X rows: a linked summary, then `(Gist) (X Post)`, then `(Gist, Post)`, then
+  the @handle linked to the gist with `(X Post)`.
+- HN rows: a plain title with `(Gist, HN Thread)`.
+- Headings: Latest from Frontier Labs, Viral on X, Cool Github Projects, AI
+  Product Launches, HackerNews Front Page Stories.
+- The greeting and welcome line, kept in the first round.

@@ -6,14 +6,21 @@
 <title>{{EMAIL_SUBJECT}}</title>
 <meta name="description" content="{{EMAIL_DESCRIPTION}}">
 <!--
-  aiBytes_ link-list design (AIB-175g, from Issue 23): option 2, "One-liners",
+  aiBytes_ link-list design (AIB-176u, from Issue 23): option 2, "One-liners",
   with ink headers. The rules are in references/substack-link-list-layout.md.
   The v3 design in template.html is kept as the fallback.
 
   Built only from blocks Substack keeps on a paste: h2, p, b, a, ul, li, hr.
   The CSS only previews how the publication theme will show it: cream #fff7ed,
-  Spectral body, sans headings, orange links underlined on hover.
+  Spectral body, sans headings, orange links underlined on hover. Substack
+  can't make links muted, lighter or smaller, so the row links are kept to two
+  short words (Summary · Source) to keep the orange small.
   No stats anywhere: no stars, votes, points, likes or comment counts.
+
+  Every row ends in its links: <a>Summary</a>&nbsp;·&nbsp;<a>{Source}</a>, joined
+  with non-breaking spaces so the pair never splits across lines. "Summary" is
+  the gist (with the three UTM tags); the source link is clean. Titles are
+  bold, not linked. Single hyphens only, never an em or en dash.
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -30,6 +37,7 @@
   p{margin:0 0 16px}
   ul{margin:0 0 16px;padding-left:24px}
   li{margin:0 0 10px}
+  b{color:#222}
   a{color:#ff6719;text-decoration:none}
   a:hover{text-decoration:underline;text-underline-offset:2px}
 </style>
@@ -41,12 +49,11 @@
   <p class="sub">{{EMAIL_DESCRIPTION}}</p>
   <p class="meta">aiBytes_ #{{ISSUE_NUM}} · <time datetime="{{DATE_ISO}}">{{DATE_LABEL}}</time></p>
 
-  <!-- Body starts here. The intro and In this issue are unchanged from v3:
-       greeting, welcome + hook, storyline, then the contents with counts.
+  <!-- Body starts here. No greeting and no welcome line: the intro opens
+       straight on the hook, then the storyline, then In this issue.
        Never a comment, upvote, star or like count in the intro. -->
   <div class="intro">
-    <p>Hello, AI enthusiasts 👋</p>
-    <p>Welcome back to your weekly dose of aiBytes_. {{INTRO_HOOK}}</p>
+    <p>{{INTRO_HOOK}}</p>
     <p><b>{{INTRO_STORYLINE_LEAD}}</b> {{INTRO_STORYLINE}}</p>
     <p><b>In this issue</b></p>
     <!-- One <li> per section present, in body order: `{Section} - {count}`. -->
@@ -55,47 +62,60 @@
     </ul>
   </div>
 
-  <!-- Section headers: logo + name, then a rule. Leave out a section with no
-       rows, header and rule included. -->
-  <h2><img src="logos/techcrunch.svg" alt="">AI News</h2><hr>
-  <!-- Per story: title → gist (UTM), one-line context, (Publication) → article, clean.
-       <li><a href="{gist}">{title}</a> - {context} (<a href="{article}">TechCrunch</a>)</li>
-       The story of the week goes first. -->
+  <!-- Section headers: emoji or logo + name, then a rule. Leave out a section
+       with no rows, header and rule included. -->
+
+  <h2>⭐ My picks this week</h2><hr>
+  <!-- The publisher's best 3 items from anywhere in the issue. Each keeps its
+       own row shape, with the publisher's one line on why in place of the
+       usual context. The items also stay in their own sections.
+       <li><b>{title}</b> - {why it's a pick} <a href="{gist}">Summary</a> · <a href="{source}">{Source}</a></li> -->
+  <ul>
+    {{PICK_ROWS}}
+  </ul>
+
+  <h2>📰 AI News</h2><hr>
+  <!-- News can come from any publication, so the header is the news emoji.
+       Per story, the story of the week first:
+       <li><b>{title}</b> - {context} <a href="{gist}">Summary</a> · <a href="{article}">{Publication}</a></li> -->
   <ul>
     {{NEWS_ROWS}}
   </ul>
 
-  <!-- Header logo: the lab behind the week's biggest announcement, not the X bird. -->
-  <h2><img src="logos/{{FRONTIER_LOGO}}.svg" alt="">Latest from Frontier Labs</h2><hr>
-  <!-- Per shortlisted announcement, from its 1-2 line newsletter_title:
-       <li><b><a href="{gist}">@handle</a></b> {summary} (<a href="{post}">X Post</a>)</li> -->
+  <!-- Header logo: the lab behind the week's biggest announcement. -->
+  <h2><img src="logos/{{FRONTIER_LOGO}}.svg" alt="">Frontier Labs</h2><hr>
+  <!-- Per shortlisted announcement: the company's emoji (table in the layout
+       reference), no handle, the post's 1-2 line newsletter_title, then links.
+       <li>{company emoji} {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
   <ul>
     {{ANNOUNCEMENT_ROWS}}
   </ul>
 
-  <h2><img src="logos/x.svg" alt="">Viral on X</h2><hr>
-  <!-- Per shortlisted insight, the same shape: @handle → gist, summary plain, (X Post) → post. -->
+  <h2><img src="logos/x.svg" alt="">Worth Reading on X</h2><hr>
+  <!-- Per shortlisted insight: the summary, the author in brackets (not
+       linked), then links.
+       <li>{summary} (@{handle}) <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
   <ul>
     {{X_ROWS}}
   </ul>
 
-  <h2><img src="logos/github.svg" alt="">Cool Github Projects</h2><hr>
-  <!-- <li><a href="{gist}">{owner/repo}</a> - {description} (<a href="{repo}">GitHub</a>)</li>
-       plus (<a href="{video_url}">YouTube Short</a>) when the repo has a video_url. -->
+  <h2><img src="logos/github.svg" alt="">GitHub Projects</h2><hr>
+  <!-- <li><b>{owner/repo}</b> - {description} <a href="{gist}">Summary</a> · <a href="{repo}">GitHub</a></li>
+       plus · <a href="{video_url}">YouTube Short</a> when the repo has a video_url. -->
   <ul>
     {{REPO_ROWS}}
   </ul>
 
-  <h2><img src="logos/producthunt.svg" alt="">AI Product Launches</h2><hr>
-  <!-- <li><a href="{gist}">{name}</a> - {tagline} (<a href="{launch}">Product Hunt</a>)</li>
+  <h2><img src="logos/producthunt.svg" alt="">New AI Products</h2><hr>
+  <!-- <li><b>{name}</b> - {tagline} <a href="{gist}">Summary</a> · <a href="{launch}">Product Hunt</a></li>
        The launch page URL is clean: no utm_* from the API. -->
   <ul>
     {{LAUNCH_ROWS}}
   </ul>
 
-  <h2><img src="logos/hackernews.svg" alt="">HackerNews Front Page Stories</h2><hr>
-  <!-- Title plain, two links in one bracket:
-       <li>{title} (<a href="{gist}">Gist</a>, <a href="{thread}">HN Thread</a>)</li> -->
+  <h2><img src="logos/hackernews.svg" alt="">Hacker News</h2><hr>
+  <!-- Title, a short reason to care, then links:
+       <li><b>{title}</b> - {why it matters} <a href="{gist}">Summary</a> · <a href="{thread}">HN Thread</a></li> -->
   <ul>
     {{HN_ROWS}}
   </ul>
