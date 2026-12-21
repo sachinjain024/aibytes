@@ -5,7 +5,7 @@ Window: `2026-12-14` inclusive to `2026-12-21` exclusive. 18 insights, 10 announ
 Tick the rows you want, then reply with ranks (or URLs). Insights: **5**, one per account, at most 2 company. Announcements: **3–5**, one launch per company. Long posts (`text` over 600 characters) ship in the newsletter as their `newsletter_title` (a 2-line summary), never the full tweet.
 
 **Insights picked:** 1 @ClaudeDevs, 3 @wthagi, 4 @addyosmani, 6 @ClaudeDevs, 8 @ClaudeDevs, 11 @charliermarsh, 13 @addyosmani, 16 @addyosmani.
-**Announcements picked:** 1 @OpenAI, 5 @Sam_McCandlish, 7 @AIatMeta, 8 @ChatGPT, 9 @ClaudeDevs.
+**Announcements picked:** 8 @ChatGPT, 1 @OpenAI, 5 @Sam_McCandlish, 7 @AIatMeta, 9 @ClaudeDevs.
 
 ## Insights
 
