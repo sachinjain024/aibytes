@@ -435,3 +435,17 @@ actor:
 
 Draft PR opened: https://github.com/sachinjain024/aibytes/pull/104 (3 tooling commits, week-51 data + design preview, ticket). Full suite: 4 failures in test_design_system.ProseLinkTests, also failing on origin/main.
 <!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_1e85ad31
+kind: comment
+occurred_at: 2026-12-21T12:00:53.775Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+-->
+### Claude Code commented
+
+Design work moved to its own ticket, AIB-176u (template, Substack export, skill), on this branch. Item 6.x here tracks it.
+<!-- /longclaw:event -->
