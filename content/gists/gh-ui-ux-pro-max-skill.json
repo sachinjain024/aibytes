@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ui-ux-pro-max-skill",
+  "kind": "repo",
+  "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/nextlevelbuilder.png?size=80"
+  },
+  "depth": "full",
+  "lede": "UI UX Pro Max is a searchable design catalog packaged as an agent skill: describe a product, and it returns a layout pattern, style, palette, fonts and a list of things to avoid.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A request triggers five parallel searches across product types, styles, colors, landing pages and typography.",
+        "Rules for 194 product categories then rank the matches with BM25 and filter out patterns that do not suit the industry.",
+        "The catalog holds 80 searchable styles, 194 palettes, 74 font pairings and 141 UX guidelines.",
+        "Stack-specific guidance covers 22 frameworks, among them React, SwiftUI, Flutter and Jetpack Compose.",
+        "This repo is the open-source basic version; a premium one adds logo, brand identity and slide design."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npm install -g ui-ux-pro-max-cli"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Install trouble leads the discussion, with an unknown '--global' option error the most-commented open issue.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/215"
+        },
+        {
+          "text": "Users keep asking for WordPress support, including block design.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/164"
+        },
+        {
+          "text": "A security report says the stack/ directory pre-approves every MCP server in a project.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/514"
+        },
+        {
+          "text": "Some assistants are not recognised by the installer, such as zcode.",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues/528"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ui-ux-pro-max-skill-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z",
+  "stats": {
+    "stars": 166906,
+    "forks": 17481,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2025-11-30",
+    "contributors": 158,
+    "last_release": {
+      "tag": "v2.15.0",
+      "published_on": "2026-08-13"
+    },
+    "open_issues": 54,
+    "stars_gained": 415
+  },
+  "stats_as_of": "2026-12-22T15:46:59Z"
+}

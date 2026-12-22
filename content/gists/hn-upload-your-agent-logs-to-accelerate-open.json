@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-upload-your-agent-logs-to-accelerate-open",
+  "kind": "hn",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "url": "https://commontraces.org/",
+  "source_url": "https://news.ycombinator.com/item?id=50996047",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Dataset",
+    "Open Source",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "commontraces collects real coding-agent sessions from volunteers and releases them under CC0, aiming to give open-source researchers the kind of data closed labs get from their own products.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Anyone, including companies, can download and use the published traces for free.",
+        "The upload tool redacts keys and personal details on the contributor's machine before anything is sent.",
+        "Contributors choose sessions by hand in a terminal interface, or let their coding agent suggest which to share.",
+        "No email is required, and anonymous uploads are stored without any record of the author.",
+        "Recent contributions come from Claude Code and Codex sessions."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Privacy is the main worry: one commenter cannot imagine being confident that nothing sensitive would leak.",
+          "url": "https://news.ycombinator.com/item?id=51000537"
+        },
+        {
+          "stance": "disputed",
+          "text": "One view is that most user data is either worthless or too sensitive to share; a reply says even simple questions reveal gaps to train on.",
+          "url": "https://news.ycombinator.com/item?id=50997644"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Closed models no longer show their real reasoning, a commenter argues, so the traces lack what makes distillation most useful.",
+          "url": "https://news.ycombinator.com/item?id=50999257"
+        },
+        {
+          "stance": "theme",
+          "text": "Another collects similar traces and finds value even in reasoning summaries, because people keep repeating the same steps.",
+          "url": "https://news.ycombinator.com/item?id=50998575"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "commontraces: real coding-agent traces in the public domain",
+      "url": "https://commontraces.org/"
+    },
+    {
+      "role": "discussion",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://news.ycombinator.com/item?id=50996047"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-upload-your-agent-logs-to-accelerate-open-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z",
+  "stats": {
+    "points": 877,
+    "comments": 259,
+    "submitted_by": "MonLiH",
+    "posted_at": "2026-12-21T19:52:37Z"
+  },
+  "stats_as_of": "2026-12-22T15:46:59Z",
+  "front_page": true
+}

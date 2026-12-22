@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-deepseek-prices-may-be-causing-anthropic-to",
+  "kind": "hn",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+  "source_url": "https://news.ycombinator.com/item?id=51000839",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Pricing",
+    "Policy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "The author of a mutable.cc post compares the cost of DeepSeek and Claude, then argues that Anthropic, unable to compete on price, is turning to regulation to hold back open models.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The post rates DeepSeek v4.1 Flash 1214 as about as strong as Claude Sonnet 5.5, good enough for general coding.",
+        "By its estimate, DeepSeek on a $10 OpenCode Go plan costs 3.5 times less per request than Claude Pro.",
+        "It cites Anthropic's calls for binding rules and its absence from a letter defending open models; the motive is the author's inference.",
+        "The proposed response is to use open models more and hold people who misuse AI liable, not the labs."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several commenters expect large US labs to seek barriers against Chinese models, much like those facing Chinese EVs.",
+          "url": "https://news.ycombinator.com/item?id=51001254"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One asks which specific requirement would be costly enough to shut competitors out, and how.",
+          "url": "https://news.ycombinator.com/item?id=51005120"
+        },
+        {
+          "stance": "disputed",
+          "text": "The claim that Anthropic cannot get cheaper is challenged: one commenter says it could, but not while keeping its valuation.",
+          "url": "https://news.ycombinator.com/item?id=51001268"
+        },
+        {
+          "stance": "theme",
+          "text": "Others share their own setups, including a local Qwen4 model on a 12 GB consumer card that handles most of one user's apps.",
+          "url": "https://news.ycombinator.com/item?id=51001132"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "AI open model economics cause Anthropic to capture market — mutable.cc",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+    },
+    {
+      "role": "discussion",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://news.ycombinator.com/item?id=51000839"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-deepseek-prices-may-be-causing-anthropic-to-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z",
+  "stats": {
+    "points": 1000,
+    "comments": 490,
+    "submitted_by": "0xbadcafebee",
+    "posted_at": "2026-12-22T02:18:16Z"
+  },
+  "stats_as_of": "2026-12-22T15:46:59Z",
+  "front_page": true
+}

@@ -1,0 +1,708 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-22",
+  "window": {
+    "postedAfter": "2026-12-21T00:00:00Z",
+    "postedBefore": "2026-12-23T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 62,
+  "posts": [
+    {
+      "id": "1347771",
+      "name": "Take Take Take",
+      "tagline": "Play chess, improve your game, and share your journey",
+      "description": "Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.",
+      "slug": "take-take-take",
+      "votesCount": 248,
+      "commentsCount": 19,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/take-take-take?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-21T08:01:00Z",
+      "createdAt": "2026-12-21T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/68988365-b635-46a0-8934-3585aa181104.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/939834b3-344c-4d8e-8c16-006f82d338d3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/026e8777-2405-4425-9457-1918e018ff39.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/de6af53b-0d45-4e48-842f-2c1916d158ec.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3ff72877-14a9-46c4-85cc-16a6402b2b1d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/66f259af-acc7-4249-aa5e-b157935cd00f.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/VpmorPGF4C4"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/ANXWYXWMZUKIMG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/IJ44P6CTJC6QTX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "App Store",
+          "url": "https://www.producthunt.com/r/OTBZRXIZU4GVN6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Play Store",
+          "url": "https://www.producthunt.com/r/Z563NOJSIGQOQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Social Network",
+            "slug": "social-network"
+          },
+          {
+            "name": "Strategy Games",
+            "slug": "strategy-games"
+          },
+          {
+            "name": "Online Learning",
+            "slug": "online-learning"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Asbj\u00f8rn Steinskog",
+          "username": "assios",
+          "headline": "Developer",
+          "url": "https://www.producthunt.com/@assios?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "Assios"
+        },
+        {
+          "name": "Joel Zhang",
+          "username": "lowtimefuntime",
+          "headline": "Speed chess addict @ Take Take Take",
+          "url": "https://www.producthunt.com/@lowtimefuntime?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Oskar J\u00f8rgensen",
+          "username": "oskarjor",
+          "headline": "Developer @ TakeTakeTake",
+          "url": "https://www.producthunt.com/@oskarjor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Ben Lang",
+        "username": "benln",
+        "headline": "Cursor",
+        "url": "https://www.producthunt.com/@benln?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1373303",
+      "name": "Raycast Agents",
+      "tagline": "Run Claude Code and Codex in one Mac app",
+      "description": "Raycast Agents is a new Mac app for working with Claude Code and Codex. Turn a Linear issue into a pull request, build a dashboard from your data, or have an agent check your inbox every morning. Connect your tools and share what you build. It\u2019s free for personal use with your existing Claude or ChatGPT subscription. Shared projects and threads are in early access.",
+      "slug": "raycast-agents-2",
+      "votesCount": 210,
+      "commentsCount": 11,
+      "reviewsRating": 4.93,
+      "reviewsCount": 165,
+      "dailyRank": 2,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/raycast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-21T08:01:00Z",
+      "createdAt": "2026-12-21T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/c19604c8-42f3-4fed-afff-5db92b9779d5.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/a1598c5e-e216-4db5-a47c-8426412aab49.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=Xqh-ILtbEqo"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1e3f1028-b534-4f1b-9c8d-0795e7a31709.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/dd7d16c7-c6f9-49e3-a82a-c15b0737947d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3df91e6b-aac7-49fe-9e6a-861c8bb7a067.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/76010e82-5ed6-4e18-98e1-fe776e065b2d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/184f1b1f-a44c-46eb-8dca-739e1efa2ff1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/eff84343-aa5e-497b-a1b3-28364c0fc42e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ed5af53e-93a0-4ea1-ac97-1e038b6777d6.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4c381345-89e1-4aed-a380-5ed824454740.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/UKLUJOJJCUGNRZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Sorin",
+          "username": "naetnums",
+          "headline": "Programmer from Munich, Germany",
+          "url": "https://www.producthunt.com/@naetnums?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "naetnums"
+        }
+      ],
+      "user": {
+        "name": "Thomas Paul Mann",
+        "username": "thomaspaulmann",
+        "headline": "Co-founder of raycast.com",
+        "url": "https://www.producthunt.com/@thomaspaulmann?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1351325",
+      "name": "Shop Honestly",
+      "tagline": "Honest reviews from social media, right where you shop",
+      "description": "Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.",
+      "slug": "shop-honestly",
+      "votesCount": 201,
+      "commentsCount": 53,
+      "reviewsRating": 5.0,
+      "reviewsCount": 2,
+      "dailyRank": 1,
+      "weeklyRank": 3,
+      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:00:01Z",
+      "createdAt": "2026-12-22T08:00:01Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/g3Jk5Gzxxxk"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/82f7c894-b93c-4b0d-8a87-d947b53d8dcf.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9db1cddd-b6d2-41b2-8c9e-ed6dfcb29805.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/38f7146b-18e2-4e44-9001-b5d48bd5a766.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d35890c3-4720-4198-873f-3ee7b07ed686.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4d5078d2-78e6-4e5d-97ad-a41b27a58f33.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Chrome",
+          "url": "https://www.producthunt.com/r/HJOVDRH3ITOTFW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Chrome Extensions",
+            "slug": "chrome-extensions"
+          },
+          {
+            "name": "E-Commerce",
+            "slug": "e-commerce"
+          },
+          {
+            "name": "Shopping",
+            "slug": "shopping"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Paolo Shamoon",
+          "username": "paoloshamoon",
+          "headline": "CEO @ Honestly",
+          "url": "https://www.producthunt.com/@paoloshamoon?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Aleksandar Blazhev",
+        "username": "byalexai",
+        "headline": " Hunter & GTM Specialist & Launch Expert",
+        "url": "https://www.producthunt.com/@byalexai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1349448",
+      "name": "Koji",
+      "tagline": "Talk to 100 customers this week without booking one call",
+      "description": "Koji runs customer interviews for you. Say what you want to learn and it writes the study, invites people and talks to them by voice, chat or phone, asking why when answers are vague. You get findings, real quotes and next steps. Works in Claude.",
+      "slug": "koji-4",
+      "votesCount": 184,
+      "commentsCount": 89,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-21T08:01:00Z",
+      "createdAt": "2026-12-21T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/3194ebf8-b2b2-4aef-a602-c90dfd533c72.webp?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/575dc709-a2c1-4aa4-b461-c61e95fa3e60.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/049ec334-4c28-4825-bef2-f030c092dd4f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b41718da-9282-4911-99fe-95566159a401.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4a5023e8-fb08-4316-8024-50f41acb67cf.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2ca79f26-96b9-423e-a9fe-52bdaac61bee.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/fea56591-61a8-430f-add7-ce9ab2ce648f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/80367b26-5938-4160-8c5e-33326db80dad.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/39a95f06-3c85-45c5-a663-e6ce6fe350aa.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d7565ae9-202b-4e65-87f7-f27fbc66841e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/6b8d227f-9eb6-4887-bbac-450a9e3c13aa.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/cl2kHHiWqy8"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/EXGDW2FUMDPRMD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/EVB3FAYS6NG2UD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/ZRWTP7NAG2KYCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/HFTKRHKBQF2DQK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/IP246FJ7PAZO73?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Sales",
+            "slug": "sales"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Vibe coding",
+            "slug": "vibe-coding"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Luca Lago",
+          "username": "lucakl0493",
+          "headline": "Co-founder of Koji AI-Native Research",
+          "url": "https://www.producthunt.com/@lucakl0493?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Rohan Chaubey",
+        "username": "rohanrecommends",
+        "headline": "\ud83e\udd47 Top Hunter | Author | Startup Advisor",
+        "url": "https://www.producthunt.com/@rohanrecommends?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1375417",
+      "name": "Claude Opus 5.6",
+      "tagline": "Anthropic's new model for coding, design and 3D builds",
+      "description": "Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5.",
+      "slug": "claude-opus-5-6",
+      "votesCount": 173,
+      "commentsCount": 3,
+      "reviewsRating": 4.97,
+      "reviewsCount": 1184,
+      "dailyRank": 2,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:01:00Z",
+      "createdAt": "2026-12-22T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/cf509aea-3c1a-4451-883b-61c12b74e732/097899768a35390f5eabf56beae36ce5715c109da4ce09cb83d1b4d4aa616e3d.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/f3bba059-205a-4397-922c-c7d3902d4627/896f2ec8ea50ca83506ceb3179c834fdc3ea0b8c58bf16cbe4bb28a9a9a54576.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/7b524dfd-f2d1-4acd-8fb0-f5f8e14c581d/0ded5df0bc383e259bc0f0b5783c68e2c4f62a72f3e4fde111ee544a7f4763a8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/22ba3095-d6f3-40e3-b64e-69c1f19fb074/849b7aa603fb8d5a6f2df2355248255faecccc4bfa0501c686cf46e3cbc3f394.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/7d3862ce-e216-4caa-ad41-a5f47016bee9/2ab1abd53084fcd03bd7d298abd44cd8bec173cbac87f078bd0852e5d61c693b.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/a1d0f916-c316-41e7-ad5f-c5fd425bd0f6/ee385b41d20c3e3937494812bf373f8c2d3818017e350737020b779cf652ad36.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e181ebeb-c823-4b8a-a65d-072158662318/7db19745c7113175e54753341d72e74a6e6af91a6b96cacf6fd832fddb3a8048.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/c49e139f-42c1-4681-8397-68b92145717a/24eb7b7ad7c956133ade3e542c72df013bcdb63b32496d46a27a8c38280f7647.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1afb1a41-e4a5-48f2-a532-5fc0489f44c4/4bb92d49613f74427111bc9e43c7228d6134efdea258ea36e12ba60b24654f69.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/bfa55e4d-de2b-42ca-99b1-b4240c738746/8e4f548459abf7b651ee486a151d2cf035704764b22c5c16e4f712e81e3d2a4a.jpeg?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/MRWXENHKE4UV7J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Design Tools",
+            "slug": "design-tools"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Simon Frid",
+          "username": "fridiculous",
+          "headline": null,
+          "url": "https://www.producthunt.com/@fridiculous?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "KP",
+        "username": "thisiskp_",
+        "headline": "GTM Specialist & Top Hunter \ud83c\udfc6",
+        "url": "https://www.producthunt.com/@thisiskp_?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

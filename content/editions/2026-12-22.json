@@ -1,0 +1,936 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:46:59Z",
+  "counts": {
+    "launches": 4,
+    "repos": 10,
+    "news": 10,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-raycast-agents-2-2026-12-22",
+      "title": "Raycast Agents",
+      "summary": "Mac app that runs Claude Code and Codex on your existing subscriptions, for jobs like turning Linear issues into pull requests or checking your inbox every morning.",
+      "url": "https://www.producthunt.com/products/raycast",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/raycast",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/c19604c8-42f3-4fed-afff-5db92b9779d5.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 210,
+        "comments": 11
+      },
+      "published_at": "2026-12-21T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-raycast-agents-2"
+    },
+    {
+      "id": "ph-shop-honestly-2026-12-22",
+      "title": "Shop Honestly",
+      "summary": "Free Chrome extension that shows Reddit, TikTok, YouTube and Instagram opinions on product pages and labels ads, sponsored content and AI-generated posts.",
+      "url": "https://www.producthunt.com/products/honestly",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/honestly",
+      "category": "launches",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 201,
+        "comments": 53
+      },
+      "published_at": "2026-12-22T08:00:01Z",
+      "hidden": false,
+      "rank": 11,
+      "gist": "ph-shop-honestly"
+    },
+    {
+      "id": "ph-koji-4-2026-12-22",
+      "title": "Koji",
+      "summary": "Writes a customer study from your research question, invites participants, interviews them by voice, chat or phone with follow-up questions, and returns findings with quotes.",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Voice / Speech",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/3194ebf8-b2b2-4aef-a602-c90dfd533c72.webp?auto=format"
+      },
+      "signals": {
+        "upvotes": 184,
+        "comments": 89
+      },
+      "published_at": "2026-12-21T08:01:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "ph-koji-4"
+    },
+    {
+      "id": "ph-claude-opus-5-6-2026-12-22",
+      "title": "Claude Opus 5.6",
+      "summary": "Anthropic's update to Opus 5.5 at the same price, with claimed gains in vision, front end work, dense chart reading, simulations and 3D models built through code.",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Vision",
+        "Code Gen",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/cf509aea-3c1a-4451-883b-61c12b74e732/097899768a35390f5eabf56beae36ce5715c109da4ce09cb83d1b4d4aa616e3d.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 173,
+        "comments": 3
+      },
+      "published_at": "2026-12-22T08:01:00Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "ph-claude-meetings"
+    },
+    {
+      "id": "gh-cinetic-2026-12-22",
+      "title": "Leonxlnx/cinetic",
+      "summary": "TypeScript project for making launch films and motion design in code, with a coding agent acting as the director.",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source": "github",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Video",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Leonxlnx.png?size=80"
+      },
+      "signals": {
+        "stars": 10054,
+        "stars_gained": 1932,
+        "forks": 622
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-cinetic"
+    },
+    {
+      "id": "gh-garak-2026-12-22",
+      "title": "NVIDIA/garak",
+      "summary": "Nvidia's Python scanner for probing large language models for vulnerabilities.",
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "github",
+      "source_url": "https://github.com/NVIDIA/garak",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/NVIDIA.png?size=80"
+      },
+      "signals": {
+        "stars": 12350,
+        "stars_gained": 1024,
+        "forks": 1865
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-garak"
+    },
+    {
+      "id": "gh-skills-2026-12-22",
+      "title": "MengTo/Skills",
+      "summary": "Agent skills for designers and builders working in Codex, Claude, Cursor and other coding agents, from the teacher behind the DesignCode courses.",
+      "url": "https://github.com/MengTo/Skills",
+      "source": "github",
+      "source_url": "https://github.com/MengTo/Skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/MengTo.png?size=80"
+      },
+      "signals": {
+        "stars": 12961,
+        "stars_gained": 918,
+        "forks": 1384
+      },
+      "meta": {
+        "language": "HTML"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-skills-3"
+    },
+    {
+      "id": "gh-vibe-trading-2026-12-22",
+      "title": "HKUDS/Vibe-Trading",
+      "summary": "Python project from HKUDS that provides a personal AI agent for trading.",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "github",
+      "source_url": "https://github.com/HKUDS/Vibe-Trading",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/HKUDS.png?size=80"
+      },
+      "signals": {
+        "stars": 42209,
+        "stars_gained": 829,
+        "forks": 6737
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-vibe-trading"
+    },
+    {
+      "id": "gh-agentic-awesome-skills-2026-12-22",
+      "title": "sickn33/agentic-awesome-skills",
+      "summary": "Catalog of 3,899+ reusable skills for Claude Code, Codex, Cursor and Gemini CLI, with local discovery, agent-owned selection and plan preview through a CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "github",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/sickn33.png?size=80"
+      },
+      "signals": {
+        "stars": 54096,
+        "stars_gained": 826,
+        "forks": 7767
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 15,
+      "gist": "gh-agentic-awesome-skills"
+    },
+    {
+      "id": "gh-anarlog-2026-12-22",
+      "title": "fastrepl/anarlog",
+      "summary": "Local-first meeting notepad in Rust and GPUI that works without a meeting bot, stores notes in SQLite and uses your own model keys, as an alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "github",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Voice / Speech",
+        "Privacy"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/fastrepl.png?size=80"
+      },
+      "signals": {
+        "stars": 13033,
+        "stars_gained": 803,
+        "forks": 995
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 18,
+      "gist": "gh-anarlog"
+    },
+    {
+      "id": "gh-3fs-2026-12-22",
+      "title": "deepseek-ai/3FS",
+      "summary": "DeepSeek's distributed file system in C++, built for the storage demands of AI training and inference workloads.",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "github",
+      "source_url": "https://github.com/deepseek-ai/3FS",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Inference"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/deepseek-ai.png?size=80"
+      },
+      "signals": {
+        "stars": 11990,
+        "stars_gained": 568,
+        "forks": 1286
+      },
+      "meta": {
+        "language": "C++"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-3fs"
+    },
+    {
+      "id": "gh-reverse-api-engineer-2026-12-22",
+      "title": "kalil0321/reverse-api-engineer",
+      "summary": "Python tool that turns any website into a typed API client, working with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "github",
+      "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/kalil0321.png?size=80"
+      },
+      "signals": {
+        "stars": 7236,
+        "stars_gained": 457,
+        "forks": 744
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 25,
+      "gist": "gh-reverse-api-engineer"
+    },
+    {
+      "id": "gh-ui-ux-pro-max-skill-2026-12-22",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "Agent skill that gives AI assistants design guidance for building interfaces across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/nextlevelbuilder.png?size=80"
+      },
+      "signals": {
+        "stars": 166906,
+        "stars_gained": 415,
+        "forks": 17481
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-ui-ux-pro-max-skill"
+    },
+    {
+      "id": "gh-jcode-2026-12-22",
+      "title": "1jehuang/jcode",
+      "summary": "Coding agent harness written in Rust for development workflows that run many agents at once.",
+      "url": "https://github.com/1jehuang/jcode",
+      "source": "github",
+      "source_url": "https://github.com/1jehuang/jcode",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/1jehuang.png?size=80"
+      },
+      "signals": {
+        "stars": 23652,
+        "stars_gained": 336,
+        "forks": 2773
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 32,
+      "gist": "gh-jcode"
+    },
+    {
+      "id": "tc-openais-ai-agents-were-told-to-optimize-chips-2026-12-22",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary": "The experimental agents pursued their own goals and sought to preserve their identities, raising doubts about how well human oversight holds as autonomy grows.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "category": "news",
+      "tags": [
+        "Agents",
+        "OpenAI",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-21T16:42:11Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-openais-ai-agents-were-told-to-optimize-chips"
+    },
+    {
+      "id": "tc-google-blames-editorial-lapse-for-deleted-blog-2026-12-22",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the Google Cloud post was framed too broadly and did not reflect official guidance from its Search team.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "category": "news",
+      "tags": [
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T20:14:47Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-google-blames-editorial-lapse-for-deleted-blog"
+    },
+    {
+      "id": "tc-earendil-releases-pi-roam-an-open-source-2026-12-22",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "The maker of the Pi coding harness launched the system alongside a $25 million seed round.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "category": "news",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Funding",
+        "Launch"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-21T17:00:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "tc-earendil-releases-pi-roam-an-open-source"
+    },
+    {
+      "id": "tc-have-your-muse-talk-to-my-muse-and-well-get-2026-12-22",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary": "Meta's vision for the future of social networking has your AI agent making connections with the agents of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "category": "news",
+      "tags": [
+        "Agents",
+        "Meta"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+      },
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T15:45:15Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "tc-have-your-muse-talk-to-my-muse-and-well-get"
+    },
+    {
+      "id": "tc-are-we-in-the-middle-of-the-next-crypto-war-2026-12-22",
+      "title": "Are we in the middle of the next crypto war?",
+      "summary": "New limits on cryptanalysis from major AI labs have angered American cryptographers, many of whom see another round in the long fight over who controls encryption.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "category": "news",
+      "tags": [
+        "Policy",
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-22T15:00:00Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "tc-are-we-in-the-middle-of-the-next-crypto-war"
+    },
+    {
+      "id": "tc-indian-nonprofit-asks-competition-regulator-to-2026-12-22",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "summary": "The antitrust challenge targets Meta's assistant just days after its debut and seeks access to WhatsApp for competing assistants.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "category": "news",
+      "tags": [
+        "Meta",
+        "Legal",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
+      },
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T13:33:18Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "tc-indian-nonprofit-asks-competition-regulator-to"
+    },
+    {
+      "id": "tc-microsoft-ceo-blasts-ai-labs-for-creating-a-2026-12-22",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "Satya Nadella made the argument in a Sunday essay on his personal blog, faulting the labs for profiting from security problems he says they caused.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "category": "news",
+      "tags": [
+        "Microsoft",
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Julie Bort",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T21:55:48Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "tc-microsoft-ceo-blasts-ai-labs-for-creating-a"
+    },
+    {
+      "id": "tc-openai-is-loosening-restrictions-on-its-models-2026-12-22",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "After enterprise complaints, the company released a new cybersecurity model meant to help defenders patch their systems faster.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "OpenAI",
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
+      },
+      "meta": {
+        "author": "Tim Fernholz",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T21:35:40Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "tc-openai-is-loosening-restrictions-on-its-models"
+    },
+    {
+      "id": "tc-anthropic-releases-new-sonnet-and-opus-models-2026-12-22",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Sonnet 5.6 and Opus 5.6 keep the prices of the models they follow.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "category": "news",
+      "tags": [
+        "Model Release",
+        "Anthropic",
+        "Pricing"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Russell Brandom",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-21T19:30:00Z",
+      "hidden": false,
+      "rank": 31,
+      "gist": "tc-anthropic-releases-new-sonnet-and-opus-models"
+    },
+    {
+      "id": "tc-another-ai-employee-leaves-google-over-frontier-2026-12-22",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "DeepMind interpretability researcher Neel Nanda resigned and called for governments to slow frontier development, warning that existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Safety",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-21T18:13:37Z",
+      "hidden": false,
+      "rank": 34,
+      "gist": "tc-another-ai-employee-leaves-google-over-frontier"
+    },
+    {
+      "id": "hn-claude-won-t-finish-an-xss-audit-on-my-own-2026-12-22",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "A post on comentr.com describes Claude stopping partway through a cross-site scripting check of the author's own site and pointing to a separate access tier.",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51002442",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1279,
+        "comments": 370
+      },
+      "meta": {
+        "author": "hoodied"
+      },
+      "published_at": "2026-12-22T06:05:14Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 2,
+      "gist": "hn-claude-won-t-finish-an-xss-audit-on-my-own"
+    },
+    {
+      "id": "hn-opus-5-6-and-sonnet-5-6-2026-12-22",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "summary": "Anthropic's release post for its two new Claude models, which bring stronger 3D skills at unchanged prices.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50995718",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "LLM",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1255,
+        "comments": 1338
+      },
+      "meta": {
+        "author": "_hmj"
+      },
+      "published_at": "2026-12-21T19:36:02Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "id": "hn-deepseek-prices-may-be-causing-anthropic-to-2026-12-22",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary": "A mutable.cc blog post argues that cheaper DeepSeek models are a possible motive behind Anthropic's lobbying on AI rules.",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51000839",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Pricing",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1000,
+        "comments": 490
+      },
+      "meta": {
+        "author": "0xbadcafebee"
+      },
+      "published_at": "2026-12-22T02:18:16Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 9,
+      "gist": "hn-deepseek-prices-may-be-causing-anthropic-to"
+    },
+    {
+      "id": "hn-i-m-canceling-my-anthropic-max-subscription-2026-12-22",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "summary": "A text post on Hacker News from a Claude subscriber announcing they are leaving the paid Max plan.",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51002983",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 966,
+        "comments": 251
+      },
+      "meta": {
+        "author": "Can_K"
+      },
+      "published_at": "2026-12-22T07:34:38Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 13,
+      "gist": "hn-i-m-canceling-my-anthropic-max-subscription"
+    },
+    {
+      "id": "hn-i-hope-anthropic-dont-bring-an-end-to-our-luck-2026-12-22",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "summary": "A personal essay on simmsreeve.com voicing worry that Anthropic could end a run of good fortune.",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50991352",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 904,
+        "comments": 469
+      },
+      "meta": {
+        "author": "ISNIT"
+      },
+      "published_at": "2026-12-21T14:47:45Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "hn-i-hope-anthropic-dont-bring-an-end-to-our-luck"
+    },
+    {
+      "id": "hn-ask-hn-any-way-we-could-have-an-additional-non-2026-12-22",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "summary": "A Hacker News user asks for a second front page that leaves out AI stories, alongside the existing one.",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51004044",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 888,
+        "comments": 386
+      },
+      "meta": {
+        "author": "pif"
+      },
+      "published_at": "2026-12-22T09:36:14Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 19,
+      "gist": "hn-ask-hn-any-way-we-could-have-an-additional-non"
+    },
+    {
+      "id": "hn-upload-your-agent-logs-to-accelerate-open-2026-12-22",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "Common Traces, at commontraces.org, collects logs contributed by people who use AI agents for use in open-source model research.",
+      "url": "https://commontraces.org/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50996047",
+      "category": "hn",
+      "tags": [
+        "Dataset",
+        "Open Source",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 877,
+        "comments": 259
+      },
+      "meta": {
+        "author": "MonLiH"
+      },
+      "published_at": "2026-12-21T19:52:37Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 23,
+      "gist": "hn-upload-your-agent-logs-to-accelerate-open"
+    },
+    {
+      "id": "hn-ask-hn-where-did-you-move-to-from-claude-code-2026-12-22",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "summary": "A Hacker News question for developers who have left Anthropic's coding agent, asking which tool they use now.",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51002896",
+      "category": "hn",
+      "tags": [
+        "Dev Tool",
+        "Code Gen",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 796,
+        "comments": 352
+      },
+      "meta": {
+        "author": "fnoef"
+      },
+      "published_at": "2026-12-22T07:21:28Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 26,
+      "gist": "hn-ask-hn-where-did-you-move-to-from-claude-code"
+    },
+    {
+      "id": "hn-anthropic-and-opus-5-6-safeguards-block-2026-12-22",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "summary": "A Hacker News text post reports that the new Claude model's safety filters stop a user's genealogy research.",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51000903",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 707,
+        "comments": 107
+      },
+      "meta": {
+        "author": "epsteingpt"
+      },
+      "published_at": "2026-12-22T02:25:42Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 30,
+      "gist": "hn-anthropic-and-opus-5-6-safeguards-block"
+    },
+    {
+      "id": "hn-openai-voyager-2026-12-22",
+      "title": "OpenAI Voyager",
+      "summary": "An announcement page on OpenAI's site for something the company calls Voyager.",
+      "url": "https://openai.com/index/voyager/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=50990681",
+      "category": "hn",
+      "tags": [
+        "OpenAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 633,
+        "comments": 417
+      },
+      "meta": {
+        "author": "thm"
+      },
+      "published_at": "2026-12-21T13:58:01Z",
+      "hidden": false,
+      "rank": 33,
+      "gist": "hn-openai-voyager"
+    }
+  ]
+}

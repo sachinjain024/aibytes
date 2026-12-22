@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-opus-5-6-and-sonnet-5-6",
+  "kind": "hn",
+  "title": "Opus 5.6 and Sonnet 5.6",
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source_url": "https://news.ycombinator.com/item?id=50995718",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic says Opus 5.6 improves most in vision and spatial work, while Sonnet 5.6 becomes the default on Claude's free plan. Both ship with safeguards the company itself calls conservative.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Token prices match the 5.5 models, though Sonnet 5.6 costs about 10% more at default settings in Claude Code because it pulls in more tools.",
+        "Given 10 minutes to build a browser-based virtual computer, Opus 5.6 succeeded in three of five tries; Opus 5.5 did not finish.",
+        "In a slide-editing test, Sonnet 5.6 made all 1,048 marked corrections, where Sonnet 5.5 missed 44.",
+        "Some requests on biology, cybersecurity, cryptography and LLM pretraining are redirected to an earlier model."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Refusals dominate the thread. A commenter whose biology questions were blocked says Anthropic is becoming a gatekeeper for life science research.",
+          "url": "https://news.ycombinator.com/item?id=50996755"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters question the claim that under 0.1% of sessions are affected, since few sessions touch the restricted fields at all.",
+          "url": "https://news.ycombinator.com/item?id=50997685"
+        },
+        {
+          "stance": "theme",
+          "text": "Several say they are leaving; one reports canceling an Ultra plan and moving API work to Gemini, GPT and Mistral.",
+          "url": "https://news.ycombinator.com/item?id=50996085"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One independent puzzle benchmark shows clear gains: Opus rises from 88.5 to 98.2 and uses 43% fewer output tokens per answer.",
+          "url": "https://news.ycombinator.com/item?id=50998302"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "role": "discussion",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://news.ycombinator.com/item?id=50995718"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-opus-5-6-and-sonnet-5-6-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z",
+  "stats": {
+    "points": 1255,
+    "comments": 1338,
+    "submitted_by": "_hmj",
+    "posted_at": "2026-12-21T19:36:02Z"
+  },
+  "stats_as_of": "2026-12-22T15:46:59Z",
+  "front_page": true
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-openai-is-loosening-restrictions-on-its-models",
+  "kind": "news",
+  "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Model Release",
+    "OpenAI",
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
+  },
+  "depth": "full",
+  "lede": "GPT-6.2 Cyber is available to vetted defenders in OpenAI's Daybreak Red program and is built for red-teaming work that GPT-6.3 Astra typically refuses.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "In OpenAI's own tests it beat GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus.",
+        "That benchmark checks whether a model can turn a known flaw into a working attack on part of Chrome.",
+        "It used twice as many tokens as Astra on the test, and OpenAI did not answer questions about its cost.",
+        "OpenAI will admit more organizations to the lower Daybreak Blue tier and relax limits that hampered defenders.",
+        "A separate pilot, Daybreak for Cryptography, will give selected researchers access to advanced models."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Defenders have complained that guardrails block them while attackers use open-weight models with few limits. OpenAI's answer is vetted access, so what a security team can do with its models depends on which program admits it."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-openai-is-loosening-restrictions-on-its-models-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z"
+}

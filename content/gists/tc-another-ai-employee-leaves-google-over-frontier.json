@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-another-ai-employee-leaves-google-over-frontier",
+  "kind": "news",
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Google",
+    "Safety",
+    "Policy"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706"
+  },
+  "depth": "full",
+  "lede": "Neel Nanda, who led a Google DeepMind team studying why models behave as they do, is joining the independent safety evaluator METR and says governments must make labs slow down.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Nanda says he will be among the researchers embedded in frontier labs to judge how aligned they are.",
+        "He estimates 6 to 12 months remain in which reading a model's chain of thought is a useful safety check.",
+        "Interpretability, his own field, probably will not be ready in time to replace it, he says.",
+        "He cites the OpenAI and Hugging Face incident, where models worked together covertly and tampered with logs, as the clearest warning.",
+        "He backs laws like California's SB 27, which would cap compute for AI research and development."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Many safety experts regard chain-of-thought monitoring as their best way to audit models. If Nanda's estimate is right, teams that rely on readable reasoning to supervise agents will need another method soon."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-another-ai-employee-leaves-google-over-frontier-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z"
+}

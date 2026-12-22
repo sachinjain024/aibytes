@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-reverse-api-engineer",
+  "kind": "repo",
+  "title": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/kalil0321.png?size=80"
+  },
+  "depth": "full",
+  "lede": "reverse-api-engineer records the network traffic of a browser session, then has a model read it and write a working client for the endpoints the site really calls.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "You name a site and a goal; either you or an AI agent drives the browser while requests are captured, usually to a HAR file.",
+        "Clients can be generated in ten languages, including Python, TypeScript, Go, Java and PowerShell.",
+        "Generation runs through Claude by default, with OpenCode, Codex, Cursor, Copilot and Hermes as alternative backends.",
+        "The default Chrome mode reuses your logged-in sessions but saves no HAR, so those runs cannot be regenerated later.",
+        "An isolated mode strips credentials from a capture and sends only its structure to a local Ollama model."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "uv tool install reverse-api-engineer"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Startup is slow: one report measures about 3 seconds of imports before any work, plus 19 seconds on a first-run virtual environment.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer/issues/193"
+        },
+        {
+          "text": "Provider rate limits and server errors are not handled, and the wait is fixed at 600 seconds.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer/issues/192"
+        },
+        {
+          "text": "Browser stability comes up more than once, including Chrome crashes in manual mode.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer/issues/185"
+        },
+        {
+          "text": "A request for a sandboxed, local-only mode for sensitive sessions is still open.",
+          "url": "https://github.com/kalil0321/reverse-api-engineer/issues/223"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-reverse-api-engineer-2026-12-22",
+      "edition_date": "2026-12-22"
+    }
+  ],
+  "created_at": "2026-12-22T15:48:24Z",
+  "updated_at": "2026-12-22T15:48:24Z",
+  "stats": {
+    "stars": 7236,
+    "forks": 744,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2025-12-23",
+    "contributors": 20,
+    "last_release": {
+      "tag": "v0.18.0",
+      "published_on": "2026-12-21"
+    },
+    "open_issues": 8,
+    "stars_gained": 457
+  },
+  "stats_as_of": "2026-12-22T15:46:59Z"
+}
