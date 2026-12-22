@@ -82,7 +82,8 @@ reads). Each page is the app's `index.html` with:
   link to the first appearance's edition or issue, `GistView as="page"`, and
   "More from" (up to four items of that edition or issue, ranked, as list
   rows, the gist's own item left out; none when the edition or issue file
-  cannot be loaded).
+  cannot be loaded). A row whose item has a gist links to that gist's page in
+  the same tab; one without opens the source in a new tab (AIB-158v).
 
 `GistPage` is one component in `apps/web/src`, used by the build and by the
 browser, so the two cannot drift. It takes the gist and the "More from" items
