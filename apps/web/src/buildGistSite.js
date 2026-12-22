@@ -44,11 +44,15 @@ export async function writeGistSite({ outDir, contentDir, html, renderGistPage }
 
   const gists = shownGists(await loadGists(contentDir), itemsById);
   const suffixes = titleSuffixes(gists);
+  // A "More from" row whose gist has no page keeps its source link, so no row links to a 404 (AIB-158v).
+  const built = new Set(gists.map((gist) => gist.slug));
+  const linkable = (item) => (item.gist && !built.has(item.gist) ? { ...item, gist: undefined } : item);
   for (const gist of gists) {
     if (!SLUG.test(gist.slug ?? "")) throw new Error(`gist slug ${JSON.stringify(gist.slug)} is not a plain slug; refusing to write a page for it`);
     const titleSuffix = suffixes.get(gist.slug);
     // The suffix rides in the embedded data, so the app sets the same title the build wrote.
-    const data = { ...pageData(gist, listOf), ...(titleSuffix ? { titleSuffix } : {}) };
+    const shown = pageData(gist, listOf);
+    const data = { ...shown, more: shown.more.map(linkable), ...(titleSuffix ? { titleSuffix } : {}) };
     const markup = renderGistPage(data);
     // The same data goes in the page, so the browser hydrates the markup without a fetch.
     const embedded = `<script type="application/json" id="gist-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`;

@@ -90,6 +90,23 @@ test("a More from row carries the Front page label when its item was on the HN f
   assert.match(read("gists", "full-one", "index.html"), /Front page[\s\S]*Item other|Item other[\s\S]*Front page/);
 });
 
+const titleLink = (slug, title) => read("gists", slug, "index.html").match(new RegExp(`<h3>(<a [^>]*>)${title}</a></h3>`))[1];
+
+test("a More from row with a gist opens that gist in the same tab; one without opens the source in a new tab (AIB-158v)", () => {
+  // brief-one's page lists the "full" item, whose gist is full-one; full-one's page lists "brief", which has none.
+  assert.equal(titleLink("brief-one", "Item full"), '<a href="/gists/full-one/">');
+  const source = titleLink("full-one", "Item brief");
+  assert.match(source, /href="https:\/\/example\.com\/brief[^"]*"/);
+  assert.match(source, /target="_blank"/);
+});
+
+test("a More from row whose gist has no page opens the source, in the markup and in the data the browser hydrates (AIB-158v)", () => {
+  const link = titleLink("full-one", "Item more");
+  assert.match(link, /href="https:\/\/example\.com\/more[^"]*"/);
+  assert.match(link, /target="_blank"/);
+  assert.doesNotMatch(read("gists", "full-one", "index.html"), /no-such-gist/);
+});
+
 test("the Subscribe button opens the newsletter in a new tab, tagged with ref=aiBytes_", () => {
   const page = read("gists", "full-one", "index.html");
   const link = page.match(/<a [^>]*weekly-subscribe__action[^>]*>/)[0];

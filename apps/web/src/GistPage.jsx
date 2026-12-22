@@ -4,6 +4,7 @@ import { ListRow } from "@aibytes/design-system/components/content/ListRow.jsx";
 import { RowList } from "@aibytes/design-system/components/content/Feed.jsx";
 import { AppHeader } from "@aibytes/design-system/components/navigation/AppHeader.jsx";
 import { backLink } from "./gistSite.js";
+import { gistPath } from "./route.js";
 import { GITHUB_URL, SUBSCRIBE_HREF } from "./footer.js";
 import { GistActions } from "./GistActions.jsx";
 
@@ -26,6 +27,9 @@ import { GistActions } from "./GistActions.jsx";
 // `reactions` is the client's useReactions result; it is left out on the server and
 // the first client render, so the reaction row appears after mount.
 //
+// A "More from" row whose item has a gist links to that gist's page in the same
+// tab; one without opens the source in a new tab (AIB-158v).
+//
 // `headerProps` is what AppHeader gets for the account; an empty object, as on
 // the server, shows neither Sign in nor an avatar, the same as while Firebase
 // restores the session.
@@ -46,7 +50,7 @@ export function GistPage({ gist, more = [], theme = "light", shellTheme, onToggl
             <section className="gist-more" aria-labelledby="gist-more-h">
               <h2 id="gist-more-h">{`More from ${back?.label}`}</h2>
               <RowList>{more.map((item) => (
-                <ListRow key={item.id} item={item} front={item.front_page === true} saved={saved.has(item.id)} onToggleSave={() => onToggleSave(item.id)} starPos="visual" />))}
+                <ListRow key={item.id} item={item} gistHref={item.gist ? gistPath(item.gist) : undefined} front={item.front_page === true} saved={saved.has(item.id)} onToggleSave={() => onToggleSave(item.id)} starPos="visual" />))}
               </RowList>
             </section>)}
           {showSubscribe && (
