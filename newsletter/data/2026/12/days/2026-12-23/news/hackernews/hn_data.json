@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-23",
+  "window": {
+    "after": "2026-12-22",
+    "before": "2026-12-24"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 40,
+  "poolCount": 116,
+  "stories": [
+    {
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "type": "story",
+      "points": 1720,
+      "num_comments": 517,
+      "author": "hoodied",
+      "created_at": "2026-12-22T06:05:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51002442",
+      "front_page": false
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "type": "story",
+      "points": 1538,
+      "num_comments": 315,
+      "author": "notfried",
+      "created_at": "2026-12-22T15:58:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "type": "ask_hn",
+      "points": 1344,
+      "num_comments": 539,
+      "author": "fnoef",
+      "created_at": "2026-12-22T07:21:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "type": "ask_hn",
+      "points": 1293,
+      "num_comments": 574,
+      "author": "pif",
+      "created_at": "2026-12-22T09:36:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "front_page": false
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "type": "ask_hn",
+      "points": 1289,
+      "num_comments": 356,
+      "author": "Can_K",
+      "created_at": "2026-12-22T07:34:38Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51002983",
+      "front_page": false
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "type": "story",
+      "points": 1209,
+      "num_comments": 644,
+      "author": "0xbadcafebee",
+      "created_at": "2026-12-22T02:18:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51000839",
+      "front_page": false
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "type": "ask_hn",
+      "points": 1069,
+      "num_comments": 419,
+      "author": "cik",
+      "created_at": "2026-12-23T08:07:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51019938",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "type": "ask_hn",
+      "points": 847,
+      "num_comments": 136,
+      "author": "epsteingpt",
+      "created_at": "2026-12-22T02:25:42Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51000903",
+      "front_page": false
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "type": "story",
+      "points": 709,
+      "num_comments": 114,
+      "author": "acossta",
+      "created_at": "2026-12-22T00:09:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50999634",
+      "front_page": false
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "type": "ask_hn",
+      "points": 697,
+      "num_comments": 81,
+      "author": "brushfoot",
+      "created_at": "2026-12-23T00:28:03Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51016411",
+      "front_page": true
+    }
+  ]
+}

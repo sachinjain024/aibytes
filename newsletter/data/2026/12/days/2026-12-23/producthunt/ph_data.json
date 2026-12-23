@@ -1,0 +1,659 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-23",
+  "window": {
+    "postedAfter": "2026-12-22T00:00:00Z",
+    "postedBefore": "2026-12-24T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 70,
+  "posts": [
+    {
+      "id": "1351325",
+      "name": "Shop Honestly",
+      "tagline": "Honest reviews from social media, right where you shop",
+      "description": "Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click.",
+      "slug": "shop-honestly",
+      "votesCount": 314,
+      "commentsCount": 94,
+      "reviewsRating": 5.0,
+      "reviewsCount": 2,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:00:01Z",
+      "createdAt": "2026-12-22T08:00:01Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/0ba35110-d01e-44e8-989b-94dc65fa49f1.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/g3Jk5Gzxxxk"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/82f7c894-b93c-4b0d-8a87-d947b53d8dcf.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9db1cddd-b6d2-41b2-8c9e-ed6dfcb29805.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/38f7146b-18e2-4e44-9001-b5d48bd5a766.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d35890c3-4720-4198-873f-3ee7b07ed686.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4d5078d2-78e6-4e5d-97ad-a41b27a58f33.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/D2SAZPHU7GOBYJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Chrome",
+          "url": "https://www.producthunt.com/r/HJOVDRH3ITOTFW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Chrome Extensions",
+            "slug": "chrome-extensions"
+          },
+          {
+            "name": "E-Commerce",
+            "slug": "e-commerce"
+          },
+          {
+            "name": "Shopping",
+            "slug": "shopping"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Scott Davidson Jr.",
+          "username": "scott_davidson_jr",
+          "headline": "Creating the truth layer of e-commerce.",
+          "url": "https://www.producthunt.com/@scott_davidson_jr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Kalvin Kazemi",
+          "username": "kalvinio",
+          "headline": "Happy Building Everyone!",
+          "url": "https://www.producthunt.com/@kalvinio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Paolo Shamoon",
+          "username": "paoloshamoon",
+          "headline": "CEO @ Honestly",
+          "url": "https://www.producthunt.com/@paoloshamoon?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Aleksandar Blazhev",
+        "username": "byalexai",
+        "headline": " Hunter & GTM Specialist & Launch Expert",
+        "url": "https://www.producthunt.com/@byalexai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1375417",
+      "name": "Claude Opus 5.6",
+      "tagline": "Anthropic's new model for coding, design and 3D builds",
+      "description": "Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5.",
+      "slug": "claude-opus-5-6",
+      "votesCount": 282,
+      "commentsCount": 12,
+      "reviewsRating": 4.97,
+      "reviewsCount": 1184,
+      "dailyRank": 2,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:01:00Z",
+      "createdAt": "2026-12-22T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/cf509aea-3c1a-4451-883b-61c12b74e732/097899768a35390f5eabf56beae36ce5715c109da4ce09cb83d1b4d4aa616e3d.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/f3bba059-205a-4397-922c-c7d3902d4627/896f2ec8ea50ca83506ceb3179c834fdc3ea0b8c58bf16cbe4bb28a9a9a54576.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/7b524dfd-f2d1-4acd-8fb0-f5f8e14c581d/0ded5df0bc383e259bc0f0b5783c68e2c4f62a72f3e4fde111ee544a7f4763a8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/22ba3095-d6f3-40e3-b64e-69c1f19fb074/849b7aa603fb8d5a6f2df2355248255faecccc4bfa0501c686cf46e3cbc3f394.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/7d3862ce-e216-4caa-ad41-a5f47016bee9/2ab1abd53084fcd03bd7d298abd44cd8bec173cbac87f078bd0852e5d61c693b.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/a1d0f916-c316-41e7-ad5f-c5fd425bd0f6/ee385b41d20c3e3937494812bf373f8c2d3818017e350737020b779cf652ad36.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e181ebeb-c823-4b8a-a65d-072158662318/7db19745c7113175e54753341d72e74a6e6af91a6b96cacf6fd832fddb3a8048.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/c49e139f-42c1-4681-8397-68b92145717a/24eb7b7ad7c956133ade3e542c72df013bcdb63b32496d46a27a8c38280f7647.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1afb1a41-e4a5-48f2-a532-5fc0489f44c4/4bb92d49613f74427111bc9e43c7228d6134efdea258ea36e12ba60b24654f69.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/bfa55e4d-de2b-42ca-99b1-b4240c738746/8e4f548459abf7b651ee486a151d2cf035704764b22c5c16e4f712e81e3d2a4a.jpeg?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/MRWXENHKE4UV7J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/DEMZLQUENFCALS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Design Tools",
+            "slug": "design-tools"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Simon Frid",
+          "username": "fridiculous",
+          "headline": null,
+          "url": "https://www.producthunt.com/@fridiculous?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "KP",
+        "username": "thisiskp_",
+        "headline": "GTM Specialist & Top Hunter \ud83c\udfc6",
+        "url": "https://www.producthunt.com/@thisiskp_?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1363015",
+      "name": "Recupra",
+      "tagline": "Win back the revenue your clinic loses to empty slots",
+      "description": "Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit.",
+      "slug": "recupra-3",
+      "votesCount": 240,
+      "commentsCount": 42,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/recupra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/MRQQHJ7IXDMF2S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:01:00Z",
+      "createdAt": "2026-12-22T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/9d259814-dba2-46b0-bad9-70ea303066b1.gif?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0b20d41d-7308-418e-bee0-3a98a332cbf3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/779f2d01-bd38-41fb-9546-05f14223b3e6.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9d1e5257-53b3-4eb9-8d13-b52bb42aef11.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/17036827-3afe-4385-b388-f1482aa02a9b.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/fd067c4f-ea10-4cb7-be15-8bd137d6857f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/388b1140-9be4-485b-ad31-f057dcf7831e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a2ccc014-6247-4cab-a269-15c93f49dd19.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/da85d5ca-fbb4-4227-ba58-cea172a7f644.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/eSMndJVlW-Q"
+        },
+        {
+          "type": "interactive_demo",
+          "url": "https://ph-files.imgix.net/ef0bafd4-9708-4fa6-ab2a-629f1fb6cdb9.png?auto=format",
+          "videoUrl": "https://app.arcade.software/share/TB0GZOqAHzP10OKtMKUE"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/MRQQHJ7IXDMF2S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "SaaS",
+            "slug": "saas"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Health",
+            "slug": "health"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Ian Spektor",
+          "username": "ianspektor",
+          "headline": "CTO @ Recupra & Puppeteer AI",
+          "url": "https://www.producthunt.com/@ianspektor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "ianspektor"
+        }
+      ],
+      "user": {
+        "name": "Jonno Riekwel",
+        "username": "jonnotie",
+        "headline": "Founder, PH Hunter, UI/UX Designer & Dev",
+        "url": "https://www.producthunt.com/@jonnotie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1108974",
+      "name": "Tinct AI",
+      "tagline": "Same ads, more conversions. Tinct builds the pages.",
+      "description": "Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more.",
+      "slug": "tinct-ai",
+      "votesCount": 214,
+      "commentsCount": 35,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 4,
+      "weeklyRank": 6,
+      "url": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/CMSJAHIXIJBDCO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-22T08:01:00Z",
+      "createdAt": "2026-12-22T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/b350a326-41e6-4cb0-9d11-0040c199bc7d.gif?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/215a1823-97aa-462e-be6a-ccedd868497a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/6182a345-ad5e-4cb9-b796-138846e98598.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7a87473c-3bf7-4768-8949-b269d86ee1b3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9ab6ffaa-7962-4e5f-8f18-6997539fa082.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/17c0fa6a-d1a5-440f-b0bb-e1259ad36ce6.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/c7d29e94-0c3d-4216-bbc8-113863255f15.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/fab016a7-8128-4c89-a551-52f31f2b78c0.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/ZD89i5_DvSo"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/CMSJAHIXIJBDCO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/WI2AMQUB3534HJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/47Y52ZRNVB6PLG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Marketing",
+            "slug": "marketing"
+          },
+          {
+            "name": "SaaS",
+            "slug": "saas"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Jean Bonnenfant",
+          "username": "jean_bonnenfant_tinct",
+          "headline": "Co-Founder at Tinct",
+          "url": "https://www.producthunt.com/@jean_bonnenfant_tinct?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "fmerian",
+        "username": "fmerian",
+        "headline": "hunting devtools - kilo.ai, mastra.ai",
+        "url": "https://www.producthunt.com/@fmerian?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1376114",
+      "name": "Playyy",
+      "tagline": "Create editable designs, decks & sites on one AI canvas",
+      "description": "Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export.",
+      "slug": "playyy",
+      "votesCount": 200,
+      "commentsCount": 28,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 7,
+      "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-23T08:01:00Z",
+      "createdAt": "2026-12-23T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/bcc8f4a8-6f36-42ac-8e5f-24c17f1758f3/8f580bb023bfe690feb4737998b07c22e07ddaad9e14a116c5d148ad7a8775d8.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/91e5600e-6120-487b-ab8b-857bfbfc1c77.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/XSUEQ8-PT6I"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/9295a2c3-ada3-4875-b15a-37379c2d4a41.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/20f79903-b0a5-4343-9f04-b4039cda0bb2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/897e3daf-a26a-4606-9792-2ab56cef9ff4.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/94e47a0b-5957-4139-ace2-aeee1642a4ad.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/58e319d6-1b8a-49a6-a4ca-49ab2e0ba01c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/657f1e10-648d-40ce-83c0-7fe8cfc6ead1.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/WKDKEBE2YRT2YN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/RTGFKV2NXHDR4T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Design Tools",
+            "slug": "design-tools"
+          },
+          {
+            "name": "Marketing",
+            "slug": "marketing"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Kent",
+          "username": "kenttt",
+          "headline": "Builder at Playyy.ai \ud83d\udd8c\ufe0f",
+          "url": "https://www.producthunt.com/@kenttt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Zac Zuo",
+        "username": "zaczuo",
+        "headline": "Flowtica & AI Frontiers",
+        "url": "https://www.producthunt.com/@zaczuo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

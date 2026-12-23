@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-pi",
+  "kind": "repo",
+  "title": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "source_url": "https://github.com/earendil-works/pi",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Framework",
+    "Agents",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/earendil-works.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Pi is a deliberately small agent harness: a terminal coding agent plus the TypeScript libraries beneath it, built to be reshaped with extensions, skills, prompt templates and themes.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It runs interactively, in print or JSON mode for automation, over RPC, or embedded in an app through its SDK.",
+        "Sub-agents and plan mode are left out on purpose; users ask Pi to build them or install a package that adds them.",
+        "The monorepo splits into packages for multi-provider LLM access, the agent runtime, durable conversations, telemetry and the terminal UI.",
+        "There is no built-in permission system. Pi inherits the rights of the user who launched it, and the docs describe micro-VM, Docker and OpenShell isolation.",
+        "The install script pins all dependencies, while the npm package leaves transitive ones unpinned."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL https://pi.dev/install.sh | sh"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Windows is the busiest topic: a catch-all thread collects how people run Pi there and what breaks.",
+          "url": "https://github.com/earendil-works/pi/issues/7547"
+        },
+        {
+          "text": "Connection reliability with the openai-codex provider is a long-running problem, marked as in progress.",
+          "url": "https://github.com/earendil-works/pi/issues/4945"
+        },
+        {
+          "text": "Amazon Bedrock coverage has gaps, including OpenAI models that reject images inside tool results.",
+          "url": "https://github.com/earendil-works/pi/issues/8643"
+        },
+        {
+          "text": "Users want prompts to accept video and audio.",
+          "url": "https://github.com/earendil-works/pi/issues/3200"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-pi-2026-12-23",
+      "edition_date": "2026-12-23"
+    }
+  ],
+  "created_at": "2026-12-23T15:43:19Z",
+  "updated_at": "2026-12-23T15:43:19Z",
+  "stats": {
+    "stars": 128850,
+    "forks": 16749,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2025-08-09",
+    "contributors": 324,
+    "last_release": {
+      "tag": "v1.11.0",
+      "published_on": "2026-12-21"
+    },
+    "open_issues": 282,
+    "stars_gained": 534
+  },
+  "stats_as_of": "2026-12-23T15:42:26Z"
+}

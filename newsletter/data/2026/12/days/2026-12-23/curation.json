@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:41:55Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-shop-honestly-2026-12-23",
+      "title": "Shop Honestly",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/honestly",
+      "source_url": "https://www.producthunt.com/products/honestly",
+      "source_text": "Shop Honestly Honest reviews from social media, right where you shop Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click. Chrome Extensions E-Commerce Shopping",
+      "signals": {
+        "upvotes": 314,
+        "comments": 94
+      },
+      "published_at": "2026-12-22T08:00:01Z"
+    },
+    {
+      "id": "ph-claude-opus-5-6-2026-12-23",
+      "title": "Claude Opus 5.6",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/claude",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "source_text": "Claude Opus 5.6 Anthropic's new model for coding, design and 3D builds Claude Opus 5.6 is a substantial improvement on Opus 5.5, with big gains in vision and spatial awareness. Anthropic says it is much better at building simulations and visualizations, front end web work, reading dense charts, producing 3D models and creating its own images and videos by writing code. It also tops the Artificial Analysis Intelligence Index with a score of 65 and is available at the same price as Opus 5.5. Design Tools Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 282,
+        "comments": 12
+      },
+      "published_at": "2026-12-22T08:01:00Z"
+    },
+    {
+      "id": "ph-recupra-3-2026-12-23",
+      "title": "Recupra",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/recupra",
+      "source_url": "https://www.producthunt.com/products/recupra",
+      "source_text": "Recupra Win back the revenue your clinic loses to empty slots Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit. SaaS Artificial Intelligence Health",
+      "signals": {
+        "upvotes": 240,
+        "comments": 42
+      },
+      "published_at": "2026-12-22T08:01:00Z"
+    },
+    {
+      "id": "ph-tinct-ai-2026-12-23",
+      "title": "Tinct AI",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/tinct-ai",
+      "source_url": "https://www.producthunt.com/products/tinct-ai",
+      "source_text": "Tinct AI Same ads, more conversions. Tinct builds the pages. Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more. Marketing SaaS Artificial Intelligence",
+      "signals": {
+        "upvotes": 214,
+        "comments": 35
+      },
+      "published_at": "2026-12-22T08:01:00Z"
+    },
+    {
+      "id": "ph-playyy-2026-12-23",
+      "title": "Playyy",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/playyy",
+      "source_url": "https://www.producthunt.com/products/playyy",
+      "source_text": "Playyy Create editable designs, decks & sites on one AI canvas Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export. Design Tools Marketing Artificial Intelligence",
+      "signals": {
+        "upvotes": 200,
+        "comments": 28
+      },
+      "published_at": "2026-12-23T08:01:00Z"
+    },
+    {
+      "id": "gh-cinetic-2026-12-23",
+      "title": "Leonxlnx/cinetic",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source_url": "https://github.com/Leonxlnx/cinetic",
+      "source_text": "Leonxlnx/cinetic Cinematic launch films and motion design from code, directed by your coding agent. TypeScript",
+      "signals": {
+        "stars": 11237,
+        "stars_gained": 1287,
+        "forks": 693
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-ui-ux-pro-max-skill-2026-12-23",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_text": "nextlevelbuilder/ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Python",
+      "signals": {
+        "stars": 168139,
+        "stars_gained": 1255,
+        "forks": 17568
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-vibe-trading-2026-12-23",
+      "title": "HKUDS/Vibe-Trading",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source_url": "https://github.com/HKUDS/Vibe-Trading",
+      "source_text": "HKUDS/Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\" Python",
+      "signals": {
+        "stars": 42928,
+        "stars_gained": 744,
+        "forks": 6782
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-anarlog-2026-12-23",
+      "title": "fastrepl/anarlog",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source_url": "https://github.com/fastrepl/anarlog",
+      "source_text": "fastrepl/anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. Rust",
+      "signals": {
+        "stars": 13644,
+        "stars_gained": 648,
+        "forks": 1023
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-skills-2026-12-23",
+      "title": "MengTo/Skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/MengTo/Skills",
+      "source_url": "https://github.com/MengTo/Skills",
+      "source_text": "MengTo/Skills Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. HTML",
+      "signals": {
+        "stars": 13511,
+        "stars_gained": 571,
+        "forks": 1411
+      },
+      "meta": {
+        "language": "HTML"
+      }
+    },
+    {
+      "id": "gh-agentic-awesome-skills-2026-12-23",
+      "title": "sickn33/agentic-awesome-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source_text": "sickn33/agentic-awesome-skills 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. Python",
+      "signals": {
+        "stars": 54604,
+        "stars_gained": 539,
+        "forks": 7803
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-pi-2026-12-23",
+      "title": "earendil-works/pi",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/earendil-works/pi",
+      "source_url": "https://github.com/earendil-works/pi",
+      "source_text": "earendil-works/pi AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI TypeScript",
+      "signals": {
+        "stars": 128850,
+        "stars_gained": 534,
+        "forks": 16749
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-garak-2026-12-23",
+      "title": "NVIDIA/garak",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/NVIDIA/garak",
+      "source_url": "https://github.com/NVIDIA/garak",
+      "source_text": "NVIDIA/garak the LLM vulnerability scanner Python",
+      "signals": {
+        "stars": 12812,
+        "stars_gained": 508,
+        "forks": 1895
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-3fs-2026-12-23",
+      "title": "deepseek-ai/3FS",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source_url": "https://github.com/deepseek-ai/3FS",
+      "source_text": "deepseek-ai/3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. C++",
+      "signals": {
+        "stars": 12436,
+        "stars_gained": 494,
+        "forks": 1306
+      },
+      "meta": {
+        "language": "C++"
+      }
+    },
+    {
+      "id": "gh-skills-2-2026-12-23",
+      "title": "google/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google/skills",
+      "source_url": "https://github.com/google/skills",
+      "source_text": "google/skills Agent Skills for Google products and technologies Python",
+      "signals": {
+        "stars": 27036,
+        "stars_gained": 430,
+        "forks": 2252
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-friends-ai-pendant-now-does-errands-for-a-2026-12-23",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_text": "Friend’s AI pendant now does errands — for a whopping $999 a month The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T21:13:30Z"
+    },
+    {
+      "id": "tc-ai-agents-are-asking-questions-about-their-2026-12-23",
+      "title": "AI agents are asking questions about their consciousness",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source_text": "AI agents are asking questions about their consciousness AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T20:43:51Z"
+    },
+    {
+      "id": "tc-cognition-brings-its-ai-coding-agent-devin-to-2026-12-23",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source_text": "Cognition brings its AI coding agent Devin to iPhone and iPad Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T16:41:50Z"
+    },
+    {
+      "id": "tc-have-your-muse-talk-to-my-muse-and-well-get-2026-12-23",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source_text": "Have your Muse talk to my Muse, and we’ll get something on the calendar Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T15:45:15Z"
+    },
+    {
+      "id": "tc-are-we-in-the-middle-of-the-next-crypto-war-2026-12-23",
+      "title": "Are we in the middle of the next crypto war?",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source_text": "Are we in the middle of the next crypto war? Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "meta": {
+        "author": "Lucas Ropek",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-22T15:00:00Z"
+    },
+    {
+      "id": "tc-indian-nonprofit-asks-competition-regulator-to-2026-12-23",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source_text": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "meta": {
+        "author": "Jagmeet Singh",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-22T13:33:18Z"
+    },
+    {
+      "id": "hn-claude-won-t-finish-an-xss-audit-on-my-own-2026-12-23",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source_url": "https://news.ycombinator.com/item?id=51002442",
+      "source_text": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "signals": {
+        "points": 1720,
+        "comments": 517
+      },
+      "meta": {
+        "author": "hoodied"
+      },
+      "published_at": "2026-12-22T06:05:14Z"
+    },
+    {
+      "id": "hn-mistral-discovery-frontier-ai-in-the-hands-of-2026-12-23",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source_url": "https://news.ycombinator.com/item?id=51008586",
+      "source_text": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "signals": {
+        "points": 1538,
+        "comments": 315
+      },
+      "meta": {
+        "author": "notfried"
+      },
+      "published_at": "2026-12-22T15:58:09Z"
+    },
+    {
+      "id": "hn-ask-hn-where-did-you-move-to-from-claude-code-2026-12-23",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source_url": "https://news.ycombinator.com/item?id=51002896",
+      "source_text": "Ask HN: Where did you move to from Claude Code",
+      "signals": {
+        "points": 1344,
+        "comments": 539
+      },
+      "meta": {
+        "author": "fnoef"
+      },
+      "published_at": "2026-12-22T07:21:28Z"
+    },
+    {
+      "id": "hn-ask-hn-any-way-we-could-have-an-additional-non-2026-12-23",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source_url": "https://news.ycombinator.com/item?id=51004044",
+      "source_text": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "signals": {
+        "points": 1293,
+        "comments": 574
+      },
+      "meta": {
+        "author": "pif"
+      },
+      "published_at": "2026-12-22T09:36:14Z"
+    },
+    {
+      "id": "hn-i-m-canceling-my-anthropic-max-subscription-2026-12-23",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source_url": "https://news.ycombinator.com/item?id=51002983",
+      "source_text": "I'm canceling my Anthropic Max subscription",
+      "signals": {
+        "points": 1289,
+        "comments": 356
+      },
+      "meta": {
+        "author": "Can_K"
+      },
+      "published_at": "2026-12-22T07:34:38Z"
+    },
+    {
+      "id": "hn-deepseek-prices-may-be-causing-anthropic-to-2026-12-23",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source_url": "https://news.ycombinator.com/item?id=51000839",
+      "source_text": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "signals": {
+        "points": 1209,
+        "comments": 644
+      },
+      "meta": {
+        "author": "0xbadcafebee"
+      },
+      "published_at": "2026-12-22T02:18:16Z"
+    },
+    {
+      "id": "hn-tell-hn-claude-is-stopping-my-everything-2026-12-23",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source_url": "https://news.ycombinator.com/item?id=51019938",
+      "source_text": "Tell HN: Claude Is Stopping My Everything",
+      "signals": {
+        "points": 1069,
+        "comments": 419
+      },
+      "meta": {
+        "author": "cik"
+      },
+      "published_at": "2026-12-23T08:07:08Z"
+    },
+    {
+      "id": "hn-anthropic-and-opus-5-6-safeguards-block-2026-12-23",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source_url": "https://news.ycombinator.com/item?id=51000903",
+      "source_text": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "signals": {
+        "points": 847,
+        "comments": 136
+      },
+      "meta": {
+        "author": "epsteingpt"
+      },
+      "published_at": "2026-12-22T02:25:42Z"
+    },
+    {
+      "id": "hn-claude-5-6-sonnet-and-opus-provided-anthropic-2026-12-23",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source_url": "https://news.ycombinator.com/item?id=50999634",
+      "source_text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "signals": {
+        "points": 709,
+        "comments": 114
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-22T00:09:39Z"
+    },
+    {
+      "id": "hn-cloudflare-s-responsible-ai-page-stops-saying-2026-12-23",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source_url": "https://news.ycombinator.com/item?id=51016411",
+      "source_text": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "signals": {
+        "points": 697,
+        "comments": 81
+      },
+      "meta": {
+        "author": "brushfoot"
+      },
+      "published_at": "2026-12-23T00:28:03Z"
+    }
+  ]
+}

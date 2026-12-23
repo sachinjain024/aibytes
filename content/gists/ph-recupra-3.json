@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-recupra-3",
+  "kind": "launch",
+  "title": "Recupra",
+  "url": "https://www.producthunt.com/products/recupra",
+  "source_url": "https://www.producthunt.com/products/recupra",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Voice / Speech",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/9d259814-dba2-46b0-bad9-70ea303066b1.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Recupra is a voice and text agent for clinics that contacts patients after cancellations, no-shows or lapsed follow-ups and writes the new appointment into the clinic's EHR.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "After connecting to the EHR, it estimates the monthly value of a clinic's cancellations, no-shows and overdue patients.",
+        "It chooses whom to contact using rules the clinic sets, then calls or texts them and books the visit.",
+        "The team says Swing Care's median gap between a cancellation and a new booking is 11 minutes, and Clarity Pediatrics fills over 100 appointments a month.",
+        "It also handles inbound calls: the launch comment cites more than 1,000 front desk calls a month at Mangrove Health.",
+        "A Recupra engineer says tests check what the agent does, such as booking without a clear yes, because its wording varies from call to call."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Clinics whose front desk has no time to chase open slots and overdue patients. Patients who would rather not take an AI call can get a text instead."
+    },
+    {
+      "key": "pricing",
+      "text": "Clinics are charged per booked visit, so an unfilled slot costs nothing. The launch comment offers $100 in credit with a promo code and no card."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Recupra on Product Hunt",
+      "url": "https://www.producthunt.com/products/recupra"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-recupra-3-2026-12-23",
+      "edition_date": "2026-12-23"
+    }
+  ],
+  "created_at": "2026-12-23T15:43:19Z",
+  "updated_at": "2026-12-23T15:43:19Z",
+  "stats": {
+    "upvotes": 240,
+    "comments": 42
+  },
+  "stats_as_of": "2026-12-23T15:42:26Z"
+}
