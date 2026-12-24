@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-tracking-hn-sentiment-on-ai-labs-and",
+  "kind": "hn",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "source_url": "https://news.ycombinator.com/item?id=51026332",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "LLM",
+    "Show HN"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "The dashboard classifies Hacker News comments to score how people talk about AI labs and, separately, about the models those labs release.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The author used Kadoa, their own startup, to extract and aggregate the comments, with Jev doing the classification.",
+        "Jev matched Claude's labels on 86% of 125 lab comments and 81% of 210 model comments.",
+        "Lab scores cover company conduct, pricing and leadership; model scores cover the model itself, so the two are not comparable.",
+        "Lab scores sample up to 1,500 comments a month per lab; model scores use the first 45 days after release.",
+        "Restricting the count to accounts older than a year moves a lab's weekly score by less than 3 points."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters read the lab lines differently: one is surprised OpenAI scores below Anthropic, and a reply says they have misread the graph.",
+          "url": "https://news.ycombinator.com/item?id=51027356"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter would rather see more threads on open models than further rounds of complaints about Anthropic and OpenAI.",
+          "url": "https://news.ycombinator.com/item?id=51028042"
+        },
+        {
+          "stance": "theme",
+          "text": "Several ask for finer controls, including filtering the model table by period and excluding new accounts.",
+          "url": "https://news.ycombinator.com/item?id=51027027"
+        },
+        {
+          "stance": "theme",
+          "text": "A question about missing Meta models led the author to update the data, saying they had not kept up with new releases.",
+          "url": "https://news.ycombinator.com/item?id=51027076"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Hacker News sentiment towards AI labs",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://news.ycombinator.com/item?id=51026332"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-tracking-hn-sentiment-on-ai-labs-and-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 470,
+    "comments": 221,
+    "submitted_by": "hubraumhugo",
+    "posted_at": "2026-12-23T17:46:50Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z",
+  "front_page": true
+}

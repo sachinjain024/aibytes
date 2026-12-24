@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-popular-to-do-app-things-now-works-with-chatgpt",
+  "kind": "news",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+  },
+  "depth": "full",
+  "lede": "Cultured Code has added MCP support to Things in public beta, with one server that runs on the Mac and another in the cloud, each with different access to user data.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Connected assistants can create to-dos and lists, arrange projects with headings and notes, and follow items through to completion.",
+        "The local server runs on the Mac and gives the AI app full access to the user's Things data.",
+        "The cloud server works with mobile AI apps and background agents such as ChatGPT's Dot, but it cannot read existing Things data.",
+        "Both servers need Things 3.26 and a separate setup; the cloud one then appears in the chosen AI app on every device.",
+        "Things already supported Siri AI, and Todoist, Notion, Asana and ClickUp also offer MCP."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "The split is a useful pattern for anyone building an MCP server: full access stays on the user's own machine, while the version reachable from the cloud can add and edit items but not read what is stored."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-popular-to-do-app-things-now-works-with-chatgpt-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z"
+}

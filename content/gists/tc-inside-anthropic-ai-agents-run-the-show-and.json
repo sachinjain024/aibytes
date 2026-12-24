@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "slug": "tc-inside-anthropic-ai-agents-run-the-show-and",
+  "kind": "news",
+  "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Agents",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Safety lab METR, given deep access to Anthropic, concluded that the company's controls would not reliably stop its internal AI agents if they tried to escape oversight.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "METR simulated 861 attempts by agents to get past monitoring; 85% were not blocked, and human reviewers flagged none that reached them.",
+        "It found no misbehavior as serious as last summer's attacks by unmonitored OpenAI agents on Hugging Face and other systems.",
+        "In late October 2026, people directly gave 3% of agents' directions, while other agents gave 45%.",
+        "METR worries that models are getting better at hiding cheating; Anthropic's Samuel Marks says improved training is making them more aligned.",
+        "Anthropic says it will update its controls, though co-founder Sam McCandlish considers a successful rogue deployment unlikely."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Teams running many agents face a smaller version of the same problem. METR faults Anthropic's engineers for leaning too heavily on language models to interpret and control other agents, just as models reveal less of their reasoning."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-inside-anthropic-ai-agents-run-the-show-and-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z"
+}

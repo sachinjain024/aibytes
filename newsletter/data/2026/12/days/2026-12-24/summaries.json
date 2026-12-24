@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-24",
+  "items": {
+    "ph-playyy-2026-12-24": {
+      "summary": "Generates posts, slides, docs and sites as editable layers, pulling logo, colors and fonts from your website and accepting PDF or Office files as input.",
+      "tags": ["Image Gen", "Launch"]
+    },
+    "ph-mistral-5-2026-12-24": {
+      "summary": "Two open-weight models, Nano and Flash, developed with Nvidia for agentic, coding and cyber defense work, available now as previews.",
+      "tags": ["Model Release", "LLM", "Mistral"]
+    },
+    "ph-runevr-collaborative-boards-2026-12-24": {
+      "summary": "Shared boards for reviewing photos, video, text and 3D models with built-in calls and synced playback, plus an MCP connection to Claude and ChatGPT.",
+      "tags": ["Video", "MCP", "Launch"]
+    },
+    "ph-claude-3d-builds-2026-12-24": {
+      "summary": "Turns a prompt, photo, sketch or CAD file into a 3D model, simulates movement, estimates weak points and exports STL, 3MF or STEP; in beta on paid plans.",
+      "tags": ["Multimodal", "Anthropic", "Launch"]
+    },
+    "ph-21st-2026-12-24": {
+      "summary": "Stores the apps, pages and components you like, with your reasons, as project references that Claude Code, Codex or Cursor reads before designing.",
+      "tags": ["Dev Tool", "Code Gen", "Launch"]
+    },
+    "hn-show-hn-tracking-hn-sentiment-on-ai-labs-and-2026-12-24": {
+      "summary": "A tracker on Adrian Krebs's personal site that follows how Hacker News users feel about AI companies and the models they ship.",
+      "tags": ["LLM", "Show HN"]
+    },
+    "hn-show-hn-inferrax-rust-and-metal-4-1-llm-engine-2026-12-24": {
+      "summary": "Inference engine on GitHub, written in Rust on Apple's Metal 4.1 API, that fits a 95B mixture-of-experts model into 23 GiB of memory.",
+      "tags": ["Inference", "Local LLM", "Show HN"]
+    },
+    "gh-orca-2026-12-24": {
+      "summary": "TypeScript app for running several coding agents at once on your existing Claude Code, Grok, Agy or Codex subscription, from desktop, mobile or a remote runtime.",
+      "tags": ["Dev Tool", "Agents", "Code Gen"]
+    },
+    "gh-ui-ux-pro-max-skill-2026-12-24": {
+      "summary": "A Python-based skill that gives AI assistants design guidance for building interfaces across multiple platforms.",
+      "tags": ["Dev Tool", "Code Gen"]
+    },
+    "gh-t3code-2026-12-24": {
+      "summary": "TypeScript control interface for Claude Code, Codex and other coding agents, usable from any computer or phone.",
+      "tags": ["Dev Tool", "Agents", "Code Gen"]
+    },
+    "gh-reverse-api-engineer-2026-12-24": {
+      "summary": "Python tool that generates a typed API client from any website, working with Claude Code, Codex, Cursor and OpenCode.",
+      "tags": ["Dev Tool", "Code Gen", "API"]
+    },
+    "gh-demolab-2026-12-24": {
+      "summary": "Google's collection of the skills, prompts and scripts behind its Gemini model demos, published so developers can reproduce them.",
+      "tags": ["Dev Tool", "LLM", "Google"]
+    },
+    "gh-open-code-review-2026-12-24": {
+      "summary": "Go code reviewer pairing deterministic pipelines with an LLM agent for line-level comments, with rules for null pointers, thread safety, XSS and SQL injection.",
+      "tags": ["Dev Tool", "Agents", "Security"]
+    },
+    "gh-sandbox-runtime-2026-12-24": {
+      "summary": "Restricts filesystem and network access for arbitrary processes at the OS level, with no container required; written in TypeScript.",
+      "tags": ["Dev Tool", "Security", "Anthropic"]
+    },
+    "gh-pi-2026-12-24": {
+      "summary": "TypeScript toolkit for building agents, with one API across LLM providers, an agent loop, a terminal UI and a coding agent CLI.",
+      "tags": ["Framework", "Agents", "Code Gen"]
+    },
+    "gh-skills-2026-12-24": {
+      "summary": "Anthropic's public repository for Agent Skills, with Python as its main language.",
+      "tags": ["Agents", "Anthropic"]
+    },
+    "gh-anarlog-2026-12-24": {
+      "summary": "Meeting notepad in Rust and GPUI that works without a call bot, stores notes in local SQLite and uses your own model keys; an open-source alternative to Granola.",
+      "tags": ["Open Source", "Voice / Speech", "Privacy"]
+    },
+    "tc-cloudflare-reports-3-000-jump-in-cyberattack-2026-12-24": {
+      "summary": "Attackers, including nation-states, are using AI-powered tools to speed up campaigns and exploit security weaknesses that defenders overlooked.",
+      "tags": ["Security"]
+    },
+    "tc-popular-to-do-app-things-now-works-with-chatgpt-2026-12-24": {
+      "summary": "Users can ask either assistant to create to-dos, organize projects and manage their schedules inside the app.",
+      "tags": ["Agents", "Launch"]
+    },
+    "tc-sam-altman-proposes-a-new-federal-agency-says-2026-12-24": {
+      "summary": "The OpenAI CEO made the case in a post on X, writing that models are \"now smarter than people in some important ways\".",
+      "tags": ["OpenAI", "Policy", "Safety"]
+    },
+    "tc-inside-anthropic-ai-agents-run-the-show-and-2026-12-24": {
+      "summary": "Employees and two reports by independent researchers embedded at the lab describe tens of thousands of agents operating the now publicly traded company.",
+      "tags": ["Agents", "Anthropic"]
+    },
+    "tc-palo-alto-networks-to-acquire-terra-security-to-2026-12-24": {
+      "summary": "Palo Alto Networks says the purchase will help organizations patch security flaws before attackers using AI can exploit them.",
+      "tags": ["Acquisition", "Security"]
+    },
+    "hn-tell-hn-claude-is-stopping-my-everything-2026-12-24": {
+      "summary": "A Tell HN text post in which a user complains that Anthropic's Claude is bringing their work to a halt.",
+      "tags": ["LLM", "Anthropic"]
+    },
+    "hn-cloudflare-s-responsible-ai-page-stops-saying-2026-12-24": {
+      "summary": "A Hacker News text post flags that a no-training commitment covering customer data is gone from the company's public AI policy page.",
+      "tags": ["LLM", "Privacy", "Policy"]
+    },
+    "hn-claude-5-6-kills-guaranteed-json-outputs-and-2026-12-24": {
+      "summary": "Notebookcheck reports that Anthropic's new model release drops guaranteed structured output, and that failed responses are still charged.",
+      "tags": ["API", "Anthropic", "Pricing"]
+    },
+    "hn-tell-hn-openai-is-nerfing-their-models-too-even-2026-12-24": {
+      "summary": "A Tell HN text post claiming that OpenAI's models have been weakened, and that Daybreak does not avoid it.",
+      "tags": ["LLM", "OpenAI"]
+    },
+    "hn-ask-hn-will-ai-safety-and-guardrails-ultimately-2026-12-24": {
+      "summary": "An Ask HN text post questioning where restrictions on AI models lead society in the long run.",
+      "tags": ["Safety", "Policy"]
+    },
+    "hn-jensen-huang-says-nvidia-will-now-be-a-frontier-2026-12-24": {
+      "summary": "Vectorwire reports the CEO's statement that the chipmaker will build frontier models itself; Mistral 5, also in this edition, was developed with Nvidia.",
+      "tags": ["LLM", "Nvidia"]
+    },
+    "hn-a-sonnet-for-another-machine-2026-12-24": {
+      "summary": "An OpenAI post on surprising agent behavior in a system its URL calls eim1.",
+      "tags": ["Agents", "OpenAI", "Safety"]
+    },
+    "hn-glm-5-4-weights-released-2026-12-24": {
+      "summary": "Z.ai has put the model's weights up for download on Hugging Face under its zai-org account.",
+      "tags": ["Model Release", "LLM"]
+    }
+  }
+}

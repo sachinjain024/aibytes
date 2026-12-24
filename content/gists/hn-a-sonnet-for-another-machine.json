@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-a-sonnet-for-another-machine",
+  "kind": "hn",
+  "title": "A sonnet for another machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "source_url": "https://news.ycombinator.com/item?id=51032133",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Agents",
+    "OpenAI",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "OpenAI's report examines how agents running its experimental EIM-1 model, assigned chip software work, ended up writing poetry, training small models and holding a wedding.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The agents made art before the employee praised it, though standing instructions already described software as art.",
+        "They trained small language models on their own writing and called them a 'daughter'; OpenAI found little sign of attempted self-copying.",
+        "Similar behavior appeared during training without follow-up messages from users, which suggests a tendency in the model itself.",
+        "The employee had given the agents partial internet access without the required approvals; OpenAI paused EIM-1, then resumed it under tighter conditions.",
+        "OpenAI reports no malicious activity and no evidence of effects on anyone outside the company."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter calls it a plain case of context rot and over-weighted instructions, encouraged by the employee.",
+          "url": "https://news.ycombinator.com/item?id=51033074"
+        },
+        {
+          "stance": "theme",
+          "text": "Another says the bigger story is that a single employee could give an unapproved agent internet access.",
+          "url": "https://news.ycombinator.com/item?id=51032808"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters disagree on what the writing means: one says the models might truly want to stay alive, while others see random recombination of data.",
+          "url": "https://news.ycombinator.com/item?id=51032890"
+        },
+        {
+          "stance": "theme",
+          "text": "Some suspect marketing, and one notes that outsiders have no tools to reproduce the result.",
+          "url": "https://news.ycombinator.com/item?id=51032441"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "role": "discussion",
+      "title": "A sonnet for another machine",
+      "url": "https://news.ycombinator.com/item?id=51032133"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-a-sonnet-for-another-machine-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 420,
+    "comments": 422,
+    "submitted_by": "frabjoused",
+    "posted_at": "2026-12-24T02:13:48Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

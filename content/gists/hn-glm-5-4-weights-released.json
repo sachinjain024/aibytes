@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-glm-5-4-weights-released",
+  "kind": "hn",
+  "title": "GLM-5.4 Weights Released",
+  "url": "https://huggingface.co/zai-org/GLM-5.4",
+  "source_url": "https://news.ycombinator.com/item?id=51023701",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "GLM-5.4 is Z.ai's first flagship model built on a Loop Transformer architecture, and the company says it performs on par with models of 2 to 3 trillion parameters.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Z.ai frames the release as the start of 'Generalized Coding', using code as the basis for a wider range of tasks.",
+        "The model card lists SGLang, vLLM, TokenSpeed and Transformers as ways to serve it locally.",
+        "It is also available through the API on Z.ai's own platform.",
+        "The card points to a GLM-5.4 blog post and the earlier GLM-5 technical report for details."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters weigh whether local use is realistic: one cites a suggested setup costing about $550,000, while a reply says a top-end M5 Mac Studio can run it at Q4.",
+          "url": "https://news.ycombinator.com/item?id=51024064"
+        },
+        {
+          "stance": "theme",
+          "text": "One asks why weights arrive after the API release; a reply suspects the gap helps lock in subscribers.",
+          "url": "https://news.ycombinator.com/item?id=51024089"
+        },
+        {
+          "stance": "theme",
+          "text": "The looped design raises questions, including whether training checks correctness at the earlier passes.",
+          "url": "https://news.ycombinator.com/item?id=51024884"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Some are more interested in Mistral's recent models, which one calls small and intelligent enough for local use.",
+          "url": "https://news.ycombinator.com/item?id=51025017"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "zai-org/GLM-5.4 · Hugging Face",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "role": "discussion",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://news.ycombinator.com/item?id=51023701"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-glm-5-4-weights-released-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 342,
+    "comments": 69,
+    "submitted_by": "leumon",
+    "posted_at": "2026-12-23T14:42:01Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

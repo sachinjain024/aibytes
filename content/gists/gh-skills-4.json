@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "gh-skills-4",
+  "kind": "repo",
+  "title": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "source_url": "https://github.com/anthropics/skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Agents",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/anthropics.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Anthropic's example skills for Claude live here: self-contained folders of instructions and scripts that Claude loads when a task calls for them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Examples span creative work, technical jobs such as web app testing and MCP server generation, and enterprise communications.",
+        "The docx, pdf, pptx and xlsx folders hold the skills behind Claude's own document features.",
+        "A skill needs only a SKILL.md file with a name, a description and instructions; a template is included.",
+        "The skills work in Claude Code as plugins, in paid Claude.ai plans, and through the Claude API.",
+        "Anthropic labels them as demonstrations and advises testing before using them for critical work."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "/plugin marketplace add anthropics/skills"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The busiest issue is a security report that community skills under an anthropic/ namespace could be abused to gain users' trust.",
+          "url": "https://github.com/anthropics/skills/issues/492"
+        },
+        {
+          "text": "Users want to share skills across a whole organization in Claude.ai.",
+          "url": "https://github.com/anthropics/skills/issues/228"
+        },
+        {
+          "text": "A bug report says the run_eval.py script never triggers skills, giving a 0% trigger rate on every query.",
+          "url": "https://github.com/anthropics/skills/issues/556"
+        },
+        {
+          "text": "One user reports that all their skills vanished and now produce errors.",
+          "url": "https://github.com/anthropics/skills/issues/62"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-skills-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "stars": 211634,
+    "forks": 24685,
+    "language": "Python",
+    "created_on": "2025-09-22",
+    "contributors": 17,
+    "open_issues": 500,
+    "stars_gained": 417
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

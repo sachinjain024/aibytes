@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-jensen-huang-says-nvidia-will-now-be-a-frontier",
+  "kind": "hn",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source_url": "https://news.ycombinator.com/item?id=51036170",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Nvidia"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "In his first interview since being reinstated as CEO, Huang said Nvidia will build near-frontier open models for partners to specialize, and will rent out chips where end use is in question.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Huang claims Nvidia already leads in physical AI, robotics, driving and biology models, with language the exception.",
+        "In language, Nvidia supplies the Nemotron base and partners such as Perplexity, Mistral and Cognition post-train it.",
+        "He expects OpenAI, Anthropic, Gemini and Grok to stay ahead in general-purpose models, and wants Nemotron to remain close.",
+        "Where questions exist, Nvidia would keep ownership of its chips and monitor them for life, which he hopes builds a large recurring business.",
+        "Nvidia will also have a chief compliance officer whose organization reports to the board."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters differ on whether Nvidia is now competing with its own customers or, as with CUDA, giving them tools to build on.",
+          "url": "https://news.ycombinator.com/item?id=51036350"
+        },
+        {
+          "stance": "theme",
+          "text": "The rental plan draws much of the interest; one commenter sees a clever use of chip-tracking demands to justify a subscription model.",
+          "url": "https://news.ycombinator.com/item?id=51038656"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says Mistral 5 is not a frontier model and trails DeepSeek 4.1 Flash on a public leaderboard.",
+          "url": "https://news.ycombinator.com/item?id=51036315"
+        },
+        {
+          "stance": "theme",
+          "text": "A skeptic suggests the move creates artificial demand to keep GPU prices high as more supply arrives.",
+          "url": "https://news.ycombinator.com/item?id=51038300"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+      "role": "discussion",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://news.ycombinator.com/item?id=51036170"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-jensen-huang-says-nvidia-will-now-be-a-frontier-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 526,
+    "comments": 325,
+    "submitted_by": "theanonymousone",
+    "posted_at": "2026-12-24T11:33:09Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z",
+  "front_page": true
+}

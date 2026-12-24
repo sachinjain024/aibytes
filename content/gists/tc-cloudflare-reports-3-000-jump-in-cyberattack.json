@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "slug": "tc-cloudflare-reports-3-000-jump-in-cyberattack",
+  "kind": "news",
+  "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+  "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "Cloudflare says calls to its REACT incident response unit have risen 3,000% since December 1, and that AI-driven attackers often start with poorly guarded test and staging sites.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Cloudflare attributes faster campaigns to agentic offensive frameworks, autonomous tools used by groups that include nation-states.",
+        "Staging, development, test and QA sites are targeted more often because they tend to lack production-grade monitoring, patching and access controls.",
+        "An anonymized case in its blog post shows AI tools cycling through techniques and long credential lists until one works.",
+        "Its advice is to inventory every domain, subdomain and API endpoint, including shadow IT and legacy domains.",
+        "Cloudflare did not immediately respond to a request for more detailed data, and it does not disclose how many customers use REACT."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Preview and staging deployments can no longer count on being overlooked. Cloudflare says they need the same security as production, or an identity check in front of them."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-cloudflare-reports-3-000-jump-in-cyberattack-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z"
+}

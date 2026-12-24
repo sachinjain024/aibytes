@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "slug": "hn-tell-hn-openai-is-nerfing-their-models-too-even",
+  "kind": "hn",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "source_url": "https://news.ycombinator.com/item?id=51027707",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "OpenAI"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A Hacker News user with Daybreak Blue access says OpenAI's 6.1-Sol still refused to help with a beginner-level, Christmas-themed security puzzle.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The model would not break a simple XOR cipher in the second challenge, which the author calls trivial to defeat.",
+        "On the third, a Go binary, it stopped after spotting symbol names that hinted at cryptography.",
+        "When questioned, the model admitted it had not established that finding the flag required any cryptanalysis.",
+        "The author's conclusion is to download models with refusals removed while they are still legal."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "A commenter who says they work on cyber safety at OpenAI confirms recent safeguard changes, says some apply even with Daybreak, and calls the XOR refusal a mistake.",
+          "url": "https://news.ycombinator.com/item?id=51031996"
+        },
+        {
+          "stance": "agreed",
+          "text": "Others hit similar blocks on ordinary work, such as running sanitizers to track down a customer's crash.",
+          "url": "https://news.ycombinator.com/item?id=51030884"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reply argues that Daybreak Blue covers defensive tasks, so breaking encryption would belong under Daybreak Red.",
+          "url": "https://news.ycombinator.com/item?id=51033814"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some suspect requests are quietly sent to a weaker model; a reply asks how an outsider could even see such a switch.",
+          "url": "https://news.ycombinator.com/item?id=51029059"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-tell-hn-openai-is-nerfing-their-models-too-even-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 548,
+    "comments": 215,
+    "submitted_by": "stackghost",
+    "posted_at": "2026-12-23T19:26:21Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-sandbox-runtime",
+  "kind": "repo",
+  "title": "anthropics/sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "source_url": "https://github.com/anthropics/sandbox-runtime",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Security",
+    "Anthropic"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/anthropics.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Sandbox Runtime, or srt, wraps a command so it can reach only the files and domains you allow. Anthropic built it for Claude Code and offers it as a research preview.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It relies on sandbox-exec on macOS, bubblewrap on Linux, and a dedicated local user account with network filters on Windows.",
+        "Network access and writes are denied unless allowed; reads are open by default, with paths you can block.",
+        "HTTP and other TCP traffic passes through host proxies that apply the domain allowlist.",
+        "Putting srt in front of a local MCP server's launch command in .mcp.json sandboxes that server.",
+        "It works as a CLI or a library, and its APIs and config format may still change."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npm install -g @anthropic-ai/sandbox-runtime"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The most-discussed issue reports stray dotfiles and directories left behind while commands run and after a SIGKILL.",
+          "url": "https://github.com/anthropics/sandbox-runtime/issues/139"
+        },
+        {
+          "text": "Isolation gaps are a theme: one report says Claude can still read other processes' environment variables and arguments.",
+          "url": "https://github.com/anthropics/sandbox-runtime/issues/160"
+        },
+        {
+          "text": "On Linux, sandboxed commands can list host accounts through /etc/passwd, and blocking that file breaks looking up the current user.",
+          "url": "https://github.com/anthropics/sandbox-runtime/issues/742"
+        },
+        {
+          "text": "Another Linux report says a directory opened with allowRead cannot be made writable.",
+          "url": "https://github.com/anthropics/sandbox-runtime/issues/171"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-sandbox-runtime-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "stars": 8214,
+    "forks": 746,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "created_on": "2025-10-20",
+    "contributors": 39,
+    "last_release": {
+      "tag": "v0.0.84",
+      "published_on": "2026-12-18"
+    },
+    "open_issues": 199,
+    "stars_gained": 429
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

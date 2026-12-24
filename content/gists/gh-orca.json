@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-orca",
+  "kind": "repo",
+  "title": "stablyai/orca",
+  "url": "https://github.com/stablyai/orca",
+  "source_url": "https://github.com/stablyai/orca",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/stablyai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Orca is an open-source workspace where coding agents run side by side in separate worktrees, using the agent subscriptions and machines you already have.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Any agent that runs in a terminal works, including Claude Code, Codex, Grok, Cursor and OpenCode, through a chat UI or the raw CLI.",
+        "One agent can divide a large task among workers in their own workspaces, then collect what they produce.",
+        "Bots take requests from Slack, Linear or GitHub and return a tested pull request; they can also run on schedules or webhooks.",
+        "Work can run on a remote Orca server, an SSH host or a cloud VM, so agents continue while the laptop sleeps.",
+        "Reviewers can comment on specific changed lines and pass failing checks or PR comments back to an agent."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "brew install --cask stablyai/orca/orca"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-orca-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "stars": 210161,
+    "forks": 13645,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-03-17",
+    "contributors": 1362,
+    "last_release": {
+      "tag": "v1.4.322",
+      "published_on": "2026-12-24"
+    },
+    "open_issues": 8180,
+    "stars_gained": 3007
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}

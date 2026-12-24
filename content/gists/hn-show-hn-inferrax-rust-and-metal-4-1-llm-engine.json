@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-inferrax-rust-and-metal-4-1-llm-engine",
+  "kind": "hn",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "url": "https://github.com/erfanzar/inferrex",
+  "source_url": "https://news.ycombinator.com/item?id=51022963",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Inference",
+    "Local LLM",
+    "Show HN"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Inferrax serves large mixture-of-experts models on Apple Silicon by keeping only the busiest experts in GPU memory and reading the rest from SSD when a token needs them.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It reads MLX SafeTensors checkpoints directly, with no Python, MLX runtime or llama.cpp involved.",
+        "The 95B Mistral 5 checkpoint takes 46.55 GiB on disk, but each token activates only 10 of 512 experts per layer.",
+        "Peak footprint is listed as 23.19 GiB with a 19 GiB expert cache; smaller caches use less memory and run slower.",
+        "The built-in server speaks the OpenAI and Anthropic APIs, so Claude Code can point at it.",
+        "It is text-only, inference-only and limited to macOS on Apple Silicon, under the MIT License."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "The most detailed critique says the README makes big claims while omitting key details, and calls benchmarks on prompts of about 50 tokens unrealistic.",
+          "url": "https://news.ycombinator.com/item?id=51026127"
+        },
+        {
+          "stance": "disputed",
+          "text": "Reported speeds vary widely. One M5 Max user got 0.2 tokens a second, against about 90 on Omlx; the author asked for the command used.",
+          "url": "https://news.ycombinator.com/item?id=51027093"
+        },
+        {
+          "stance": "agreed",
+          "text": "Supporters say decent speeds for models this large on consumer machines would be a big deal, if the claims hold up.",
+          "url": "https://news.ycombinator.com/item?id=51023368"
+        },
+        {
+          "stance": "theme",
+          "text": "Setup trips up newcomers: one hit a SafeTensors error and traced it to how the Hugging Face CLI handles downloads.",
+          "url": "https://news.ycombinator.com/item?id=51025105"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrex"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://news.ycombinator.com/item?id=51022963"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-inferrax-rust-and-metal-4-1-llm-engine-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-24T15:40:16Z",
+  "updated_at": "2026-12-24T15:40:16Z",
+  "stats": {
+    "points": 325,
+    "comments": 98,
+    "submitted_by": "erfanzar",
+    "posted_at": "2026-12-23T13:43:24Z"
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}
