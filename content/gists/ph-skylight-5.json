@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-skylight-5",
+  "kind": "launch",
+  "title": "Skylight",
+  "url": "https://www.producthunt.com/products/skylight-5",
+  "source_url": "https://www.producthunt.com/products/skylight-5",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/launch-image-uploads/3a5918cf-c931-48a4-a91b-2857bbccada2/a3ee68cb64fda4de7840b548277db4230cd9e905a4e49de9ac285c67cc9bdba0.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Skylight is a native Rust bar that sits at the top of the desktop and opens on hover to show Claude Code and Codex limits, pending agent questions, build results, music and calls.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agent questions and command approvals can be answered from the bar, without finding the terminal that asked.",
+        "Prefixing a command with \"sky\" makes the bar report whether that build passed or failed.",
+        "Music controls include synced lyrics and per-app volume. Lyrics are looked up online by title, artist and length, and the lookup can be turned off.",
+        "Supports Windows 11, macOS from version 13 and Ubuntu from 22.04, using about 5 MB of memory at rest on Windows.",
+        "The binaries are not signed yet, so the operating system may show a warning at first launch."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers who keep Claude Code or Codex sessions and long builds running in the background and want prompts and results in one place on screen."
+    },
+    {
+      "key": "pricing",
+      "text": "Free and open source, with the code on GitHub."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Skylight on Product Hunt",
+      "url": "https://www.producthunt.com/products/skylight-5"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-skylight-5-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "upvotes": 181,
+    "comments": 12
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

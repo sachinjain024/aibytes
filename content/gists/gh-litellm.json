@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "gh-litellm",
+  "kind": "repo",
+  "title": "BerriAI/litellm",
+  "url": "https://github.com/BerriAI/litellm",
+  "source_url": "https://github.com/BerriAI/litellm",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "API",
+    "LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/BerriAI.png?size=80"
+  },
+  "depth": "full",
+  "lede": "LiteLLM puts more than 100 model providers behind one OpenAI-format interface, either as a Python library inside an app or as a self-hosted gateway shared by a team.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The gateway adds virtual keys, spend tracking, guardrails, load balancing and an admin dashboard on top of provider calls.",
+        "The project reports 8 ms P95 latency at 1,000 requests per second.",
+        "An auto router can sort prompts by complexity and send simple ones to a cheaper or faster model group.",
+        "The gateway also fronts MCP servers and A2A agents, so tools and agents sit behind the same keys as models.",
+        "A Python call can run Claude Code, Codex, OpenCode, Pi or Deep Agents in a sandbox on a chosen model, returning the result, cost and files."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "uv add litellm"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-litellm-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "stars": 65967,
+    "forks": 14412,
+    "language": "Python",
+    "license": "Other",
+    "created_on": "2023-07-27",
+    "contributors": 2032,
+    "last_release": {
+      "tag": "v1.115.1",
+      "published_on": "2026-12-25"
+    },
+    "open_issues": 1144,
+    "stars_gained": 267
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

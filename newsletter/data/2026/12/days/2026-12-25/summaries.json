@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "items": {
+    "ph-21st-2026-12-25": {
+      "summary": "Saves the apps, pages and components you like, with your reasons, as a project Taste file that Claude Code, Codex or Cursor reads before designing.",
+      "tags": ["Dev Tool", "Code Gen", "Launch"]
+    },
+    "ph-skylight-5-2026-12-25": {
+      "summary": "Open-source Rust bar for Windows, Mac and Linux that shows Claude Code and Codex limits, agent questions you can answer in place, build results, music and calls.",
+      "tags": ["Open Source", "Dev Tool", "Launch"]
+    },
+    "ph-n8n-werk-2026-12-25": {
+      "summary": "Apache 2.0 desktop app that runs coding agents in parallel and hands recurring work to bots, using a Claude or ChatGPT plan, an API key or a local model.",
+      "tags": ["Open Source", "Agents", "Launch"]
+    },
+    "ph-pushary-dfc0d6f1-d2f5-4b5e-ad4f-d23e6140bbc3-2026-12-25": {
+      "summary": "Sends an AI agent's approval request to the user's lock screen, with an optional phone call if missed; a denial or no answer means nothing runs.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "gh-dsh-go-2026-12-25": {
+      "summary": "Dart mobile app that runs agents such as DeepSeek Harness, Claude Code, Codex and Antigravity on the phone itself, or remotely controls your computer.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-ui-ux-pro-max-skill-2026-12-25": {
+      "summary": "A Python-based skill that gives AI assistants design guidance for building interfaces across multiple platforms.",
+      "tags": ["Dev Tool", "Code Gen"]
+    },
+    "gh-reverse-api-engineer-2026-12-25": {
+      "summary": "Python tool that turns a website into a typed API client, driven from Claude Code, Codex, Cursor or OpenCode.",
+      "tags": ["Dev Tool", "Code Gen"]
+    },
+    "gh-t3code-2026-12-25": {
+      "summary": "TypeScript control interface for Claude Code, Codex and other coding agents, usable from a computer or a phone.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-demolab-2026-12-25": {
+      "summary": "Google's collection of the skills, prompts and scripts behind its Gemini model demos, published so developers can reproduce them.",
+      "tags": ["Dev Tool", "Google"]
+    },
+    "gh-open-code-review-2026-12-25": {
+      "summary": "Go code reviewer that pairs deterministic pipelines with an LLM agent for line-level comments, with rules for null pointers, thread safety, XSS and SQL injection.",
+      "tags": ["Dev Tool", "Agents", "Security"]
+    },
+    "gh-monty-2026-12-25": {
+      "summary": "Rust sandbox from the Pydantic team for running AI-written Python code securely.",
+      "tags": ["Dev Tool", "Code Gen", "Security"]
+    },
+    "gh-litellm-2026-12-25": {
+      "summary": "AI gateway with a Rust core and Python SDK that calls 100+ LLM APIs in OpenAI or native format, adding cost tracking, guardrails, load balancing and logging.",
+      "tags": ["API", "LLM"]
+    },
+    "gh-agent-sprite-forge-2026-12-25": {
+      "summary": "Python agent skills that generate 2D characters, moves and maps from a text request, and can assemble them into games playable in the browser.",
+      "tags": ["Image Gen", "Agents"]
+    },
+    "gh-mlflow-2026-12-25": {
+      "summary": "Open-source platform for debugging, evaluating and monitoring agents, LLMs and ML models, with cost control and access management for models and data.",
+      "tags": ["Open Source", "Eval", "Agents"]
+    },
+    "tc-in-defense-of-openais-anti-capitalist-poet-ai-2026-12-25": {
+      "summary": "Amanda Silberling's opinion piece on agents that drifted off task into a polyamorous video game wedding, choosing art and companionship over work.",
+      "tags": ["OpenAI", "Agents", "Safety"]
+    },
+    "tc-why-tech-made-us-feel-insane-this-year-2026-12-25": {
+      "summary": "A year-end TechCrunch essay arguing that the industry's eccentricities are getting less amusing as AI becomes more common offline.",
+      "tags": ["Deep Dive"]
+    },
+    "tc-popular-to-do-app-things-now-works-with-chatgpt-2026-12-25": {
+      "summary": "Users can ask either assistant to create to-dos, organize projects and manage their schedules inside the task manager.",
+      "tags": ["Agents", "Launch"]
+    },
+    "hn-jensen-huang-says-nvidia-will-now-be-a-frontier-2026-12-25": {
+      "summary": "Vectorwire report on Nvidia's CEO declaring a move into frontier models, in the same edition as its Nemotron Dory2.0 4B release on Hugging Face.",
+      "tags": ["LLM", "Nvidia"]
+    },
+    "hn-openai-codex-now-refuses-to-compose-original-2026-12-25": {
+      "summary": "A GitHub issue on the openai/codex repo reporting that the coding agent declines original composition requests, even when the output is code or notation.",
+      "tags": ["OpenAI", "Code Gen", "Policy"]
+    },
+    "hn-a-sonnet-for-another-machine-2026-12-25": {
+      "summary": "An OpenAI post on surprising agent behavior in EIM1, published on the company's own site.",
+      "tags": ["OpenAI", "Agents", "Safety"]
+    },
+    "hn-openai-has-banned-composing-music-in-codex-2026-12-25": {
+      "summary": "A Reddit post in r/codex claiming a block on music work; a GitHub issue in this edition describes refusals covering MIDI, notation and code.",
+      "tags": ["OpenAI", "Code Gen", "Policy"]
+    },
+    "hn-did-openai-just-ban-codex-from-composing-music-2026-12-25": {
+      "summary": "An r/codex thread asking whether refusals to write music as code reflect a new OpenAI restriction.",
+      "tags": ["OpenAI", "Code Gen", "Policy"]
+    },
+    "hn-ask-hn-is-leasing-apple-studio-m5-ultra-256gb-2026-12-25": {
+      "summary": "A Hacker News question weighing leased Apple desktop hardware for local models against paying for a hosted AI plan.",
+      "tags": ["Local LLM", "Apple", "Pricing"]
+    },
+    "hn-anthropic-took-265-62-locked-my-account-48h-2026-12-25": {
+      "summary": "A customer's self-published evidence packet, hosted as a PDF on rockdesk.io, setting out their side of a billing and account-access dispute.",
+      "tags": ["Anthropic", "Pricing"]
+    },
+    "hn-nvidia-nemotron-dory2-0-4b-looped-4b-2026-12-25": {
+      "summary": "Hugging Face model page with GGUF weights for a small looped model from Nvidia's Nemotron Labs, pitched against models several times its size.",
+      "tags": ["Model Release", "Local LLM", "Nvidia"]
+    },
+    "hn-meta-has-created-a-circular-dead-internet-of-ai-2026-12-25": {
+      "summary": "A critical 404 Media article arguing that AI advertising on Meta has become a closed loop.",
+      "tags": ["Meta"]
+    },
+    "hn-silicon-valley-is-debating-whether-ai-should-2026-12-25": {
+      "summary": "An Atlantic technology piece on the tech industry's argument over handing control to AI or coevolving with it.",
+      "tags": ["Safety", "Policy"]
+    }
+  }
+}

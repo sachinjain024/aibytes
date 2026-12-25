@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-nvidia-nemotron-dory2-0-4b-looped-4b",
+  "kind": "hn",
+  "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "source_url": "https://news.ycombinator.com/item?id=51031390",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "Local LLM",
+    "Nvidia"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Nvidia's Dory2.0 is a 4B-parameter language model that reruns a shared block of layers to spend more compute per token, so one checkpoint can trade speed for accuracy at inference time.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Going from one loop to four lifts AIME25 from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5, by Nvidia's own evaluations.",
+        "Nvidia recommends two loops as the default, since most of the accuracy gain arrives with the second.",
+        "An optional cache mode keeps attention KV memory at the one-loop size whatever the loop count.",
+        "The model can draft tokens at one loop and verify them at a higher count, with no separate draft model.",
+        "vLLM and llama.cpp support is not yet in a release, so both need a build from a branch. Commercial use is allowed under OpenMDW-1.1."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "The top complaint is that the headline omits that the Gemma and Qwen rivals are A4B and A3B variants, which a reply calls misleading.",
+          "url": "https://news.ycombinator.com/item?id=51031684"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Some are wary of the scores, saying earlier Nemotron models looked good on paper but disappointed in real use.",
+          "url": "https://news.ycombinator.com/item?id=51031602"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters want speed benchmarks showing how much two or four loops slow the model down.",
+          "url": "https://news.ycombinator.com/item?id=51031798"
+        },
+        {
+          "stance": "theme",
+          "text": "Several discuss small models that keep reasoning in the weights and fetch facts from outside through retrieval.",
+          "url": "https://news.ycombinator.com/item?id=51031723"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF · Hugging Face",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+      "role": "discussion",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://news.ycombinator.com/item?id=51031390"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-nvidia-nemotron-dory2-0-4b-looped-4b-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "points": 97,
+    "comments": 41,
+    "submitted_by": "nateb2022",
+    "posted_at": "2026-12-24T00:49:37Z"
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

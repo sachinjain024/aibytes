@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-monty",
+  "kind": "repo",
+  "title": "pydantic/monty",
+  "url": "https://github.com/pydantic/monty",
+  "source_url": "https://github.com/pydantic/monty",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Code Gen",
+    "Security"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/pydantic.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Monty is a Python sandbox written in Rust that runs model-generated code without a container, installed as a package or used as a hosted service in Pydantic Logfire.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Sandboxed code has no filesystem, environment variables or network. It reaches the host only through functions and mounts the developer passes in.",
+        "The README puts a new sandbox from a running pool at under 1 ms, against roughly 1,500 ms for a sandbox service.",
+        "The hosted version, Agent Sandboxes, starts in about 20 ms over the network and traces every run in Logfire.",
+        "Packages cover Python, JavaScript or TypeScript, and Rust; community bindings add Go and Dart.",
+        "It supports a subset of Python, with documented resource limits and snapshots, and it runs Code Mode in Pydantic AI."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "uv add pydantic-monty"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-monty-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "stars": 10088,
+    "forks": 597,
+    "language": "Rust",
+    "license": "MIT",
+    "created_on": "2023-05-28",
+    "contributors": 102,
+    "last_release": {
+      "tag": "v1.7.0",
+      "published_on": "2026-11-24"
+    },
+    "open_issues": 118,
+    "stars_gained": 281
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

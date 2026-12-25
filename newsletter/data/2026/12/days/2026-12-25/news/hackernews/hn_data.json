@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-25",
+  "window": {
+    "after": "2026-12-24",
+    "before": "2026-12-26"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 11,
+  "poolCount": 64,
+  "stories": [
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "type": "story",
+      "points": 1244,
+      "num_comments": 743,
+      "author": "theanonymousone",
+      "created_at": "2026-12-24T11:33:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "type": "story",
+      "points": 500,
+      "num_comments": 223,
+      "author": "zacalot",
+      "created_at": "2026-12-24T20:02:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51042083",
+      "front_page": false
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "type": "story",
+      "points": 457,
+      "num_comments": 478,
+      "author": "frabjoused",
+      "created_at": "2026-12-24T02:13:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51032133",
+      "front_page": false
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "type": "story",
+      "points": 350,
+      "num_comments": 218,
+      "author": "calebj0seph",
+      "created_at": "2026-12-24T12:47:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51036911",
+      "front_page": false
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "type": "story",
+      "points": 200,
+      "num_comments": 76,
+      "author": "yawnxyz",
+      "created_at": "2026-12-24T05:23:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51033607",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "type": "ask_hn",
+      "points": 133,
+      "num_comments": 128,
+      "author": "tabs_and_coffee",
+      "created_at": "2026-12-24T15:58:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51039208",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "type": "story",
+      "points": 111,
+      "num_comments": 34,
+      "author": "AIterQ",
+      "created_at": "2026-12-24T22:16:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51043481",
+      "front_page": false
+    },
+    {
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "type": "story",
+      "points": 97,
+      "num_comments": 41,
+      "author": "nateb2022",
+      "created_at": "2026-12-24T00:49:37Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51031390",
+      "front_page": false
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "type": "story",
+      "points": 76,
+      "num_comments": 22,
+      "author": "gatonegro",
+      "created_at": "2026-12-24T17:17:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51040212",
+      "front_page": false
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "type": "story",
+      "points": 54,
+      "num_comments": 30,
+      "author": "coffeefirst",
+      "created_at": "2026-12-24T18:55:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51041330",
+      "front_page": false
+    }
+  ]
+}

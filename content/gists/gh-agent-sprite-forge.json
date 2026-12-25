@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-agent-sprite-forge",
+  "kind": "repo",
+  "title": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Image Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/0x0funky.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Agent Sprite Forge gives Claude Code, Codex, Grok and Antigravity a set of skills for making 2D game art, from one approved character still to animated sprite sets, maps and browser games.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The agent makes an image-to-video clip per action, then deterministic Python tools key, align, loop, retime and package the frames for Godot, Aseprite or the web.",
+        "Version 1.0 adds three complete builds: an HD-2D boss battle, a side-scroller with depth and a walkable top-down map.",
+        "Each game ships as one HTML file of 14 to 21 MB. It is not a Godot or Unity project, though top-down maps export as data.",
+        "Broken attack frames are detected and only those are repainted; the README reports 12 of 12 whole frames in its test, up from 4.",
+        "The game builds were tried on one Windows PC with Claude Opus 5.6 as the agent, not on macOS, Linux, Safari, Firefox or a real phone."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "A user sees purple residue left in transparent areas and asks whether only pixel images are supported.",
+          "url": "https://github.com/0x0funky/agent-sprite-forge/issues/3"
+        },
+        {
+          "text": "The pose command in pixel_look.py crashes when a pose is smaller than the master sprite.",
+          "url": "https://github.com/0x0funky/agent-sprite-forge/issues/20"
+        },
+        {
+          "text": "Codex's image tool does not always leave the generated picture at a local path the skill can read.",
+          "url": "https://github.com/0x0funky/agent-sprite-forge/issues/4"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-agent-sprite-forge-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "stars": 7267,
+    "forks": 727,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-04-23",
+    "contributors": 1,
+    "last_release": {
+      "tag": "v1.0.1",
+      "published_on": "2026-12-25"
+    },
+    "open_issues": 9,
+    "stars_gained": 127
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

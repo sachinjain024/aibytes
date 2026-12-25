@@ -1,0 +1,47 @@
+{
+  "source": "techcrunch",
+  "section": "ai-news",
+  "fetched_at": "2026-12-25",
+  "window": {
+    "after": "2026-12-24",
+    "before": "2026-12-26"
+  },
+  "query_params": {
+    "category": "artificial-intelligence",
+    "count": 10,
+    "ranking": "hackernews_points,recency"
+  },
+  "totalCount": 3,
+  "articles": [
+    {
+      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published_at": "2026-12-24T22:32:42Z",
+      "author": "Amanda Silberling",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "reading_time": "5 minutes",
+      "hackernews": null
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published_at": "2026-12-24T16:01:28Z",
+      "author": "Amanda Silberling",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+      "reading_time": "4 minutes",
+      "hackernews": null
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T15:00:00Z",
+      "author": "Sarah Perez",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "reading_time": "2 minutes",
+      "hackernews": null
+    }
+  ]
+}

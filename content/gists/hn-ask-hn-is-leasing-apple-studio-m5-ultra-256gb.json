@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-ask-hn-is-leasing-apple-studio-m5-ultra-256gb",
+  "kind": "hn",
+  "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+  "url": "https://news.ycombinator.com/item?id=51039208",
+  "source_url": "https://news.ycombinator.com/item?id=51039208",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Local LLM",
+    "Apple",
+    "Pricing"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A Hacker News user asks to be talked out of leasing a $10,799 Mac Studio for local models at $224.16 a month, which they see as an alternative to a hosted AI subscription.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The lease runs 36 months, after which the poster expects to pay about $3,000 more to own the machine, in effect 0% financing.",
+        "They estimate it can run four to seven Muse Spark Glimmer models at once, each with a 1M-token context, plus small fine-tuning jobs.",
+        "They accept that local models trail the frontier, but expect the ones this hardware can run to improve over the term.",
+        "They also bet that chip shortages and demand for Apple Silicon clouds will slow the machine's depreciation."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many commenters say it does not pay on cost alone: one estimates four to five years of nonstop inference before the math starts to favour the buyer.",
+          "url": "https://news.ycombinator.com/item?id=51039492"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says about $7,000 of Nvidia Spark hardware and solar gear has already paid for itself after roughly 10 billion output tokens.",
+          "url": "https://news.ycombinator.com/item?id=51039594"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters split on power costs: one says electricity alone could exceed cloud prices, while a reply says Apple chips draw very little.",
+          "url": "https://news.ycombinator.com/item?id=51040150"
+        },
+        {
+          "stance": "theme",
+          "text": "Memory bandwidth is the limit, argues one buyer who chose 96GB because the 256GB upgrade adds little for running Glimmer in parallel.",
+          "url": "https://news.ycombinator.com/item?id=51040478"
+        },
+        {
+          "stance": "theme",
+          "text": "Some suggest a hybrid: a frontier model plans, and the local machine takes well-scoped tasks that can be verified.",
+          "url": "https://news.ycombinator.com/item?id=51040036"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-ask-hn-is-leasing-apple-studio-m5-ultra-256gb-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "points": 133,
+    "comments": 128,
+    "submitted_by": "tabs_and_coffee",
+    "posted_at": "2026-12-24T15:58:39Z"
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

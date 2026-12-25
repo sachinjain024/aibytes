@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-mlflow",
+  "kind": "repo",
+  "title": "mlflow/mlflow",
+  "url": "https://github.com/mlflow/mlflow",
+  "source_url": "https://github.com/mlflow/mlflow",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Eval",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/mlflow.png?size=80"
+  },
+  "depth": "full",
+  "lede": "MLflow combines tracing, evaluation, prompt management and an AI gateway for LLM apps and agents with its experiment tracking and model registry for conventional machine learning.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Tracing is built on OpenTelemetry, with one-line automatic capture for more than 60 frameworks.",
+        "Evaluation offers over 50 built-in metrics and LLM judges, plus custom ones, to catch regressions before release.",
+        "Prompts can be versioned, tested and deployed with lineage, and optimized automatically.",
+        "The AI Gateway exposes an OpenAI-compatible interface with rate limits, fallbacks, credential management, guardrails and traffic splitting.",
+        "A setup wizard uses Claude Code, Codex or OpenCode to add tracing to an existing project. The whole platform can be self-hosted."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "uvx mlflow server"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-mlflow-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "stars": 30184,
+    "forks": 6837,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2018-06-05",
+    "contributors": 1321,
+    "last_release": {
+      "tag": "v3.19.0",
+      "published_on": "2026-12-21"
+    },
+    "open_issues": 1017,
+    "stars_gained": 95
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

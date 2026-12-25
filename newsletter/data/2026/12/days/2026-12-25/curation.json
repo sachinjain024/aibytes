@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:38:04Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-21st-2026-12-25",
+      "title": "21st",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source_url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source_text": "21st Teach your coding agent your design taste Save the apps, pages and components you like and say why. 21st keeps them as your project's Taste, and your coding agent reads it before it designs. Find references in real products, compare directions on a canvas, pin a comment and get the next version. Works with Claude Code, Codex and Cursor. Free to start. Design Tools Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 258,
+        "comments": 37
+      },
+      "published_at": "2026-12-24T08:01:00Z"
+    },
+    {
+      "id": "ph-skylight-5-2026-12-25",
+      "title": "Skylight",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source_url": "https://www.producthunt.com/products/skylight-5",
+      "source_text": "Skylight The best open source dynamic island for Windows, Mac & Linux Skylight is a small bar at the top of your screen. Point at it and it opens: your music with synced lyrics, your Claude Code and Codex limits, questions from your AI that you answer on the spot, build results, calls, alerts and a focus timer. Pick from ten themes, as a floating island or a notch. It is a native app written in Rust and needs about 5 MB of memory at rest on Windows. Free and open source. Productivity Open Source Developer Tools GitHub",
+      "signals": {
+        "upvotes": 181,
+        "comments": 12
+      },
+      "published_at": "2026-12-24T08:01:00Z"
+    },
+    {
+      "id": "ph-n8n-werk-2026-12-25",
+      "title": "n8n Werk",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "source_url": "https://www.producthunt.com/products/n8n-io",
+      "source_text": "n8n Werk Run coding agents and bots in one open-source workspace n8n Werk is a free desktop app for working with agents. Run coding agents in parallel, hand recurring work to bots, and comment directly on the diagrams, prototypes and files they make. Use your Claude or ChatGPT plan, an API key or a local model, and connect tools such as Linear, Slack and Notion. A research preview from n8n Labs for Mac (Apple Silicon) and Linux, under Apache 2.0. Open Source Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 164,
+        "comments": 4
+      },
+      "published_at": "2026-12-24T08:01:00Z"
+    },
+    {
+      "id": "ph-pushary-dfc0d6f1-d2f5-4b5e-ad4f-d23e6140bbc3-2026-12-25",
+      "title": "Pushary",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source_url": "https://www.producthunt.com/products/pushary",
+      "source_text": "Pushary Bring users back when your AI agent needs their OK Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready, but the agent needs their OK and nobody is there. Pushary puts the question on their lock screen, with your product's name on it. If they miss it, Pushary can phone them. They say yes and the emails go out. Deny or no answer means nothing runs. Add a link, and they can open your product right from the question. You add two functions. Your users install our free app once, so you don't build one. SaaS Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 137,
+        "comments": 27
+      },
+      "published_at": "2026-12-25T08:01:00Z"
+    },
+    {
+      "id": "gh-dsh-go-2026-12-25",
+      "title": "ccch1mneyyy/dsh-Go",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source_text": "ccch1mneyyy/dsh-Go dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 Dart",
+      "signals": {
+        "stars": 76993,
+        "stars_gained": 2386,
+        "forks": 3193
+      },
+      "meta": {
+        "language": "Dart"
+      }
+    },
+    {
+      "id": "gh-ui-ux-pro-max-skill-2026-12-25",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_text": "nextlevelbuilder/ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Python",
+      "signals": {
+        "stars": 171313,
+        "stars_gained": 1963,
+        "forks": 17826
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-reverse-api-engineer-2026-12-25",
+      "title": "kalil0321/reverse-api-engineer",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_text": "kalil0321/reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. Python",
+      "signals": {
+        "stars": 11011,
+        "stars_gained": 1522,
+        "forks": 1025
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-t3code-2026-12-25",
+      "title": "pingdotgg/t3code",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "source_text": "pingdotgg/t3code The best way to control Claude Code, Codex and more from any computer or phone TypeScript",
+      "signals": {
+        "stars": 111808,
+        "stars_gained": 1283,
+        "forks": 18447
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-demolab-2026-12-25",
+      "title": "google-gemini/demolab",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google-gemini/demolab",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "source_text": "google-gemini/demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos JavaScript",
+      "signals": {
+        "stars": 9928,
+        "stars_gained": 882,
+        "forks": 625
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-open-code-review-2026-12-25",
+      "title": "alibaba/open-code-review",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "source_text": "alibaba/open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. Go",
+      "signals": {
+        "stars": 61136,
+        "stars_gained": 455,
+        "forks": 4730
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "gh-monty-2026-12-25",
+      "title": "pydantic/monty",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/pydantic/monty",
+      "source_url": "https://github.com/pydantic/monty",
+      "source_text": "pydantic/monty A secure Python sandbox, written in Rust, for code written by AI. Rust",
+      "signals": {
+        "stars": 10088,
+        "stars_gained": 281,
+        "forks": 597
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-litellm-2026-12-25",
+      "title": "BerriAI/litellm",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/BerriAI/litellm",
+      "source_url": "https://github.com/BerriAI/litellm",
+      "source_text": "BerriAI/litellm The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] Python",
+      "signals": {
+        "stars": 65967,
+        "stars_gained": 267,
+        "forks": 14412
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-25",
+      "title": "0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_text": "0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Python",
+      "signals": {
+        "stars": 7266,
+        "stars_gained": 127,
+        "forks": 727
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-mlflow-2026-12-25",
+      "title": "mlflow/mlflow",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mlflow/mlflow",
+      "source_url": "https://github.com/mlflow/mlflow",
+      "source_text": "mlflow/mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. Python",
+      "signals": {
+        "stars": 30184,
+        "stars_gained": 95,
+        "forks": 6837
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-in-defense-of-openais-anti-capitalist-poet-ai-2026-12-25",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source_text": "In defense of OpenAI’s anti-capitalist poet AI agents These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "5 minutes"
+      },
+      "published_at": "2026-12-24T22:32:42Z"
+    },
+    {
+      "id": "tc-why-tech-made-us-feel-insane-this-year-2026-12-25",
+      "title": "Why tech made us feel insane this year",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source_text": "Why tech made us feel insane this year The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-24T16:01:28Z"
+    },
+    {
+      "id": "tc-popular-to-do-app-things-now-works-with-chatgpt-2026-12-25",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source_text": "Popular to-do app Things now works with ChatGPT and Claude Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "meta": {
+        "author": "Sarah Perez",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-24T15:00:00Z"
+    },
+    {
+      "id": "hn-jensen-huang-says-nvidia-will-now-be-a-frontier-2026-12-25",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source_url": "https://news.ycombinator.com/item?id=51036170",
+      "source_text": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "signals": {
+        "points": 1244,
+        "comments": 743
+      },
+      "meta": {
+        "author": "theanonymousone"
+      },
+      "published_at": "2026-12-24T11:33:09Z"
+    },
+    {
+      "id": "hn-openai-codex-now-refuses-to-compose-original-2026-12-25",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source_url": "https://news.ycombinator.com/item?id=51042083",
+      "source_text": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "signals": {
+        "points": 500,
+        "comments": 223
+      },
+      "meta": {
+        "author": "zacalot"
+      },
+      "published_at": "2026-12-24T20:02:13Z"
+    },
+    {
+      "id": "hn-a-sonnet-for-another-machine-2026-12-25",
+      "title": "A sonnet for another machine",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source_url": "https://news.ycombinator.com/item?id=51032133",
+      "source_text": "A sonnet for another machine",
+      "signals": {
+        "points": 457,
+        "comments": 478
+      },
+      "meta": {
+        "author": "frabjoused"
+      },
+      "published_at": "2026-12-24T02:13:48Z"
+    },
+    {
+      "id": "hn-openai-has-banned-composing-music-in-codex-2026-12-25",
+      "title": "OpenAI has banned composing music in Codex",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source_url": "https://news.ycombinator.com/item?id=51036911",
+      "source_text": "OpenAI has banned composing music in Codex",
+      "signals": {
+        "points": 350,
+        "comments": 218
+      },
+      "meta": {
+        "author": "calebj0seph"
+      },
+      "published_at": "2026-12-24T12:47:51Z"
+    },
+    {
+      "id": "hn-did-openai-just-ban-codex-from-composing-music-2026-12-25",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "source_url": "https://news.ycombinator.com/item?id=51033607",
+      "source_text": "Did OpenAI just ban Codex from composing music through code?",
+      "signals": {
+        "points": 200,
+        "comments": 76
+      },
+      "meta": {
+        "author": "yawnxyz"
+      },
+      "published_at": "2026-12-24T05:23:39Z"
+    },
+    {
+      "id": "hn-ask-hn-is-leasing-apple-studio-m5-ultra-256gb-2026-12-25",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source_url": "https://news.ycombinator.com/item?id=51039208",
+      "source_text": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "signals": {
+        "points": 133,
+        "comments": 128
+      },
+      "meta": {
+        "author": "tabs_and_coffee"
+      },
+      "published_at": "2026-12-24T15:58:39Z"
+    },
+    {
+      "id": "hn-anthropic-took-265-62-locked-my-account-48h-2026-12-25",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source_url": "https://news.ycombinator.com/item?id=51043481",
+      "source_text": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "signals": {
+        "points": 111,
+        "comments": 34
+      },
+      "meta": {
+        "author": "AIterQ"
+      },
+      "published_at": "2026-12-24T22:16:21Z"
+    },
+    {
+      "id": "hn-nvidia-nemotron-dory2-0-4b-looped-4b-2026-12-25",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "source_url": "https://news.ycombinator.com/item?id=51031390",
+      "source_text": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "signals": {
+        "points": 97,
+        "comments": 41
+      },
+      "meta": {
+        "author": "nateb2022"
+      },
+      "published_at": "2026-12-24T00:49:37Z"
+    },
+    {
+      "id": "hn-meta-has-created-a-circular-dead-internet-of-ai-2026-12-25",
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source_url": "https://news.ycombinator.com/item?id=51040212",
+      "source_text": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "signals": {
+        "points": 76,
+        "comments": 22
+      },
+      "meta": {
+        "author": "gatonegro"
+      },
+      "published_at": "2026-12-24T17:17:48Z"
+    },
+    {
+      "id": "hn-silicon-valley-is-debating-whether-ai-should-2026-12-25",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source_url": "https://news.ycombinator.com/item?id=51041330",
+      "source_text": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "signals": {
+        "points": 54,
+        "comments": 30
+      },
+      "meta": {
+        "author": "coffeefirst"
+      },
+      "published_at": "2026-12-24T18:55:36Z"
+    }
+  ]
+}

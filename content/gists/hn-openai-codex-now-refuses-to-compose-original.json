@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-openai-codex-now-refuses-to-compose-original",
+  "kind": "hn",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "source_url": "https://news.ycombinator.com/item?id=51042083",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "OpenAI",
+    "Code Gen",
+    "Policy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "A bug report on the openai/codex repo says the new Sound integration stopped Codex and ChatGPT from writing original music as MIDI, notation or code, steering users to generated audio instead.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The reporter, on Codex CLI 0.179.0 with Astra-6.3, says requests for MIDI are refused or turned into a WAV that is then transcribed.",
+        "Disabling Sound in config.toml does not help: the refusal stays and Codex suggests reinstalling the plugin.",
+        "Producers and developers say editable notes matter for DAW work, adaptive game music and projects with tight size limits.",
+        "One user could not finish a benchmark of other music tools because Codex was only orchestrating test cases that involved music.",
+        "Commenters report the same block with Sol 6.2 and in other harnesses such as Pi."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several commenters say arbitrary changes to tools they depend on push them toward open-weight models.",
+          "url": "https://news.ycombinator.com/item?id=51043557"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter links an X exchange in which an OpenAI employee appears to confirm the block is intended; a reply asks what the reason could be.",
+          "url": "https://news.ycombinator.com/item?id=51042390"
+        },
+        {
+          "stance": "theme",
+          "text": "A commenter wonders whether copyright is behind it, since models that process audio natively can transcribe a pop song to MIDI.",
+          "url": "https://news.ycombinator.com/item?id=51043448"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One user says Astra still recreates songs in Logic Pro when told to use a custom production skill.",
+          "url": "https://news.ycombinator.com/item?id=51042884"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Models generate MIDI, music notation, or compose music at all without using the \"sound\" plugin · Issue #70477 · openai/codex",
+      "url": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+      "role": "discussion",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://news.ycombinator.com/item?id=51042083"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-openai-codex-now-refuses-to-compose-original-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "points": 500,
+    "comments": 223,
+    "submitted_by": "zacalot",
+    "posted_at": "2026-12-24T20:02:13Z"
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}

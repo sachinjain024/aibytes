@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-dsh-go",
+  "kind": "repo",
+  "title": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/ccch1mneyyy.png?size=80"
+  },
+  "depth": "full",
+  "lede": "DSH Go is an unofficial community client that puts DeepSeek Harness, Claude Code, Codex and other coding agents in one app, running on the phone itself or on a remote computer.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Bundles a local DeepSeek Harness runtime on Android, iOS, HarmonyOS and desktop, or connects over SSH to machines that do not have it installed.",
+        "The same interface covers Gemini CLI, OpenCode, Qwen Code, Goose, Pi and custom ACP agents, with API keys shared across compatible ones.",
+        "Agent Hive links agents on phones, PCs and servers in one room, with a shared task board, per-seat permissions and a single approval queue.",
+        "Optional phone control automates the device, with passwords and payments blocked by default.",
+        "iOS and HarmonyOS builds are unsigned and need self-signing or sideloading; the macOS build is not notarized."
+      ]
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Users report the app crashing on launch after the 2.3.1 update.",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/4288"
+        },
+        {
+          "text": "On HarmonyOS 7 with Zhuoyitong, the local engine fails to start.",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/24"
+        },
+        {
+          "text": "Remote connections have gaps: after one failed direct attempt, the client stays on the relay and does not try to recover.",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/328"
+        },
+        {
+          "text": "With a Windows machine as the SSH host, the app cannot tell whether DeepSeek Harness is already running.",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/326"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-dsh-go-2026-12-25",
+      "edition_date": "2026-12-25"
+    }
+  ],
+  "created_at": "2026-12-25T15:40:12Z",
+  "updated_at": "2026-12-25T15:40:12Z",
+  "stats": {
+    "stars": 76994,
+    "forks": 3193,
+    "language": "Dart",
+    "license": "AGPL-3.0",
+    "created_on": "2026-10-25",
+    "contributors": 4,
+    "last_release": {
+      "tag": "v2.3.3",
+      "published_on": "2026-12-23"
+    },
+    "open_issues": 2099,
+    "stars_gained": 2386
+  },
+  "stats_as_of": "2026-12-25T15:38:37Z"
+}
