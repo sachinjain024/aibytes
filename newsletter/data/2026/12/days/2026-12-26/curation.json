@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:50:55Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-pushary-for-partners-2026-12-26",
+      "title": "Pushary for Partners",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source_url": "https://www.producthunt.com/products/pushary",
+      "source_text": "Pushary for Partners Bring users back when your AI agent needs their OK Your user asks your AI agent to write 38 emails, then closes the tab. The emails are ready, but the agent needs their OK and nobody is there. Pushary puts the question on their lock screen, with your product's name on it. If they miss it, Pushary can phone them. They say yes and the emails go out. Deny or no answer means nothing runs. Add a link, and they can open your product right from the question. You add two functions. Your users install our free app once, so you don't build one. SaaS Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 235,
+        "comments": 48
+      },
+      "published_at": "2026-12-25T08:01:00Z"
+    },
+    {
+      "id": "ph-bun-1-5-2026-12-26",
+      "title": "Bun 1.5",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "source_url": "https://www.producthunt.com/products/bun-4",
+      "source_text": "Bun 1.5 Compile TypeScript and JavaScript to native executables Bun 1.5 compiles TypeScript and JavaScript to machine code ahead of time, npm packages included. Bun reports that Claude Code uses 40% less memory and CPU since it switched to the new compiler. A type checker, a linter and a formatter are now built in, and bun test runs files written for Vitest. Free, open source and MIT licensed. Open Source Software Engineering Developer Tools GitHub",
+      "signals": {
+        "upvotes": 212,
+        "comments": 8
+      },
+      "published_at": "2026-12-25T08:01:00Z"
+    },
+    {
+      "id": "ph-neutrino-2-3-2026-12-26",
+      "title": "Neutrino-2",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source_url": "https://www.producthunt.com/products/neutrino-2",
+      "source_text": "Neutrino-2 Frontier 26B reasoning in 4.8GB Neutrino-2 compresses Inkling-2-Mini (26.4B) down to 4.8GB, pairing custom Metal 4 and CUDA kernels with Fermion-KV to fit 131K context in 6.3GB RAM. Ships via pip with a local UI, OpenAI-compatible API, and an Apache 2.0 agent CLI. Open Source Artificial Intelligence",
+      "signals": {
+        "upvotes": 159,
+        "comments": 5
+      },
+      "published_at": "2026-12-25T08:01:00Z"
+    },
+    {
+      "id": "ph-google-flow-agent-2026-12-26",
+      "title": "Google Flow Agent",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source_url": "https://www.producthunt.com/products/google-flow",
+      "source_text": "Google Flow Agent Make a 60-second video with voice and music in one chat The new agent in Google Flow plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat. It builds the shot list, writes and voices the narration, adds a soundtrack made with Lyria, and animates logos and text. Ask it to swap a shot or fix a title without redoing the whole video, then export in 16:9, 9:16 or 1:1. In early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027. Marketing Artificial Intelligence Video",
+      "signals": {
+        "upvotes": 135,
+        "comments": 2
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "hn-show-hn-rogue-edit-open-weight-language-models-2026-12-26",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "category": "launches",
+      "source": "hackernews",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source_url": "https://news.ycombinator.com/item?id=51051890",
+      "source_text": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "signals": {
+        "points": 85,
+        "comments": 13
+      },
+      "meta": {
+        "author": "johnnysilicio"
+      },
+      "published_at": "2026-12-25T17:48:18Z"
+    },
+    {
+      "id": "gh-reverse-api-engineer-2026-12-26",
+      "title": "kalil0321/reverse-api-engineer",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source_text": "kalil0321/reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. Python",
+      "signals": {
+        "stars": 12336,
+        "stars_gained": 1377,
+        "forks": 1136
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-horizon-2026-12-26",
+      "title": "Thysrael/Horizon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_text": "Thysrael/Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 Python",
+      "signals": {
+        "stars": 19013,
+        "stars_gained": 1295,
+        "forks": 2665
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-ui-ux-pro-max-skill-2026-12-26",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_text": "nextlevelbuilder/ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. Python",
+      "signals": {
+        "stars": 172528,
+        "stars_gained": 1280,
+        "forks": 17923
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-future-agi-2026-12-26",
+      "title": "future-agi/future-agi",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/future-agi/future-agi",
+      "source_url": "https://github.com/future-agi/future-agi",
+      "source_text": "future-agi/future-agi Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. Python",
+      "signals": {
+        "stars": 6226,
+        "stars_gained": 1180,
+        "forks": 792
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-demolab-2026-12-26",
+      "title": "google-gemini/demolab",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google-gemini/demolab",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "source_text": "google-gemini/demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos JavaScript",
+      "signals": {
+        "stars": 10589,
+        "stars_gained": 736,
+        "forks": 656
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-26",
+      "title": "0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_text": "0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Python",
+      "signals": {
+        "stars": 7788,
+        "stars_gained": 519,
+        "forks": 752
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-open-code-review-2026-12-26",
+      "title": "alibaba/open-code-review",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "source_text": "alibaba/open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. Go",
+      "signals": {
+        "stars": 61625,
+        "stars_gained": 437,
+        "forks": 4769
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "gh-claude-code-action-2026-12-26",
+      "title": "anthropics/claude-code-action",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "source_url": "https://github.com/anthropics/claude-code-action",
+      "source_text": "anthropics/claude-code-action TypeScript",
+      "signals": {
+        "stars": 10893,
+        "stars_gained": 251,
+        "forks": 2411
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-mineru-2026-12-26",
+      "title": "opendatalab/MinerU",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "source_text": "opendatalab/MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. Python",
+      "signals": {
+        "stars": 85944,
+        "stars_gained": 51,
+        "forks": 7053
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-linkedin-skills-2026-12-26",
+      "title": "sergebulaev/linkedin-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_text": "sergebulaev/linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. Python",
+      "signals": {
+        "stars": 7004,
+        "stars_gained": 33,
+        "forks": 1106
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-2026-was-the-year-ai-pace-quitting-became-a-2026-12-26",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source_text": "2026 was the year AI pace-quitting became a thing Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "8 minutes"
+      },
+      "published_at": "2026-12-25T23:25:29Z"
+    },
+    {
+      "id": "hn-anthropic-employee-confirms-opus-5-6-s-paranoia-2026-12-26",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source_url": "https://news.ycombinator.com/item?id=51053188",
+      "source_text": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "signals": {
+        "points": 423,
+        "comments": 269
+      },
+      "meta": {
+        "author": "enraged_camel"
+      },
+      "published_at": "2026-12-25T19:58:31Z"
+    },
+    {
+      "id": "hn-ask-hn-does-anthropic-use-opted-out-claude-2026-12-26",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "source_text": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "signals": {
+        "points": 336,
+        "comments": 226
+      },
+      "meta": {
+        "author": "dmitriisn"
+      },
+      "published_at": "2026-12-25T15:34:21Z"
+    },
+    {
+      "id": "hn-evil-attractor-states-in-llms-2026-12-26",
+      "title": "Evil Attractor States in LLMs",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source_url": "https://news.ycombinator.com/item?id=51054983",
+      "source_text": "Evil Attractor States in LLMs",
+      "signals": {
+        "points": 232,
+        "comments": 157
+      },
+      "meta": {
+        "author": "crab2"
+      },
+      "published_at": "2026-12-25T23:17:07Z"
+    },
+    {
+      "id": "hn-abandonment-of-safe-medical-advice-by-llms-2026-12-26",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "source_url": "https://news.ycombinator.com/item?id=51058031",
+      "source_text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "signals": {
+        "points": 120,
+        "comments": 135
+      },
+      "meta": {
+        "author": "surprisetalk"
+      },
+      "published_at": "2026-12-26T06:21:09Z"
+    },
+    {
+      "id": "hn-claude-opus-5-6-takes-the-1-spot-on-the-2026-12-26",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source_url": "https://news.ycombinator.com/item?id=51056347",
+      "source_text": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "signals": {
+        "points": 90,
+        "comments": 102
+      },
+      "meta": {
+        "author": "doener"
+      },
+      "published_at": "2026-12-26T01:55:21Z"
+    },
+    {
+      "id": "hn-how-google-builds-a-data-center-supply-chain-ai-2026-12-26",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source_url": "https://news.ycombinator.com/item?id=51051727",
+      "source_text": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "signals": {
+        "points": 77,
+        "comments": 8
+      },
+      "meta": {
+        "author": "saikatsg"
+      },
+      "published_at": "2026-12-25T17:35:19Z"
+    },
+    {
+      "id": "hn-the-grug-brained-ai-developer-an-llm-appendix-2026-12-26",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source_url": "https://news.ycombinator.com/item?id=51050198",
+      "source_text": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "signals": {
+        "points": 74,
+        "comments": 14
+      },
+      "meta": {
+        "author": "st_goliath"
+      },
+      "published_at": "2026-12-25T14:59:14Z"
+    },
+    {
+      "id": "hn-i-think-i-suffer-from-what-i-d-call-agi-nihilism-2026-12-26",
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "source_url": "https://news.ycombinator.com/item?id=51051239",
+      "source_text": "I think I suffer from what I'd call AGI nihilism",
+      "signals": {
+        "points": 59,
+        "comments": 113
+      },
+      "meta": {
+        "author": "sideway"
+      },
+      "published_at": "2026-12-25T16:47:52Z"
+    },
+    {
+      "id": "hn-ai-is-an-anti-tool-2026-12-26",
+      "title": "AI Is an Anti-Tool",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source_url": "https://news.ycombinator.com/item?id=51050975",
+      "source_text": "AI Is an Anti-Tool",
+      "signals": {
+        "points": 59,
+        "comments": 43
+      },
+      "meta": {
+        "author": "HotGarbage"
+      },
+      "published_at": "2026-12-25T16:21:01Z"
+    }
+  ]
+}

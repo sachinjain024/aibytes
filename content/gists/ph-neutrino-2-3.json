@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "ph-neutrino-2-3",
+  "kind": "launch",
+  "title": "Neutrino-2",
+  "url": "https://www.producthunt.com/products/neutrino-2",
+  "source_url": "https://www.producthunt.com/products/neutrino-2",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Local LLM",
+    "Inference",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/9f5e2e16-7232-431e-9f9c-18e560243271.svg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Fermion Research shrank the weights of Inkling-2-Mini, a 26.4B model, from 19.5GB to 4.8GB and compressed its KV cache, so a long context can run on a 16GB MacBook Air.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The launch comment says the team ran 131K tokens of context on a 16GB MacBook Air.",
+        "Total RAM use was 6.3GB with the context window full, according to Fermion Research's own tests.",
+        "Fermion-KV handles the cache side, alongside custom kernels written for Metal 4 and CUDA.",
+        "It installs through pip and includes a local UI, an API compatible with OpenAI's, and an agent CLI under Apache 2.0.",
+        "Besides Macs, it runs on Windows and Linux machines with an NVIDIA GPU."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers who want a reasoning model with long context on their own laptop or NVIDIA machine. The launch material does not say how speed holds up when the context is full, which one commenter asks about."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Neutrino-2 on Product Hunt",
+      "url": "https://www.producthunt.com/products/neutrino-2"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-neutrino-2-3-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "upvotes": 159,
+    "comments": 5
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

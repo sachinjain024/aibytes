@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-26",
+  "window": {
+    "after": "2026-12-25",
+    "before": "2026-12-27"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 11,
+  "poolCount": 76,
+  "stories": [
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "type": "story",
+      "points": 423,
+      "num_comments": 269,
+      "author": "enraged_camel",
+      "created_at": "2026-12-25T19:58:31Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51053188",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "type": "ask_hn",
+      "points": 336,
+      "num_comments": 226,
+      "author": "dmitriisn",
+      "created_at": "2026-12-25T15:34:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51050528",
+      "front_page": false
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "type": "story",
+      "points": 232,
+      "num_comments": 157,
+      "author": "crab2",
+      "created_at": "2026-12-25T23:17:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51054983",
+      "front_page": false
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "type": "story",
+      "points": 120,
+      "num_comments": 135,
+      "author": "surprisetalk",
+      "created_at": "2026-12-26T06:21:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51058031",
+      "front_page": true
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "type": "story",
+      "points": 90,
+      "num_comments": 102,
+      "author": "doener",
+      "created_at": "2026-12-26T01:55:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51056347",
+      "front_page": false
+    },
+    {
+      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "type": "show_hn",
+      "points": 85,
+      "num_comments": 13,
+      "author": "johnnysilicio",
+      "created_at": "2026-12-25T17:48:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "front_page": false
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "type": "story",
+      "points": 77,
+      "num_comments": 8,
+      "author": "saikatsg",
+      "created_at": "2026-12-25T17:35:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51051727",
+      "front_page": false
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "type": "story",
+      "points": 74,
+      "num_comments": 14,
+      "author": "st_goliath",
+      "created_at": "2026-12-25T14:59:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51050198",
+      "front_page": false
+    },
+    {
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "type": "story",
+      "points": 59,
+      "num_comments": 113,
+      "author": "sideway",
+      "created_at": "2026-12-25T16:47:52Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51051239",
+      "front_page": false
+    },
+    {
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "type": "story",
+      "points": 59,
+      "num_comments": 43,
+      "author": "HotGarbage",
+      "created_at": "2026-12-25T16:21:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51050975",
+      "front_page": false
+    }
+  ]
+}

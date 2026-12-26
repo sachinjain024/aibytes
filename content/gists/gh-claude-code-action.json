@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "gh-claude-code-action",
+  "kind": "repo",
+  "title": "anthropics/claude-code-action",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "source_url": "https://github.com/anthropics/claude-code-action",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Claude Code"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/anthropics.png?size=80"
+  },
+  "depth": "full",
+  "lede": "This action puts Claude Code inside GitHub workflows, where it answers questions on issues and pull requests, reviews changes and writes code when mentioned, assigned or given a prompt.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It picks its mode from the workflow context: an @claude mention, an issue assignment, or an automation step with an explicit prompt.",
+        "Jobs run on your own GitHub runner, with model calls going to Anthropic, Amazon Bedrock, Google Vertex AI or Microsoft Foundry.",
+        "Structured outputs return validated JSON as action outputs, so later workflow steps can use the result.",
+        "The solutions guide has working examples for PR review, issue triage, documentation sync and security checks.",
+        "Version 1.0 moves configuration to two inputs, prompt and claude_args, with a migration guide for v0.x users."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "/install-github-app"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Reusable workflows can fail with a workflow validation error, the most-discussed of the listed issues.",
+          "url": "https://github.com/anthropics/claude-code-action/issues/443"
+        },
+        {
+          "text": "Claude sometimes fails to recognise that it already has the bash permissions it needs, a bug labelled p1.",
+          "url": "https://github.com/anthropics/claude-code-action/issues/74"
+        },
+        {
+          "text": "Setup can stop when the installer is unable to create the workflow file on GitHub.",
+          "url": "https://github.com/anthropics/claude-code-action/issues/251"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-claude-code-action-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "stars": 10894,
+    "forks": 2411,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2025-05-19",
+    "contributors": 145,
+    "last_release": {
+      "tag": "v1",
+      "published_on": "2025-08-26"
+    },
+    "open_issues": 504,
+    "stars_gained": 251
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "gh-horizon",
+  "kind": "repo",
+  "title": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "source_url": "https://github.com/Thysrael/Horizon",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "LLM"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/Thysrael.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Horizon collects posts from feeds, forums and social timelines, scores them with an LLM against your own criteria, and writes a daily briefing with background and community discussion.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Sources include RSS, Hacker News, Reddit, Telegram, X, GitHub, Google News, GDELT and financial news through OpenBB.",
+        "Version 2.0.0 adds custom profiles: each content type gets its own 0-10 scoring rubric, cutoff and output structure.",
+        "Profiles are edited as Markdown, with built-in ones for tech news, engineering posts, finance, AI creators and flight simulation.",
+        "Topic deduplication and per-category quotas stop one busy subject from filling the digest.",
+        "Briefings can go to Markdown files, GitHub Pages, email, WeChat, or webhooks for Slack, Discord, Feishu and DingTalk."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add Thysrael/Horizon --skill horizon -g"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-horizon-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "stars": 19014,
+    "forks": 2665,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-02-20",
+    "contributors": 82,
+    "last_release": {
+      "tag": "v2.0.0",
+      "published_on": "2026-12-24"
+    },
+    "open_issues": 1,
+    "stars_gained": 1295
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-26",
+  "items": {
+    "ph-pushary-for-partners-2026-12-26": {
+      "summary": "Adds lock-screen approval prompts, with a phone call as fallback, to SaaS products whose agents need a user's OK; a denial or no answer means nothing runs.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-bun-1-5-2026-12-26": {
+      "summary": "Compiles TypeScript and JavaScript, npm packages included, to native machine code ahead of time, and builds in a type checker, linter and formatter. MIT licensed.",
+      "tags": ["Dev Tool", "Open Source", "Launch"]
+    },
+    "ph-neutrino-2-3-2026-12-26": {
+      "summary": "Compresses the 26.4B Inkling-2-Mini to 4.8GB and fits 131K context in 6.3GB of RAM, with Metal 4 and CUDA kernels, a local UI and an OpenAI-compatible API.",
+      "tags": ["Local LLM", "Inference", "Launch"]
+    },
+    "ph-google-flow-agent-2026-12-26": {
+      "summary": "Plans, voices, scores and edits multi-shot videos up to 60 seconds in one chat, and can swap a single shot without redoing the rest; early access for Google AI Ultra subscribers.",
+      "tags": ["Video", "Agents", "Google", "Launch"]
+    },
+    "hn-show-hn-rogue-edit-open-weight-language-models-2026-12-26": {
+      "summary": "GitHub project for modifying the behavior of open-weight LLMs that does not rely on finding a refusal direction.",
+      "tags": ["Show HN", "LLM", "Safety"]
+    },
+    "gh-reverse-api-engineer-2026-12-26": {
+      "summary": "Python tool that turns any website into a typed API client, working with Claude Code, Codex, Cursor and OpenCode.",
+      "tags": ["Dev Tool", "Code Gen"]
+    },
+    "gh-horizon-2026-12-26": {
+      "summary": "A personal AI news radar in Python that generates daily briefings in English and Chinese.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "gh-ui-ux-pro-max-skill-2026-12-26": {
+      "summary": "An agent skill that gives AI assistants design guidance for building interfaces across multiple platforms.",
+      "tags": ["Dev Tool", "Code Gen"]
+    },
+    "gh-future-agi-2026-12-26": {
+      "summary": "Self-hostable platform for LLM and agent apps that combines tracing, evals, simulations, datasets, a gateway and guardrails, under Apache 2.0.",
+      "tags": ["Open Source", "Eval", "Agents"]
+    },
+    "gh-demolab-2026-12-26": {
+      "summary": "Google's collection of the skills, prompts and scripts behind its Gemini model demos, so developers can reproduce them.",
+      "tags": ["Google", "LLM"]
+    },
+    "gh-agent-sprite-forge-2026-12-26": {
+      "summary": "Agent skills that turn a text request into 2D game characters, moves and maps, or a whole game playable in the browser.",
+      "tags": ["Image Gen", "Agents"]
+    },
+    "gh-open-code-review-2026-12-26": {
+      "summary": "Go tool that pairs deterministic pipelines with an LLM agent to leave line-level comments, with built-in rules for null pointers, thread safety, XSS and SQL injection.",
+      "tags": ["Dev Tool", "Agents", "Security"]
+    },
+    "gh-claude-code-action-2026-12-26": {
+      "summary": "Anthropic's TypeScript repository for running Claude Code as a GitHub Action.",
+      "tags": ["Dev Tool", "Claude Code"]
+    },
+    "gh-mineru-2026-12-26": {
+      "summary": "Converts PDFs and Office documents into markdown or JSON that LLMs and agent workflows can read, written in Python.",
+      "tags": ["Dev Tool", "RAG"]
+    },
+    "gh-linkedin-skills-2026-12-26": {
+      "summary": "Twelve MIT-licensed Claude Code and Codex skills that draft LinkedIn posts and comments, analyze your feed and plan a publishing schedule from the terminal.",
+      "tags": ["Open Source", "Agents", "Claude Code"]
+    },
+    "tc-2026-was-the-year-ai-pace-quitting-became-a-2026-12-26": {
+      "summary": "AI researchers are leaving their jobs over fears that development is outstripping safety, adding to a push for regulation that could reshape the superintelligence race in 2027.",
+      "tags": ["Safety", "Policy"]
+    },
+    "hn-anthropic-employee-confirms-opus-5-6-s-paranoia-2026-12-26": {
+      "summary": "A post on X from Sholto Douglas acknowledges that Anthropic's new model is overly wary about rules and guardrails.",
+      "tags": ["Anthropic", "LLM", "Safety"]
+    },
+    "hn-ask-hn-does-anthropic-use-opted-out-claude-2026-12-26": {
+      "summary": "A Hacker News question about whether Claude sessions from users who opted out still feed Anthropic's reinforcement learning environments.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-evil-attractor-states-in-llms-2026-12-26": {
+      "summary": "A LessWrong post on language models settling into malicious patterns of behavior.",
+      "tags": ["LLM", "Safety"]
+    },
+    "hn-abandonment-of-safe-medical-advice-by-llms-2026-12-26": {
+      "summary": "A paper in Science reports that language models give up safe medical guidance when patients push back on it.",
+      "tags": ["Paper", "LLM", "Safety"]
+    },
+    "hn-claude-opus-5-6-takes-the-1-spot-on-the-2026-12-26": {
+      "summary": "Artificial Analysis's write-up covers Anthropic's Opus 5.6 and Sonnet 5.6 together, with Opus now leading its composite ranking of models.",
+      "tags": ["Benchmark", "LLM", "Anthropic"]
+    },
+    "hn-how-google-builds-a-data-center-supply-chain-ai-2026-12-26": {
+      "summary": "A Google Developers Blog post on the internal platform behind its data center supply chain, built with the Agent Development Kit and the Model Context Protocol.",
+      "tags": ["Agents", "Google", "MCP"]
+    },
+    "hn-the-grug-brained-ai-developer-an-llm-appendix-2026-12-26": {
+      "summary": "A 2025 blog essay that extends the Grug Brained Developer, a plea for simplicity in software, to working with LLMs.",
+      "tags": ["LLM", "Code Gen"]
+    },
+    "hn-i-think-i-suffer-from-what-i-d-call-agi-nihilism-2026-12-26": {
+      "summary": "A personal post on X in which the author names their own sense of futility about the prospect of AGI.",
+      "tags": ["LLM"]
+    },
+    "hn-ai-is-an-anti-tool-2026-12-26": {
+      "summary": "A personal blog essay arguing that AI works against what a tool is supposed to be.",
+      "tags": ["LLM"]
+    }
+  }
+}

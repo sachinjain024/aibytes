@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:51:25Z",
+  "counts": {
+    "launches": 5,
+    "repos": 10,
+    "news": 1,
+    "hn": 9
+  },
+  "items": [
+    {
+      "id": "ph-pushary-for-partners-2026-12-26",
+      "title": "Pushary for Partners",
+      "summary": "Adds lock-screen approval prompts, with a phone call as fallback, to SaaS products whose agents need a user's OK; a denial or no answer means nothing runs.",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pushary",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/91badc83-7f35-4e72-b0db-34d95b582019/39565893941bfa8cae6f7faee32d54f5b48538cf289955dbcecaca247631b868.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 235,
+        "comments": 48
+      },
+      "published_at": "2026-12-25T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-pushary-dfc0d6f1-d2f5-4b5e-ad4f-d23e6140bbc3"
+    },
+    {
+      "id": "ph-bun-1-5-2026-12-26",
+      "title": "Bun 1.5",
+      "summary": "Compiles TypeScript and JavaScript, npm packages included, to native machine code ahead of time, and builds in a type checker, linter and formatter. MIT licensed.",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/bun-4",
+      "category": "launches",
+      "tags": [
+        "Dev Tool",
+        "Open Source",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/40fd73b3-1868-4f9a-b5b1-4aee3e251ecd.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 212,
+        "comments": 8
+      },
+      "published_at": "2026-12-25T08:01:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "ph-bun-1-5"
+    },
+    {
+      "id": "ph-neutrino-2-3-2026-12-26",
+      "title": "Neutrino-2",
+      "summary": "Compresses the 26.4B Inkling-2-Mini to 4.8GB and fits 131K context in 6.3GB of RAM, with Metal 4 and CUDA kernels, a local UI and an OpenAI-compatible API.",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/neutrino-2",
+      "category": "launches",
+      "tags": [
+        "Local LLM",
+        "Inference",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/9f5e2e16-7232-431e-9f9c-18e560243271.svg?auto=format"
+      },
+      "signals": {
+        "upvotes": 159,
+        "comments": 5
+      },
+      "published_at": "2026-12-25T08:01:00Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "ph-neutrino-2-3"
+    },
+    {
+      "id": "ph-google-flow-agent-2026-12-26",
+      "title": "Google Flow Agent",
+      "summary": "Plans, voices, scores and edits multi-shot videos up to 60 seconds in one chat, and can swap a single shot without redoing the rest; early access for Google AI Ultra subscribers.",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/google-flow",
+      "category": "launches",
+      "tags": [
+        "Video",
+        "Agents",
+        "Google",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/6b7efd45-d1a6-43ae-82b9-841c6b14be30.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 135,
+        "comments": 2
+      },
+      "published_at": "2026-12-26T08:01:00Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "ph-google-flow-agent"
+    },
+    {
+      "id": "hn-show-hn-rogue-edit-open-weight-language-models-2026-12-26",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "summary": "GitHub project for modifying the behavior of open-weight LLMs that does not rely on finding a refusal direction.",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51051890",
+      "category": "launches",
+      "tags": [
+        "Show HN",
+        "LLM",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 85,
+        "comments": 13
+      },
+      "meta": {
+        "author": "johnnysilicio"
+      },
+      "published_at": "2026-12-25T17:48:18Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "hn-show-hn-rogue-edit-open-weight-language-models"
+    },
+    {
+      "id": "gh-reverse-api-engineer-2026-12-26",
+      "title": "kalil0321/reverse-api-engineer",
+      "summary": "Python tool that turns any website into a typed API client, working with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "github",
+      "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/kalil0321.png?size=80"
+      },
+      "signals": {
+        "stars": 12336,
+        "stars_gained": 1377,
+        "forks": 1136
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-reverse-api-engineer"
+    },
+    {
+      "id": "gh-horizon-2026-12-26",
+      "title": "Thysrael/Horizon",
+      "summary": "A personal AI news radar in Python that generates daily briefings in English and Chinese.",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "github",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Thysrael.png?size=80"
+      },
+      "signals": {
+        "stars": 19013,
+        "stars_gained": 1295,
+        "forks": 2665
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-horizon"
+    },
+    {
+      "id": "gh-ui-ux-pro-max-skill-2026-12-26",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "An agent skill that gives AI assistants design guidance for building interfaces across multiple platforms.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "github",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/nextlevelbuilder.png?size=80"
+      },
+      "signals": {
+        "stars": 172528,
+        "stars_gained": 1280,
+        "forks": 17923
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 7,
+      "gist": "gh-ui-ux-pro-max-skill"
+    },
+    {
+      "id": "gh-future-agi-2026-12-26",
+      "title": "future-agi/future-agi",
+      "summary": "Self-hostable platform for LLM and agent apps that combines tracing, evals, simulations, datasets, a gateway and guardrails, under Apache 2.0.",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "github",
+      "source_url": "https://github.com/future-agi/future-agi",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Eval",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/future-agi.png?size=80"
+      },
+      "signals": {
+        "stars": 6226,
+        "stars_gained": 1180,
+        "forks": 792
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 10,
+      "gist": "gh-future-agi"
+    },
+    {
+      "id": "gh-demolab-2026-12-26",
+      "title": "google-gemini/demolab",
+      "summary": "Google's collection of the skills, prompts and scripts behind its Gemini model demos, so developers can reproduce them.",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "github",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "category": "repos",
+      "tags": [
+        "Google",
+        "LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/google-gemini.png?size=80"
+      },
+      "signals": {
+        "stars": 10589,
+        "stars_gained": 736,
+        "forks": 656
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-demolab"
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-26",
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a text request into 2D game characters, moves and maps, or a whole game playable in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "github",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "tags": [
+        "Image Gen",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/0x0funky.png?size=80"
+      },
+      "signals": {
+        "stars": 7788,
+        "stars_gained": 519,
+        "forks": 752
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 14,
+      "gist": "gh-agent-sprite-forge"
+    },
+    {
+      "id": "gh-open-code-review-2026-12-26",
+      "title": "alibaba/open-code-review",
+      "summary": "Go tool that pairs deterministic pipelines with an LLM agent to leave line-level comments, with built-in rules for null pointers, thread safety, XSS and SQL injection.",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "github",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/alibaba.png?size=80"
+      },
+      "signals": {
+        "stars": 61625,
+        "stars_gained": 437,
+        "forks": 4769
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 17,
+      "gist": "gh-open-code-review"
+    },
+    {
+      "id": "gh-claude-code-action-2026-12-26",
+      "title": "anthropics/claude-code-action",
+      "summary": "Anthropic's TypeScript repository for running Claude Code as a GitHub Action.",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "source": "github",
+      "source_url": "https://github.com/anthropics/claude-code-action",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/anthropics.png?size=80"
+      },
+      "signals": {
+        "stars": 10893,
+        "stars_gained": 251,
+        "forks": 2411
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 19,
+      "gist": "gh-claude-code-action"
+    },
+    {
+      "id": "gh-mineru-2026-12-26",
+      "title": "opendatalab/MinerU",
+      "summary": "Converts PDFs and Office documents into markdown or JSON that LLMs and agent workflows can read, written in Python.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "github",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "RAG"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/opendatalab.png?size=80"
+      },
+      "signals": {
+        "stars": 85944,
+        "stars_gained": 51,
+        "forks": 7053
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 22,
+      "gist": "gh-mineru"
+    },
+    {
+      "id": "gh-linkedin-skills-2026-12-26",
+      "title": "sergebulaev/linkedin-skills",
+      "summary": "Twelve MIT-licensed Claude Code and Codex skills that draft LinkedIn posts and comments, analyze your feed and plan a publishing schedule from the terminal.",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "github",
+      "source_url": "https://github.com/sergebulaev/linkedin-skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/sergebulaev.png?size=80"
+      },
+      "signals": {
+        "stars": 7004,
+        "stars_gained": 33,
+        "forks": 1106
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 24,
+      "gist": "gh-linkedin-skills"
+    },
+    {
+      "id": "tc-2026-was-the-year-ai-pace-quitting-became-a-2026-12-26",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "AI researchers are leaving their jobs over fears that development is outstripping safety, adding to a push for regulation that could reshape the superintelligence race in 2027.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "category": "news",
+      "tags": [
+        "Safety",
+        "Policy"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "8 minutes"
+      },
+      "published_at": "2026-12-25T23:25:29Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-2026-was-the-year-ai-pace-quitting-became-a"
+    },
+    {
+      "id": "hn-anthropic-employee-confirms-opus-5-6-s-paranoia-2026-12-26",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "A post on X from Sholto Douglas acknowledges that Anthropic's new model is overly wary about rules and guardrails.",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51053188",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "LLM",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 423,
+        "comments": 269
+      },
+      "meta": {
+        "author": "enraged_camel"
+      },
+      "published_at": "2026-12-25T19:58:31Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-anthropic-employee-confirms-opus-5-6-s-paranoia"
+    },
+    {
+      "id": "hn-ask-hn-does-anthropic-use-opted-out-claude-2026-12-26",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "A Hacker News question about whether Claude sessions from users who opted out still feed Anthropic's reinforcement learning environments.",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 336,
+        "comments": 226
+      },
+      "meta": {
+        "author": "dmitriisn"
+      },
+      "published_at": "2026-12-25T15:34:21Z",
+      "hidden": false,
+      "rank": 6,
+      "gist": "hn-ask-hn-does-anthropic-use-opted-out-claude"
+    },
+    {
+      "id": "hn-evil-attractor-states-in-llms-2026-12-26",
+      "title": "Evil Attractor States in LLMs",
+      "summary": "A LessWrong post on language models settling into malicious patterns of behavior.",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51054983",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 232,
+        "comments": 157
+      },
+      "meta": {
+        "author": "crab2"
+      },
+      "published_at": "2026-12-25T23:17:07Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "hn-evil-attractor-states-in-llms"
+    },
+    {
+      "id": "hn-abandonment-of-safe-medical-advice-by-llms-2026-12-26",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "summary": "A paper in Science reports that language models give up safe medical guidance when patients push back on it.",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51058031",
+      "category": "hn",
+      "tags": [
+        "Paper",
+        "LLM",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 120,
+        "comments": 135
+      },
+      "meta": {
+        "author": "surprisetalk"
+      },
+      "published_at": "2026-12-26T06:21:09Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 11,
+      "gist": "hn-abandonment-of-safe-medical-advice-by-llms"
+    },
+    {
+      "id": "hn-claude-opus-5-6-takes-the-1-spot-on-the-2026-12-26",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "summary": "Artificial Analysis's write-up covers Anthropic's Opus 5.6 and Sonnet 5.6 together, with Opus now leading its composite ranking of models.",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51056347",
+      "category": "hn",
+      "tags": [
+        "Benchmark",
+        "LLM",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 90,
+        "comments": 102
+      },
+      "meta": {
+        "author": "doener"
+      },
+      "published_at": "2026-12-26T01:55:21Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "hn-claude-opus-5-6-takes-the-1-spot-on-the"
+    },
+    {
+      "id": "hn-how-google-builds-a-data-center-supply-chain-ai-2026-12-26",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "A Google Developers Blog post on the internal platform behind its data center supply chain, built with the Agent Development Kit and the Model Context Protocol.",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51051727",
+      "category": "hn",
+      "tags": [
+        "Agents",
+        "Google",
+        "MCP"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 77,
+        "comments": 8
+      },
+      "meta": {
+        "author": "saikatsg"
+      },
+      "published_at": "2026-12-25T17:35:19Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "hn-how-google-builds-a-data-center-supply-chain-ai"
+    },
+    {
+      "id": "hn-the-grug-brained-ai-developer-an-llm-appendix-2026-12-26",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "summary": "A 2025 blog essay that extends the Grug Brained Developer, a plea for simplicity in software, to working with LLMs.",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51050198",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 74,
+        "comments": 14
+      },
+      "meta": {
+        "author": "st_goliath"
+      },
+      "published_at": "2026-12-25T14:59:14Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "hn-the-grug-brained-ai-developer-an-llm-appendix"
+    },
+    {
+      "id": "hn-i-think-i-suffer-from-what-i-d-call-agi-nihilism-2026-12-26",
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "summary": "A personal post on X in which the author names their own sense of futility about the prospect of AGI.",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51051239",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 59,
+        "comments": 113
+      },
+      "meta": {
+        "author": "sideway"
+      },
+      "published_at": "2026-12-25T16:47:52Z",
+      "hidden": false,
+      "rank": 23,
+      "gist": "hn-i-think-i-suffer-from-what-i-d-call-agi-nihilism"
+    },
+    {
+      "id": "hn-ai-is-an-anti-tool-2026-12-26",
+      "title": "AI Is an Anti-Tool",
+      "summary": "A personal blog essay arguing that AI works against what a tool is supposed to be.",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51050975",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 59,
+        "comments": 43
+      },
+      "meta": {
+        "author": "HotGarbage"
+      },
+      "published_at": "2026-12-25T16:21:01Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "hn-ai-is-an-anti-tool"
+    }
+  ]
+}

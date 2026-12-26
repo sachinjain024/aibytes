@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "hn-the-grug-brained-ai-developer-an-llm-appendix",
+  "kind": "hn",
+  "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "source_url": "https://news.ycombinator.com/item?id=51050198",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Josh Warwick's unofficial appendix, written in caveman voice, argues that LLMs help most when a developer already knows the answer and do damage when nobody understands the output.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "LLMs suit syntax reminders, boilerplate, repetitive tests and explaining old code, as long as someone checks the result.",
+        "The essay's 70% problem: a model gets most of the way quickly, then the remainder takes longer than writing it all by hand.",
+        "Time saved on writing moves to review, which is harder when style, patterns and assumptions are unfamiliar.",
+        "Near-duplicate functions spread through a codebase, so a bug fixed in one copy survives in the others.",
+        "Its advice is to ask for small pieces, verify every line, and keep LLMs away from security, architecture and money."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many call the 2025 essay dated. One reply says some premises hold in milder form, such as agents adding code readily but fearing to remove it.",
+          "url": "https://news.ycombinator.com/item?id=51050810"
+        },
+        {
+          "stance": "disputed",
+          "text": "A commenter rejects the warning about too much context, saying models should see the whole codebase and now rarely invent functions.",
+          "url": "https://news.ycombinator.com/item?id=51051060"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One reader dismisses the piece as AI slop that imitates the original Grug essay without permission.",
+          "url": "https://news.ycombinator.com/item?id=51050731"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+    },
+    {
+      "role": "discussion",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://news.ycombinator.com/item?id=51050198"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-the-grug-brained-ai-developer-an-llm-appendix-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "points": 74,
+    "comments": 14,
+    "submitted_by": "st_goliath",
+    "posted_at": "2026-12-25T14:59:14Z"
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

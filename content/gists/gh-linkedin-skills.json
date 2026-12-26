@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "gh-linkedin-skills",
+  "kind": "repo",
+  "title": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "source_url": "https://github.com/sergebulaev/linkedin-skills",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Claude Code"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/sergebulaev.png?size=80"
+  },
+  "depth": "full",
+  "lede": "This skill bundle covers LinkedIn work from drafting posts and replies to auditing them for AI tells, and holds everything for your approval before it is published.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The Post Writer picks from 20 hook formulas and marks where your opinion is missing instead of making one up.",
+        "The Humanizer strips common AI phrasing and can learn rules from your edits, but does not promise to beat AI detectors.",
+        "An Interviewer skill stores your roles, numbers and positions in a Story Bank that the other skills read.",
+        "Reading live posts and comments needs an optional Apify token or connector; without one, the skills ask you to paste text.",
+        "Direct publishing goes through Publora, also optional. By default you copy the draft into LinkedIn yourself."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add sergebulaev/linkedin-skills"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The comment drafter can claim firsthand experience that the user never supplied.",
+          "url": "https://github.com/sergebulaev/linkedin-skills/issues/98"
+        },
+        {
+          "text": "A regex in the AI-tells audit breaks on Python 3.11 and later because of mixed inline flags.",
+          "url": "https://github.com/sergebulaev/linkedin-skills/issues/108"
+        },
+        {
+          "text": "A proposal would add a second optional backend for reading LinkedIn data next to Apify.",
+          "url": "https://github.com/sergebulaev/linkedin-skills/issues/101"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-linkedin-skills-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "stars": 7005,
+    "forks": 1106,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-04-14",
+    "contributors": 23,
+    "last_release": {
+      "tag": "v1.1.33",
+      "published_on": "2026-12-23"
+    },
+    "open_issues": 3,
+    "stars_gained": 33
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

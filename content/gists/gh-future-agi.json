@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-future-agi",
+  "kind": "repo",
+  "title": "future-agi/future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "source_url": "https://github.com/future-agi/future-agi",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Eval",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/future-agi.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Future AGI links tracing, evaluation, simulated users and a model gateway in one loop, so failures seen in an agent's production runs can become tests and then fixes.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Tracing builds on OpenTelemetry, with instrumentation for more than 50 frameworks. Python apps can be traced without code changes.",
+        "Evals can be plain code, a single LLM pass, or an agent that walks the whole trace and checks claims with tools.",
+        "Simulations run text or voice personas against a test copy of the systems an agent touches, then grade what actually changed there.",
+        "Epoch searches for an agent change that fixes failing cases without breaking passing ones, and leaves the decision to ship with you.",
+        "The gateway, written in Go, puts many model providers behind one OpenAI-compatible endpoint with routing, caching, budgets and guardrails."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-future-agi-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "stars": 6227,
+    "forks": 792,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "created_on": "2026-04-23",
+    "contributors": 363,
+    "last_release": {
+      "tag": "v1.68.2",
+      "published_on": "2026-12-25"
+    },
+    "open_issues": 765,
+    "stars_gained": 1180
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

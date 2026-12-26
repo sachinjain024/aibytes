@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "hn-how-google-builds-a-data-center-supply-chain-ai",
+  "kind": "hn",
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+  "source_url": "https://news.ycombinator.com/item?id=51051727",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Agents",
+    "Google",
+    "MCP"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google describes an internal platform that answers supply chain questions across more than 100 data sources by routing each one through governed definitions before any SQL is written.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It tracks long-lead equipment such as chillers, generators and transformers, where one missing batch can delay a server hall.",
+        "Versioned semantic contracts define which tables, filters and snapshots each business concept must use.",
+        "Generated SQL is parsed and validated before it reaches Spanner or BigQuery, and deterministic code handles the math.",
+        "Operations staff use a chat assistant, while engineers' coding agents reach the same tools through a remote MCP server.",
+        "Google says it caught an unflagged chiller shortfall for a major campus within weeks of launch."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "A commenter who spent five years in that organization welcomes the project, describing the old planning and procurement systems as error-prone and hard to use.",
+          "url": "https://news.ycombinator.com/item?id=51053073"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A reply in the same thread says neither AI nor MCP was needed, and that a non-deterministic LLM has no place in a supply chain.",
+          "url": "https://news.ycombinator.com/item?id=51053073"
+        },
+        {
+          "stance": "theme",
+          "text": "Two readers found the article hard to follow. One suspects AI wrote it, and the other cites heavy jargon.",
+          "url": "https://news.ycombinator.com/item?id=51056163"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP- Google Developers Blog",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    },
+    {
+      "role": "discussion",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://news.ycombinator.com/item?id=51051727"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-how-google-builds-a-data-center-supply-chain-ai-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "points": 77,
+    "comments": 8,
+    "submitted_by": "saikatsg",
+    "posted_at": "2026-12-25T17:35:19Z"
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

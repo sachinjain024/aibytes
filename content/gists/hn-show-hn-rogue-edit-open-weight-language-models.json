@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "hn-show-hn-rogue-edit-open-weight-language-models",
+  "kind": "hn",
+  "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+  "url": "https://github.com/italianconcerto/roguelm",
+  "source_url": "https://news.ycombinator.com/item?id=51051890",
+  "source": "hackernews",
+  "category": "launches",
+  "tags": [
+    "Show HN",
+    "LLM",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Rogue is an Apache 2.0 Python package that removes refusals from open-weight models by rotating selected MLP neurons, with no fine-tuning and no single refusal direction to find.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It scores neurons by how much they write during refusals versus other output, then rotates the top ones 90 degrees against low-activity partners.",
+        "The author chose rotation because flipping a neuron's sign made models argue the opposite of what was asked.",
+        "An LLM judge checks each round, and a drift budget stops the edits before they cost too much capability.",
+        "Supported models include Qwen3, Qwen4 and Gemma 4 mixture-of-experts checkpoints, plus standard dense transformers.",
+        "The README warns that editing can weaken safeguards and accuracy, and that its scores may not carry over to the linked downloads."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Readers struggle with the README's explanation. One asks what turning a neuron against a \"quiet partner\" means, and a reply calls the text unintelligible.",
+          "url": "https://news.ycombinator.com/item?id=51055786"
+        },
+        {
+          "stance": "disputed",
+          "text": "One commenter asks whether an edited model still works and sees no benchmarks; a reply points out that the README has them.",
+          "url": "https://news.ycombinator.com/item?id=51053215"
+        },
+        {
+          "stance": "theme",
+          "text": "A commenter likes that rotation avoids the opposite-answer problem and asks about tests on 7B or 8B dense models.",
+          "url": "https://news.ycombinator.com/item?id=51054329"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - italianconcerto/roguelm: Refusal removal for open-weight LLMs by rotating MLP neurons",
+      "url": "https://github.com/italianconcerto/roguelm"
+    },
+    {
+      "role": "discussion",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://news.ycombinator.com/item?id=51051890"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-show-hn-rogue-edit-open-weight-language-models-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "points": 85,
+    "comments": 13,
+    "submitted_by": "johnnysilicio",
+    "posted_at": "2026-12-25T17:48:18Z"
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}

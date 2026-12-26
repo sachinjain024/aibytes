@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "slug": "gh-mineru",
+  "kind": "repo",
+  "title": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "source_url": "https://github.com/opendatalab/MinerU",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "RAG"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/opendatalab.png?size=80"
+  },
+  "depth": "full",
+  "lede": "MinerU parses PDFs, scans, images and Office files into Markdown or structured JSON, keeping tables and formulas, and gives agents a way to read long documents in sections and cite pages.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Four parsing tiers - flash, basic, standard and advanced - trade speed and resource use against quality.",
+        "Version 4.5 handles very tall, very wide and foldout pages, and corrects skew and perspective in scans and photos.",
+        "The project reports 95.71 on OmniDocBench 1.6 for the standard tier and 93.07 for basic, whose model bundle is about 400 MB.",
+        "The WebUI is now an optional package, which cuts the core wheel from 3.8 MB to 1.1 MB.",
+        "Its license is based on Apache 2.0 but adds conditions."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx skills add opendatalab/MinerU --skill mineru --global --yes"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Tables are a recurring problem: the standard and advanced tiers can drop merged information rows above a header that basic reads correctly.",
+          "url": "https://github.com/opendatalab/MinerU/issues/5554"
+        },
+        {
+          "text": "Several reports cover formulas that are parsed incorrectly.",
+          "url": "https://github.com/opendatalab/MinerU/issues/5266"
+        },
+        {
+          "text": "Arabic PDFs can come out with text in the wrong reading order.",
+          "url": "https://github.com/opendatalab/MinerU/issues/2551"
+        },
+        {
+          "text": "A feature request asks for MCP as a first-class entry point built on the Doclib SDK.",
+          "url": "https://github.com/opendatalab/MinerU/issues/5600"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-mineru-2026-12-26",
+      "edition_date": "2026-12-26"
+    }
+  ],
+  "created_at": "2026-12-26T14:53:08Z",
+  "updated_at": "2026-12-26T14:53:08Z",
+  "stats": {
+    "stars": 85945,
+    "forks": 7053,
+    "language": "Python",
+    "license": "Other",
+    "created_on": "2024-02-29",
+    "contributors": 118,
+    "last_release": {
+      "tag": "mineru-4.5.4-released",
+      "published_on": "2026-12-26"
+    },
+    "open_issues": 12,
+    "stars_gained": 51
+  },
+  "stats_as_of": "2026-12-26T14:51:25Z"
+}
