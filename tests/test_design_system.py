@@ -270,13 +270,18 @@ class ProseLinkTests(unittest.TestCase):
     The base `a` rule inherits the text colour with no underline, which suits
     nav, card, row and button links but hides a link inside a sentence. Links in
     a paragraph of the app's main column, or anywhere under `.ldg-prose`, take
-    `--link` and an underline; hover thickens it. The base rule is unchanged."""
+    `--link` and an underline; hover thickens it. The base rule is unchanged.
+
+    A link drawn as a button (`.ldg-btn`) is left out, or its label takes the
+    link colour and disappears into the button on hover (AIB-174d)."""
+
+    NOT_A_BUTTON = ":where(:not(.ldg-btn))"
 
     def setUp(self):
         self.css = STYLES.read_text()
 
     def test_prose_links_are_coloured_and_underlined_at_rest(self):
-        for selector in (".app-main p a", ".ldg-prose a"):
+        for selector in (".app-main p a" + self.NOT_A_BUTTON, ".ldg-prose a" + self.NOT_A_BUTTON):
             with self.subTest(selector):
                 found = rules_including(self.css, selector)
                 self.assertTrue(found, selector)
@@ -285,11 +290,16 @@ class ProseLinkTests(unittest.TestCase):
                 self.assertEqual(rule["text-decoration-line"], "underline")
 
     def test_hover_thickens_the_underline(self):
-        for selector in (".app-main p a:hover", ".ldg-prose a:hover"):
+        for selector in (".app-main p a" + self.NOT_A_BUTTON + ":hover", ".ldg-prose a" + self.NOT_A_BUTTON + ":hover"):
             with self.subTest(selector):
                 found = rules_including(self.css, selector)
                 self.assertTrue(found, selector)
                 self.assertIn("text-decoration-thickness", found[0])
+
+    def test_no_prose_rule_reaches_a_link_drawn_as_a_button(self):
+        for selector in (".app-main p a", ".ldg-prose a", ".app-main p a:hover", ".ldg-prose a:hover"):
+            with self.subTest(selector):
+                self.assertEqual(rules_including(self.css, selector), [])
 
     def test_the_base_link_rule_is_unchanged(self):
         base = rules_including(self.css, "a")
