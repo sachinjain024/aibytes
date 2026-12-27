@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "slug": "gh-lusor",
+  "kind": "repo",
+  "title": "lusor-ai/lusor",
+  "url": "https://github.com/lusor-ai/lusor",
+  "source_url": "https://github.com/lusor-ai/lusor",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/lusor-ai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Lusor lets coding agents and scripts operate apps on real iPhones and Android phones, either a device you own or one hosted in its cloud, through a CLI, an SDK or an MCP server.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Known flows run as deterministic phone.* scripts; when a screen no longer matches, the live session can pass to an agent built on Pi.",
+        "Local Android control works over Wi-Fi or USB without an account. The local iPhone CLI needs a Mac with Xcode.",
+        "Hosted Android phones cost $40 a month each and require a Lusor account.",
+        "Prebuilt Kits cover jobs such as checkout testing and Amazon price comparison, with pause gates before sensitive actions.",
+        "Lusor reports 116/116 on AndroidWorld with Mobilerun's grader and 114/116 with Google's, for its production build only; the open-source CLI is untested."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx lusor-ai devices"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "On Android, tapping an element covered by another screen reports success but hits whatever is on top.",
+          "url": "https://github.com/lusor-ai/lusor/issues/76"
+        },
+        {
+          "text": "The project is asking for contributors to its Android and iPhone automation.",
+          "url": "https://github.com/lusor-ai/lusor/issues/9"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-lusor-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "stars": 1423,
+    "forks": 227,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-10-01",
+    "contributors": 60,
+    "last_release": {
+      "tag": "v0.7.10",
+      "published_on": "2026-12-26"
+    },
+    "open_issues": 7,
+    "stars_gained": 46
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

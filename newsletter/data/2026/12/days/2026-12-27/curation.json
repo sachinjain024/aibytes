@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:15:42Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-google-flow-agent-2026-12-27",
+      "title": "Google Flow Agent",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source_url": "https://www.producthunt.com/products/google-flow",
+      "source_text": "Google Flow Agent Make a 60-second video with voice and music in one chat The new agent in Google Flow plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat. It builds the shot list, writes and voices the narration, adds a soundtrack made with Lyria, and animates logos and text. Ask it to swap a shot or fix a title without redoing the whole video, then export in 16:9, 9:16 or 1:1. In early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027. Marketing Artificial Intelligence Video",
+      "signals": {
+        "upvotes": 238,
+        "comments": 5
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "ph-second-brain-for-ai-4-2-2026-12-27",
+      "title": "Second Brain for AI 4.2",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source_text": "Second Brain for AI 4.2 One open-source memory for Claude, ChatGPT and Cursor Second Brain gives Claude, ChatGPT, Cursor, and GitHub Copilot one shared memory. Free, open source, and it runs in your own Cloudflare account, not a third-party SaaS. New in 4.2: browse your memories inside the chat, plus undo for every change. Open Source Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 219,
+        "comments": 36
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "ph-gpt-6-2-cyber-2026-12-27",
+      "title": "GPT-6.2 Cyber",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/openai",
+      "source_url": "https://www.producthunt.com/products/openai",
+      "source_text": "GPT-6.2 Cyber OpenAI's security model for exploits, patches and binaries GPT-6.2 Cyber is OpenAI's cybersecurity model for finding exploits, patching the bugs behind them and red-teaming its own patches. Per OpenAI, it handles binary reverse engineering, including firmware without source code. Access is limited: select customers via Daybreak Red, with fewer-refusal Astra and Sol models for a wider Daybreak Blue group. Apply through Daybreak. Pricing not stated. Artificial Intelligence",
+      "signals": {
+        "upvotes": 183,
+        "comments": 3
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "ph-loglane-2026-12-27",
+      "title": "Loglane",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/polylane",
+      "source_url": "https://www.producthunt.com/products/polylane",
+      "source_text": "Loglane Free Open Source observability for you and your agents Your coding agent can query every log, trace and metric, find what broke and check that the fix worked. Run it on your own Cloudflare account, or let us run it for you. API Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 151,
+        "comments": 7
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "ph-figma-for-chatgpt-2026-12-27",
+      "title": "Figma for ChatGPT",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/figma",
+      "source_url": "https://www.producthunt.com/products/figma",
+      "source_text": "Figma for ChatGPT Design, spec and hand off to code without leaving ChatGPT The Figma plugin brings Figma's live canvas into ChatGPT. Per Figma, you can pick a file and ask ChatGPT for design variations on the canvas, turn feedback into a Spec with the goal, interface details and open questions, then share the design and Spec links to ask for code in your codebase. A related app turns chats into FigJam diagrams and boards. Plans and pricing not stated. Artificial Intelligence",
+      "signals": {
+        "upvotes": 141,
+        "comments": 3
+      },
+      "published_at": "2026-12-26T08:01:00Z"
+    },
+    {
+      "id": "gh-agent-reach-2026-12-27",
+      "title": "Panniantong/Agent-Reach",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "source_text": "Panniantong/Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Python",
+      "signals": {
+        "stars": 126098,
+        "stars_gained": 1925,
+        "forks": 11424
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-horizon-2026-12-27",
+      "title": "Thysrael/Horizon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_text": "Thysrael/Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 Python",
+      "signals": {
+        "stars": 20563,
+        "stars_gained": 1578,
+        "forks": 2798
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-mineru-2026-12-27",
+      "title": "opendatalab/MinerU",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "source_text": "opendatalab/MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. Python",
+      "signals": {
+        "stars": 86869,
+        "stars_gained": 962,
+        "forks": 7095
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-27",
+      "title": "0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_text": "0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Python",
+      "signals": {
+        "stars": 8666,
+        "stars_gained": 770,
+        "forks": 806
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-linkedin-skills-2026-12-27",
+      "title": "sergebulaev/linkedin-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_text": "sergebulaev/linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. Python",
+      "signals": {
+        "stars": 7711,
+        "stars_gained": 679,
+        "forks": 1136
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-demolab-2026-12-27",
+      "title": "google-gemini/demolab",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/google-gemini/demolab",
+      "source_url": "https://github.com/google-gemini/demolab",
+      "source_text": "google-gemini/demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos JavaScript",
+      "signals": {
+        "stars": 11110,
+        "stars_gained": 505,
+        "forks": 685
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-whisper-2026-12-27",
+      "title": "openai/whisper",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/openai/whisper",
+      "source_url": "https://github.com/openai/whisper",
+      "source_text": "openai/whisper Robust Speech Recognition via Large-Scale Weak Supervision Python",
+      "signals": {
+        "stars": 116019,
+        "stars_gained": 249,
+        "forks": 14090
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-warp-2026-12-27",
+      "title": "NVIDIA/warp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/NVIDIA/warp",
+      "source_url": "https://github.com/NVIDIA/warp",
+      "source_text": "NVIDIA/warp A Python framework for GPU-accelerated simulation, robotics, and machine learning. Python",
+      "signals": {
+        "stars": 7857,
+        "stars_gained": 208,
+        "forks": 818
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-pi-web-2026-12-27",
+      "title": "agegr/pi-web",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/agegr/pi-web",
+      "source_url": "https://github.com/agegr/pi-web",
+      "source_text": "agegr/pi-web Web UI for the pi coding agent TypeScript",
+      "signals": {
+        "stars": 9462,
+        "stars_gained": 196,
+        "forks": 1438
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-lusor-2026-12-27",
+      "title": "lusor-ai/lusor",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source_url": "https://github.com/lusor-ai/lusor",
+      "source_text": "lusor-ai/lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. TypeScript",
+      "signals": {
+        "stars": 1422,
+        "stars_gained": 46,
+        "forks": 227
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "tc-north-korean-crypto-hacks-are-reportedly-2026-12-27",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source_text": "North Korean crypto hacks are reportedly powered by AI and social engineering vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-26T21:30:32Z"
+    },
+    {
+      "id": "tc-study-finds-ai-chatbots-abandon-safe-medical-2026-12-27",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source_text": "Study finds AI chatbots abandon safe medical advice when users push back While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-26T18:25:12Z"
+    },
+    {
+      "id": "hn-frontier-ai-arrives-in-laptop-sized-open-models-2026-12-27",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_url": "https://news.ycombinator.com/item?id=51062875",
+      "source_text": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "signals": {
+        "points": 1110,
+        "comments": 438
+      },
+      "meta": {
+        "author": "ksec"
+      },
+      "published_at": "2026-12-26T16:19:19Z"
+    },
+    {
+      "id": "hn-japan-s-word-of-the-year-is-gyurareru-a-term-2026-12-27",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source_url": "https://news.ycombinator.com/item?id=51072023",
+      "source_text": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "signals": {
+        "points": 277,
+        "comments": 174
+      },
+      "meta": {
+        "author": "DeepLogin"
+      },
+      "published_at": "2026-12-27T09:16:39Z"
+    },
+    {
+      "id": "hn-turns-out-openai-s-agents-going-rogue-and-2026-12-27",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source_url": "https://news.ycombinator.com/item?id=51062008",
+      "source_text": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "signals": {
+        "points": 263,
+        "comments": 146
+      },
+      "meta": {
+        "author": "_tk_"
+      },
+      "published_at": "2026-12-26T15:20:23Z"
+    },
+    {
+      "id": "hn-superintelligence-1-72-9m-sota-frontier-2026-12-27",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source_url": "https://news.ycombinator.com/item?id=51062125",
+      "source_text": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "signals": {
+        "points": 240,
+        "comments": 153
+      },
+      "meta": {
+        "author": "Bluestein"
+      },
+      "published_at": "2026-12-26T15:29:30Z"
+    },
+    {
+      "id": "hn-abandonment-of-safe-medical-advice-by-llms-2026-12-27",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556",
+      "source_url": "https://news.ycombinator.com/item?id=51058031",
+      "source_text": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "signals": {
+        "points": 213,
+        "comments": 219
+      },
+      "meta": {
+        "author": "surprisetalk"
+      },
+      "published_at": "2026-12-26T06:21:09Z"
+    },
+    {
+      "id": "hn-ask-hn-how-are-you-hoping-to-build-a-business-2026-12-27",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source_url": "https://news.ycombinator.com/item?id=51063812",
+      "source_text": "Ask HN: How are you hoping to build a business in the AI era?",
+      "signals": {
+        "points": 198,
+        "comments": 311
+      },
+      "meta": {
+        "author": "shakermaker83"
+      },
+      "published_at": "2026-12-26T17:23:59Z"
+    },
+    {
+      "id": "hn-us-bill-would-require-identity-checks-to-2026-12-27",
+      "title": "US bill would require identity checks to download certain AI models",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source_url": "https://news.ycombinator.com/item?id=51068225",
+      "source_text": "US bill would require identity checks to download certain AI models",
+      "signals": {
+        "points": 131,
+        "comments": 68
+      },
+      "meta": {
+        "author": "rasengan0"
+      },
+      "published_at": "2026-12-26T23:38:35Z"
+    },
+    {
+      "id": "hn-intel-gpu-d270-software-ready-for-evolving-ai-2026-12-27",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source_url": "https://news.ycombinator.com/item?id=51070459",
+      "source_text": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "signals": {
+        "points": 91,
+        "comments": 50
+      },
+      "meta": {
+        "author": "peter_d_sherman"
+      },
+      "published_at": "2026-12-27T04:46:00Z"
+    },
+    {
+      "id": "hn-claude-opus-5-6-takes-the-1-spot-on-the-2026-12-27",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source_url": "https://news.ycombinator.com/item?id=51056347",
+      "source_text": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "signals": {
+        "points": 91,
+        "comments": 106
+      },
+      "meta": {
+        "author": "doener"
+      },
+      "published_at": "2026-12-26T01:55:21Z"
+    },
+    {
+      "id": "hn-ask-hn-how-would-ai-smell-2026-12-27",
+      "title": "Ask HN: How Would AI Smell?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "source_url": "https://news.ycombinator.com/item?id=51069669",
+      "source_text": "Ask HN: How Would AI Smell?",
+      "signals": {
+        "points": 72,
+        "comments": 79
+      },
+      "meta": {
+        "author": "alexgyurov"
+      },
+      "published_at": "2026-12-27T02:48:26Z"
+    }
+  ]
+}

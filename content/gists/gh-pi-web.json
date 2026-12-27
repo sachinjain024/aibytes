@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "slug": "gh-pi-web",
+  "kind": "repo",
+  "title": "agegr/pi-web",
+  "url": "https://github.com/agegr/pi-web",
+  "source_url": "https://github.com/agegr/pi-web",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Code Gen",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/agegr.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Pi Web puts a local browser interface on the pi coding agent, sharing its sessions, models and settings so a conversation started in the terminal can be resumed in a browser tab.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Conversations are grouped by project and show running state, context usage and cost.",
+        "You can branch within a session or start an independent one from an earlier message, and pull another session in as context by typing #.",
+        "Project tools include file browsing and upload, Git diffs, worktree switching and previews for Markdown, PDF and DOCX files.",
+        "It ships as an npm package, a Docker image and desktop apps for macOS and Windows. Plugins written for the pi CLI work unchanged.",
+        "The server binds to localhost by default. Anyone who can reach it can run commands through the agent, so remote use needs a strong password."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npx @agegr/pi-web@latest"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "A French translation is proposed, adding to the six interface languages the README lists.",
+          "url": "https://github.com/agegr/pi-web/issues/2369"
+        },
+        {
+          "text": "A request asks for a table of contents button in the Markdown file preview.",
+          "url": "https://github.com/agegr/pi-web/issues/2380"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-pi-web-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "stars": 9463,
+    "forks": 1438,
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_on": "2026-03-22",
+    "contributors": 231,
+    "last_release": {
+      "tag": "v0.26.0",
+      "published_on": "2026-12-27"
+    },
+    "open_issues": 3,
+    "stars_gained": 196
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

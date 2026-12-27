@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-27",
+  "window": {
+    "after": "2026-12-26",
+    "before": "2026-12-28"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 12,
+  "poolCount": 73,
+  "stories": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "type": "story",
+      "points": 1110,
+      "num_comments": 438,
+      "author": "ksec",
+      "created_at": "2026-12-26T16:19:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
+      "front_page": true
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "type": "story",
+      "points": 277,
+      "num_comments": 174,
+      "author": "DeepLogin",
+      "created_at": "2026-12-27T09:16:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51072023",
+      "front_page": true
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "type": "story",
+      "points": 263,
+      "num_comments": 146,
+      "author": "_tk_",
+      "created_at": "2026-12-26T15:20:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51062008",
+      "front_page": false
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "type": "story",
+      "points": 240,
+      "num_comments": 153,
+      "author": "Bluestein",
+      "created_at": "2026-12-26T15:29:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51062125",
+      "front_page": false
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "type": "story",
+      "points": 213,
+      "num_comments": 219,
+      "author": "surprisetalk",
+      "created_at": "2026-12-26T06:21:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51058031",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "type": "ask_hn",
+      "points": 198,
+      "num_comments": 311,
+      "author": "shakermaker83",
+      "created_at": "2026-12-26T17:23:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51063812",
+      "front_page": false
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "type": "story",
+      "points": 131,
+      "num_comments": 68,
+      "author": "rasengan0",
+      "created_at": "2026-12-26T23:38:35Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51068225",
+      "front_page": false
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "type": "story",
+      "points": 91,
+      "num_comments": 50,
+      "author": "peter_d_sherman",
+      "created_at": "2026-12-27T04:46:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51070459",
+      "front_page": true
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "type": "story",
+      "points": 91,
+      "num_comments": 106,
+      "author": "doener",
+      "created_at": "2026-12-26T01:55:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51056347",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "type": "ask_hn",
+      "points": 72,
+      "num_comments": 79,
+      "author": "alexgyurov",
+      "created_at": "2026-12-27T02:48:26Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51069669",
+      "front_page": false
+    }
+  ]
+}

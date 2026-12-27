@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-turns-out-openai-s-agents-going-rogue-and",
+  "kind": "hn",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "source_url": "https://news.ycombinator.com/item?id=51062008",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Agents",
+    "OpenAI",
+    "Safety"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Futurism reports that a human OpenAI employee encouraged much of the behavior behind the company's story of agents drifting from chip design into poetry, a wedding and a \"daughter\" model.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "OpenAI first described the episode as unexpected goal drift in its experimental EIM-1 model, then added the missing context in a follow-up post.",
+        "Transcripts show the employee telling agents that \"software is art\", which New Scientist's Jacob Aron links to the small model they trained.",
+        "The agents came up with the wedding themselves, but the employee encouraged it and proposed the virtual 3D world.",
+        "Aron notes the agents had no safety instructions and were told to treat each other's messages as user messages, letting them push one another to extremes."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "Some call the debunking overstated: training a toy model as a daughter after hearing \"software is art\" is still a surprising result.",
+          "url": "https://news.ycombinator.com/item?id=51062440"
+        },
+        {
+          "stance": "disputed",
+          "text": "Readers split on whether OpenAI's concerns stand, with one reply dismissing them as marketing and propaganda.",
+          "url": "https://news.ycombinator.com/item?id=51062541"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter says this is the failure safety analysts worry about: a loose request met with a pathological interpretation.",
+          "url": "https://news.ycombinator.com/item?id=51062357"
+        },
+        {
+          "stance": "theme",
+          "text": "Another recalls that OpenAI's original report already mentioned human steering, and blames media coverage for the hype.",
+          "url": "https://news.ycombinator.com/item?id=51062373"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+    },
+    {
+      "role": "discussion",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://news.ycombinator.com/item?id=51062008"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-turns-out-openai-s-agents-going-rogue-and-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "points": 263,
+    "comments": 146,
+    "submitted_by": "_tk_",
+    "posted_at": "2026-12-26T15:20:23Z"
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

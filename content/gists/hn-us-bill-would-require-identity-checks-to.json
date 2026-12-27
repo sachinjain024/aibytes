@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "slug": "hn-us-bill-would-require-identity-checks-to",
+  "kind": "hn",
+  "title": "US bill would require identity checks to download certain AI models",
+  "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+  "source_url": "https://news.ycombinator.com/item?id=51068225",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Policy",
+    "Privacy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "The bipartisan TRACE Act would make platforms such as Hugging Face and GitHub register anyone uploading or downloading certain AI models that originate from foreign entities of concern.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Downloaders would give a name, country, affiliation, and verified email and phone number; individual uploaders would need government-issued ID.",
+        "Fine-tuned, distilled, merged and quantized derivatives count, so American developers adapting covered foreign models could be affected.",
+        "The Commerce Department would set the model-size threshold within a year of enactment and revisit it annually.",
+        "Platforms face fines of up to $50,000 per violation, and may not sell the data or train models on it.",
+        "Fight for the Future and Open Source AI Defense are campaigning against the bill, now with the House Energy and Commerce Committee."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Many expect the rule to be unenforceable, with open weights moving to torrents and other unofficial channels.",
+          "url": "https://news.ycombinator.com/item?id=51068715"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters argue over the weapons analogy: one says a true danger would be banned, not logged, while a reply says nuclear weapons are controlled rather than banned.",
+          "url": "https://news.ycombinator.com/item?id=51069125"
+        },
+        {
+          "stance": "theme",
+          "text": "The undefined size threshold worries one reader, who says it could affect nobody or nearly every visitor.",
+          "url": "https://news.ycombinator.com/item?id=51069091"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "US bill would require identity checks to download certain AI models | Biometric Update",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    },
+    {
+      "role": "discussion",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://news.ycombinator.com/item?id=51068225"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-us-bill-would-require-identity-checks-to-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "points": 131,
+    "comments": 68,
+    "submitted_by": "rasengan0",
+    "posted_at": "2026-12-26T23:38:35Z"
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

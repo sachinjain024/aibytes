@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-frontier-ai-arrives-in-laptop-sized-open-models",
+  "kind": "hn",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source_url": "https://news.ycombinator.com/item?id=51062875",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Benchmark",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Epoch AI estimates that open-weight models under 40 billion parameters have matched frontier capability an average of 11.2 months later since January 2024, though the gap has been widening.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The lag on Epoch's capability index grew from 6.3 months in January 2024 to 16.2 months in December 2026.",
+        "Small models trail by about five to seven months on agentic coding and STEM reasoning, but by roughly 28 months on offline factual recall.",
+        "Meta's 30B Muse Glimmer 1.5 holds the record for the size class, scoring near Claude Opus 4.6 and Gemini 3.1 Pro.",
+        "Epoch ran the three top-scoring models on a 48GB MacBook Pro; each finished the coding part of a task within an hour.",
+        "If the trend holds, a laptop-sized model would match Claude Fable 5 around mid-2027."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter rejects the index's rough parity between Qwen 3.8 27B and GPT-5, citing a smaller context window, unreliable function calling and loops.",
+          "url": "https://news.ycombinator.com/item?id=51063265"
+        },
+        {
+          "stance": "disputed",
+          "text": "Hands-on reports conflict: some praise recent small models, while another saw Qwen make no progress on a hardware task that GPT-Sol handled well.",
+          "url": "https://news.ycombinator.com/item?id=51066378"
+        },
+        {
+          "stance": "theme",
+          "text": "Memory is the recurring limit. One reader argues that cheaper RAM would have put larger, more capable open models on ordinary laptops.",
+          "url": "https://news.ycombinator.com/item?id=51064591"
+        },
+        {
+          "stance": "theme",
+          "text": "Some see local models as a privacy layer that handles personal files and sends only narrow, anonymized context to a frontier model.",
+          "url": "https://news.ycombinator.com/item?id=51071410"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Laptop-sized open models match frontier 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "role": "discussion",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://news.ycombinator.com/item?id=51062875"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-frontier-ai-arrives-in-laptop-sized-open-models-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "points": 1110,
+    "comments": 438,
+    "submitted_by": "ksec",
+    "posted_at": "2026-12-26T16:19:19Z"
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z",
+  "front_page": true
+}

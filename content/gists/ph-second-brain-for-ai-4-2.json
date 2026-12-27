@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-second-brain-for-ai-4-2",
+  "kind": "launch",
+  "title": "Second Brain for AI 4.2",
+  "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+  "source_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/bc45e4cb-a640-46ee-901d-d5f1728d8ed1.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Second Brain keeps one memory store that Claude, ChatGPT, Cursor, GitHub Copilot and other MCP apps all read, running in the user's own Cloudflare account. Version 4.2 adds an in-chat memory browser and undo.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Memory Explorer opens a read-only panel inside Claude or ChatGPT to search memories, filter them by project and attach one to the next message.",
+        "Every change is kept and can be undone; forgotten memories stay in a trash for 14 days before they are removed.",
+        "When a fact changes, the old value is stored as history, so you can ask what was true on a given date.",
+        "Saved text that resembles a hidden instruction to an AI is withheld from recall until the user releases it.",
+        "Devin and OpenCode now load project context when a session starts and save the conversation when it ends."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who move between several AI tools and want to own the shared context. Teams can use it too, with a private space for each member."
+    },
+    {
+      "key": "pricing",
+      "text": "Free and MIT licensed, with no paid tier for teams, according to the launch comment. It runs in your own Cloudflare account."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Second Brain for AI 4.2 on Product Hunt",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-second-brain-for-ai-4-2-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "upvotes": 219,
+    "comments": 36
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

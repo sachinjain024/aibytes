@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-superintelligence-1-72-9m-sota-frontier",
+  "kind": "hn",
+  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+  "url": "https://github.com/CyberTofue/Superintelligence-1",
+  "source_url": "https://news.ycombinator.com/item?id=51062125",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM",
+    "Reasoning"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Despite its name, Superintelligence 1 is a tiny research model for math and science reasoning, trained on 20 billion tokens and released with its training code under Apache 2.0.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The project claims the best reasoning results under 100M parameters, and GSM8K scores above much larger, older models such as GPT-3 175B.",
+        "With voting over eight tries, it reports 23.58% on GSM8K and 7.20% on MATH-500.",
+        "The design is a deep, thin 20-layer transformer with a 2,048-token context, tuned with supervised fine-tuning and two rounds of reinforcement learning.",
+        "A system prompt sets reasoning effort from none to high, and GGUF weights run on the project's llama.cpp branch.",
+        "The README says it is not a general-purpose encyclopedia or a reliable calculator."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter puts the results down to overfitting, noting that GSM8K is only grade-school word problems.",
+          "url": "https://news.ycombinator.com/item?id=51062750"
+        },
+        {
+          "stance": "theme",
+          "text": "Readers ask how it compares with other models under 100M parameters, since the published baselines are old.",
+          "url": "https://news.ycombinator.com/item?id=51062555"
+        },
+        {
+          "stance": "theme",
+          "text": "Supporters connect it to Andrej Karpathy's idea of a small reasoning core that looks up the facts it needs.",
+          "url": "https://news.ycombinator.com/item?id=51062767"
+        },
+        {
+          "stance": "disputed",
+          "text": "Opinion divides over the project's reception: one reader praises a hard solo effort, and a reply answers that names matter.",
+          "url": "https://news.ycombinator.com/item?id=51062884"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - CyberTofue/Superintelligence-1: Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1"
+    },
+    {
+      "role": "discussion",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://news.ycombinator.com/item?id=51062125"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-superintelligence-1-72-9m-sota-frontier-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-27T15:17:47Z",
+  "updated_at": "2026-12-27T15:17:47Z",
+  "stats": {
+    "points": 240,
+    "comments": 153,
+    "submitted_by": "Bluestein",
+    "posted_at": "2026-12-26T15:29:30Z"
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}
