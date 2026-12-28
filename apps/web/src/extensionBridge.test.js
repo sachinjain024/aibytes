@@ -4,7 +4,7 @@
 // token never in a log or the returned value.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { EXTENSION_ID, STATUS_TIMEOUT_MS, extensionStatus, oneAtATime, reconcile, sendToExtension } from "./extensionBridge.js";
+import { EXTENSION_ID, STATUS_TIMEOUT_MS, extensionInstalled, extensionStatus, oneAtATime, reconcile, sendToExtension } from "./extensionBridge.js";
 
 const TOKEN = "eyJ-TOKEN-MARKER-site";
 
@@ -54,6 +54,26 @@ test("status is null with no runtime, no sendMessage, a lastError, a throw or a 
   assert.equal(await extensionStatus(fakeRuntime(() => ({ lastError: "Could not establish connection. Receiving end does not exist." }))), null);
   assert.equal(await extensionStatus(fakeRuntime(() => "throw")), null);
   assert.equal(await extensionStatus(fakeRuntime(() => "yes")), null);
+});
+
+// The install box's question (spec site-extension, "The install box"): only
+// Chrome's own "nothing to message" is "not installed".
+test("installed: true on any reply, even one the page cannot use", async () => {
+  const runtime = fakeRuntime(() => ({ installed: true, uid: null }));
+  assert.equal(await extensionInstalled(runtime), true);
+  assert.deepEqual(runtime.sent, [[EXTENSION_ID, { type: "status" }]]);
+  assert.equal(await extensionInstalled(fakeRuntime(() => ({ ok: false, code: "bad-message" }))), true);
+});
+
+test("installed: false with no runtime, no sendMessage, a lastError or a throw", async () => {
+  assert.equal(await extensionInstalled(undefined), false);
+  assert.equal(await extensionInstalled({}), false);
+  assert.equal(await extensionInstalled(fakeRuntime(() => ({ lastError: "Could not establish connection. Receiving end does not exist." }))), false);
+  assert.equal(await extensionInstalled(fakeRuntime(() => "throw")), false);
+});
+
+test("installed: null, not false, when a slow worker has not answered in time", async () => {
+  assert.equal(await extensionInstalled(fakeRuntime(() => "never"), { timeoutMs: 20 }), null);
 });
 
 test("status is null when the extension does not answer in time", async () => {
