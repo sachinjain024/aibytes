@@ -1,12 +1,6 @@
-// The sidebar's footer links (spec §6, Navigation links), as data so `node --test`
-// can check them. The mail link goes to the address Ledger's footer already
-// shipped with. X and "Suggest a link" were dropped on 16 Nov 2026 for the
-// Weekly Archive, the site's own page, which opens in the same tab.
 import { withRef } from "@aibytes/design-system/components/content/withRef.js";
-import { STORE_URL } from "./extension.js";
-import { NEWSLETTER_ORIGIN, privacyPath, weeklyPath } from "./route.js";
-
-const EMAIL = "sachinjain.hq@gmail.com";
+import { track } from "./analytics.js";
+import { NEWSLETTER_ORIGIN, privacyPath } from "./route.js";
 
 export const SUBSCRIBE_URL = NEWSLETTER_ORIGIN + "/subscribe";
 
@@ -19,11 +13,21 @@ export const GITHUB_URL = "https://github.com/sachinjain024/aibytes";
 
 export const mailto = (address, subject) => `mailto:${address}?subject=${encodeURIComponent(subject)}`;
 
-// The extension links its Chrome Web Store listing (AIB-76n T24).
+function newsletterLink(path, campaign) {
+  const url = new URL(path, NEWSLETTER_ORIGIN);
+  url.searchParams.set("utm_source", "aibytes.io");
+  url.searchParams.set("utm_medium", "referral");
+  url.searchParams.set("utm_campaign", campaign);
+  return url.href;
+}
+
 export const FOOTER_LINKS = [
-  { label: "Chrome Extension", href: STORE_URL },
-  { label: "Weekly Archive", href: weeklyPath(), internal: true },
+  { label: "Newsletter", href: newsletterLink("/", "newsletter") },
+  {
+    label: "Why this?",
+    href: newsletterLink("/about", "newsletter-about"),
+    onClick: () => track("newsletter-about-click"),
+  },
   { label: "GitHub", href: GITHUB_URL },
-  { label: "Advertise", href: mailto(EMAIL, "Advertise: aiBytes_") },
   { label: "Privacy", href: privacyPath() },
 ];

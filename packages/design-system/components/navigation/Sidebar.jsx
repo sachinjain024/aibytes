@@ -71,7 +71,7 @@ export function Sidebar({ categories = [], count, active = "all", onCategory, op
                 <span>{l.label}</span>
               </a>
             ) : l.href ? (
-              <a key={l.label} href={l.href} target="_blank" rel="noreferrer">
+              <a key={l.label} href={l.href} onClick={l.onClick} target="_blank" rel="noreferrer">
                 <Icon name={linkIcon(l)} className="link-icon" />
                 <span>{l.label}</span>
                 <Icon name="arrow" className="link-arrow" />

@@ -1,35 +1,31 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { STORE_URL } from "./extension.js";
 import { FOOTER_LINKS, GITHUB_URL, mailto, SUBSCRIBE_HREF, SUBSCRIBE_URL } from "./footer.js";
 
 test("a mailto link encodes its subject", () => {
   assert.equal(mailto("a@b.co", "Suggest a link: aiBytes_"), "mailto:a@b.co?subject=Suggest%20a%20link%3A%20aiBytes_");
 });
 
-test("the footer links, in order", () => {
-  assert.deepEqual(FOOTER_LINKS.map((l) => l.label),
-    ["Chrome Extension", "Weekly Archive", "GitHub", "Advertise", "Privacy"]);
-});
-
-test("the extension links its store listing", () => {
-  assert.equal(FOOTER_LINKS[0].href, STORE_URL);
-  assert.equal(FOOTER_LINKS[0].internal, undefined);
-});
-
-test("every link is https, mailto, or a page of the site", () => {
-  for (const link of FOOTER_LINKS) assert.match(link.href, /^(https:\/\/|mailto:|\/[a-z])/, link.label);
-  assert.equal(FOOTER_LINKS.find((l) => l.label === "Privacy").href, "/privacy/");
+test("navigation links and their destinations in order", () => {
+  assert.deepEqual(FOOTER_LINKS.map(({ label, href }) => [label, href]), [
+    ["Newsletter", "https://newsletter.aibytes.io/?utm_source=aibytes.io&utm_medium=referral&utm_campaign=newsletter"],
+    ["Why this?", "https://newsletter.aibytes.io/about?utm_source=aibytes.io&utm_medium=referral&utm_campaign=newsletter-about"],
+    ["GitHub", GITHUB_URL],
+    ["Privacy", "/privacy/"],
+  ]);
   assert.equal(GITHUB_URL, "https://github.com/sachinjain024/aibytes");
-  assert.equal(FOOTER_LINKS.find((l) => l.label === "GitHub").href, GITHUB_URL);
-  assert.equal(FOOTER_LINKS.some((l) => l.label === "X" || l.label === "Suggest a link"), false);
 });
 
-test("the Weekly Archive is the site's own /weekly page, marked internal so it opens in the same tab", () => {
-  const archive = FOOTER_LINKS.find((l) => l.label === "Weekly Archive");
-  assert.equal(archive.href, "/weekly/");
-  assert.equal(archive.internal, true);
-  assert.equal(FOOTER_LINKS.filter((l) => l.internal).length, 1);
+test("Why this? records a newsletter About click in Umami", (t) => {
+  const track = t.mock.fn();
+  const previous = globalThis.umami;
+  t.after(() => {
+    if (previous === undefined) delete globalThis.umami;
+    else globalThis.umami = previous;
+  });
+  globalThis.umami = { track };
+  FOOTER_LINKS.find((link) => link.label === "Why this?").onClick();
+  assert.deepEqual(track.mock.calls.map((call) => call.arguments[0]), ["newsletter-about-click"]);
 });
 
 test("subscribe goes to the newsletter's own subscribe page", () => {
