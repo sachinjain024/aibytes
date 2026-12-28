@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-26",
+  "window": {
+    "after": "2026-12-19",
+    "before": "2026-12-27"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 116,
+  "poolCount": 445,
+  "stories": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "type": "story",
+      "points": 2947,
+      "num_comments": 970,
+      "author": "fauigerzigerk",
+      "created_at": "2026-12-19T14:06:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
+      "front_page": false
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "type": "story",
+      "points": 2163,
+      "num_comments": 545,
+      "author": "grej",
+      "created_at": "2026-12-19T16:14:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "front_page": false
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "type": "story",
+      "points": 1899,
+      "num_comments": 683,
+      "author": "jorispeeters",
+      "created_at": "2026-12-23T19:17:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "front_page": false
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "type": "story",
+      "points": 1795,
+      "num_comments": 924,
+      "author": "v_e_r_n_e",
+      "created_at": "2026-12-20T23:50:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50983207",
+      "front_page": false
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "type": "story",
+      "points": 1767,
+      "num_comments": 524,
+      "author": "hoodied",
+      "created_at": "2026-12-22T06:05:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51002442",
+      "front_page": false
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "type": "story",
+      "points": 1661,
+      "num_comments": 656,
+      "author": "ashbreaker",
+      "created_at": "2026-12-20T12:37:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50976255",
+      "front_page": false
+    },
+    {
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "type": "ask_hn",
+      "points": 1644,
+      "num_comments": 741,
+      "author": "cik",
+      "created_at": "2026-12-23T08:07:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51019938",
+      "front_page": false
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "type": "story",
+      "points": 1592,
+      "num_comments": 335,
+      "author": "notfried",
+      "created_at": "2026-12-22T15:58:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "type": "ask_hn",
+      "points": 1409,
+      "num_comments": 559,
+      "author": "fnoef",
+      "created_at": "2026-12-22T07:21:28Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51002896",
+      "front_page": false
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "type": "ask_hn",
+      "points": 1327,
+      "num_comments": 586,
+      "author": "pif",
+      "created_at": "2026-12-22T09:36:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "front_page": false
+    }
+  ]
+}
