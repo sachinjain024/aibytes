@@ -60,7 +60,7 @@ function AiBytesApp(props) {
   const [menuOpen, setMenuOpen] = React.useState(!!props.menuOpen0);
   // The extension's install box in the rail (AIB-76n, H3): promo0 shows it, as
   // aibytes.io will in a desktop Chromium browser without the extension.
-  const [promo, setPromo] = React.useState(!!props.promo0);
+  const promo = !!props.promo0;
   const STORE_URL = "https://chromewebstore.google.com/detail/faamldnehjdjdobapchedpmldfjjfife";
   const links = props.promo0 ? D.links.map(l => l.label.startsWith("Chrome") ? { label: "Chrome Extension", href: STORE_URL } : l) : D.links;
   // Saves and sign-in (AIB-75v): ids saved in this browser, the Saved page, and
@@ -205,7 +205,7 @@ function AiBytesApp(props) {
         onCategory={key => { setFilters({ ...filters, category: key }); setSavedPage(false); setMenuOpen(false); }}
         links={links} subscribeUrl={D.subscribeUrl}
         onSaved={openSaved} savedCount={saved.size} savedActive={savedPage}
-        promo={promo && ExtensionPromo && <ExtensionPromo href={STORE_URL} onDismiss={() => setPromo(false)} />} />
+        promo={promo && ExtensionPromo && <ExtensionPromo href={STORE_URL} />} />
       <main id="main" className="redesign-main" tabIndex={-1} onClick={onFeedClick}>
         <h1 className="app-sr">aiBytes_ edition, {ed.label}</h1>
         <div className="workspace"><section className="feed">

@@ -16,7 +16,7 @@ test("the store URL is the listing for the extension's id", () => {
 
 // The install box (spec site-extension, "The install box"): desktop Chromium
 // only, by userAgentData where it exists and the user agent where it does not.
-import { isDesktopChromium, PROMO_KEY, PROMO_HIDE_MS, promoDismissed, dismissPromo } from "./extension.js";
+import { isDesktopChromium } from "./extension.js";
 
 const brands = (...names) => names.map((brand) => ({ brand, version: "130" }));
 const UA = {
@@ -61,35 +61,4 @@ test("the user-agent fallback where userAgentData is missing", () => {
 test("no navigator (the prerender) is never Chromium", () => {
   assert.equal(isDesktopChromium(undefined), false);
   assert.equal(isDesktopChromium({}), false);
-});
-
-function memoryStorage(initial = {}) {
-  const map = new Map(Object.entries(initial));
-  return { getItem: (k) => (map.has(k) ? map.get(k) : null), setItem: (k, v) => map.set(k, String(v)), map };
-}
-
-test("Not now hides the box for 30 days, under aibytes-extension-promo", () => {
-  assert.equal(PROMO_KEY, "aibytes-extension-promo");
-  assert.equal(PROMO_HIDE_MS, 30 * 24 * 60 * 60 * 1000);
-  const storage = memoryStorage();
-  const now = Date.UTC(2026, 10, 26);
-  assert.equal(promoDismissed(storage, now), false);
-  dismissPromo(storage, now);
-  assert.equal(storage.map.get(PROMO_KEY), String(now));
-  assert.equal(promoDismissed(storage, now + PROMO_HIDE_MS - 1), true);
-  assert.equal(promoDismissed(storage, now + PROMO_HIDE_MS), false);
-});
-
-test("a stored value that is not a time, or a time ahead of now, does not hide it forever", () => {
-  const now = Date.UTC(2026, 10, 26);
-  assert.equal(promoDismissed(memoryStorage({ [PROMO_KEY]: "junk" }), now), false);
-  // A clock set back: a dismissal "in the future" counts from now, at most 30 days.
-  assert.equal(promoDismissed(memoryStorage({ [PROMO_KEY]: String(now + 10 * PROMO_HIDE_MS) }), now), false);
-});
-
-test("storage that throws (blocked site data) shows the box and never throws", () => {
-  const broken = { getItem() { throw new Error("blocked"); }, setItem() { throw new Error("blocked"); } };
-  assert.equal(promoDismissed(broken, 1), false);
-  assert.doesNotThrow(() => dismissPromo(broken, 1));
-  assert.equal(promoDismissed(undefined, 1), false);
 });

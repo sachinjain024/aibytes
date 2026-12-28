@@ -157,12 +157,18 @@ one centred column, as the gist page.
      `mobile: false`, with a user-agent fallback (`Chrome/` present, no
      `Mobile` or `Android`) where `userAgentData` is missing. Never Safari,
      Firefox or any phone;
-  3. the status check has answered "not installed" (nothing renders until it
-     answers, so it never flashes for a reader who has the extension);
-  4. not dismissed: "Not now" (`site.notnow`) stores the time in
-     `localStorage["aibytes-extension-promo"]`, and the box stays hidden for
-     30 days (map assumption 7).
-- **Copy:** `site.name`, `site.h3.body`, `site.cta`, `site.notnow`.
+  3. Chrome has said the extension is not installed: the page has no
+     `chrome.runtime.sendMessage`, or the status message comes back with a
+     `lastError`. Nothing renders until then, and no answer within 10 seconds
+     is **not** "not installed": a worker waking from idle can be slow, so the
+     box stays hidden for a reader who has the extension (`extensionInstalled`
+     in `extensionBridge.js`; changed 28 Dec 2026, when the 1.5-second status
+     timeout was showing the box to readers with the extension).
+- **It cannot be dismissed.** "Not now" and its 30 days of quiet (map
+  assumption 7) were removed on 28 Dec 2026 at the publisher's ask; a
+  `localStorage["aibytes-extension-promo"]` left by an earlier "Not now" is
+  ignored.
+- **Copy:** `site.name`, `site.h3.body`, `site.cta`.
 - **Link:** the store listing,
   `https://chromewebstore.google.com/detail/faamldnehjdjdobapchedpmldfjjfife`,
   in a new tab.
@@ -178,7 +184,6 @@ event table, as that spec requires:
 | Event | Data | Sent by |
 |---|---|---|
 | `extension-promo-click` | none | "Add to Chrome" in the box |
-| `extension-promo-dismiss` | none | "Not now" |
 | `extension-onboarding-step` | `{ step: "pin" \| "signin", outcome: "done" \| "skipped" }` | each step finishing |
 | `extension-onboarding-subscribe` | `{ outcome: "ok" \| "failed" }` | the box's subscribe |
 

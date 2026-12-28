@@ -53,7 +53,7 @@ something sensible alone.
 | `PopupActionBar` | The gist view's bottom bar (D2): the `SaveStar`, "Save" or "Saved", and the site link at the right | `saved`, `onToggleSave`, `labels`, `children` (the link) |
 | `OnboardingStep` | One step card: a numbered circle that becomes a tick when `done`, the title, an "Optional" tag when `optional`, "Step {n} of {total}" at the right, then its children | `n`, `total`, `title`, `optional`, `done`, `labels`, `children` |
 | `PinAnimation` | F1: the looping five-frame animation of Chrome's toolbar, the puzzle menu and the pin, with its caption under it (`onb.pin.1`–`5`). Under `prefers-reduced-motion` it shows the last frame still, with all five captions as a numbered list | `captions` (five strings) |
-| `ExtensionPromo` | H3: a small bordered box: icon and "aiBytes_ for Chrome", one line, a primary "Add to Chrome" link (opens in a new tab), and a "Not now" text button | `href`, `onDismiss`, `labels` |
+| `ExtensionPromo` | H3: a small bordered box: icon and "aiBytes_ for Chrome", one line, and a primary "Add to Chrome" link (opens in a new tab). No "Not now" since 28 Dec 2026 | `href`, `labels` |
 
 The popup frame is 550px wide (400px until 26 Nov 2026, the publisher's
 call) and up to 580px tall (Chrome's popup limit is 800×600). The popup
