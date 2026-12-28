@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-nvidia-s-ai-chips-use-69-of-world-euv-capacity",
+  "kind": "hn",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source_url": "https://news.ycombinator.com/item?id=51073598",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Nvidia",
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Epoch AI estimates that making Nvidia's AI chips took about 13 million EUV lithography exposures in 2026, up from 0.7 million in 2023. World capacity only roughly doubled over the same period.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "An exposure is one pass of a silicon wafer through an EUV machine, which only the Dutch company ASML makes.",
+        "High-bandwidth memory drove about 60% of the increase, as newer chips carry more of it and more of it is made with EUV.",
+        "Growth in Nvidia's EUV use slowed from over 4x in 2024 to an estimated 1.7x in 2026, still ahead of capacity growth at 1.25x.",
+        "The figures are modelled: Nvidia and its suppliers publish few of the inputs, and logic yield is the largest source of uncertainty."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Several commenters expected a larger share. One explains that phone chips, consumer CPUs and GPUs, and most server parts also use EUV nodes.",
+          "url": "https://news.ycombinator.com/item?id=51083555"
+        },
+        {
+          "stance": "theme",
+          "text": "Reliance on ASML worries some, who see a single company as a weak point for AI; a reply notes that key suppliers are in the USA.",
+          "url": "https://news.ycombinator.com/item?id=51075462"
+        },
+        {
+          "stance": "disputed",
+          "text": "Guesses on when China will master EUV range from the end of this decade to the end of the century.",
+          "url": "https://news.ycombinator.com/item?id=51074829"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter worries that memory reserved for AI data centers leaves startups without the commodity hardware they usually build on.",
+          "url": "https://news.ycombinator.com/item?id=51080051"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "role": "discussion",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://news.ycombinator.com/item?id=51073598"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-nvidia-s-ai-chips-use-69-of-world-euv-capacity-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z",
+  "stats": {
+    "points": 430,
+    "comments": 336,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-27T13:29:24Z"
+  },
+  "stats_as_of": "2026-12-28T18:54:46Z"
+}

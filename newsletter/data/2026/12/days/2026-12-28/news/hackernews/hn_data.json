@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-28",
+  "window": {
+    "after": "2026-12-27",
+    "before": "2026-12-29"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 21,
+  "poolCount": 82,
+  "stories": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "type": "story",
+      "points": 2380,
+      "num_comments": 665,
+      "author": "stefan_",
+      "created_at": "2026-12-28T02:32:15Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51080837",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "type": "story",
+      "points": 1233,
+      "num_comments": 400,
+      "author": "helsinkiandrew",
+      "created_at": "2026-12-28T12:36:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51086611",
+      "front_page": true
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "type": "story",
+      "points": 563,
+      "num_comments": 276,
+      "author": "DeepLogin",
+      "created_at": "2026-12-27T09:16:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51072023",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "type": "story",
+      "points": 556,
+      "num_comments": 403,
+      "author": "rot33",
+      "created_at": "2026-12-27T23:05:55Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51079241",
+      "front_page": false
+    },
+    {
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "type": "story",
+      "points": 430,
+      "num_comments": 336,
+      "author": "acossta",
+      "created_at": "2026-12-27T13:29:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51073598",
+      "front_page": false
+    },
+    {
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "type": "story",
+      "points": 341,
+      "num_comments": 157,
+      "author": "djbonka",
+      "created_at": "2026-12-28T12:39:41Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51086663",
+      "front_page": true
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "type": "ask_hn",
+      "points": 326,
+      "num_comments": 104,
+      "author": "frontierlabs",
+      "created_at": "2026-12-28T02:37:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51080871",
+      "front_page": false
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "type": "story",
+      "points": 234,
+      "num_comments": 161,
+      "author": "cs702",
+      "created_at": "2026-12-27T19:28:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51077249",
+      "front_page": false
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "type": "story",
+      "points": 182,
+      "num_comments": 216,
+      "author": "rbinv",
+      "created_at": "2026-12-27T15:01:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51074534",
+      "front_page": false
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "type": "story",
+      "points": 176,
+      "num_comments": 136,
+      "author": "andsoitis",
+      "created_at": "2026-12-28T00:19:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51079804",
+      "front_page": false
+    }
+  ]
+}

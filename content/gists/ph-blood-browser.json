@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-blood-browser",
+  "kind": "launch",
+  "title": "Blood Browser",
+  "url": "https://www.producthunt.com/products/blood-browser",
+  "source_url": "https://www.producthunt.com/products/blood-browser",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Open Source",
+    "MCP",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/6fef8484-27d6-436e-8bd0-e8c57664bf34.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Blood Browser is a headless browser that Context.dev built for its own crawler, with its own JavaScript engine, CSS layout and painting code instead of Chromium. It ships as one 26 MB file.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Written in Blood, a systems programming language, it renders pages to Markdown, JSON, screenshots or PDFs.",
+        "Existing Playwright, Puppeteer or Selenium scripts can connect to it, and agents can reach it over MCP; there is also a CLI.",
+        "In the team's 933-page crawl it used 29 MB of memory, against 1,011 MB for the same script in headless Chromium.",
+        "The team says that gap narrows on heavier sites, and that Chrome still wins on some of them.",
+        "It is early: some layouts differ from Chrome, and the TLS code is unaudited, so the team advises keeping secrets out of it."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams crawling public pages at volume who are limited by browser memory, and developers who want to give an agent a lightweight browser. The CLI can be tried through npx with Node 20 or later."
+    },
+    {
+      "key": "pricing",
+      "text": "Free and open source under the MIT licence."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Blood Browser on Product Hunt",
+      "url": "https://www.producthunt.com/products/blood-browser"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-blood-browser-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z",
+  "stats": {
+    "upvotes": 201,
+    "comments": 13
+  },
+  "stats_as_of": "2026-12-28T18:54:46Z"
+}

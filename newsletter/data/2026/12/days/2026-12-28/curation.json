@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:54:14Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-t3-code-v0-1-18-2026-12-28",
+      "title": "T3 Code v0.1.18",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "source_url": "https://www.producthunt.com/products/t3-code",
+      "source_text": "T3 Code v0.1.18 Run all your coding agents from one open source app T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed. Open Source Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 233,
+        "comments": 14
+      },
+      "published_at": "2026-12-27T08:01:00Z"
+    },
+    {
+      "id": "ph-blood-browser-2026-12-28",
+      "title": "Blood Browser",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "source_url": "https://www.producthunt.com/products/blood-browser",
+      "source_text": "Blood Browser A 26 MB headless browser written from scratch in Blood We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT. Open Source Developer Tools GitHub",
+      "signals": {
+        "upvotes": 201,
+        "comments": 13
+      },
+      "published_at": "2026-12-27T08:01:00Z"
+    },
+    {
+      "id": "ph-ai-engineering-from-scratch-2026-12-28",
+      "title": "AI Engineering from Scratch",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source_text": "AI Engineering from Scratch From neural nets to production AI in 542 free lessons Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up. Open Source Education Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 190,
+        "comments": 17
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "ph-aiwritebook-2026-12-28",
+      "title": "AIWriteBook",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "source_url": "https://www.producthunt.com/products/aiwritebook",
+      "source_text": "AIWriteBook Write, edit, format and distribute books in your voice AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors. Writing Artificial Intelligence Books",
+      "signals": {
+        "upvotes": 167,
+        "comments": 101
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "gh-agent-reach-2026-12-28",
+      "title": "Panniantong/Agent-Reach",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "source_text": "Panniantong/Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Python",
+      "signals": {
+        "stars": 128376,
+        "stars_gained": 2228,
+        "forks": 11588
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-horizon-2026-12-28",
+      "title": "Thysrael/Horizon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_text": "Thysrael/Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 Python",
+      "signals": {
+        "stars": 22423,
+        "stars_gained": 1851,
+        "forks": 2952
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-28",
+      "title": "0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_text": "0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Python",
+      "signals": {
+        "stars": 10470,
+        "stars_gained": 1490,
+        "forks": 910
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-mineru-2026-12-28",
+      "title": "opendatalab/MinerU",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "source_text": "opendatalab/MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. Python",
+      "signals": {
+        "stars": 88094,
+        "stars_gained": 1076,
+        "forks": 7150
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-lusor-2026-12-28",
+      "title": "lusor-ai/lusor",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source_url": "https://github.com/lusor-ai/lusor",
+      "source_text": "lusor-ai/lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. TypeScript",
+      "signals": {
+        "stars": 2439,
+        "stars_gained": 922,
+        "forks": 392
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-linkedin-skills-2026-12-28",
+      "title": "sergebulaev/linkedin-skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_url": "https://github.com/sergebulaev/linkedin-skills",
+      "source_text": "sergebulaev/linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. Python",
+      "signals": {
+        "stars": 8737,
+        "stars_gained": 911,
+        "forks": 1190
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-agent-wechat-2026-12-28",
+      "title": "thisnick/agent-wechat",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source_url": "https://github.com/thisnick/agent-wechat",
+      "source_text": "thisnick/agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 Rust",
+      "signals": {
+        "stars": 3343,
+        "stars_gained": 873,
+        "forks": 1533
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-warp-2026-12-28",
+      "title": "NVIDIA/warp",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/NVIDIA/warp",
+      "source_url": "https://github.com/NVIDIA/warp",
+      "source_text": "NVIDIA/warp A Python framework for GPU-accelerated simulation, robotics, and machine learning. Python",
+      "signals": {
+        "stars": 8572,
+        "stars_gained": 680,
+        "forks": 861
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-moltskin-browser-2026-12-28",
+      "title": "yushui2022/Moltskin-Browser",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source_text": "yushui2022/Moltskin-Browser Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). Python",
+      "signals": {
+        "stars": 1557,
+        "stars_gained": 532,
+        "forks": 278
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-trump-warns-republicans-that-chip-export-bill-2026-12-28",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source_text": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-27T22:15:00Z"
+    },
+    {
+      "id": "tc-google-says-its-adding-guardrails-to-prevent-2026-12-28",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source_text": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "meta": {
+        "author": "Anthony Ha",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-27T19:32:22Z"
+    },
+    {
+      "id": "tc-asia-pacific-ends-2026-on-high-cyber-alert-2026-12-28",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source_text": "Asia-Pacific ends 2026 on high cyber alert Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "meta": {
+        "author": "Kate Park",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-27T17:00:00Z"
+    },
+    {
+      "id": "hn-anthropic-engineer-confirms-putting-a-trojan-in-2026-12-28",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source_url": "https://news.ycombinator.com/item?id=51080837",
+      "source_text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "signals": {
+        "points": 2380,
+        "comments": 665
+      },
+      "meta": {
+        "author": "stefan_"
+      },
+      "published_at": "2026-12-28T02:32:15Z"
+    },
+    {
+      "id": "hn-anthropic-is-stealing-researchers-work-and-2026-12-28",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source_url": "https://news.ycombinator.com/item?id=51086611",
+      "source_text": "Anthropic is stealing researchers' work and banning their accounts?",
+      "signals": {
+        "points": 1233,
+        "comments": 400
+      },
+      "meta": {
+        "author": "helsinkiandrew"
+      },
+      "published_at": "2026-12-28T12:36:17Z"
+    },
+    {
+      "id": "hn-japan-s-word-of-the-year-is-gyurareru-a-term-2026-12-28",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source_url": "https://news.ycombinator.com/item?id=51072023",
+      "source_text": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "signals": {
+        "points": 563,
+        "comments": 276
+      },
+      "meta": {
+        "author": "DeepLogin"
+      },
+      "published_at": "2026-12-27T09:16:39Z"
+    },
+    {
+      "id": "hn-anthropic-engineer-claude-should-be-allowed-to-2026-12-28",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source_url": "https://news.ycombinator.com/item?id=51079241",
+      "source_text": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "signals": {
+        "points": 556,
+        "comments": 403
+      },
+      "meta": {
+        "author": "rot33"
+      },
+      "published_at": "2026-12-27T23:05:55Z"
+    },
+    {
+      "id": "hn-nvidia-s-ai-chips-use-69-of-world-euv-capacity-2026-12-28",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source_url": "https://news.ycombinator.com/item?id=51073598",
+      "source_text": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "signals": {
+        "points": 430,
+        "comments": 336
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-27T13:29:24Z"
+    },
+    {
+      "id": "hn-somebodygpt-humans-replace-ai-2026-12-28",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://somebodygpt.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51086663",
+      "source_text": "SomebodyGPT – Humans Replace AI",
+      "signals": {
+        "points": 341,
+        "comments": 157
+      },
+      "meta": {
+        "author": "djbonka"
+      },
+      "published_at": "2026-12-28T12:39:41Z"
+    },
+    {
+      "id": "hn-anthropic-trying-to-hide-submissions-on-hn-wrt-2026-12-28",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source_url": "https://news.ycombinator.com/item?id=51080871",
+      "source_text": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "signals": {
+        "points": 326,
+        "comments": 104
+      },
+      "meta": {
+        "author": "frontierlabs"
+      },
+      "published_at": "2026-12-28T02:37:09Z"
+    },
+    {
+      "id": "hn-ai-debt-insurance-cost-surges-to-record-level-2026-12-28",
+      "title": "AI debt insurance cost surges to record level",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source_url": "https://news.ycombinator.com/item?id=51077249",
+      "source_text": "AI debt insurance cost surges to record level",
+      "signals": {
+        "points": 234,
+        "comments": 161
+      },
+      "meta": {
+        "author": "cs702"
+      },
+      "published_at": "2026-12-27T19:28:49Z"
+    },
+    {
+      "id": "hn-dedicated-cryptanalysis-safeguards-for-gemini-2026-12-28",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_url": "https://news.ycombinator.com/item?id=51074534",
+      "source_text": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "signals": {
+        "points": 182,
+        "comments": 216
+      },
+      "meta": {
+        "author": "rbinv"
+      },
+      "published_at": "2026-12-27T15:01:07Z"
+    },
+    {
+      "id": "hn-ai-in-2050-three-obsessions-and-a-utopia-2026-12-28",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source_url": "https://news.ycombinator.com/item?id=51079804",
+      "source_text": "AI in 2050: Three obsessions and a utopia",
+      "signals": {
+        "points": 176,
+        "comments": 136
+      },
+      "meta": {
+        "author": "andsoitis"
+      },
+      "published_at": "2026-12-28T00:19:36Z"
+    }
+  ]
+}

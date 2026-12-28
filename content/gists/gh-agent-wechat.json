@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "gh-agent-wechat",
+  "kind": "repo",
+  "title": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "source_url": "https://github.com/thisnick/agent-wechat",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "API"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/thisnick.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Agent WeChat speaks to WeChat's servers directly from Rust, so a desktop app, a terminal, a script or an AI agent can use an account without the official client. Open issues report accounts being restricted.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The desktop app, wx CLI, HTTP/WebSocket API and OpenClaw plugin all share one backend, with no GUI clicking or memory hooks.",
+        "Coverage includes direct and group chats, media, voice and video calls, Moments, Favorites and transfers.",
+        "The OpenClaw plugin gives agents 21 structured tools, with DM and group allowlists to configure.",
+        "The protocol is also published as a pure-Rust crate that compiles to WebAssembly for use in Node.js or native apps.",
+        "The project is not endorsed by Tencent, and its README warns that WeChat may restrict accounts using unofficial clients."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Account restrictions dominate the most-discussed issues; the busiest describes two accounts blocked from scanning in to log in on a computer.",
+          "url": "https://github.com/thisnick/agent-wechat/issues/1606"
+        },
+        {
+          "text": "One report urges people to stop using it on real accounts, alleging hardcoded protocol fingerprints and a wave of restrictions on December 27.",
+          "url": "https://github.com/thisnick/agent-wechat/issues/1610"
+        },
+        {
+          "text": "On macOS, the 4.16.0 desktop hub can hang after repeated connection failures.",
+          "url": "https://github.com/thisnick/agent-wechat/issues/1565"
+        },
+        {
+          "text": "Users want Official Accounts and service notifications grouped in the chat list.",
+          "url": "https://github.com/thisnick/agent-wechat/issues/1563"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-agent-wechat-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z",
+  "stats": {
+    "stars": 3343,
+    "forks": 1533,
+    "language": "Rust",
+    "license": "MIT",
+    "created_on": "2026-02-01",
+    "contributors": 21,
+    "last_release": {
+      "tag": "v4.18.0",
+      "published_on": "2026-12-26"
+    },
+    "open_issues": 49,
+    "stars_gained": 873
+  },
+  "stats_as_of": "2026-12-28T18:54:46Z"
+}
