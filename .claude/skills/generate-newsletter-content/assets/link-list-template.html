@@ -64,7 +64,7 @@
   <h2>⭐ My picks this week</h2><hr>
   <!-- The publisher's best 3 items from anywhere in the issue. Each keeps its
        own row shape, with the publisher's one line on why in place of the
-       usual context. The items also stay in their own sections.
+       usual context. An AI News pick gets no second row in AI News.
        <li><b>{title}</b> - {why it's a pick} <a href="{gist}">Summary</a> · <a href="{source}">{Source}</a></li> -->
   <ul>
     {{PICK_ROWS}}
@@ -89,9 +89,9 @@
   </ul>
 
   <h2><img src="logos/x.svg" alt="">Worth Reading on X</h2><hr>
-  <!-- Per shortlisted insight: the summary, the author in brackets (not
-       linked), then links.
-       <li>{summary} (@{handle}) <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
+  <!-- Per shortlisted insight: the author's handle in bold (not
+       linked), the summary, then links.
+       <li><b>@{handle}</b> - {summary} <a href="{gist}">Summary</a> · <a href="{post}">X Post</a></li> -->
   <ul>
     {{X_ROWS}}
   </ul>

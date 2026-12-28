@@ -67,14 +67,16 @@ and keeps only the source.
 | My picks this week | `<b>{title}</b> - {why it's a pick} Summary · {Source}` |
 | AI News | `<b>{title}</b> - {context} Summary · {Publication}` (`TechCrunch`, `The Verge`) |
 | Frontier Labs | `<b>{Company}</b> - {newsletter_title} Summary · X Post` |
-| Worth Reading on X | `{newsletter_title} (@{handle}) Summary · X Post` |
+| Worth Reading on X | `<b>@{handle}</b> - {newsletter_title} Summary · X Post` |
 | GitHub Projects | `<b>{owner/repo}</b> - {description} Summary · GitHub`, plus ` · Video` when the repo has a `video_url` |
 | New AI Products | `<b>{name}</b> - {tagline} Summary · Product Hunt` |
 | Hacker News | `<b>{title}</b> - {a short reason to care} Summary · HN Thread` |
 
 - **My picks this week**: the publisher's best 3 items from anywhere in the
   issue, each with one line on why. Ask the publisher for the three; Claude
-  may suggest, never choose. The items stay in their own sections too.
+  may suggest, never choose. A pick from AI News doesn't get
+  a second row in AI News (Issue 24); it stays in the `content/weekly/` data,
+  since the site's weekly page has no picks section.
 - **Frontier Labs**: no handle and no handle link. The row opens with the
   company's name in bold, then ` - ` and the post's 1-2 line
   `newsletter_title`, written so it doesn't repeat the company's name
@@ -83,8 +85,9 @@ and keeps only the source.
   @OpenAIDevs; Anthropic for @AnthropicAI, @claudeai, @ClaudeDevs and staff
   such as @Sam_McCandlish; Meta for @AIatMeta; Google for @GoogleDeepMind and
   @GeminiApp; xAI, Mistral, DeepSeek, Qwen, NVIDIA likewise.
-- **Worth Reading on X**: the summary, then the author in brackets, not
-  linked (`(@addyosmani)`), then the links. The row emoji from `x_items.py
+- **Worth Reading on X**: the author's handle in bold, not linked, then
+  ` - `, the summary and the links (`<b>@addyosmani</b> - Build a code-review
+  eval from real bugs.`). Don't repeat the author's name in the summary. The row emoji from `x_items.py
   emoji` is not printed in this layout.
 - **GitHub Projects**: a repo with a `video_url` (a YouTube Short we made,
   monid on Issue 23) adds ` · Video`; the gist lists the short under
@@ -121,6 +124,8 @@ or comment counts. They stay in the snapshots for ranking and picking.
 - Titles linked to the gist with a bracketed source, `(TechCrunch)`.
 - X rows: a linked summary, then `(Gist) (X Post)`, then `(Gist, Post)`, then
   the @handle linked to the gist with `(X Post)`.
+- X rows ending in the author, `{summary} (@{handle})` (Issue 23). Issue 24
+  moved the handle to the front, in bold.
 - HN rows: a plain title with `(Gist, HN Thread)`.
 - Headings: Latest from Frontier Labs, Viral on X, Cool Github Projects, AI
   Product Launches, HackerNews Front Page Stories.
