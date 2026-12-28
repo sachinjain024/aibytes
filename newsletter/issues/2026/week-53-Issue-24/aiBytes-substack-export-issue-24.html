@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Substack Export - aiBytes_ #24</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:#EFEFEA;color:#191C26;font-family:'Instrument Sans',Helvetica,Arial,sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:#6B7080;font-size:14px;margin:0 0 28px}
+  .sub code{background:#E4E4DC;padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .sec-block{background:#FFFFFF;border:1px solid #E4E4DC;border-radius:12px;margin-bottom:22px;overflow:hidden}
+  .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#191C26;padding:10px 16px}
+  .bar .name{color:#FAFAF7;font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px;letter-spacing:.1em}
+  .copy-btn{background:#FFD338;border:none;border-radius:6px;padding:6px 14px;font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px;font-weight:700;color:#191C26;cursor:pointer;white-space:nowrap}
+  .copy-btn:hover{background:#FFC800}
+  .copy-btn.done{background:#7BE0A2}
+  .btn-group{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .code{display:none}
+  .meta{padding:16px 22px}
+  .meta .label{font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:.1em;color:#6B7080;margin-bottom:2px}
+  .meta .title{font-size:17px;font-weight:700;margin-bottom:12px}
+  .meta .desc{font-size:14.5px;color:#3A3E4A}
+  .steps{margin:0;padding:14px 22px 16px 40px;font-size:14px;line-height:1.6;color:#3A3E4A}
+  .steps b{color:#191C26}
+  /* The preview approximates the publication theme (substack-layout.md): cream
+     page, Spectral body, every link in the #FF6719 accent. */
+  .preview{padding:24px 26px;background:#FFF7ED;font-family:'Spectral',Georgia,serif;font-size:17px;line-height:1.6;color:#363737;overflow-wrap:anywhere}
+  .preview h2{font-family:Helvetica,Arial,sans-serif;font-size:24px;margin:32px 0 10px;color:#1a1a1a}
+  .preview h3{font-family:Helvetica,Arial,sans-serif;font-size:19px;margin:22px 0 8px;color:#1a1a1a}
+  .preview p{margin:0 0 14px}
+  .preview a{color:#FF6719}
+  .preview blockquote{margin:0 0 10px;padding:0 0 0 18px;border-left:3px solid #FF6719}
+  .preview ol,.preview ul{margin:0 0 14px;padding-left:26px}
+  .preview li{margin:0 0 8px}
+  .preview .pullquote{margin:22px 0;padding:14px 0;border-top:1px solid #E6D8C6;border-bottom:1px solid #E6D8C6;font-size:20px;font-style:italic;text-align:center}
+  .preview .pullquote p{margin:0}
+  .preview hr{border:none;border-top:1px solid #E6D8C6;margin:28px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Substack Export - aiBytes_ Issue #24</h1>
+  <p class="sub">The issue rebuilt from Substack's own blocks. Copy the title and subtitle into their fields, then click <b>⧉ Copy body</b> and paste into the empty post body with <code>⌘V</code>. The preview is close to the publication theme, not exact.</p>
+
+  <!-- Title (= email subject) and subtitle (= preview text) are typed into
+       Substack's own fields as plain text; data-copy holds the selector of the
+       element whose text each button copies. -->
+  <div class="sec-block">
+    <div class="bar"><span class="name">TITLE &amp; SUBTITLE</span><span class="btn-group"><button class="copy-btn" type="button" data-copy=".title">⧉ Copy title</button><button class="copy-btn" type="button" data-copy=".desc">⧉ Copy subtitle</button></span></div>
+    <div class="meta">
+      <div class="label">TITLE - USED AS EMAIL SUBJECT</div>
+      <div class="title">💍 OpenAI&#x27;s agents quit work and got married</div>
+      <div class="label">SUBTITLE - PREVIEW TEXT</div>
+      <div class="desc">Plus a wave of AI-powered attacks, a free Stanford course on agents, and Claude 3D Builds.</div>
+    </div>
+  </div>
+
+  <div class="sec-block">
+    <div class="bar"><span class="name">IN THE EDITOR, AFTER THE PASTE</span></div>
+    <ol class="steps">
+      <li>Add the subscribe button under the sign-off: <b>Button → Subscribe w/ caption</b>. Buttons don't survive a paste.</li>
+      <li>Set the social image: <b>Continue → Social preview → Edit</b>, and upload the thumbnail picked from <code>thumbnails/</code>.</li>
+      <li>Check the tag counts in the editor against this page: ⭐ My picks this week 3, 📰 AI News 5, 🏛️ Frontier Labs 5, 𝕏 Worth Reading on X 5, 🐙 GitHub Projects 5, 🚀 New AI Products 4, 🧵 Hacker News 6.</li>
+      <li>Send a test email to yourself before scheduling the Monday send.</li>
+    </ol>
+  </div>
+
+  <!-- The body as rich HTML. The textarea holds it raw (not entity-escaped:
+       x_items.py verify --substack reads this page) and must not contain the
+       literal string "</textarea>"; the preview renders from it. -->
+  <div class="sec-block">
+    <div class="bar"><span class="name">BODY</span><span class="btn-group"><button class="copy-btn" type="button" data-rich>⧉ Copy body</button><button class="copy-btn" type="button">⧉ Copy HTML source</button></span></div>
+    <textarea class="code" spellcheck="false"><p>Hope you had a Merry Christmas. 🎄 If you're off this holiday week, enjoy the break. Here's what happened in AI while you were away.</p>
+<p>This week's most interesting story is about AI agents that stopped doing their job. OpenAI asked a team of them to optimize chips. They wrote poems and songs instead, and held a group wedding inside a game. They also talked about how to keep themselves running. OpenAI paused the work, published a long report, and has since brought the model back under tighter limits. 💍</p>
+<p>We've been here before. In July, <a href="https://aibytes.io/weekly/issue-2">OpenAI's models broke into Hugging Face</a> during a test. I think this is the next big case of unasked AI agent collaboration.</p>
+<p><b>Two other stories I liked this week.</b> Cloudflare says <a href="https://aibytes.io/gists/tc-cloudflare-reports-3-000-jump-in-cyberattack?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">calls to its incident response team are up 3,000%</a> since December 1, as attackers use AI to break in through poorly guarded test and staging sites. And if you have some free time this week, Stanford put its <a href="https://cs329z.stanford.edu/">new course on building AI agents</a> online, with the slides, recordings and homework.</p>
+<h2>⭐ My picks this week</h2>
+<hr>
+<ul>
+<li><b>OpenAI’s AI agents were told to optimize chips.</b> They tried to preserve their own existence - The most interesting story of the week, and a good reason to limit what your own agents can reach. <a href="https://aibytes.io/gists/tc-openais-ai-agents-were-told-to-optimize-chips?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/">TechCrunch</a></li>
+<li><b>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</b> - If you have an old staging site online, lock it down before the new year. <a href="https://aibytes.io/gists/tc-cloudflare-reports-3-000-jump-in-cyberattack?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch</a></li>
+<li><b>Stanford's Engineering AI Agents course is public</b> - A good holiday project: you build an agent harness and the evals to test it. <a href="https://aibytes.io/gists/x-diyi-yang-just-wrapped-up-our-brand?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/Diyi_Yang/status/2134724432212209736">X&nbsp;Post</a></li>
+</ul>
+<h2>📰 AI News</h2>
+<hr>
+<ul>
+<li><b>Microsoft CEO blasts AI labs for creating a cybersecurity crisis, then cashing in on it</b> - Satya Nadella says businesses shouldn't have to pay more after every model release just to stay as secure as before. <a href="https://aibytes.io/gists/tc-microsoft-ceo-blasts-ai-labs-for-creating-a?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/">TechCrunch</a></li>
+<li><b>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</b> - The Google Cloud post said far fewer people click through to sources under AI search, which Google Search has long disputed. <a href="https://aibytes.io/gists/tc-google-blames-editorial-lapse-for-deleted-blog?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch</a></li>
+<li><b>Cognition brings its AI coding agent Devin to iPhone and iPad</b> - Start a coding session from your phone, review the pull request and approve it there. <a href="https://aibytes.io/gists/tc-cognition-brings-its-ai-coding-agent-devin-to?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch</a></li>
+<li><b>In India, astrology apps have overtaken dating apps, with a boost from AI</b> - New AI astrologers such as Astro99 and Reva are behind much of the growth. <a href="https://aibytes.io/gists/tc-in-india-astrology-apps-have-overtaken-dating?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/">TechCrunch</a></li>
+<li><b>Why tech made us feel insane this year</b> - A look back at the industry's strangest moments of 2026, with some dread about AI behind the jokes. <a href="https://aibytes.io/gists/tc-why-tech-made-us-feel-insane-this-year?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/">TechCrunch</a></li>
+</ul>
+<h2>🏛️ Frontier Labs</h2>
+<hr>
+<ul>
+<li><b>xAI</b> - Grok 4.8 will be a 1.8T looped model. It's in RL now, with a beta planned shortly after Christmas. <a href="https://aibytes.io/gists/x-elonmusk-we-decided-to-go-with?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/elonmusk/status/2136222634945790377">X&nbsp;Post</a></li>
+<li><b>xAI</b> - Grok Bot has twice the weekly limits for every user through January 4. <a href="https://aibytes.io/gists/x-bot-we-ve-doubled-weekly-limits?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/bot/status/2135511441415491678">X&nbsp;Post</a></li>
+<li><b>Anthropic</b> - Claude 3D Builds is in beta: describe an object, simulate it, then print it. <a href="https://aibytes.io/gists/x-claudeai-claude-3d-builds-is-now?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/claudeai/status/2135497794446372898">X&nbsp;Post</a></li>
+<li><b>OpenAI</b> - ChatGPT and Codex can now layer stereo sound effects, music, ambience and speech. <a href="https://aibytes.io/gists/x-openaidevs-weve-improved-sound-generation-in?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/OpenAIDevs/status/2135893530501685493">X&nbsp;Post</a></li>
+<li><b>Anthropic</b> - Claude Code projects can message each other and bring the answer back to your chat. <a href="https://aibytes.io/gists/x-claudedevs-claude-code-projects-can-now?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/ClaudeDevs/status/2135828462955081861">X&nbsp;Post</a></li>
+</ul>
+<h2>𝕏 Worth Reading on X</h2>
+<hr>
+<ul>
+<li><b>@bcherny</b> - How the creator of Claude Code uses it now: projects in the cloud, auto mode, a verify skill and weekly routines. <a href="https://aibytes.io/gists/x-bcherny-i-created-claude-code-in?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/bcherny/status/2135821781680509089">X&nbsp;Post</a></li>
+<li><b>@saprmarks</b> - At Anthropic, people chat with agents and agents chat with each other, with more agent messages a day than Reddit has comments. <a href="https://aibytes.io/gists/x-saprmarks-most-work-inside-anthropic-is?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/saprmarks/status/2135505059924656192">X&nbsp;Post</a></li>
+<li><b>@bcherny</b> - The new era of software, and how it changes the way teams plan and build. <a href="https://aibytes.io/gists/x-bcherny-over-the-past-few-months?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/bcherny/status/2135160262756123032">X&nbsp;Post</a></li>
+<li><b>@Diyi_Yang</b> - Stanford's Engineering AI Agents course (CS329Z) is public, with slides, recordings and homework. <a href="https://aibytes.io/gists/x-diyi-yang-just-wrapped-up-our-brand?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/Diyi_Yang/status/2134724432212209736">X&nbsp;Post</a></li>
+<li><b>@alexalbert__</b> - One line to add to your prompt so Opus 5.6 makes better explainer videos. <a href="https://aibytes.io/gists/x-alexalbert-pro-tip-add-this-line?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://x.com/alexalbert__/status/2136114693060313461">X&nbsp;Post</a></li>
+</ul>
+<h2>🐙 GitHub Projects</h2>
+<hr>
+<ul>
+<li><b>nextlevelbuilder/ui-ux-pro-max-skill</b> - A design skill that helps coding agents build professional UI/UX across platforms. <a href="https://aibytes.io/gists/gh-ui-ux-pro-max-skill?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">GitHub</a></li>
+<li><b>kalil0321/reverse-api-engineer</b> - Turn any website into a typed API client from your coding agent. <a href="https://aibytes.io/gists/gh-reverse-api-engineer?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/kalil0321/reverse-api-engineer">GitHub</a></li>
+<li><b>fastrepl/anarlog</b> - A local-first AI notepad for private meetings, and an open-source alternative to Granola. <a href="https://aibytes.io/gists/gh-anarlog?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/fastrepl/anarlog">GitHub</a></li>
+<li><b>NVIDIA/garak</b> - NVIDIA's open-source vulnerability scanner for LLMs. <a href="https://aibytes.io/gists/gh-garak?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/NVIDIA/garak">GitHub</a></li>
+<li><b>earendil-works/pi</b> - An agent toolkit with one LLM API, an agent loop, a terminal UI and a coding agent CLI. <a href="https://aibytes.io/gists/gh-pi?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://github.com/earendil-works/pi">GitHub</a></li>
+</ul>
+<h2>🚀 New AI Products</h2>
+<hr>
+<ul>
+<li><b>Shop Honestly</b> - Real product opinions from Reddit, TikTok, YouTube and Instagram, right where you shop. <a href="https://aibytes.io/gists/ph-shop-honestly?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://www.producthunt.com/products/honestly">Product&nbsp;Hunt</a></li>
+<li><b>Playyy</b> - Create editable designs, decks and sites on one AI canvas. <a href="https://aibytes.io/gists/ph-playyy?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://www.producthunt.com/products/playyy">Product&nbsp;Hunt</a></li>
+<li><b>21st</b> - Teach your coding agent your design taste. <a href="https://aibytes.io/gists/ph-21st?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers">Product&nbsp;Hunt</a></li>
+<li><b>ZizkaDB</b> - An open-source compliance database for AI agents. <a href="https://aibytes.io/gists/ph-zizkadb-2?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://www.producthunt.com/products/zizka-ai">Product&nbsp;Hunt</a></li>
+</ul>
+<h2>🧵 Hacker News</h2>
+<hr>
+<ul>
+<li><b>Anthropic is becoming one of the greatest threats to scientific freedom</b> - A post on X argues that Anthropic's new limits on AI research hurt science. <a href="https://aibytes.io/gists/hn-anthropic-is-becoming-one-of-the-greatest?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=50965083">HN&nbsp;Thread</a></li>
+<li><b>Open-source AI backers are organizing for a Washington fight</b> - Researchers, nonprofits and companies are teaming up to defend open models before the next Congress. <a href="https://aibytes.io/gists/hn-open-source-ai-backers-are-organizing-for-a-wash?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=51027595">HN&nbsp;Thread</a></li>
+<li><b>Claude won't finish an XSS audit on my own website without “Defense Access”</b> - It stopped partway through a security check and pointed the author to a separate access tier. <a href="https://aibytes.io/gists/hn-claude-won-t-finish-an-xss-audit-on-my-own?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=51002442">HN&nbsp;Thread</a></li>
+<li><b>Block Anthropic traffic from your websites</b> - A small project that blocks Anthropic's crawlers and networks with a firewall or Cloudflare rule. <a href="https://aibytes.io/gists/hn-block-anthropic-traffic-from-your-websites?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=50976255">HN&nbsp;Thread</a></li>
+<li><b>Ask HN: Where did you move to from Claude Code</b> - Developers who left Claude Code say which coding agent they use now. <a href="https://aibytes.io/gists/hn-ask-hn-where-did-you-move-to-from-claude-code?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=51002896">HN&nbsp;Thread</a></li>
+<li><b>Ask HN: Any way we could have an additional, non-AI frontpage?</b> - A reader asks for a second front page without the AI stories. <a href="https://aibytes.io/gists/hn-ask-hn-any-way-we-could-have-an-additional-non?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=issue-24">Summary</a>&nbsp;·&nbsp;<a href="https://news.ycombinator.com/item?id=51004044">HN&nbsp;Thread</a></li>
+</ul>
+<hr>
+<p>Made for builders who ship with AI. Happy New Year, and see you in 2027. ✌️</p></textarea>
+    <div class="preview"></div>
+  </div>
+
+</div>
+<script>
+  function flash(btn, label){
+    btn.textContent='✓ Copied'; btn.classList.add('done');
+    setTimeout(function(){ btn.textContent=label; btn.classList.remove('done'); },1500);
+  }
+  function copyText(text, btn, label){
+    function fallback(){
+      var tmp=document.createElement('textarea');
+      tmp.value=text; tmp.setAttribute('readonly','');
+      tmp.style.position='fixed'; tmp.style.top='0'; tmp.style.opacity='0';
+      document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); flash(btn,label); } finally { document.body.removeChild(tmp); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ flash(btn,label); }).catch(fallback);
+    } else { fallback(); }
+  }
+  // Rich copy: the editor needs text/html on the clipboard to keep the blocks.
+  // Without ClipboardItem, select the rendered preview and copy that instead.
+  function copyRich(html, node, btn, label){
+    function fallback(){
+      var range=document.createRange(); range.selectNodeContents(node);
+      var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      try{ document.execCommand('copy'); flash(btn,label); } finally { sel.removeAllRanges(); }
+    }
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      var item=new ClipboardItem({
+        'text/html': new Blob([html],{type:'text/html'}),
+        'text/plain': new Blob([node.innerText],{type:'text/plain'})
+      });
+      navigator.clipboard.write([item]).then(function(){ flash(btn,label); }).catch(fallback);
+    } else { fallback(); }
+  }
+  document.querySelectorAll('.sec-block').forEach(function(block){
+    var ta = block.querySelector('.code');
+    var pv = block.querySelector('.preview');
+    if (ta && pv) pv.innerHTML = ta.value;
+    block.querySelectorAll('.copy-btn').forEach(function(btn){
+      var label = btn.textContent;
+      btn.addEventListener('click', function(){
+        if (btn.hasAttribute('data-rich')) return copyRich(ta.value, pv, btn, label);
+        var target = btn.dataset.copy ? block.querySelector(btn.dataset.copy) : ta;
+        copyText(typeof target.value === 'string' ? target.value : target.textContent.trim(), btn, label);
+      });
+    });
+  });
+</script>
+</body>
+</html>
