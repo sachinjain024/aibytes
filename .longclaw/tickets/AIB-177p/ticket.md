@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 50445dcd-1eb9-432f-b157-33a2f00b8609
 key: AIB-177p
 title: "Issue #24: 27 Dec 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-12-28
 created_at: 2026-12-26T03:06:59.112Z
-updated_at: 2026-12-28T12:11:35.058Z
+updated_at: 2026-12-28T12:28:01.047Z
 ---
 
 Weekly aiBytes_ Issue #24.
@@ -32,12 +32,12 @@ Checklist copied from Issue #23 (AIB-175g), without its one-off design tasks.
 - [x] 8. Finalize Title & Description <!-- longclaw:item=ck_745ea9b0 -->
 - [x] 9. Update Intro Content <!-- longclaw:item=ck_761e0d52 -->
 - [x] 9.1 Add a couple of lines about Merry Christmas and the holiday week in the Intro section <!-- longclaw:item=ck_48ee970c -->
-- [ ] 10. Generate Thumbnail <!-- longclaw:item=ck_e55af831 -->
-- [ ] 10.1 Give this issue's image banner a Christmas touch <!-- longclaw:item=ck_db892459 -->
-- [ ] 11. Create the Substack draft <!-- longclaw:item=ck_06030700 -->
-- [ ] 12. Send the newsletter <!-- longclaw:item=ck_6ba41b59 -->
-- [ ] 13. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3f9a7750 -->
-- [ ] 14. Commit the issue output and open a PR against main <!-- longclaw:item=ck_4a8968c3 -->
+- [x] 10. Generate Thumbnail <!-- longclaw:item=ck_e55af831 -->
+- [x] 10.1 Give this issue's image banner a Christmas touch <!-- longclaw:item=ck_db892459 -->
+- [x] 11. Create the Substack draft <!-- longclaw:item=ck_06030700 -->
+- [x] 12. Send the newsletter <!-- longclaw:item=ck_6ba41b59 -->
+- [x] 13. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3f9a7750 -->
+- [x] 14. Commit the issue output and open a PR against main <!-- longclaw:item=ck_4a8968c3 -->
 
 ## Activity
 
@@ -846,4 +846,76 @@ Title: 💍 OpenAI's agents quit work and got married
 Description: Plus a wave of AI-powered attacks, a free Stanford course on agents, and Claude 3D Builds.
 
 Review changes: X rows open with the bold handle (template and rules updated), AI News picks are not repeated in AI News, the intro links back to the July Hugging Face break-in (Issue #2).
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_943b097b
+kind: update
+occurred_at: 2026-12-28T12:22:47.120Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_06030700.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_4a8968c3.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Issue output squash-merged in PR #113; the weekly page and the open-source AI gist are live.
+
+Substack draft created (unpublished, no email): https://newsletter.aibytes.io/publish/post/231267653. Body from link_list_export.py: 7 sections, 33 rows, 34 gist links, no images. stage_draft.py can't read the link-list layout, so the body was staged from link_list_export.py --body-only (AIB-176u).
+
+Left: hero image, subscribe button, test email, send.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_5351839f
+kind: update
+occurred_at: 2026-12-28T12:26:12.940Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_e55af831.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_db892459.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_6ba41b59.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Sent: https://newsletter.aibytes.io/p/openais-agents-quit-work-and-got
+
+Hero (publisher's pick, made in Antigravity): newsletter/issues/2026/week-53-Issue-24/thumbnails/issue-24-hero-agy.jpg. Santa hat on the logo, holly and snowflakes.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_a20f99ec
+kind: update
+occurred_at: 2026-12-28T12:28:01.047Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_3f9a7750.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Learning backlog skipped this week, per the publisher. Issue #24 is done.
 <!-- /longclaw:event -->
