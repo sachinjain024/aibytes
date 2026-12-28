@@ -3,12 +3,12 @@ format: longclaw.ticket/v1
 id: 50445dcd-1eb9-432f-b157-33a2f00b8609
 key: AIB-177p
 title: "Issue #24: 27 Dec 2026"
-status: in_progress
+status: done
 priority: urgent
 type: newsletter
 due: 2026-12-28
 created_at: 2026-12-26T03:06:59.112Z
-updated_at: 2026-12-28T12:26:12.940Z
+updated_at: 2026-12-28T12:28:01.047Z
 ---
 
 Weekly aiBytes_ Issue #24.
@@ -36,7 +36,7 @@ Checklist copied from Issue #23 (AIB-175g), without its one-off design tasks.
 - [x] 10.1 Give this issue's image banner a Christmas touch <!-- longclaw:item=ck_db892459 -->
 - [x] 11. Create the Substack draft <!-- longclaw:item=ck_06030700 -->
 - [x] 12. Send the newsletter <!-- longclaw:item=ck_6ba41b59 -->
-- [ ] 13. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3f9a7750 -->
+- [x] 13. Create the LC Tickets for AI Learning Backlog <!-- longclaw:item=ck_3f9a7750 -->
 - [x] 14. Commit the issue output and open a PR against main <!-- longclaw:item=ck_4a8968c3 -->
 
 ## Activity
@@ -897,4 +897,25 @@ changes:
 Sent: https://newsletter.aibytes.io/p/openais-agents-quit-work-and-got
 
 Hero (publisher's pick, made in Antigravity): newsletter/issues/2026/week-53-Issue-24/thumbnails/issue-24-hero-agy.jpg. Santa hat on the logo, holly and snowflakes.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_a20f99ec
+kind: update
+occurred_at: 2026-12-28T12:28:01.047Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_3f9a7750.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Learning backlog skipped this week, per the publisher. Issue #24 is done.
 <!-- /longclaw:event -->
