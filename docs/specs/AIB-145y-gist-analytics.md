@@ -128,6 +128,8 @@ export function track(name, data) {
 
 | Event | Data | Sent by | Task |
 |---|---|---|---|
+| `newsletter-click` | none | Newsletter in the website sidebar or mobile drawer | AIB-178q |
+| `privacy-click` | none | Privacy in the website sidebar or mobile drawer | AIB-178q |
 | `newsletter-about-click` | none | "Why this?" in the website sidebar or mobile drawer | AIB-178q |
 | `extension-promo-click` | none | "Add to Chrome" in the sidebar's install box (AIB-76n site-extension) | AIB-76n T20 |
 | `extension-promo-dismiss` | none | "Not now" in the install box | AIB-76n T20 |

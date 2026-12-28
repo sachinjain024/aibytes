@@ -172,6 +172,7 @@ Lists available edition dates from the index. Missing days are simply absent, no
 
 ### Footer
 Links to Newsletter, Chrome Extension (or "coming soon + notify me"), GitHub, X, Suggest a link. Inline subscribe field. *Changed 16 Nov 2026:* the shipped sidebar carries Weekly Archive, Advertise and Privacy instead of X and Suggest a link (see the product spec, §6 Navigation links).
+*Changed 28 Dec 2026 (AIB-178q).* The sidebar and mobile drawer now show Newsletter, Why this? and Privacy. The first two open the Substack homepage and About page. The weekly archive remains at `/weekly/`. The extension store link appears only in the conditional install box.
 
 ## 6. Screens to produce
 

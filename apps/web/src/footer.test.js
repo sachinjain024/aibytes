@@ -16,7 +16,7 @@ test("navigation links and their destinations in order", () => {
   assert.equal(GITHUB_URL, "https://github.com/sachinjain024/aibytes");
 });
 
-test("Why this? records a newsletter About click in Umami", (t) => {
+test("each sidebar link records its own Umami event without extra data", (t) => {
   const track = t.mock.fn();
   const previous = globalThis.umami;
   t.after(() => {
@@ -24,8 +24,14 @@ test("Why this? records a newsletter About click in Umami", (t) => {
     else globalThis.umami = previous;
   });
   globalThis.umami = { track };
-  FOOTER_LINKS.find((link) => link.label === "Why this?").onClick();
-  assert.deepEqual(track.mock.calls.map((call) => call.arguments[0]), ["newsletter-about-click"]);
+  for (const label of ["Newsletter", "Why this?", "Privacy"]) {
+    FOOTER_LINKS.find((link) => link.label === label).onClick();
+  }
+  assert.deepEqual(track.mock.calls.map((call) => call.arguments), [
+    ["newsletter-click", undefined],
+    ["newsletter-about-click", undefined],
+    ["privacy-click", undefined],
+  ]);
 });
 
 test("subscribe goes to the newsletter's own subscribe page", () => {

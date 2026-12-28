@@ -22,12 +22,12 @@ function newsletterLink(path, campaign) {
 }
 
 export const FOOTER_LINKS = [
-  { label: "Newsletter", href: newsletterLink("/", "newsletter") },
+  { label: "Newsletter", href: newsletterLink("/", "newsletter"), onClick: () => track("newsletter-click") },
   {
     label: "Why this?",
     href: newsletterLink("/about", "newsletter-about"),
     onClick: () => track("newsletter-about-click"),
   },
   { label: "GitHub", href: GITHUB_URL },
-  { label: "Privacy", href: privacyPath() },
+  { label: "Privacy", href: privacyPath(), onClick: () => track("privacy-click") },
 ];

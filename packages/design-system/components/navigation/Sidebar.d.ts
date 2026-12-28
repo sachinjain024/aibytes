@@ -12,8 +12,9 @@ export interface SidebarProps {
   open?: boolean;
   onClose?: () => void;
   /** footer links in order; one without href renders as plain text, e.g. "Chrome Extension (soon)".
-   *  `internal` is a page of this site (e.g. /weekly): same tab, archive icon, no outward arrow. */
-  links?: { label: string; href?: string; internal?: boolean }[];
+   *  `internal` is a page of this site (e.g. /weekly): same tab, archive icon, no outward arrow.
+   *  Optional onClick runs for internal and external links with an href. */
+  links?: { label: string; href?: string; internal?: boolean; onClick?: React.MouseEventHandler<HTMLAnchorElement> }[];
   /** the "Read aiBytes_ weekly · Subscribe" block renders only when this is passed */
   subscribeUrl?: string;
   /** the LIBRARY section and its Saved row render only when this is passed, at any count */

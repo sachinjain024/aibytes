@@ -66,7 +66,7 @@ export function Sidebar({ categories = [], count, active = "all", onCategory, op
           {promo && <div className="sidebar-promo">{promo}</div>}
           <div className="sidebar-links">
             {links.map(l => l.href && l.internal ? (
-              <a key={l.label} href={l.href}>
+              <a key={l.label} href={l.href} onClick={l.onClick}>
                 <Icon name={linkIcon(l)} className="link-icon" />
                 <span>{l.label}</span>
               </a>

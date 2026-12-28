@@ -225,8 +225,9 @@ apps/web/src/
    `faamldnehjdjdobapchedpmldfjjfife` and opens onboarding once.
 3. An existing 26.1.15 install updates without opening anything (and, with no
    warning-bearing permission, without being disabled).
-4. aibytes.io's footer links to the listing; the install box shows to desktop
-   Chromium readers without the extension; the onboarding button is live.
+4. *Updated 28 Dec 2026 (AIB-178q).* The install box links to the listing for
+   desktop Chromium readers without the extension who have not dismissed it.
+   The separate footer link was removed. The onboarding button remains live.
 5. `/privacy` describes the extension, and the dashboard's privacy answers
    agree with it.
 
