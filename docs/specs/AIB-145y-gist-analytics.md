@@ -128,6 +128,9 @@ export function track(name, data) {
 
 | Event | Data | Sent by | Task |
 |---|---|---|---|
+| `newsletter-click` | none | Newsletter in the website sidebar or mobile drawer | AIB-178q |
+| `privacy-click` | none | Privacy in the website sidebar or mobile drawer | AIB-178q |
+| `newsletter-about-click` | none | "Why this?" in the website sidebar or mobile drawer | AIB-178q |
 | `extension-promo-click` | none | "Add to Chrome" in the sidebar's install box (AIB-76n site-extension) | AIB-76n T20 |
 | `extension-onboarding-step` | `{ step, outcome }`: `step` is `pin` or `signin`, `outcome` is `done` or `skipped` | each step of /extension-onboarding finishing | AIB-76n T19 |
 | `extension-onboarding-subscribe` | `{ outcome }`: `ok` or `failed` | the onboarding page's newsletter subscribe settling | AIB-76n T19 |
@@ -148,6 +151,8 @@ Every link the publisher posts to aibytes.io carries three tags:
 | X | `x` | `social` | the gist slug, or `issue-<N>` for an issue link |
 | LinkedIn | `linkedin` | `social` | as for X |
 | The Chrome extension's "View on Web" (AIB-76n) | `chrome-extension` | `extension` | the page it opens: `today`, `saved` or `gist` |
+
+Outbound links from the aibytes.io sidebar to Substack use `utm_source=aibytes.io`, `utm_medium=referral` and `utm_campaign=newsletter` for the homepage or `newsletter-about` for /about (AIB-178q).
 
 Example: `https://aibytes.io/gists/hn-tinyeval?utm_source=newsletter&utm_medium=email&utm_campaign=issue-19`.
 

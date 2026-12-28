@@ -41,7 +41,6 @@ const COPY = {
   "site.cta": "Add to Chrome",
   "site.name": "aiBytes_ for Chrome",
   "site.h3.body": "Today's edition from your toolbar.",
-  "site.link": "Chrome Extension",
 };
 
 /** The string for `key`, with {name}-style values filled in. Throws on an unknown key. */

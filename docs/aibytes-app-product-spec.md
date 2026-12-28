@@ -216,6 +216,7 @@ Header and footer both carry:
 - **Chrome Extension** -> Chrome Web Store listing. Until it ships, this links to a `/extension` "coming soon + notify me" page rather than being hidden, so the intent is visible from day one.
 - GitHub (if the repo is public), X, Suggest a link (mailto or form).
   *Changed 16 Nov 2026 (AIB-145y, publisher's request):* the app's sidebar carries Weekly Archive (`/weekly`, same tab), Advertise and Privacy, plus Chrome Extension (soon). X and Suggest a link were dropped; GitHub is in the header.
+  *Changed 28 Dec 2026 (AIB-178q).* The sidebar and mobile drawer now show Newsletter, Why this? and Privacy. The first two open the Substack homepage and About page. The weekly archive remains at `/weekly/`. The extension store link appears only in the conditional install box.
 
 ## 7. Design system (fresh start)
 

@@ -73,3 +73,18 @@ test('promo goes first in the footer, above the links, in its own wrapper',()=>{
   const html=render({promo:React.createElement('div',{className:'box'},'Install')});
   assert.match(html,/<div class="sidebar-footer"><div class="sidebar-promo"><div class="box">Install<\/div><\/div><div class="sidebar-links">/);
 });
+
+test('internal and external anchors each receive their own click handler', (t) => {
+  const links = [
+    {label: 'Archive', href: '/weekly/', internal: true, onClick: t.mock.fn()},
+    {label: 'Why this?', href: 'https://newsletter.aibytes.io/about', onClick: t.mock.fn()},
+  ];
+  // Server-rendered HTML omits handlers, so inspect the rendered React elements.
+  const create = t.mock.method(React, 'createElement');
+  render({links});
+  const anchors = create.mock.calls.map(call => call.result).filter(el => el.type === 'a');
+  for (const link of links) {
+    const anchor = anchors.find(el => el.props.href === link.href);
+    assert.equal(anchor?.props.onClick, link.onClick, link.label);
+  }
+});
