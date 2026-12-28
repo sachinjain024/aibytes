@@ -39,8 +39,8 @@ import { focusMainAfterClose, isOpenCard, keepGist, withoutGist } from "./gistPa
 import { editionTitle, gistHead, HOME_HEAD, ONBOARDING_HEAD, PRIVACY_HEAD, WEEKLY_ARCHIVE_HEAD, weeklyIssueHead } from "./pageMeta.js";
 import { failureReport, initialPrompt, promptReducer, shouldOpenPrompt } from "./newsletterPrompt.js";
 import { NEWSLETTER_PRIVACY, showSubscribeOptions } from "./subscribeOptions.js";
-import { extensionStatus, oneAtATime, reconcile } from "./extensionBridge.js";
-import { dismissPromo, EXTENSION_LIVE, isDesktopChromium, promoDismissed, STORE_URL } from "./extension.js";
+import { extensionInstalled, oneAtATime, reconcile } from "./extensionBridge.js";
+import { EXTENSION_LIVE, isDesktopChromium, STORE_URL } from "./extension.js";
 import { ExtensionPromo } from "@aibytes/design-system/components/extension/ExtensionPromo.jsx";
 import { t as extensionCopy } from "./copy/extension.js";
 import { ExtensionOnboarding, useOnboarding, useOnboardingEffects } from "./ExtensionOnboarding.jsx";
@@ -379,34 +379,35 @@ export function App({ initialGist = null }) {
 // latest edition filtered to it; and the page draws its own visible h1, so
 // `heading` is left out. On "saved", Saved is the current entry.
 // The install box (AIB-76n site-extension, H3): in the rail, only while the
-// flag is on, in a desktop Chromium browser, not dismissed in the last 30
-// days, and once the status check has answered "not installed" - nothing
-// renders before it answers, so a reader with the extension never sees it
-// flash. After "Add to Chrome" the status is checked every 3 s for up to
-// 2 minutes, and again whenever the tab becomes visible; once installed it goes.
+// flag is on, in a desktop Chromium browser, and once Chrome has said the
+// extension is not installed - nothing renders before that, and a worker too
+// slow to answer is not "not installed", so a reader with the extension never
+// sees it. It has no "Not now": it goes when the extension is installed.
+// After "Add to Chrome" that is checked every 3 s for up to 2 minutes, and
+// again whenever the tab becomes visible.
 const PROMO_POLL_MS = 3000;
 const PROMO_POLL_FOR_MS = 2 * 60 * 1000;
-const PROMO_LABELS = { name: extensionCopy("site.name"), body: extensionCopy("site.h3.body"), cta: extensionCopy("site.cta"), notNow: extensionCopy("site.notnow") };
+const PROMO_LABELS = { name: extensionCopy("site.name"), body: extensionCopy("site.h3.body"), cta: extensionCopy("site.cta") };
 
 function useExtensionPromo(live = EXTENSION_LIVE) {
   // Read once, after mount: the prerender has no navigator or storage.
   const [eligible, setEligible] = React.useState(false);
   const [installed, setInstalled] = React.useState(undefined);
-  const [dismissed, setDismissed] = React.useState(false);
   const alive = React.useRef(true);
   const poll = React.useRef(null);
   const stopPolling = React.useCallback(() => {
     clearInterval(poll.current);
     poll.current = null;
   }, []);
-  const check = React.useCallback(() => extensionStatus().then((status) => {
-    if (!alive.current) return;
-    setInstalled(status !== null);
-    if (status !== null) stopPolling();
+  // null (no answer in time) changes nothing: the box stays as it was.
+  const check = React.useCallback(() => extensionInstalled().then((answer) => {
+    if (!alive.current || answer === null) return;
+    setInstalled(answer);
+    if (answer) stopPolling();
   }), [stopPolling]);
 
   React.useEffect(() => {
-    if (!live || !isDesktopChromium() || promoDismissed()) return undefined;
+    if (!live || !isDesktopChromium()) return undefined;
     alive.current = true;
     setEligible(true);
     check();
@@ -419,7 +420,7 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
     };
   }, [live, check, stopPolling]);
 
-  if (!eligible || installed !== false || dismissed) return undefined;
+  if (!eligible || installed !== false) return undefined;
   // The CTA is a plain link to the store in a new tab; its click bubbles here.
   const onClick = (event) => {
     if (!event.target.closest || !event.target.closest("a")) return;
@@ -431,19 +432,9 @@ function useExtensionPromo(live = EXTENSION_LIVE) {
       else check();
     }, PROMO_POLL_MS);
   };
-  const onDismiss = (event) => {
-    // The focused button is about to go: focus the rail's next link, not <body>.
-    const box = event?.currentTarget?.closest?.(".extension-promo");
-    const next = box?.closest(".sidebar-footer")?.querySelector(".sidebar-links a, .sidebar-links button") || document.getElementById("main");
-    if (box && box.contains(document.activeElement)) next?.focus();
-    dismissPromo();
-    setDismissed(true);
-    stopPolling();
-    track("extension-promo-dismiss");
-  };
   return (
     <div className="extension-promo" onClick={onClick}>
-      <ExtensionPromo href={STORE_URL} onDismiss={onDismiss} labels={PROMO_LABELS} />
+      <ExtensionPromo href={STORE_URL} labels={PROMO_LABELS} />
     </div>
   );
 }

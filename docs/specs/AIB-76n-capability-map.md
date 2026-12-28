@@ -250,8 +250,8 @@ Correct any of these now; the module specs are written on them.
    from the Chrome Web Store** (Chrome, Edge, Brave, Opera, Vivaldi, Arc;
    widened by answer 12). Never Safari or Firefox. Browsers on a phone can't
    install extensions, so it never shows in the phone drawer (this narrows the
-   decision record, which said it would). After "Not now" it stays hidden for
-   30 days, kept in `localStorage`.
+   decision record, which said it would). It has no "Not now" (removed 28 Dec
+   2026; it first hid for 30 days, kept in `localStorage`).
 8. **Onboarding opens on `install` only** (answer 4). An `update`, including
    the one from 26.1.15, opens nothing.
 9. **The custom token carries no extra claims.** The extension's session is the
