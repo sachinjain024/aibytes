@@ -1,6 +1,6 @@
 # Chrome Web Store listing — aiBytes_
 
-> Last updated: 2026-11-27
+> Last updated: 2026-12-29
 >
 > Lives with the extension. Stay out of the store zip. The listing copy below
 > is from `docs/specs/AIB-76n-store-listing.md` (T23); the publisher pastes it
@@ -165,11 +165,11 @@ above.
 
 | Version | Date | Changes | Status |
 |---|---|---|---|
-| next | with AIB-173i module 6 | The brand icon in the toolbar and on chrome://extensions: S2 at 16 and 32, raised at 48 and 128 (AIB-173i T3.3). Icon files only; the manifest, its paths and its permissions do not change. **Gist-first popup (AIB-173i module 6):** each press of the toolbar icon opens the popup on a gist, the next unread item of today's edition by rank, a different one each time. The bar above it has All items, "3 of 33" and up and down; the bottom has Save, Copy link and View on Web. An item counts as read once its gist has been on screen for 3 seconds; All items shows today's list headed "Today · {n} unread", read rows faded with a tick that marks them unread, and once every item is read the popup opens on that list with "You've read the {date} edition." What has been read, and which item the popup last opened on, stay in this browser's extension storage and are never sent anywhere. No new permission, host permission or network call; the manifest is unchanged | Not released |
-| 26.1.15 | existing listing | Placeholder "AI Bytes" | Published |
-| 26.11.27 | 2026-11-27 | The first full release (T23): this listing, version `YY.M.D`, `/privacy`'s extension section. Includes everything under 0.1.0 | Submitted for review, 27 Nov 2026 |
+| 26.12.29 | 2026-12-29 | The brand icon in the toolbar and on chrome://extensions: S2 at 16 and 32, raised at 48 and 128 (AIB-173i T3.3). Icon files only; the manifest, its paths and its permissions do not change. **Gist-first popup (AIB-173i module 6):** each press of the toolbar icon opens the popup on a gist, the next unread item of today's edition by rank, a different one each time. The bar above it has All items, "3 of 33" and up and down; the bottom has Save, Copy link and View on Web. An item counts as read once its gist has been on screen for 3 seconds; All items shows today's list headed "Today · {n} unread", read rows faded with a tick that marks them unread, and once every item is read the popup opens on that list with "You've read the {date} edition." What has been read, and which item the popup last opened on, stay in this browser's extension storage and are never sent anywhere. No new permission, host permission or network call; the manifest is unchanged | Submitted for review, 29 Dec 2026 |
+| 26.11.27 | 2026-11-27 | The first full release (T23): this listing, version `YY.M.D`, `/privacy`'s extension section. Includes everything under 0.1.0 | Published |
+| 26.1.15 | existing listing | Placeholder "AI Bytes" | Superseded by 26.11.27 |
 | 0.1.0 | 2026-11-25 | Scaffold: popup placeholder, `storage` only, onboarding on install. Then today's edition (T9), stars and Saved signed out, kept in `chrome.storage.local` (T10), and gists in the popup (T11). Store zip: 19 files, 422 KB unpacked (T12). Popup review (27 Nov): 550px wide, stacked rows, a light/dark toggle (light by default) and the signed-out save banner; the theme and the banner's dismissal stay in the popup's own localStorage, on the device, and no permission changes | Draft |
 
 The store version is `YY.M.D` of the submission day and must be above
-`26.1.15` (`version.test.js`). T23 set it to 26.11.27; if the upload is on a
+`26.1.15` (`version.test.js`). AIB-181h set it to 26.12.29; if the upload is on a
 later day, set that day's version and rebuild the zip.
