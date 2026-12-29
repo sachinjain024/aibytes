@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-removing-a-fraud-prevention-test-from-claude",
+  "kind": "hn",
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source_url": "https://news.ycombinator.com/item?id=51097445",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Privacy",
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic says it has switched off a device check that ran inside Claude Desktop from December 15 to 27, is deleting the data it gathered, and has removed the code in an update.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The test reached fewer than 10% of Free, Pro, Max and Ultra accounts on the desktop app; Team, Enterprise and API accounts were excluded.",
+        "It collected hashed device identifiers plus hardware, security, network and region details, and whether the machine was managed or accessed remotely.",
+        "Anthropic says the aim was to find bulk fake accounts being resold, and that chats, documents and typed text were not read.",
+        "The company concedes the code was broader than needed and could have allowed access to data it did not collect.",
+        "The iOS and Android apps held code for a similar test, also turned off, with removal due in upcoming updates."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Commenters fault the FAQ for asking whether a reader's account was included and then not answering.",
+          "url": "https://news.ycombinator.com/item?id=51098049"
+        },
+        {
+          "stance": "theme",
+          "text": "The word \"included\" in the list of collected data leads some to doubt that the disclosure is complete.",
+          "url": "https://news.ycombinator.com/item?id=51098979"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter reported Anthropic to a national privacy regulator, calling the test illegal in the EU.",
+          "url": "https://news.ycombinator.com/item?id=51101454"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Another calls the test nasty but says users already hand AI labs source code and private data through far more capable tools.",
+          "url": "https://news.ycombinator.com/item?id=51100732"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "role": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://news.ycombinator.com/item?id=51097445"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-removing-a-fraud-prevention-test-from-claude-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "points": 983,
+    "comments": 688,
+    "submitted_by": "matthieu_bl",
+    "posted_at": "2026-12-29T01:18:53Z"
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z",
+  "front_page": true
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "slug": "ph-world-model-for-agentic-commerce",
+  "kind": "launch",
+  "title": "World Model for Agentic Commerce",
+  "url": "https://www.producthunt.com/products/gordon-world-model",
+  "source_url": "https://www.producthunt.com/products/gordon-world-model",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Agents",
+    "Security",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format"
+  },
+  "depth": "full",
+  "lede": "Gordon runs simulated AI shoppers through a merchant's checkout and scores what they do, so a store can see where agents overspend or get tricked before real money moves.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The simulator replays agent traffic across protocols including x402, ACP, AP2, UCP and A2A, over both card and stablecoin rails.",
+        "Simulated agents vary by identity (KYA) provider and by the spending policy set on their wallet.",
+        "A risk model, trained on 52M production transactions according to the team, scores each payment before settlement rather than learning from chargebacks.",
+        "The report lists exposures such as hidden fees, poisoned product pages, lookalike payment sites and prices that shift after checkout.",
+        "The team also published Agentic Commerce Bench, research that maps 20 new types of agentic fraud."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Merchants opening checkout to AI agents, plus the wallet, identity and payment companies behind those purchases. Two commenters asked whether it works for stores with no agent traffic yet."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "World Model for Agentic Commerce on Product Hunt",
+      "url": "https://www.producthunt.com/products/gordon-world-model"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-world-model-for-agentic-commerce-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "upvotes": 204,
+    "comments": 27
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z"
+}

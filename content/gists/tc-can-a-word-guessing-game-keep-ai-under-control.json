@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "slug": "tc-can-a-word-guessing-game-keep-ai-under-control",
+  "kind": "news",
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "LLM",
+    "Eval",
+    "OpenAI",
+    "Safety"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+  },
+  "depth": "full",
+  "lede": "OpenAI chief scientist Jakub Pachocki has proposed that labs agree on shared limits based on perplexity, a score for how well a model predicts text. Researchers say it misses gains made after pretraining.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "METR's preliminary analysis found that the base models behind GPT-4o and o1 had identical perplexity, despite o1's much stronger reasoning.",
+        "OpenAI revealed an unreleased November model at a log-perplexity near 0.73; Pachocki expects another capability jump at around 0.7.",
+        "OpenAI and Anthropic measure loss on different internal codebases and in different units, so their published numbers cannot be compared directly.",
+        "A study of 19 open-weight models estimated that capabilities still improve at about half the usual pace when perplexity is held constant.",
+        "Anthropic's Jared Kaplan warns that capping pretraining could push labs toward heavier reinforcement learning, which has its own failure modes."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "A perplexity cap would track training results rather than raw compute, but it would not bound what a model can do. For builders, a pretraining score alone says little about how a finished reasoning model will perform."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-can-a-word-guessing-game-keep-ai-under-control-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z"
+}

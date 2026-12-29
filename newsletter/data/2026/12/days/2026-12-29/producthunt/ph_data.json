@@ -1,0 +1,579 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-29",
+  "window": {
+    "postedAfter": "2026-12-28T00:00:00Z",
+    "postedBefore": "2026-12-30T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 38,
+  "posts": [
+    {
+      "id": "1369654",
+      "name": "AI Engineering from Scratch",
+      "tagline": "From neural nets to production AI in 542 free lessons",
+      "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.",
+      "slug": "ai-engineering-from-scratch",
+      "votesCount": 250,
+      "commentsCount": 22,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 1,
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-28T08:01:00Z",
+      "createdAt": "2026-12-28T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e38be2af-fc41-41d9-b5b0-7627603d6073/50758742957c3ead14faea1597b52d6bc7caf7e1dd4ad1ec2c5feb35f3c8fe2d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b1781eb9-2411-46e0-a33c-ddd560ab63c3/b500ab45e774d391c110c06812b2d2b4365fa8049a7daaf69770ee0aebf533ba.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/c292019a-ddf4-4b38-9ed6-a5d4510eb367/27dc64611ced40c0b44376dee8fbeeb2a08bc2dc166997804e768deb9c955041.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/ae2e3e19-7a37-4bde-b3f7-1cec3eeba379/f4107fccfc6bd435d473cc7ad978a7cf6536350cc17b1c2bea0b1c52addb5a97.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/3875a2e7-a28b-44fb-9aa8-f6782452e94a/cfbbf2aaecd3cff54511c3f855f733f07f9117bcdd161c6ac50858b51c3263b7.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/d82210fb-15ef-401e-be8c-aeaa9c74cf52/37345d3dcae18f7ffacc2d973615b5850d86eb4e58fa623844844b7198790107.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/Q2MFCLIQ56N2OZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/GKEA7SN6UM44VX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/5GQDS7FAUM3QKJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/NBS3J7PUCZE7ND?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Education",
+            "slug": "education"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Rohit Ghumare",
+          "username": "rohit_ghumare",
+          "headline": "helping devtools",
+          "url": "https://www.producthunt.com/@rohit_ghumare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "fmerian",
+        "username": "fmerian",
+        "headline": "hunting devtools - kilo.ai, mastra.ai",
+        "url": "https://www.producthunt.com/@fmerian?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1376384",
+      "name": "Conjuro",
+      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+      "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.",
+      "slug": "conjuro-3",
+      "votesCount": 230,
+      "commentsCount": 54,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 2,
+      "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-28T08:01:00Z",
+      "createdAt": "2026-12-28T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/41a94b0b-36b2-4109-ba5a-b58873f4184d.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/o2m-um0jdbY"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/699210ff-431c-43c9-b2e2-28d5d44e2194.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/34fd1b4f-505a-4ef7-9bf7-1b7b905c5619.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/0093e083-9d77-4234-b47d-1acffee5a916.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b914fbda-ddbc-4f99-af17-fd5675eccc9a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/3484b431-5039-4e63-b093-6014aee1a1d1.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/5aec5ed0-1465-4d53-9f46-70708e986636.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/OT2VFQ652ZZIUY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/WQ7VMVALSOC2SG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/AUNLQMUH6YZ62T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/YGVPGCM4JXWMCF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/UDKOOLIAI5Z377?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/YJ3XS6QOTPAB7G?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Task Management",
+            "slug": "task-management"
+          },
+          {
+            "name": "Freelance",
+            "slug": "freelance"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Tony Lewis",
+          "username": "tonylewis_",
+          "headline": null,
+          "url": "https://www.producthunt.com/@tonylewis_?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "_tonylewis"
+        }
+      ],
+      "user": {
+        "name": "Dennis Lewis",
+        "username": "dennishlewis",
+        "headline": "Author, cryptopreneur and no-code wizard",
+        "url": "https://www.producthunt.com/@dennishlewis?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1367567",
+      "name": "World Model for Agentic Commerce",
+      "tagline": "Stress-test your store checkout with AI agents before launch",
+      "description": "Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed.",
+      "slug": "world-model-for-agentic-commerce",
+      "votesCount": 204,
+      "commentsCount": 27,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 3,
+      "url": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/HR5UPAH62A437N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-28T08:01:00Z",
+      "createdAt": "2026-12-28T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/958d82bf-50a0-4eaa-b32e-9b79cac988ea.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/727db7b7-81ae-4014-9b15-25d73ef73bc6.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/02ae1155-b75a-4e1c-b48d-3781f9be685c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d0f3a746-c6c1-4eae-8f50-9358827d6073.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ff7cb86c-741e-49e8-a6e3-dc047b31a13f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/e6389e01-169d-4999-b953-0bfc935aac7e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4d17ea94-9ee8-454e-9262-29cdbac8d9b8.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ef9a2180-f427-458c-9907-2e61f7497d2f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/3fc26c9b-3f2b-499e-9d70-44fbde43fb16.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=ug56q8rlQe8"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/CZPBDALUCRZXTV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/HR5UPAH62A437N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/UWNN23LSKDU7ZS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Fintech",
+            "slug": "fintech"
+          },
+          {
+            "name": "Payments",
+            "slug": "payments"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Deb",
+          "username": "debjyoti_paul",
+          "headline": null,
+          "url": "https://www.producthunt.com/@debjyoti_paul?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Ben Lang",
+        "username": "benln",
+        "headline": "Cursor",
+        "url": "https://www.producthunt.com/@benln?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1259002",
+      "name": "AIWriteBook",
+      "tagline": "Write, edit, format and distribute books in your voice",
+      "description": "AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.",
+      "slug": "aiwritebook",
+      "votesCount": 197,
+      "commentsCount": 131,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 4,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-28T08:01:00Z",
+      "createdAt": "2026-12-28T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/2dafe5be-dbaa-4b61-8f41-b63a07c7185e/b2c7d5e32b31f112dcd13a325a60ede483a343a11980715c5915b84a5e2937b1.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b760f5e8-f4bf-4100-9466-1db3da0900b4/aee07d4e2a28293e2d9d0cd33df703bfce417af608356fc9175e05eb38e1a984.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1498d0a6-b6c3-4927-9e95-fd7a5953fd74/0fea0d06c6a67d6ad1de944f86ec8c580302c34c91acc34e9fcc94def458e779.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/9f8af660-4c1e-45b0-b85f-8e2cb257aeff/b6f9ac0187e7b2a2d09a336cf191ec3d90a89d8789a02dc594878b1f3a6b497f.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/e1dd63a3-0dd7-4362-b9ce-83de2b041e59/78f54a36698d6b8ca91abe0641b50857a4feabd31f908776b04791c636fa5860.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/9a0c913b-c46d-4be0-8e61-02009be7406a/ad4c531cad8f27c7419a67937db59e88970318fd7849faeecaace00583bfe12c.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b1811254-54bb-4dea-bd46-190e6c1e207e/a57a04962213deadea89c3616e7130245bd6db4d49af535c093f3245852a38b5.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/f9cd5ca5-305c-49e8-86b4-79036b678e19/5e88c892e82a60cc453d3edb17d56df21ff62459a96692a6420d078b3721bf20.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/a5905db5-5879-47a6-a613-775d6db5467c.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=VgHL301eEOY"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/YVVDMXHXQRLQD6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Writing",
+            "slug": "writing"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "Books",
+            "slug": "books"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Mykyta Chernenko",
+          "username": "mykyta_chernenko",
+          "headline": "Founder of AIWriteBook",
+          "url": "https://www.producthunt.com/@mykyta_chernenko?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Jonno Riekwel",
+        "username": "jonnotie",
+        "headline": "Founder, PH Hunter, UI/UX Designer & Dev",
+        "url": "https://www.producthunt.com/@jonnotie?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1386062",
+      "name": "Claude Cross-Project Messaging",
+      "tagline": "Let your Claude projects talk to each other",
+      "description": "Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings.",
+      "slug": "claude-cross-project-messaging",
+      "votesCount": 177,
+      "commentsCount": 11,
+      "reviewsRating": 4.97,
+      "reviewsCount": 1190,
+      "dailyRank": 5,
+      "weeklyRank": 5,
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/IKDPB44LTGOUG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-28T08:01:00Z",
+      "createdAt": "2026-12-28T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/76875aff-f0fe-489d-9925-06decbb83afa.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/256c07b7-d353-4588-9242-f66776fce639.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b3c06bc5-d5a7-436c-9012-d0ef35d092f3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bb23cd68-208e-4c3a-b188-b513bc84326c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/167724c2-2015-46e0-a87d-d8f8378d6d25.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/LPFbjKa2EjA?si=t5LJDHBMXxEQI3ey"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/DHA2YX2E76EDSC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/4OQT42GAY5YIPR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "LinkedIn",
+          "url": "https://www.producthunt.com/r/Y3Q6Q5JOZNPMMJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/UUBW2JU5CCFBPT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.producthunt.com/r/EMDTEZZPASEOEK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/QHGY4X7MDT2MO2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/IKDPB44LTGOUG4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Task Management",
+            "slug": "task-management"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Shivam\ud83d\udc7e",
+        "username": "shivam696",
+        "headline": "Product Hunter | AI & SaaS Marketer",
+        "url": "https://www.producthunt.com/@shivam696?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

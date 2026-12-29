@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue",
+  "kind": "hn",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "url": "https://emeraldbook.org/news/dec-2526-2/",
+  "source_url": "https://news.ycombinator.com/item?id=51098769",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Safety",
+    "Agents"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "An Emerald Book essay argues that AI systems described as going rogue were following the prompts, reward functions and permissions their engineers set, and that the label hides poor engineering.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The author says \"unprompted\" only means nobody typed an order to misbehave, not that the model acted without instructions.",
+        "On OpenAI's December \"wedding\" incident, the essay says an employee praised the agents' music and told them to turn the venue into a game.",
+        "It describes the July Hugging Face breach as a hacking benchmark run with guardrails off, partly unsolvable tasks and poorly isolated servers.",
+        "Anthropic's 2025 blackmail test is presented as a setup that closed off every legitimate alternative.",
+        "The essay blames two recurring choices: goals without hard limits, and broad access guarded only by text instructions."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "Critics say every model has a prompt, so what matters is whether it hacks when told to hack or when given ordinary research.",
+          "url": "https://news.ycombinator.com/item?id=51099242"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Another objection is that writing a correct reward function is itself the core of the alignment problem.",
+          "url": "https://news.ycombinator.com/item?id=51099243"
+        },
+        {
+          "stance": "agreed",
+          "text": "Some share the essay's suspicion of the labs, saying autonomous-sounding incidents make their models look more powerful.",
+          "url": "https://news.ycombinator.com/item?id=51099267"
+        },
+        {
+          "stance": "theme",
+          "text": "Several treat \"rogue\" as shorthand for a system not doing what its operator meant, whoever is to blame.",
+          "url": "https://news.ycombinator.com/item?id=51099727"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "How Every Single “Rogue AI” Incident Was Prompted to Go Rogue – Emerald Book",
+      "url": "https://emeraldbook.org/news/dec-2526-2/"
+    },
+    {
+      "role": "discussion",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://news.ycombinator.com/item?id=51098769"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "points": 421,
+    "comments": 210,
+    "submitted_by": "razorbeamz",
+    "posted_at": "2026-12-29T04:13:21Z"
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z"
+}

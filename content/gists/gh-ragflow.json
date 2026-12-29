@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "slug": "gh-ragflow",
+  "kind": "repo",
+  "title": "infiniflow/ragflow",
+  "url": "https://github.com/infiniflow/ragflow",
+  "source_url": "https://github.com/infiniflow/ragflow",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "RAG",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/infiniflow.png?size=80"
+  },
+  "depth": "full",
+  "lede": "RAGFlow is a self-hosted engine that parses documents, retrieves from them with citations and feeds the result to LLMs and agents. Version 1.0.0 was released in November 2026.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It ingests Word, PowerPoint, Excel, PDFs, scans, images, web pages and structured data, with template-based chunking that people can inspect and adjust.",
+        "Agentic retrieval splits a hard question into steps, searches over several rounds and checks evidence, with four thinking modes from Low to Ultra.",
+        "Knowledge Compilation, added in August, turns documents or whole datasets into wikis, graphs, trees, mind maps, timelines and skills.",
+        "The suggested starting point is 4 CPU cores, 16 GB of RAM and 50 GB of disk; the README says macOS is not currently supported for Docker.",
+        "A bundled plugin gives agents skills for deploying RAGFlow, calling its MCP retrieval tools and scripting it through the Python SDK."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "docker compose -f docker-compose.yml up -d"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-ragflow-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "stars": 96504,
+    "forks": 11837,
+    "language": "Go",
+    "license": "Apache-2.0",
+    "created_on": "2023-12-12",
+    "contributors": 1118,
+    "last_release": {
+      "tag": "v1.1.0",
+      "published_on": "2026-12-07"
+    },
+    "open_issues": 570,
+    "stars_gained": 273
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z"
+}
