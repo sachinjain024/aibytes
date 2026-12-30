@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-be-careful-you-cannot-trust-vibe-coded-projects",
+  "kind": "hn",
+  "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+  "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+  "source_url": "https://news.ycombinator.com/item?id=51104927",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Code Gen",
+    "Open Source"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Unix Digest argues that AI-written projects are flooding GitHub from authors who cannot read their own code, and that a public repository does not mean anyone has reviewed it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The author says people trust AI tools because they are good at finding bugs, forgetting that the same tools also introduce them.",
+        "Open source allows review but does not guarantee it; few people enjoy reading someone else's code.",
+        "OpenBSD is held up as an exception, a project that reads new commits before accepting them.",
+        "The post also claims AI systems from large tech companies may generate malicious code on purpose, without offering evidence.",
+        "Its advice is to avoid vibe-coded software unless the project states that the code was reviewed and explains how."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "agreed",
+          "text": "Several commenters say the warning applies to all open source, since most projects never had anyone auditing them.",
+          "url": "https://news.ycombinator.com/item?id=51105390"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter replies that trust used to build over time through bug responses and code quality, and that LLM-written code has erased that process.",
+          "url": "https://news.ycombinator.com/item?id=51107152"
+        },
+        {
+          "stance": "theme",
+          "text": "A commenter's Claude review found that a PII redaction tool only painted a box over the text; the developer fixed it once told.",
+          "url": "https://news.ycombinator.com/item?id=51106354"
+        },
+        {
+          "stance": "disputed",
+          "text": "Some dismiss the article itself, with one calling it closer to an ideological rant than a reasoned argument.",
+          "url": "https://news.ycombinator.com/item?id=51105366"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+    },
+    {
+      "role": "discussion",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://news.ycombinator.com/item?id=51104927"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-be-careful-you-cannot-trust-vibe-coded-projects-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "points": 256,
+    "comments": 184,
+    "submitted_by": "leephillips",
+    "posted_at": "2026-12-29T15:20:13Z"
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}

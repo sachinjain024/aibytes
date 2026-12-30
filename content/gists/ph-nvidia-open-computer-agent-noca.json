@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "slug": "ph-nvidia-open-computer-agent-noca",
+  "kind": "launch",
+  "title": "NVIDIA Open Computer Agent (NOCA)",
+  "url": "https://www.producthunt.com/products/nvidia",
+  "source_url": "https://www.producthunt.com/products/nvidia",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Nvidia",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/cf242a56-5926-4b9d-99eb-cde2d4694b79.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "NOCA is NVIDIA's open-source toolkit for studying computer-use agents: it takes a task in plain language, runs it on an isolated machine, and records what the agent did so a person can check it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agents operate real desktop applications, browsers and terminals, including software that has no dedicated API.",
+        "Planning and execution can each be assigned a different model.",
+        "Several agent tasks can be managed from one terminal, with recorded actions available for inspecting and verifying outcomes.",
+        "It is built with NVIDIA OpenShell, and security controls and approval requirements are configurable.",
+        "Safeguards sit at the infrastructure level, so safety does not rest only on the model making the right decision."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Researchers and developers evaluating computer-use agents who need isolation, security controls and human oversight around each run."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "NVIDIA Open Computer Agent (NOCA) on Product Hunt",
+      "url": "https://www.producthunt.com/products/nvidia"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-nvidia-open-computer-agent-noca-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "upvotes": 173,
+    "comments": 5
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}

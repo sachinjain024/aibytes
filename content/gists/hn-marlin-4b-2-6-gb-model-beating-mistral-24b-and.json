@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and",
+  "kind": "hn",
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "url": "https://github.com/simeronAI/marlin",
+  "source_url": "https://news.ycombinator.com/item?id=51105330",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM",
+    "Local LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Marlin is an open-weight model family from Simeron Technologies that reasons silently in a small block of KV memory, adding no parameters to the Qwen3.5 and NVIDIA Dory models it is trained on.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Marlin-4B is built on Qwen3.5-4B, takes 2.6 GB at 4-bit, and runs at 114.9 tokens per second on an Apple M4 Max, per the README.",
+        "The authors report a 66.0% average over six exams at BF16, close to Devstral Small 2 24B at 65.1%.",
+        "The README's own table puts Gemma 4 12B ahead at 78.0% and Gemma 4 E4B at 69.2%, both with larger files and slower decode.",
+        "The 4-bit build loses accuracy: GPQA falls from 54.0% to 43.3% on a 30-problem sample.",
+        "Marlin-4B and Marlin-9B are Apache-2.0, and raw evaluation logs are in the repo."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "counterpoint",
+          "text": "One commenter says beating Mistral 3.2 24B means little, since that model is a year and a half old and already deprecated by Mistral.",
+          "url": "https://news.ycombinator.com/item?id=51106909"
+        },
+        {
+          "stance": "disputed",
+          "text": "A commenter posts figures showing Gemma 4 E4B ahead on four benchmarks, and a reply notes the headline GPQA score is not from the 4-bit build.",
+          "url": "https://news.ycombinator.com/item?id=51106054"
+        },
+        {
+          "stance": "theme",
+          "text": "A tester on an M2 Air finds it quick and good for lookups, but says it hallucinates as soon as a made-up term appears.",
+          "url": "https://news.ycombinator.com/item?id=51112733"
+        },
+        {
+          "stance": "theme",
+          "text": "Others see a case for small models tuned to a single framework or SDK and run locally for years.",
+          "url": "https://news.ycombinator.com/item?id=51105831"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - simeronAI/marlin: Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "role": "discussion",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://news.ycombinator.com/item?id=51105330"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "points": 572,
+    "comments": 144,
+    "submitted_by": "CostasSarantino",
+    "posted_at": "2026-12-29T15:45:09Z"
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z",
+  "front_page": true
+}

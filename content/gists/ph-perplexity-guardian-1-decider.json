@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "slug": "ph-perplexity-guardian-1-decider",
+  "kind": "launch",
+  "title": "Perplexity Guardian 1 Decider",
+  "url": "https://www.producthunt.com/products/perplexity-ai",
+  "source_url": "https://www.producthunt.com/products/perplexity-ai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Security",
+    "API"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/776357f6-955c-4a48-8071-a5d67d4a0e09.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "Guardian 1 Decider is a small Perplexity model for security detection that takes a plain-text yes/no question about an input and returns a probability instead of a written answer.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It targets threats in logs and agent traffic, including prompt injection, phishing, suspicious actions and key compromise.",
+        "One input can be checked against several questions at once, and a policy changes by editing the prompt, with no retraining.",
+        "Perplexity reports 0.9229 AUPRC on its internal SecDetect set of 5,463 cases, up from 0.8736 for Decider v1.3, the model it builds on.",
+        "Recall at a 1% false-positive rate is 34.4%, against 18.5% for v1.3; on real coding-agent sessions the average score is lower, at 0.6799.",
+        "Perplexity says it runs 4.5 times as fast as v1.3 on a single H200."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams screening logs or agent activity who want scored answers they can tune by prompt. It is a model and an API, not a finished product with a dashboard."
+    },
+    {
+      "key": "pricing",
+      "text": "$0.02 per million input tokens, the same as Decider v1.3, through the Decisions API, Batch API or OpenRouter. Perplexity's estimate of about $272 for 30 days of screening leaves out output tokens."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Perplexity Guardian 1 Decider on Product Hunt",
+      "url": "https://www.producthunt.com/products/perplexity-ai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-perplexity-guardian-1-decider-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "upvotes": 132,
+    "comments": 2
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}
