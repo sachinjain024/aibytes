@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "ph-ai-engineering-from-scratch",
+  "kind": "launch",
+  "title": "AI Engineering from Scratch",
+  "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+  "source_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Tutorial",
+    "Open Source",
+    "LLM"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "This GitHub curriculum teaches AI engineering by having you build each layer yourself, starting with a neural network in Python before any PyTorch and ending with agents that edit code and run tests.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The material spans 542 lessons, 79 projects and six books, which can be downloaded as PDF or EPUB.",
+        "452 of the lessons run in the browser with no account needed.",
+        "One suggested path goes from writing a tokenizer to training a small GPT, then looks inside a GPU to see how memory bandwidth limits token speed.",
+        "In the Tiny Coding Agent project, the agent must patch a bug and run the tests before it may report a fix.",
+        "Learners can also use Claude Code, Codex or Cursor as a tutor while working through it."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who want to know what happens between sending a prompt and seeing the first token. Developers already building with LLMs can go straight to the coding agent project."
+    },
+    {
+      "key": "pricing",
+      "text": "Everything is free, including the books, and released under the MIT licence."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "AI Engineering from Scratch on Product Hunt",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-ai-engineering-from-scratch-2026-12-28",
+      "edition_date": "2026-12-28"
+    },
+    {
+      "item_id": "ph-ai-engineering-from-scratch-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "upvotes": 250,
+    "comments": 22
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z",
+  "launch_id": "1369654"
+}

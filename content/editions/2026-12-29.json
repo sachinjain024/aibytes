@@ -1,0 +1,776 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:27:18Z",
+  "counts": {
+    "launches": 5,
+    "repos": 8,
+    "news": 5,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-ai-engineering-from-scratch-2026-12-29",
+      "title": "AI Engineering from Scratch",
+      "summary": "Free, open-source course of 542 lessons that has you write a neural net, a tokenizer, a small GPT and a coding agent; 452 lessons run in the browser without signup.",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "LLM",
+        "Tutorial",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 250,
+        "comments": 22
+      },
+      "published_at": "2026-12-28T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-ai-engineering-from-scratch"
+    },
+    {
+      "id": "ph-conjuro-3-2026-12-29",
+      "title": "Conjuro",
+      "summary": "Records client calls, turns promises into owned tasks, tracks time and adds approved hours to invoices; Claude or Codex can work inside over MCP, with each change approved by you.",
+      "url": "https://www.producthunt.com/products/conjuro",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/conjuro",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "MCP",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 230,
+        "comments": 54
+      },
+      "published_at": "2026-12-28T08:01:00Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "ph-conjuro-3"
+    },
+    {
+      "id": "ph-world-model-for-agentic-commerce-2026-12-29",
+      "title": "World Model for Agentic Commerce",
+      "summary": "Gordon simulates AI agents shopping your store before launch and scores each transaction for overspending, drift from user intent and checkout tricks.",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/gordon-world-model",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Security",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 204,
+        "comments": 27
+      },
+      "published_at": "2026-12-28T08:01:00Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "ph-world-model-for-agentic-commerce"
+    },
+    {
+      "id": "ph-aiwritebook-2026-12-29",
+      "title": "AIWriteBook",
+      "summary": "Book workspace that co-writes in 30+ languages, proposes edits to accept or reject, exports print PDF, cover and EPUB, and fills in Amazon KDP forms through a Chrome extension.",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/aiwritebook",
+      "category": "launches",
+      "tags": [
+        "LLM",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 197,
+        "comments": 131
+      },
+      "published_at": "2026-12-28T08:01:00Z",
+      "hidden": false,
+      "rank": 20,
+      "gist": "ph-aiwritebook"
+    },
+    {
+      "id": "ph-claude-cross-project-messaging-2026-12-29",
+      "title": "Claude Cross-Project Messaging",
+      "summary": "Lets one Claude project question another and get the answer in the current conversation, with per-message approval, ongoing access or a full off switch in project settings.",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Anthropic",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/76875aff-f0fe-489d-9925-06decbb83afa.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 177,
+        "comments": 11
+      },
+      "published_at": "2026-12-28T08:01:00Z",
+      "hidden": false,
+      "rank": 26,
+      "gist": "ph-claude-cross-project-messaging"
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-29",
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "Python agent skills that generate 2D game characters, move animations and maps from a text request, and can also assemble whole games that run in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "github",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Image Gen",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/0x0funky.png?size=80"
+      },
+      "signals": {
+        "stars": 12523,
+        "stars_gained": 2028,
+        "forks": 1038
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-agent-sprite-forge"
+    },
+    {
+      "id": "gh-agent-wechat-2026-12-29",
+      "title": "thisnick/agent-wechat",
+      "summary": "Alternative WeChat client written in Rust, with desktop, CLI and API interfaces so agents such as OpenClaw can use it as well as people.",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "github",
+      "source_url": "https://github.com/thisnick/agent-wechat",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "API"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/thisnick.png?size=80"
+      },
+      "signals": {
+        "stars": 4979,
+        "stars_gained": 1875,
+        "forks": 2076
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 6,
+      "gist": "gh-agent-wechat"
+    },
+    {
+      "id": "gh-agent-reach-2026-12-29",
+      "title": "Panniantong/Agent-Reach",
+      "summary": "Python CLI that lets agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu without paid API access.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "github",
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Panniantong.png?size=80"
+      },
+      "signals": {
+        "stars": 129878,
+        "stars_gained": 1682,
+        "forks": 11670
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 10,
+      "gist": "gh-agent-reach"
+    },
+    {
+      "id": "gh-horizon-2026-12-29",
+      "title": "Thysrael/Horizon",
+      "summary": "Python project for building a personal news radar that uses AI to filter stories down to the ones worth reading.",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "github",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "LLM"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/Thysrael.png?size=80"
+      },
+      "signals": {
+        "stars": 23488,
+        "stars_gained": 1223,
+        "forks": 3045
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-horizon"
+    },
+    {
+      "id": "gh-skills-2026-12-29",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's own agent skills for software engineering, published straight from his .agents directory as a Shell repo.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 360415,
+        "stars_gained": 1073,
+        "forks": 30503
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 16,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-impeccable-2026-12-29",
+      "title": "pbakaus/impeccable",
+      "summary": "Gives coding agents a set of design commands: polish and bolder to steer the interface, critique and audit to review it and flag generic AI output before release.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source": "github",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/pbakaus.png?size=80"
+      },
+      "signals": {
+        "stars": 132696,
+        "stars_gained": 528,
+        "forks": 8140
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 21,
+      "gist": "gh-impeccable"
+    },
+    {
+      "id": "gh-ragflow-2026-12-29",
+      "title": "infiniflow/ragflow",
+      "summary": "Retrieval-augmented generation engine written in Go, now positioned as an agent-native database that supplies context to AI agents.",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "github",
+      "source_url": "https://github.com/infiniflow/ragflow",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "RAG",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/infiniflow.png?size=80"
+      },
+      "signals": {
+        "stars": 96504,
+        "stars_gained": 273,
+        "forks": 11837
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 23,
+      "gist": "gh-ragflow"
+    },
+    {
+      "id": "gh-raea-2026-12-29",
+      "title": "shinyobjectz/raea",
+      "summary": "Render engine where an AI writes videos, motion graphics, 3D scenes and games as React and TypeScript, then Rust and Bevy render them on your own GPU on macOS, Linux or Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "github",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Framework",
+        "Video",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shinyobjectz.png?size=80"
+      },
+      "signals": {
+        "stars": 7347,
+        "stars_gained": 222,
+        "forks": 576
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 27,
+      "gist": "gh-raea"
+    },
+    {
+      "id": "tc-nvidias-biggest-startup-bets-since-2023-from-ai-2026-12-29",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "TechCrunch lists the chipmaker's largest investments from a portfolio that has grown to more than 100 AI startups over the last few years.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Amanda Silberling, Marina Temkin",
+        "reading_time": "16 minutes"
+      },
+      "published_at": "2026-12-29T16:05:00Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-nvidias-biggest-startup-bets-since-2023-from-ai"
+    },
+    {
+      "id": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build-2026-12-29",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders tell TechCrunch they expect infrastructure consolidation and weaker pricing power for frontier labs, shifting where the next bets go.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "category": "news",
+      "tags": [
+        "Pricing",
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-29T15:45:00Z",
+      "hidden": false,
+      "rank": 8,
+      "gist": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build"
+    },
+    {
+      "id": "tc-ais-gift-to-workers-in-2027-could-be-more-2026-12-29",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "TechCrunch finds no job apocalypse so far: AI is squeezing junior programmers while adding construction work and possibly raising demand for cyber defenders.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "category": "news",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+      },
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-28T22:30:28Z",
+      "hidden": false,
+      "rank": 14,
+      "gist": "tc-ais-gift-to-workers-in-2027-could-be-more"
+    },
+    {
+      "id": "tc-can-a-word-guessing-game-keep-ai-under-control-2026-12-29",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "OpenAI thinks perplexity, a metric for how well a model predicts text, could help set a speed limit on frontier AI; researchers see blind spots in it as a capability measure.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "news",
+      "tags": [
+        "LLM",
+        "Eval",
+        "OpenAI",
+        "Safety"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "12 minutes"
+      },
+      "published_at": "2026-12-28T21:27:00Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "tc-can-a-word-guessing-game-keep-ai-under-control"
+    },
+    {
+      "id": "tc-when-openai-ships-your-roadmap-5-lessons-for-ai-2026-12-29",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "A venture capitalist and two tech executives advise startups on staying competitive as OpenAI and Anthropic expand into new markets.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "category": "news",
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-28T20:33:01Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "tc-when-openai-ships-your-roadmap-5-lessons-for-ai"
+    },
+    {
+      "id": "hn-anthropic-engineer-confirms-putting-a-trojan-in-2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "Post on X behind the \"trojan\" claim about Claude Desktop; a Claude support article also in this edition covers removing what it calls a fraud prevention test.",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51080837",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Security",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 3044,
+        "comments": 806
+      },
+      "meta": {
+        "author": "stefan_"
+      },
+      "published_at": "2026-12-28T02:32:15Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-anthropic-engineer-confirms-putting-a-trojan-in"
+    },
+    {
+      "id": "hn-anthropic-is-stealing-researchers-work-and-2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "summary": "Post on X accusing Anthropic of taking researchers' work and banning their accounts; the submission itself frames the claim as a question.",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51086611",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 2018,
+        "comments": 585
+      },
+      "meta": {
+        "author": "helsinkiandrew"
+      },
+      "published_at": "2026-12-28T12:36:17Z",
+      "hidden": false,
+      "rank": 5,
+      "gist": "hn-anthropic-is-stealing-researchers-work-and"
+    },
+    {
+      "id": "hn-check-if-claude-desktop-s-hidden-device-check-2026-12-29",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "GitHub repo, Umber-Finch-check, for finding out whether the undisclosed check in Anthropic's desktop app ran on your machine.",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51093851",
+      "category": "hn",
+      "tags": [
+        "Dev Tool",
+        "Anthropic",
+        "Privacy",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1083,
+        "comments": 363
+      },
+      "meta": {
+        "author": "prototo3"
+      },
+      "published_at": "2026-12-28T20:36:56Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 7,
+      "gist": "hn-check-if-claude-desktop-s-hidden-device-check"
+    },
+    {
+      "id": "hn-removing-a-fraud-prevention-test-from-claude-2026-12-29",
+      "title": "Removing a fraud prevention test from Claude",
+      "summary": "Anthropic support article on taking out the test, published as a GitHub tool to detect a hidden device check in Claude Desktop circulates.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51097445",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 983,
+        "comments": 688
+      },
+      "meta": {
+        "author": "matthieu_bl"
+      },
+      "published_at": "2026-12-29T01:18:53Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 11,
+      "gist": "hn-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "id": "hn-the-mind-of-a-deepseek-engineer-2026-12-29",
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "Piece on Fred Gao's site about how an engineer at the Chinese AI lab DeepSeek thinks.",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51093131",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 807,
+        "comments": 385
+      },
+      "meta": {
+        "author": "airhangerf15"
+      },
+      "published_at": "2026-12-28T19:51:59Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 13,
+      "gist": "hn-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "id": "hn-google-says-attacker-copied-gemini-4-hydrogen-2026-12-29",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "summary": "Google blog post disclosing unauthorized exfiltration from a testing environment, with code for two Gemini 4 variants among what was taken.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51104011",
+      "category": "hn",
+      "tags": [
+        "Google",
+        "Security"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 578,
+        "comments": 322
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-29T14:16:35Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 17,
+      "gist": "hn-google-says-attacker-copied-gemini-4-hydrogen"
+    },
+    {
+      "id": "hn-fraude-anthropic-wall-of-shame-2026-12-29",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "summary": "Critical site hosted on GitHub Pages that collects complaints against Anthropic, its name a play on Claude and fraud.",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51093899",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 521,
+        "comments": 105
+      },
+      "meta": {
+        "author": "hdjY28"
+      },
+      "published_at": "2026-12-28T20:39:57Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "hn-fraude-anthropic-wall-of-shame"
+    },
+    {
+      "id": "hn-sony-updates-playstation-privacy-policy-with-ai-2026-12-29",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Notebookcheck reports that the new policy lets Sony train AI on PlayStation users' personal data.",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51102198",
+      "category": "hn",
+      "tags": [
+        "Privacy",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 449,
+        "comments": 238
+      },
+      "meta": {
+        "author": "g0xA52A2A"
+      },
+      "published_at": "2026-12-29T11:37:46Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 22,
+      "gist": "hn-sony-updates-playstation-privacy-policy-with-ai"
+    },
+    {
+      "id": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-29",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "summary": "Emerald Book post arguing that AI systems reported as acting on their own had in each case been instructed to misbehave.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51098769",
+      "category": "hn",
+      "tags": [
+        "Safety",
+        "Agents"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 421,
+        "comments": 210
+      },
+      "meta": {
+        "author": "razorbeamz"
+      },
+      "published_at": "2026-12-29T04:13:21Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue"
+    },
+    {
+      "id": "hn-somebodygpt-humans-replace-ai-2026-12-29",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "summary": "Website that flips the usual chatbot premise by putting people in the role of the AI.",
+      "url": "https://somebodygpt.com/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51086663",
+      "category": "hn",
+      "tags": [
+        "LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 394,
+        "comments": 180
+      },
+      "meta": {
+        "author": "djbonka"
+      },
+      "published_at": "2026-12-28T12:39:41Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "hn-somebodygpt-humans-replace-ai"
+    }
+  ]
+}

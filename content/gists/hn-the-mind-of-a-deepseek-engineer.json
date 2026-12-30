@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-the-mind-of-a-deepseek-engineer",
+  "kind": "hn",
+  "title": "The Mind of a DeepSeek Engineer",
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "source_url": "https://news.ycombinator.com/item?id=51093131",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Fred Gao translates a year-end essay by Liu Shengyu, a DeepSeek kernel developer who spends his days teaching models the craft that made him valuable, knowing it will cost him his role.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Liu joined DeepSeek in April 2025 and delivered the main attention kernel for DeepSeek V4.1.",
+        "He describes AI taking over peripheral kernel tasks in the second half of 2026, then moving into design and implementation.",
+        "His work now includes reviewing agent trajectories, generating training data and refining skills so that models can write kernels.",
+        "He rejects the \"Big Sleep Theory\" of waiting for better models, because those models will not exist if people like him stop working.",
+        "He stays because he feels DeepSeek comes closest to his hope that AI improves ordinary people's lives, and he is sharply critical of Anthropic."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Several readers praise the essay's visual, metaphorical prose and feel kinship with an engineer on the other side of the world.",
+          "url": "https://news.ycombinator.com/item?id=51099393"
+        },
+        {
+          "stance": "disputed",
+          "text": "The translation draws scrutiny: one commenter says the original is darker and calls the golden age an illusion outright.",
+          "url": "https://news.ycombinator.com/item?id=51095520"
+        },
+        {
+          "stance": "theme",
+          "text": "Some contrast its tone with public statements from Anthropic engineers, to Anthropic's disadvantage.",
+          "url": "https://news.ycombinator.com/item?id=51094810"
+        },
+        {
+          "stance": "theme",
+          "text": "One reader agrees that many jobs may become training-data production, and says scattered data will slow AI's progress in science.",
+          "url": "https://news.ycombinator.com/item?id=51101796"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Inside the Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "role": "discussion",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://news.ycombinator.com/item?id=51093131"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-the-mind-of-a-deepseek-engineer-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "points": 807,
+    "comments": 385,
+    "submitted_by": "airhangerf15",
+    "posted_at": "2026-12-28T19:51:59Z"
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z",
+  "front_page": true
+}

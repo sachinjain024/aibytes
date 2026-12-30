@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "slug": "tc-google-says-its-adding-guardrails-to-prevent",
+  "kind": "news",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "techcrunch",
+  "category": "news",
+  "tags": [
+    "Google",
+    "Safety",
+    "Security"
+  ],
+  "image": {
+    "type": "thumbnail",
+    "url": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+  },
+  "depth": "full",
+  "lede": "Google is changing both its usage policy and its newest Gemini models so they refuse requests aimed at breaking widely used encryption. It says the limits follow talks with defenders and the U.S. government.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The model changes begin with Gemini Carbon and Neon, and also cover work that would weaken the hardness assumptions behind cryptography.",
+        "Google's generative AI policy will state more explicitly that using its models to undermine common cryptography is banned.",
+        "Porting code to post-quantum cryptography and securing software with cryptographic libraries should still work.",
+        "Google concedes there may be some needless refusals and says it will keep tuning the safeguards to cut false positives.",
+        "Anthropic and OpenAI research had earlier reported weaknesses in some internet cryptography, while saying the public faced no immediate threat."
+      ]
+    },
+    {
+      "key": "why_it_matters",
+      "text": "Developers using Gemini for security work may hit refusals on some cryptography requests, though Google expects few to be affected. It also adds to a debate over labs limiting model capabilities for safety, after Anthropic drew criticism for restricting AI research uses of Claude."
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "tc-google-says-its-adding-guardrails-to-prevent-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z"
+}

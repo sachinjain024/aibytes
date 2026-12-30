@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:26:39Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-ai-engineering-from-scratch-2026-12-29",
+      "title": "AI Engineering from Scratch",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source_text": "AI Engineering from Scratch From neural nets to production AI in 542 free lessons Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up. Open Source Education Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 250,
+        "comments": 22
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "ph-conjuro-3-2026-12-29",
+      "title": "Conjuro",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/conjuro",
+      "source_url": "https://www.producthunt.com/products/conjuro",
+      "source_text": "Conjuro Client calls to tasks to invoices, nothing goes unbilled Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change. Task Management Freelance Artificial Intelligence",
+      "signals": {
+        "upvotes": 230,
+        "comments": 54
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "ph-world-model-for-agentic-commerce-2026-12-29",
+      "title": "World Model for Agentic Commerce",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/gordon-world-model",
+      "source_url": "https://www.producthunt.com/products/gordon-world-model",
+      "source_text": "World Model for Agentic Commerce Stress-test your store checkout with AI agents before launch Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed. Fintech Payments Artificial Intelligence",
+      "signals": {
+        "upvotes": 204,
+        "comments": 27
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "ph-aiwritebook-2026-12-29",
+      "title": "AIWriteBook",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "source_url": "https://www.producthunt.com/products/aiwritebook",
+      "source_text": "AIWriteBook Write, edit, format and distribute books in your voice AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors. Writing Artificial Intelligence Books",
+      "signals": {
+        "upvotes": 197,
+        "comments": 131
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "ph-claude-cross-project-messaging-2026-12-29",
+      "title": "Claude Cross-Project Messaging",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/claude",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "source_text": "Claude Cross-Project Messaging Let your Claude projects talk to each other Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings. Productivity Task Management Artificial Intelligence",
+      "signals": {
+        "upvotes": 177,
+        "comments": 11
+      },
+      "published_at": "2026-12-28T08:01:00Z"
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-29",
+      "title": "0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source_text": "0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Python",
+      "signals": {
+        "stars": 12523,
+        "stars_gained": 2028,
+        "forks": 1038
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-agent-wechat-2026-12-29",
+      "title": "thisnick/agent-wechat",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source_url": "https://github.com/thisnick/agent-wechat",
+      "source_text": "thisnick/agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 Rust",
+      "signals": {
+        "stars": 4979,
+        "stars_gained": 1875,
+        "forks": 2076
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-agent-reach-2026-12-29",
+      "title": "Panniantong/Agent-Reach",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "source_text": "Panniantong/Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. Python",
+      "signals": {
+        "stars": 129878,
+        "stars_gained": 1682,
+        "forks": 11670
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-horizon-2026-12-29",
+      "title": "Thysrael/Horizon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source_url": "https://github.com/Thysrael/Horizon",
+      "source_text": "Thysrael/Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 Python",
+      "signals": {
+        "stars": 23488,
+        "stars_gained": 1223,
+        "forks": 3045
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-skills-2026-12-29",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 360415,
+        "stars_gained": 1073,
+        "forks": 30503
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-impeccable-2026-12-29",
+      "title": "pbakaus/impeccable",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "source_text": "pbakaus/impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. Rust",
+      "signals": {
+        "stars": 132696,
+        "stars_gained": 528,
+        "forks": 8140
+      },
+      "meta": {
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "gh-ragflow-2026-12-29",
+      "title": "infiniflow/ragflow",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source_url": "https://github.com/infiniflow/ragflow",
+      "source_text": "infiniflow/ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. Go",
+      "signals": {
+        "stars": 96504,
+        "stars_gained": 273,
+        "forks": 11837
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "gh-raea-2026-12-29",
+      "title": "shinyobjectz/raea",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "source_text": "shinyobjectz/raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. TypeScript",
+      "signals": {
+        "stars": 7347,
+        "stars_gained": 222,
+        "forks": 576
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "tc-nvidias-biggest-startup-bets-since-2023-from-ai-2026-12-29",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source_text": "Nvidia’s biggest startup bets since 2023, from AI labs to robots Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "meta": {
+        "author": "Amanda Silberling, Marina Temkin",
+        "reading_time": "16 minutes"
+      },
+      "published_at": "2026-12-29T16:05:00Z"
+    },
+    {
+      "id": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build-2026-12-29",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_text": "AI will get cheaper to use, and pricier to build, in 2027 AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-29T15:45:00Z"
+    },
+    {
+      "id": "tc-ais-gift-to-workers-in-2027-could-be-more-2026-12-29",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source_text": "AI’s gift to workers in 2027 could be more security holes to patch AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-28T22:30:28Z"
+    },
+    {
+      "id": "tc-can-a-word-guessing-game-keep-ai-under-control-2026-12-29",
+      "title": "Can a word-guessing game keep AI under control?",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_text": "Can a word-guessing game keep AI under control? Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "meta": {
+        "author": "Aditya Mehta",
+        "reading_time": "12 minutes"
+      },
+      "published_at": "2026-12-28T21:27:00Z"
+    },
+    {
+      "id": "tc-when-openai-ships-your-roadmap-5-lessons-for-ai-2026-12-29",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source_text": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-28T20:33:01Z"
+    },
+    {
+      "id": "hn-anthropic-engineer-confirms-putting-a-trojan-in-2026-12-29",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source_url": "https://news.ycombinator.com/item?id=51080837",
+      "source_text": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "signals": {
+        "points": 3044,
+        "comments": 806
+      },
+      "meta": {
+        "author": "stefan_"
+      },
+      "published_at": "2026-12-28T02:32:15Z"
+    },
+    {
+      "id": "hn-anthropic-is-stealing-researchers-work-and-2026-12-29",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source_url": "https://news.ycombinator.com/item?id=51086611",
+      "source_text": "Anthropic is stealing researchers' work and banning their accounts?",
+      "signals": {
+        "points": 2018,
+        "comments": 585
+      },
+      "meta": {
+        "author": "helsinkiandrew"
+      },
+      "published_at": "2026-12-28T12:36:17Z"
+    },
+    {
+      "id": "hn-check-if-claude-desktop-s-hidden-device-check-2026-12-29",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source_url": "https://news.ycombinator.com/item?id=51093851",
+      "source_text": "Check if Claude Desktop's hidden device check ran on your computer",
+      "signals": {
+        "points": 1083,
+        "comments": 363
+      },
+      "meta": {
+        "author": "prototo3"
+      },
+      "published_at": "2026-12-28T20:36:56Z"
+    },
+    {
+      "id": "hn-removing-a-fraud-prevention-test-from-claude-2026-12-29",
+      "title": "Removing a fraud prevention test from Claude",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source_url": "https://news.ycombinator.com/item?id=51097445",
+      "source_text": "Removing a fraud prevention test from Claude",
+      "signals": {
+        "points": 983,
+        "comments": 688
+      },
+      "meta": {
+        "author": "matthieu_bl"
+      },
+      "published_at": "2026-12-29T01:18:53Z"
+    },
+    {
+      "id": "hn-the-mind-of-a-deepseek-engineer-2026-12-29",
+      "title": "The Mind of a DeepSeek Engineer",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source_url": "https://news.ycombinator.com/item?id=51093131",
+      "source_text": "The Mind of a DeepSeek Engineer",
+      "signals": {
+        "points": 807,
+        "comments": 385
+      },
+      "meta": {
+        "author": "airhangerf15"
+      },
+      "published_at": "2026-12-28T19:51:59Z"
+    },
+    {
+      "id": "hn-google-says-attacker-copied-gemini-4-hydrogen-2026-12-29",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source_url": "https://news.ycombinator.com/item?id=51104011",
+      "source_text": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "signals": {
+        "points": 578,
+        "comments": 322
+      },
+      "meta": {
+        "author": "acossta"
+      },
+      "published_at": "2026-12-29T14:16:35Z"
+    },
+    {
+      "id": "hn-fraude-anthropic-wall-of-shame-2026-12-29",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source_url": "https://news.ycombinator.com/item?id=51093899",
+      "source_text": "Fraude – Anthropic Wall of Shame",
+      "signals": {
+        "points": 521,
+        "comments": 105
+      },
+      "meta": {
+        "author": "hdjY28"
+      },
+      "published_at": "2026-12-28T20:39:57Z"
+    },
+    {
+      "id": "hn-sony-updates-playstation-privacy-policy-with-ai-2026-12-29",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source_url": "https://news.ycombinator.com/item?id=51102198",
+      "source_text": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "signals": {
+        "points": 449,
+        "comments": 238
+      },
+      "meta": {
+        "author": "g0xA52A2A"
+      },
+      "published_at": "2026-12-29T11:37:46Z"
+    },
+    {
+      "id": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-29",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source_url": "https://news.ycombinator.com/item?id=51098769",
+      "source_text": "Every \"rogue AI\" incident was prompted to go rogue",
+      "signals": {
+        "points": 421,
+        "comments": 210
+      },
+      "meta": {
+        "author": "razorbeamz"
+      },
+      "published_at": "2026-12-29T04:13:21Z"
+    },
+    {
+      "id": "hn-somebodygpt-humans-replace-ai-2026-12-29",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://somebodygpt.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51086663",
+      "source_text": "SomebodyGPT – Humans Replace AI",
+      "signals": {
+        "points": 394,
+        "comments": 180
+      },
+      "meta": {
+        "author": "djbonka"
+      },
+      "published_at": "2026-12-28T12:39:41Z"
+    }
+  ]
+}

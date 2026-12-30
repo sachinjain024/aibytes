@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "ph-t3-code-v0-1-18",
+  "kind": "launch",
+  "title": "T3 Code v0.1.18",
+  "url": "https://www.producthunt.com/products/t3-code",
+  "source_url": "https://www.producthunt.com/products/t3-code",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Open Source",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/launch-image-uploads/290dc120-99f1-4e71-8abc-6b4e5e52e25d/449a0f5242b46d3cca987d68e7fbd6f09564c894a1498d7f544f0a1cc7154065.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "T3 Code is a single open source front end for the coding agents you are already signed in to, including Claude Code, Codex, OpenCode and Grok Build. Version 0.1.18 adds GitHub Copilot and a command for masking API keys.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Agents run on your own machines under existing subscriptions; the app does not resell tokens.",
+        "A thread started at the desk can be continued from a phone, where you approve the agent's next step.",
+        "Agents can pass work between them: the launch comment gives the example of Claude handing a task to Codex.",
+        "New in 0.1.18: Copilot support is built in, and /secret keeps API keys out of the chat.",
+        "The release also brings a beta tray mode for Windows and Linux, plus a 2026 Wrapped showing usage totals and most-used models."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Developers who pay for more than one coding agent and currently keep a separate window open for each. One commenter uses it to compare two model providers side by side."
+    },
+    {
+      "key": "pricing",
+      "text": "The app is free under the MIT licence. You still need your own subscriptions to the agents it runs."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "T3 Code v0.1.18 on Product Hunt",
+      "url": "https://www.producthunt.com/products/t3-code"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-t3-code-v0-1-18-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z",
+  "stats": {
+    "upvotes": 233,
+    "comments": 14
+  },
+  "stats_as_of": "2026-12-28T18:54:46Z",
+  "launch_id": "1383495"
+}

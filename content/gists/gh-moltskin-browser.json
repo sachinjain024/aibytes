@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "slug": "gh-moltskin-browser",
+  "kind": "repo",
+  "title": "yushui2022/Moltskin-Browser",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "MCP",
+    "Privacy"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/yushui2022.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Moltskin is a local browser manager that gives every window its own profile directory, cookies, proxy and device fingerprint. People can run it as a multi-account desktop tool, and coding agents can drive it over MCP or CDP.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Ten C++ patches to Chromium 159 vary the OS, GPU, screen, font, Canvas and WebAudio details that each window reports.",
+        "Proxies are set per profile, with chaining, IP rotation and automatic matching of timezone and language.",
+        "The MCP server exposes 72 tools, covering profiles, proxies, page control, credentials and scheduled social posts.",
+        "Playwright, browser-use and Stagehand can attach through a CDP URL from the Python or Node SDK.",
+        "The daemon runs on localhost with no cloud account or telemetry; the project says it includes no CAPTCHA bypass and is for lawful use only."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "pip install moltskin"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "A bug report about microphone detection on Discord is the only open issue with discussion.",
+          "url": "https://github.com/yushui2022/Moltskin-Browser/issues/178"
+        },
+        {
+          "text": "The bundled engine is due a milestone update, from Chromium 159 to the stable 160 release.",
+          "url": "https://github.com/yushui2022/Moltskin-Browser/issues/213"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-moltskin-browser-2026-12-28",
+      "edition_date": "2026-12-28"
+    }
+  ],
+  "created_at": "2026-12-28T18:56:20Z",
+  "updated_at": "2026-12-28T18:56:20Z",
+  "stats": {
+    "stars": 1557,
+    "forks": 278,
+    "language": "Python",
+    "license": "MIT",
+    "created_on": "2026-10-25",
+    "contributors": 17,
+    "last_release": {
+      "tag": "v1.0.20",
+      "published_on": "2026-12-27"
+    },
+    "open_issues": 2,
+    "stars_gained": 532
+  },
+  "stats_as_of": "2026-12-28T18:54:46Z"
+}

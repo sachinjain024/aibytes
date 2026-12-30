@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "gh-raea",
+  "kind": "repo",
+  "title": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "source_url": "https://github.com/shinyobjectz/raea",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Open Source",
+    "Framework",
+    "Video",
+    "Code Gen"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/shinyobjectz.png?size=80"
+  },
+  "depth": "full",
+  "lede": "raea lets a coding agent produce video, motion graphics, 3D scenes and games by writing React components, which a Rust and Bevy engine then renders on the local GPU.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A composition is a React component that returns the frame for a given moment; the same file can render to video or play live as a game.",
+        "raea check looks for clipped text, low contrast, freezes and loudness problems, and agents can render single frames to inspect their own work.",
+        "A desktop app adds chat, a hand-editable timeline, walkable 3D scenes and a review tab, using Claude, ChatGPT, Kimi or a local model.",
+        "The engine and app are free, with paid Pro and Team plans; the README calls the app unstable for now, especially on Linux and Windows.",
+        "The FSL-1.1-ALv2 licence bars competing products, and each version becomes Apache-2.0 two years after release."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL https://raea.io/install | sh"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "The Mac app's local box can ignore the model a user picked and run the AI's default instead.",
+          "url": "https://github.com/shinyobjectz/raea/issues/996"
+        },
+        {
+          "text": "Provider sign-in needs work: one request asks for OpenCode's own login without an OpenRouter key.",
+          "url": "https://github.com/shinyobjectz/raea/issues/994"
+        },
+        {
+          "text": "A render can exit with an error because the react package is not found, even after the apply step succeeds.",
+          "url": "https://github.com/shinyobjectz/raea/issues/990"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-raea-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "stars": 7350,
+    "forks": 576,
+    "language": "TypeScript",
+    "license": "Other",
+    "created_on": "2026-10-18",
+    "contributors": 13,
+    "last_release": {
+      "tag": "v0.2.0",
+      "published_on": "2026-12-13"
+    },
+    "open_issues": 11,
+    "stars_gained": 222
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z"
+}

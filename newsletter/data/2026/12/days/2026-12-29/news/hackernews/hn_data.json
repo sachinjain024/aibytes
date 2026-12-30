@@ -1,0 +1,130 @@
+{
+  "source": "hackernews",
+  "section": "ai-news",
+  "fetched_at": "2026-12-29",
+  "window": {
+    "after": "2026-12-28",
+    "before": "2026-12-30"
+  },
+  "query_params": {
+    "tags": "story",
+    "count": 10,
+    "min_points": 50,
+    "topic": "ai",
+    "ranking": "points,recency"
+  },
+  "totalCount": 30,
+  "poolCount": 104,
+  "stories": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "type": "story",
+      "points": 3044,
+      "num_comments": 806,
+      "author": "stefan_",
+      "created_at": "2026-12-28T02:32:15Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51080837",
+      "front_page": false
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "type": "story",
+      "points": 2018,
+      "num_comments": 585,
+      "author": "helsinkiandrew",
+      "created_at": "2026-12-28T12:36:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51086611",
+      "front_page": false
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "type": "story",
+      "points": 1083,
+      "num_comments": 363,
+      "author": "prototo3",
+      "created_at": "2026-12-28T20:36:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51093851",
+      "front_page": true
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "type": "story",
+      "points": 983,
+      "num_comments": 688,
+      "author": "matthieu_bl",
+      "created_at": "2026-12-29T01:18:53Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51097445",
+      "front_page": true
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "type": "story",
+      "points": 807,
+      "num_comments": 385,
+      "author": "airhangerf15",
+      "created_at": "2026-12-28T19:51:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51093131",
+      "front_page": true
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "type": "story",
+      "points": 578,
+      "num_comments": 322,
+      "author": "acossta",
+      "created_at": "2026-12-29T14:16:35Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "front_page": true
+    },
+    {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "type": "story",
+      "points": 521,
+      "num_comments": 105,
+      "author": "hdjY28",
+      "created_at": "2026-12-28T20:39:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51093899",
+      "front_page": false
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "type": "story",
+      "points": 449,
+      "num_comments": 238,
+      "author": "g0xA52A2A",
+      "created_at": "2026-12-29T11:37:46Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51102198",
+      "front_page": true
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "type": "story",
+      "points": 421,
+      "num_comments": 210,
+      "author": "razorbeamz",
+      "created_at": "2026-12-29T04:13:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51098769",
+      "front_page": false
+    },
+    {
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "type": "story",
+      "points": 394,
+      "num_comments": 180,
+      "author": "djbonka",
+      "created_at": "2026-12-28T12:39:41Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51086663",
+      "front_page": false
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-29",
+  "items": {
+    "ph-ai-engineering-from-scratch-2026-12-29": {
+      "summary": "Free, open-source course of 542 lessons that has you write a neural net, a tokenizer, a small GPT and a coding agent; 452 lessons run in the browser without signup.",
+      "tags": ["Open Source", "LLM", "Tutorial", "Launch"]
+    },
+    "ph-conjuro-3-2026-12-29": {
+      "summary": "Records client calls, turns promises into owned tasks, tracks time and adds approved hours to invoices; Claude or Codex can work inside over MCP, with each change approved by you.",
+      "tags": ["Agents", "MCP", "Launch"]
+    },
+    "ph-world-model-for-agentic-commerce-2026-12-29": {
+      "summary": "Gordon simulates AI agents shopping your store before launch and scores each transaction for overspending, drift from user intent and checkout tricks.",
+      "tags": ["Agents", "Security", "Launch"]
+    },
+    "ph-aiwritebook-2026-12-29": {
+      "summary": "Book workspace that co-writes in 30+ languages, proposes edits to accept or reject, exports print PDF, cover and EPUB, and fills in Amazon KDP forms through a Chrome extension.",
+      "tags": ["LLM", "Launch"]
+    },
+    "ph-claude-cross-project-messaging-2026-12-29": {
+      "summary": "Lets one Claude project question another and get the answer in the current conversation, with per-message approval, ongoing access or a full off switch in project settings.",
+      "tags": ["Agents", "Anthropic", "Launch"]
+    },
+    "gh-agent-sprite-forge-2026-12-29": {
+      "summary": "Python agent skills that generate 2D game characters, move animations and maps from a text request, and can also assemble whole games that run in the browser.",
+      "tags": ["Open Source", "Image Gen", "Agents"]
+    },
+    "gh-agent-wechat-2026-12-29": {
+      "summary": "Alternative WeChat client written in Rust, with desktop, CLI and API interfaces so agents such as OpenClaw can use it as well as people.",
+      "tags": ["Open Source", "Agents", "API"]
+    },
+    "gh-agent-reach-2026-12-29": {
+      "summary": "Python CLI that lets agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu without paid API access.",
+      "tags": ["Open Source", "Dev Tool", "Agents"]
+    },
+    "gh-horizon-2026-12-29": {
+      "summary": "Python project for building a personal news radar that uses AI to filter stories down to the ones worth reading.",
+      "tags": ["Open Source", "LLM"]
+    },
+    "gh-skills-2026-12-29": {
+      "summary": "Matt Pocock's own agent skills for software engineering, published straight from his .agents directory as a Shell repo.",
+      "tags": ["Open Source", "Dev Tool", "Agents"]
+    },
+    "gh-impeccable-2026-12-29": {
+      "summary": "Gives coding agents a set of design commands: polish and bolder to steer the interface, critique and audit to review it and flag generic AI output before release.",
+      "tags": ["Open Source", "Dev Tool", "Code Gen"]
+    },
+    "gh-ragflow-2026-12-29": {
+      "summary": "Retrieval-augmented generation engine written in Go, now positioned as an agent-native database that supplies context to AI agents.",
+      "tags": ["Open Source", "RAG", "Agents"]
+    },
+    "gh-raea-2026-12-29": {
+      "summary": "Render engine where an AI writes videos, motion graphics, 3D scenes and games as React and TypeScript, then Rust and Bevy render them on your own GPU on macOS, Linux or Windows.",
+      "tags": ["Open Source", "Framework", "Video", "Code Gen"]
+    },
+    "tc-nvidias-biggest-startup-bets-since-2023-from-ai-2026-12-29": {
+      "summary": "TechCrunch lists the chipmaker's largest investments from a portfolio that has grown to more than 100 AI startups over the last few years.",
+      "tags": ["Nvidia", "Funding"]
+    },
+    "tc-ai-will-get-cheaper-to-use-and-pricier-to-build-2026-12-29": {
+      "summary": "AI investors and founders tell TechCrunch they expect infrastructure consolidation and weaker pricing power for frontier labs, shifting where the next bets go.",
+      "tags": ["Pricing", "Funding"]
+    },
+    "tc-ais-gift-to-workers-in-2027-could-be-more-2026-12-29": {
+      "summary": "TechCrunch finds no job apocalypse so far: AI is squeezing junior programmers while adding construction work and possibly raising demand for cyber defenders.",
+      "tags": ["Security"]
+    },
+    "tc-can-a-word-guessing-game-keep-ai-under-control-2026-12-29": {
+      "summary": "OpenAI thinks perplexity, a metric for how well a model predicts text, could help set a speed limit on frontier AI; researchers see blind spots in it as a capability measure.",
+      "tags": ["LLM", "Eval", "OpenAI", "Safety"]
+    },
+    "tc-when-openai-ships-your-roadmap-5-lessons-for-ai-2026-12-29": {
+      "summary": "A venture capitalist and two tech executives advise startups on staying competitive as OpenAI and Anthropic expand into new markets.",
+      "tags": ["OpenAI", "Anthropic"]
+    },
+    "hn-anthropic-engineer-confirms-putting-a-trojan-in-2026-12-29": {
+      "summary": "Post on X behind the \"trojan\" claim about Claude Desktop; a Claude support article also in this edition covers removing what it calls a fraud prevention test.",
+      "tags": ["Anthropic", "Security", "Privacy"]
+    },
+    "hn-anthropic-is-stealing-researchers-work-and-2026-12-29": {
+      "summary": "Post on X accusing Anthropic of taking researchers' work and banning their accounts; the submission itself frames the claim as a question.",
+      "tags": ["Anthropic"]
+    },
+    "hn-check-if-claude-desktop-s-hidden-device-check-2026-12-29": {
+      "summary": "GitHub repo, Umber-Finch-check, for finding out whether the undisclosed check in Anthropic's desktop app ran on your machine.",
+      "tags": ["Dev Tool", "Anthropic", "Privacy", "Security"]
+    },
+    "hn-removing-a-fraud-prevention-test-from-claude-2026-12-29": {
+      "summary": "Anthropic support article on taking out the test, published as a GitHub tool to detect a hidden device check in Claude Desktop circulates.",
+      "tags": ["Anthropic", "Privacy", "Security"]
+    },
+    "hn-the-mind-of-a-deepseek-engineer-2026-12-29": {
+      "summary": "Piece on Fred Gao's site about how an engineer at the Chinese AI lab DeepSeek thinks.",
+      "tags": ["LLM"]
+    },
+    "hn-google-says-attacker-copied-gemini-4-hydrogen-2026-12-29": {
+      "summary": "Google blog post disclosing unauthorized exfiltration from a testing environment, with code for two Gemini 4 variants among what was taken.",
+      "tags": ["Google", "Security"]
+    },
+    "hn-fraude-anthropic-wall-of-shame-2026-12-29": {
+      "summary": "Critical site hosted on GitHub Pages that collects complaints against Anthropic, its name a play on Claude and fraud.",
+      "tags": ["Anthropic"]
+    },
+    "hn-sony-updates-playstation-privacy-policy-with-ai-2026-12-29": {
+      "summary": "Notebookcheck reports that the new policy lets Sony train AI on PlayStation users' personal data.",
+      "tags": ["Privacy", "Policy"]
+    },
+    "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-29": {
+      "summary": "Emerald Book post arguing that AI systems reported as acting on their own had in each case been instructed to misbehave.",
+      "tags": ["Safety", "Agents"]
+    },
+    "hn-somebodygpt-humans-replace-ai-2026-12-29": {
+      "summary": "Website that flips the usual chatbot premise by putting people in the role of the AI.",
+      "tags": ["LLM"]
+    }
+  }
+}

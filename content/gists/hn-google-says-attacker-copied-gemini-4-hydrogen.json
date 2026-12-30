@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-google-says-attacker-copied-gemini-4-hydrogen",
+  "kind": "hn",
+  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "source_url": "https://news.ycombinator.com/item?id=51104011",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Google",
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Google disclosed that an intruder used a vulnerability involving an employee credential to enter a standalone cloud testing environment on December 24 and 25 and copy code from two Gemini 4 models.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The copied code came from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, both already widely available.",
+        "Google says it found no evidence of model tampering, insider involvement, or access to customer, user or training data.",
+        "It has seen no sign that the attacker reached other models, including unreleased ones, and says products are operating normally.",
+        "The attacker's access has been blocked, and Google is working with law enforcement to identify who was responsible.",
+        "The post does not say whether the \"code\" that was taken includes model weights."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "The main argument is over what \"code\" means. Some read it as weights, others as source only, and many want Google to say which.",
+          "url": "https://news.ycombinator.com/item?id=51104495"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter reasons that a hosting environment has no need for trainer code, which leaves the weights or the inference service.",
+          "url": "https://news.ycombinator.com/item?id=51104481"
+        },
+        {
+          "stance": "theme",
+          "text": "Others worry that if Google's security controls can be beaten, smaller companies have little chance.",
+          "url": "https://news.ycombinator.com/item?id=51104177"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "A few welcome the theft, arguing that models trained on internet data should be free; a reply mocks that logic.",
+          "url": "https://news.ycombinator.com/item?id=51104207"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "role": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://news.ycombinator.com/item?id=51104011"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-google-says-attacker-copied-gemini-4-hydrogen-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "points": 578,
+    "comments": 322,
+    "submitted_by": "acossta",
+    "posted_at": "2026-12-29T14:16:35Z"
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z",
+  "front_page": true
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "slug": "hn-check-if-claude-desktop-s-hidden-device-check",
+  "kind": "hn",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "source_url": "https://news.ycombinator.com/item?id=51093851",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Dev Tool",
+    "Anthropic",
+    "Privacy",
+    "Security"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Umber-Finch-check is a Python script that searches Claude Desktop's local records and logs for signs that an encrypted device-inspection module ran, and reports how far it got.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The module, Umber Finch, shipped in Claude Desktop versions released between 15 and 28 December 2026 and could be unlocked by Anthropic's servers.",
+        "An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, did not read chats, and is now off.",
+        "The script only reads files, stays off the network, and reports one of four stages: no trace, started, activated, or report accepted.",
+        "A clean result is not proof, because logs rotate and records can be deleted. The script also cannot show what a report contained.",
+        "The author read the code of six macOS builds but did not run them, and has not read an affected Windows or Linux build."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "Commenters split on whether this differs from ordinary telemetry; one reply says the attempt to conceal it is the main problem.",
+          "url": "https://news.ycombinator.com/item?id=51094195"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter finds the encrypted executable iffy but questions the outrage, since any app could collect the same details.",
+          "url": "https://news.ycombinator.com/item?id=51094941"
+        },
+        {
+          "stance": "theme",
+          "text": "Some call the check likely illegal, arguing that the privacy policy never mentioned it.",
+          "url": "https://news.ycombinator.com/item?id=51095495"
+        },
+        {
+          "stance": "theme",
+          "text": "A question about whether the VS Code extension is safe leads to a warning that coding agents execute server-sent instructions by design.",
+          "url": "https://news.ycombinator.com/item?id=51094197"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - LayoutXML/Umber-Finch-check: Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "role": "discussion",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://news.ycombinator.com/item?id=51093851"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-check-if-claude-desktop-s-hidden-device-check-2026-12-29",
+      "edition_date": "2026-12-29"
+    }
+  ],
+  "created_at": "2026-12-29T16:28:50Z",
+  "updated_at": "2026-12-29T16:28:50Z",
+  "stats": {
+    "points": 1083,
+    "comments": 363,
+    "submitted_by": "prototo3",
+    "posted_at": "2026-12-28T20:36:56Z"
+  },
+  "stats_as_of": "2026-12-29T16:27:18Z",
+  "front_page": true
+}
