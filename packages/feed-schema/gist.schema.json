@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://aibytes.io/content/gist.schema.json",
   "title": "aiBytes gist",
-  "description": "One gist: content/gists/<slug>.json, a short page about one source item, shown at aibytes.io/gists/<slug> and in the side panel (AIB-145y). Written by the daily run, never by hand. One gist per source page: an item that reappears on a later day adds an appearance here instead of a new gist. Append-only like the rest of content/: add fields, never rename or remove them. The rules JSON Schema cannot express (kind agreeing with source and depth, one destination link, appearances oldest first, the files agreeing with each other) are checked by validate.py and gist_contract.py, which are stricter than this file. See docs/specs/AIB-145y-gist-contract.md.",
+  "description": "One gist: content/gists/<slug>.json, a short page about one source item, shown at aibytes.io/gists/<slug> and in the side panel (AIB-145y). Written by the daily run, never by hand. One gist per source page, or per launch on Product Hunt: an item that reappears on a later day adds an appearance here instead of a new gist. Append-only like the rest of content/: add fields, never rename or remove them. The rules JSON Schema cannot express (kind agreeing with source and depth, one destination link, appearances oldest first, the files agreeing with each other) are checked by validate.py and gist_contract.py, which are stricter than this file. See docs/specs/AIB-145y-gist-contract.md.",
   "type": "object",
   "required": [
     "schema_version",
@@ -126,6 +126,11 @@
     },
     "figure": {
       "$ref": "#/$defs/figure"
+    },
+    "launch_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "Product Hunt's id for the launch. On a launch gist only: every launch of a product shares one source_url, so this is what tells them apart (AIB-180j)."
     },
     "links": {
       "type": "array",

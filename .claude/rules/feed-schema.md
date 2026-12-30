@@ -32,7 +32,7 @@ Changing one usually means changing another:
 - an edition file, and its entry in `index.json`
 - an item's `tags`, and the names in `tags.json`
 - an item's `gist`, the gist file it names, that gist's `appearances`, and
-  its entry in `gists/index.json` (keyed by the normalised source URL)
+  its entry in `gists/index.json` (keyed by the normalised source URL, plus the launch id on Product Hunt)
 
 `validate.py` checks all of it, including the cross-file invariants. Run it
 before committing anything under `content/`:

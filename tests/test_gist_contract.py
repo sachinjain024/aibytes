@@ -256,6 +256,16 @@ class TestKindAgreement(unittest.TestCase):
         # ...and when HN has a thread for that article, it is an hn gist filed under news.
         self.assertEqual(problems(hn_gist(category="news")), [])
 
+    def test_launch_id_is_digits_on_a_launch_gist_only(self):
+        self.assertEqual(problems(launch_gist(launch_id="1375417")), [])
+        for bad in (1375417, "", "claude-opus-5-6", None):
+            self.assertTrue(any("launch_id" in p for p in problems(launch_gist(launch_id=bad))), bad)
+        self.assertTrue(any("launch_id" in p for p in problems(hn_gist(launch_id="1375417"))))
+
+    def test_a_launch_key_is_the_page_and_the_id(self):
+        self.assertEqual(gc.launch_key("https://www.producthunt.com/products/claude?utm_source=x", "1375417"),
+                         "producthunt.com/products/claude#1375417")
+
     def test_show_hn_is_an_hn_gist_filed_under_launches(self):
         # curate puts Show HN and Launch HN in launches (adapters.from_hackernews).
         self.assertEqual(problems(hn_gist(category="launches")), [])
@@ -546,6 +556,7 @@ class TestSchemaAgrees(unittest.TestCase):
         props = self.schema["properties"]
         self.assertEqual(sorted(props["kind"]["enum"]), sorted(gc.KINDS))
         self.assertEqual(sorted(props["depth"]["enum"]), sorted(gc.DEPTHS))
+        self.assertEqual(props["launch_id"]["pattern"], gc.LAUNCH_ID_RE.pattern)
         self.assertEqual(sorted(self.defs["link"]["properties"]["role"]["enum"]), sorted(gc.LINK_ROLES))
         self.assertEqual(sorted(self.defs["preview"]["properties"]["bucket"]["enum"]), sorted(gc.X_BUCKETS))
         self.assertEqual(sorted(self.defs["preview"]["properties"]["media"]["enum"]), sorted(gc.X_MEDIA))

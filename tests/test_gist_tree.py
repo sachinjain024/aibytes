@@ -206,6 +206,21 @@ class TestIndex(unittest.TestCase):
         tree.save()
         self.assertTrue(any("source_key" in p for p in tree.problems()))
 
+    def test_a_launch_key_must_carry_the_gists_own_id(self):
+        gist = {"kind": "launch", "source_url": "https://www.producthunt.com/products/claude", "launch_id": "7"}
+        def key_problems(key):
+            with tempfile.TemporaryDirectory() as tmp:
+                root = pathlib.Path(tmp)
+                (root / "gists").mkdir()
+                (root / "gists" / "index.json").write_text(json.dumps({
+                    "schema_version": 1, "generated_at": "2026-08-27T08:04:10Z", "gists": [
+                        {"slug": "ph-claude", "source_key": key, "path": "gists/ph-claude.json",
+                         "created_at": "2026-08-27T08:04:10Z"}]}))
+                return gc._gist_index(root, {"ph-claude": gist})[1]
+        self.assertEqual(key_problems("producthunt.com/products/claude#7"), [])
+        self.assertEqual(key_problems("producthunt.com/products/claude"), [])  # from before AIB-180j
+        self.assertTrue(key_problems("producthunt.com/products/claude#8"))
+
     def test_entry_fields(self):
         tree = Tree(self)
         tree.index = gist_index(*tree.gists.values())

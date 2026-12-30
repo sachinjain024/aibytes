@@ -103,6 +103,35 @@ class ConvertTests(unittest.TestCase):
         self.assertIn("<hr>\n<p>Made for builders", self.body)
 
 
+class SharedLaunchPageTests(unittest.TestCase):
+    """AIB-180j: launches of one product share a page; the issue picks the gist."""
+
+    PAGE = "https://www.producthunt.com/products/prod"
+
+    def convert(self, gists, **override):
+        with tempfile.TemporaryDirectory() as tmp:
+            content_root(tmp)
+            folder = pathlib.Path(tmp) / "gists"
+            index = json.loads((folder / "index.json").read_text())
+            for slug, title, issue in gists:
+                index["gists"].append({"slug": slug, "source_key": f"{lx.source_key(self.PAGE)}#{len(slug)}"})
+                (folder / f"{slug}.json").write_text(json.dumps(
+                    {"title": title, "appearances": [{"item_id": "x", "issue_slug": issue}]}))
+            (folder / "index.json").write_text(json.dumps(index))
+            return lx.convert(issue_html(**override), tmp)["body"]
+
+    def test_the_launch_in_this_issue_wins_over_the_page(self):
+        body = self.convert([("ph-prod-two", "Prod", "issue-23"), ("ph-prod-later", "Prod", "issue-24")])
+        self.assertIn("/gists/ph-prod-two?", body)
+        self.assertNotIn("/gists/ph-prod?", body)
+
+    def test_two_launches_in_one_issue_are_told_apart_by_name(self):
+        row = '<li><b>{}</b> - a tagline. ' + PENDING + f'<a href="{self.PAGE}">Product&nbsp;Hunt</a></li>'
+        body = self.convert([("ph-prod-a", "Prod Alpha", "issue-23"), ("ph-prod-be", "Prod Beta", "issue-23")],
+                            LAUNCH_ROWS=row.format("Prod Beta") + "\n" + row.format("Prod Alpha"))
+        self.assertLess(body.index("/gists/ph-prod-be?"), body.index("/gists/ph-prod-a?"))
+
+
 class EdgeTests(unittest.TestCase):
     def test_a_row_without_a_gist_keeps_its_link_and_is_reported(self):
         with tempfile.TemporaryDirectory() as tmp:
