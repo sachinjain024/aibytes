@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-claude-3d-builds",
+  "kind": "launch",
+  "title": "Claude 3D Builds",
+  "url": "https://www.producthunt.com/products/claude",
+  "source_url": "https://www.producthunt.com/products/claude",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Multimodal",
+    "Anthropic",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/c975791f-6128-46e8-9e93-37678fc2a6ab.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Claude 3D Builds makes a printable 3D model from a description, photo, sketch or CAD file, then simulates how the object moves and estimates where it could fail before you make it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Changes happen in the chat: say a part is the wrong size and Claude rebuilds the model.",
+        "A simulation lets you push and pull the object, and flags spots likely to bend or break.",
+        "It exports STL and 3MF for 3D printers, and STEP for opening the model in other CAD tools.",
+        "A printer is optional. The launch comment says it can also plan a build in wood or cardboard, listing the parts and the steps.",
+        "The strength check is only an early estimate, so the launch comment advises testing anything that has to carry real weight."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who need a one-off bracket, replacement part or toy and have never learned CAD, plus CAD users who want a quick first draft to refine elsewhere."
+    },
+    {
+      "key": "pricing",
+      "text": "In beta for subscribers on Claude's Pro, Max and Ultra plans. No separate price is given."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Claude 3D Builds on Product Hunt",
+      "url": "https://www.producthunt.com/products/claude"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-claude-3d-builds-2026-12-24",
+      "edition_date": "2026-12-24"
+    }
+  ],
+  "created_at": "2026-12-28T13:35:52Z",
+  "updated_at": "2026-12-28T13:35:52Z",
+  "launch_id": "1376100",
+  "stats": {
+    "upvotes": 163,
+    "comments": 2
+  },
+  "stats_as_of": "2026-12-24T15:38:44Z"
+}
