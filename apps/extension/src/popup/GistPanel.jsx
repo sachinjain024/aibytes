@@ -11,7 +11,7 @@ import React from "react";
 import { PopupGistBar } from "@aibytes/design-system/components/extension/PopupGistBar.jsx";
 import { PopupActionBar } from "@aibytes/design-system/components/extension/PopupActionBar.jsx";
 import { GistView } from "@aibytes/design-system/components/content/GistView.jsx";
-import { appearanceUrl, gistLink, gistUrl } from "../links.js";
+import { gistLink, gistUrl } from "../links.js";
 import { t } from "../copy.js";
 
 const BAR_LABELS = { all: t("pop.all"), pos: t("pop.pos"), prev: t("pop.prev"), next: t("pop.nextlabel") };
@@ -22,7 +22,6 @@ const ACTION_LABELS = { save: t("pop.gist.save"), saved: t("pop.gist.saved"), co
  * onAll (with pos, onPrev, onNext): the All items bar; otherwise onBack: "← Saved".
  */
 export function GistPanel({ slug, gist, site, saved, onToggleSave, onAll, pos, onPrev, onNext, onBack }) {
-  const appearanceHref = React.useCallback((appearance) => appearanceUrl(site, appearance), [site]);
   const scroller = React.useRef(null);
   // A new item starts at its top.
   React.useLayoutEffect(() => { if (scroller.current) scroller.current.scrollTop = 0; }, [slug]);
@@ -34,7 +33,7 @@ export function GistPanel({ slug, gist, site, saved, onToggleSave, onAll, pos, o
         <PopupGistBar backLabel={t("pop.back.saved")} onBack={onBack} />
       )}
       <div className="ldg-popup__scroll ldg-popup__gist ldg-prose" ref={scroller} aria-busy={gist ? undefined : "true"}>
-        {gist && <GistView gist={gist} as="panel" appearanceHref={appearanceHref} />}
+        {gist && <GistView gist={gist} as="panel" />}
       </div>
       <PopupActionBar saved={saved} onToggleSave={onToggleSave} copyHref={gistLink(site, slug)} labels={ACTION_LABELS}>
         <a className="ldg-popup-link" href={gistUrl(site, slug)} target="_blank" rel="noreferrer">{t("pop.site")}</a>

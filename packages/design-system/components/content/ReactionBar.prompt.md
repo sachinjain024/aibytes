@@ -1,4 +1,4 @@
-The reaction bar at the end of a gist, after the source buttons and "Appeared in", where a reaction answers what was just read.
+The reaction bar at the end of a gist, after the source buttons and References, where a reaction answers what was just read.
 
 ```jsx
 <ReactionBar counts={counts} mine={mine} onToggle={(emoji) => (user ? react(emoji) : askToSignIn())} />

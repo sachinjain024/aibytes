@@ -89,7 +89,7 @@ and the same save row the page uses. The page's row is today built inside
 `apps/web/src`, used by both, so they cannot drift. Saving from the panel saves
 the card's own item (`item_id` of the card that was clicked), and after a
 reload the first appearance in the gist is used, the same rule the page follows.
-"Appeared in" links are ordinary links (a full page load, as on the page).
+"Appeared in" was removed (AIB-183q).
 Reactions are not here until T32; the `actions` slot holds the save row only.
 
 ## Width, and the feed beside it

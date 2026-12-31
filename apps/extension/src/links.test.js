@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { appearanceUrl, gistLink, gistUrl, savedUrl, tabHref, todayUrl } from "./links.js";
+import { gistLink, gistUrl, savedUrl, tabHref, todayUrl } from "./links.js";
 
 const TAGS = "utm_source=chrome-extension&utm_medium=extension&utm_campaign=";
 
@@ -21,11 +21,6 @@ test("every tag is lower case with no spaces", () => {
       if (key.startsWith("utm_")) assert.match(value, /^[a-z0-9-]+$/, href);
     }
   }
-});
-
-test("appearance links go to the edition or the weekly issue on aibytes.io, tagged as from a gist", () => {
-  assert.equal(appearanceUrl("https://aibytes.io", { item_id: "a", edition_date: "2026-11-24" }), `https://aibytes.io/2026-11-24?${TAGS}gist`);
-  assert.equal(appearanceUrl("https://aibytes.io", { item_id: "w", issue_slug: "issue-18" }), `https://aibytes.io/weekly/issue-18?${TAGS}gist`);
 });
 
 // Copy link (AIB-173i): the link a reader passes on is the gist's plain page,

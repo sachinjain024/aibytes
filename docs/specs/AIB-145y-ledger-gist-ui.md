@@ -75,6 +75,7 @@ edition. Top to bottom:
    otherwise. Every button ends with a small arrow in its top right corner
    that marks a link to another site, and opens in a new tab. *(review)*
 7. **Appeared in:** the editions and issues in `appearances`, as links.
+   *(Removed 31 Dec 2026, AIB-183q, with the `appearanceHref` prop.)*
 8. **`actions`**, if given.
 
 The `x_post` kind has no sections: it draws the post (author, handle, date,
@@ -82,7 +83,8 @@ text, counts, a link) from `preview` and its stats, with no written summary.
 
 ### Stats
 
-A grid of labelled cells that wraps to fit the column (C2). Its heading and its
+A grid of labelled cells (C2), one row at every width: the cells that fit show
+and the rest are hidden *(changed 31 Dec 2026, AIB-183q; it used to wrap)*. Its heading and its
 date share one line: **STATS (As of 6 Nov 2026)**. The date only, no time of
 day. *(review)*
 

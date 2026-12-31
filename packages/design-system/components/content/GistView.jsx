@@ -2,7 +2,7 @@ import React from "react";
 import { ItemImage } from "./ItemImage.jsx";
 import { SOURCE_NAMES } from "./signals.jsx";
 import { Out } from "./gistIcons.jsx";
-import { appearanceLink, dayLabel, linkLabel, stanceLabel, statCells } from "./gistFormat.js";
+import { appearanceLabel, dayLabel, linkLabel, stanceLabel, statCells } from "./gistFormat.js";
 
 // The one view the gist panel and the gist page both render. It takes the gist
 // file and nothing else, so the page can show it without loading an edition.
@@ -103,10 +103,9 @@ function XPost({ gist }) {
     </figure>);
 }
 
-export function GistView({ gist, as = "panel", appearanceHref, actions, titleId = "gist-title" }) {
+export function GistView({ gist, as = "panel", actions, titleId = "gist-title" }) {
   const Heading = as === "page" ? "h1" : "h2";
-  const first = gist.appearances[0];
-  const firstLabel = appearanceLink(first).label;
+  const firstLabel = appearanceLabel(gist.appearances[0]);
   const destination = gist.links.find((l) => l.role === "destination");
   const discussion = gist.links.find((l) => l.role === "discussion");
   const buttons = [destination, discussion].filter(Boolean);
@@ -140,13 +139,6 @@ export function GistView({ gist, as = "panel", appearanceHref, actions, titleId 
         {buttons.map((link, i) => <SourceButton key={link.url} link={link} primary={i === 0} />)}
       </div>
       <References links={references} />
-      <section className="gist-sec gist-seen">
-        <Sub>Appeared in</Sub>
-        <p>{gist.appearances.map((a, i) => {
-          const { href, label } = appearanceLink(a);
-          return <span key={a.item_id}>{i > 0 && <i aria-hidden="true"> · </i>}<a href={appearanceHref ? appearanceHref(a) : href}>{label}</a></span>;
-        })}</p>
-      </section>
       {actions}
     </article>
     </SubLevel.Provider>);
