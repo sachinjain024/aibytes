@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "slug": "gh-rtk",
+  "kind": "repo",
+  "title": "rtk-ai/rtk",
+  "url": "https://github.com/rtk-ai/rtk",
+  "source_url": "https://github.com/rtk-ai/rtk",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "Agents",
+    "Open Source"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/rtk-ai.png?size=80"
+  },
+  "depth": "full",
+  "lede": "RTK sits between a coding agent and the shell, rewriting commands such as git status into filtered versions so the agent reads a few lines instead of the full output.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Filters cover 100+ commands: test runners show only failures, git log becomes one line per commit, and lint errors are grouped by rule and file.",
+        "It supports 18 coding tools, through hooks in Claude Code, Cursor and Codex, and through a rules file in Windsurf and Cline.",
+        "RTK claims a 56% average cut in the output of commands it rewrites. Its README warns that a 90% cut in output is not a 90% cut in cost.",
+        "JetBrains measured total cost 7.6% higher with RTK at low reasoning effort and flat at high effort, by RTK's own account, with no change in quality.",
+        "Version 1 added pipelines: one file that can also compress other tools' output or send large file reads to a cheaper model."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "brew install rtk"
+    },
+    {
+      "key": "whats_open",
+      "points": [
+        {
+          "text": "Users want a lossless-only mode, because capped git status, grep and diff output can hide files or changes from the agent.",
+          "url": "https://github.com/rtk-ai/rtk/issues/1313"
+        },
+        {
+          "text": "A pytest import error can be summarised as \"No tests collected\", which sends the agent after the wrong problem.",
+          "url": "https://github.com/rtk-ai/rtk/issues/2317"
+        },
+        {
+          "text": "One report says rtk gain overstates savings by crediting RTK with filtering the agent had already done itself.",
+          "url": "https://github.com/rtk-ai/rtk/issues/2805"
+        },
+        {
+          "text": "In Claude Code's auto mode, a rewritten command can trigger an extra classifier request, which adds cost.",
+          "url": "https://github.com/rtk-ai/rtk/issues/4627"
+        }
+      ]
+    }
+  ],
+  "figure": {
+    "url": "https://aibytes.io/gist-images/gh-rtk.jpg",
+    "alt": "RTK's illustrative chart of tokens entering an agent's context in one session: 200k tokens in total with RTK, 38% less"
+  },
+  "links": [
+    {
+      "role": "destination",
+      "title": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-rtk-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-31T14:06:41Z",
+  "updated_at": "2026-12-31T14:06:41Z",
+  "stats": {
+    "stars": 91962,
+    "forks": 5981,
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "created_on": "2026-01-22",
+    "contributors": 233,
+    "last_release": {
+      "tag": "v1.4.0",
+      "published_on": "2026-12-16"
+    },
+    "open_issues": 968
+  },
+  "stats_as_of": "2026-12-31T14:06:41Z"
+}
