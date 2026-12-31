@@ -93,11 +93,11 @@ Every task also passes the full suite and `validate.py` before its commit.
 ## 5. `/proj-add-gist`
 
 ### 5.1 `SKILL.md`
-- [ ] Ticket, research, draft, preview, one approval stop, add, PR, live check.
-- [ ] Updates from `origin/main` right before writing, so it uses the latest edition.
+- [x] Ticket, research, draft, preview, one approval stop, add, PR, live check.
+- [x] Updates from `origin/main` right before writing, so it uses the latest edition.
 
 ### 5.2 Scripts and tests
-- [ ] `make_item.py` and `check_live.py`, tested offline in
+- [x] `make_item.py` and `check_live.py`, tested offline in
       `tests/test_proj_add_gist.py`.
 
 ## 6. Rules and docs

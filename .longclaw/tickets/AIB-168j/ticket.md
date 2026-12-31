@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:23:38.312Z
+updated_at: 2026-12-31T12:28:08.664Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -43,9 +43,9 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 4.3 Runner: nothing-new path, Slack wording <!-- longclaw:item=ck_fc3a415a -->
 - [x] 4.4 run.py --item ID: redo one item <!-- longclaw:item=ck_45ba92db -->
 - [x] 4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges <!-- longclaw:item=ck_050dc889 -->
-- [ ] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
-- [ ] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
-- [ ] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
+- [x] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
+- [x] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
+- [x] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
 - [ ] 6. Rules: feed-schema.md + gists.md name the sanctioned path and the incremental rule <!-- longclaw:item=ck_25343cd7 -->
 - [ ] 7. Full test suite + validate.py pass; PR opened and merged <!-- longclaw:item=ck_66fee0e9 -->
 
@@ -564,6 +564,54 @@ actor:
   name: Claude Code
 changes:
   - field: checklist.ck_24f393ba.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_fb623623
+kind: update
+occurred_at: 2026-12-31T12:28:08.622Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_6fe763d1.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f2d90569
+kind: update
+occurred_at: 2026-12-31T12:28:08.644Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_05605401.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_a3b22132
+kind: update
+occurred_at: 2026-12-31T12:28:08.664Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_69be2248.checked
     from: "false"
     to: "true"
 -->
