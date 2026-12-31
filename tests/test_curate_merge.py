@@ -6,11 +6,12 @@ or drops what is there. The spec is docs/specs/AIB-168j-incremental-gists.md.
 
 import json
 import unittest
+from unittest import mock
 
 import test_curate_edition as base
 from test_curate_edition import DATE, gh_repo, hn_story, ph_post, tc_article
 
-from aibytes_curate import edition as edition_mod, merge  # noqa: E402  (test_curate_edition sets the path)
+from aibytes_curate import edition as edition_mod, links, merge  # noqa: E402  (test_curate_edition sets the path)
 import validate as contract  # noqa: E402
 
 THREAD = "https://news.ycombinator.com/item?id=%s"
@@ -185,12 +186,14 @@ class HandAddedTests(MergeCase):
 
 
 class RedoOneItemTests(MergeCase):
-    def redo(self, item_id, expect=0, **entry):
+    def redo(self, item_id, expect=0, resolve_links=False, **entry):
         entry = dict({"summary": "Written again.", "tags": ["Agents"]}, **entry)
         path = self.write(self.content_root.parent / "one.json", {"items": {item_id: entry}})
-        out = self.run_cli("draft", "--date", DATE, "--item", item_id, expect=expect)
+        out = self.run_cli("draft", "--date", DATE, "--item", item_id, expect=expect,
+                           resolve_links=resolve_links)
         return out + self.run_cli("build", "--date", DATE, "--item", item_id, "--summaries",
-                                  str(self.content_root.parent / "one.json"), expect=expect)
+                                  str(self.content_root.parent / "one.json"), expect=expect,
+                                  resolve_links=resolve_links)
 
     def test_only_its_summary_and_tags_change(self):
         first = self.first_run()
@@ -223,6 +226,27 @@ class RedoOneItemTests(MergeCase):
                 if "hand" in expected or "longer" in expected:
                     self.assertIn(f"gists.py add --date {DATE}", out)
         self.assertEqual((self.tree(), self.curation()), (before, request))
+
+    def test_it_never_looks_links_up_or_writes_the_cache(self):
+        first = self.first_run()
+        self.add_manual(manual_item())
+        self.again()
+        # A launch whose site was never resolved, unrelated to the item.
+        self.write_snapshots(ph=[ph_post(website="https://www.producthunt.com/r/UNSEEN")], hn=[hn_story()])
+        cache = edition_mod.day_path(self.data_root, DATE, edition_mod.LINKS_FILENAME, "daily")
+        before = cache.read_bytes() if cache.exists() else None
+        asked = []
+
+        def lookup(drafts, known):
+            asked.append(1)
+            known["https://www.producthunt.com/r/UNSEEN"] = "https://unseen.example"
+        thread = next(i["id"] for i in first["items"] if i["source"] == "hackernews")
+        with mock.patch.object(links, "lookup", lookup):
+            self.redo(f"hn-by-hand-{DATE}", expect=1, resolve_links=True)
+            self.redo("hn-nope", expect=1, resolve_links=True)
+            self.redo(thread, resolve_links=True)
+        self.assertEqual(asked, [])
+        self.assertEqual(cache.read_bytes() if cache.exists() else None, before)
 
     def test_a_summary_over_the_cap_is_handed_back(self):
         first = self.first_run()

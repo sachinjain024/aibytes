@@ -64,7 +64,9 @@ def _resolve_links(args, drafts):
                                 edition_mod.LINKS_FILENAME, args.cadence)
     cache = edition_mod.read_links(path)
     before = dict(cache)
-    if not args.no_resolve_links:
+    # Redoing one item reads the saved links and never adds to them: it may be
+    # refused, and a refusal promises that nothing was written.
+    if not (args.no_resolve_links or getattr(args, "item", None)):
         links.lookup(drafts, cache)
     upgraded = links.apply_cache(drafts, cache)
     if cache != before:
