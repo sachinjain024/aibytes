@@ -74,19 +74,19 @@ Every task also passes the full suite and `validate.py` before its commit.
 - [x] `edition.yml` takes an `item` input.
 
 ### 4.5 A push that collides with a hand-added gist
-- [ ] A pushing run refuses before sync when anything is staged, or when
+- [x] A pushing run refuses before sync when anything is staged, or when
       `content/` or `newsletter/data/` has local changes. The staged diff and
       file bytes are unchanged, and nothing is committed or pushed.
-- [ ] Something staged during the run stops it before its `git add`.
-- [ ] A run that fails after a clean start stashes only its own files, names the
+- [x] Something staged during the run stops it before its `git add`.
+- [x] A run that fails after a clean start stashes only its own files, names the
       stash, and the next run starts. `--no-push` never stashes or refuses.
-- [ ] On a rebase conflict the run aborts, undoes only its own commit, pushes
+- [x] On a rebase conflict the run aborts, undoes only its own commit, pushes
       nothing and reports it with the commit's sha.
-- [ ] A second full run in the same checkout syncs, and keeps both the
+- [x] A second full run in the same checkout syncs, and keeps both the
       hand-added item and the new ones (real temporary git repos).
-- [ ] After a clean rebase, `validate.py` runs before the second push; an invalid
+- [x] After a clean rebase, `validate.py` runs before the second push; an invalid
       result is treated like a conflict.
-- [ ] Uncommitted edits in the checkout are never overwritten.
+- [x] Uncommitted edits in the checkout are never overwritten.
 
 **Checkpoint:** on a copy, run 2026-12-01 twice; the second run changes nothing.
 

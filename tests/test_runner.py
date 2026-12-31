@@ -632,6 +632,215 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(self.head(self.work), before)
 
 
+@unittest.skipIf(shutil.which("git") is None, "git is not installed")
+class CleanStartTest(unittest.TestCase):
+    """A pushing run never commits, moves or loses someone else's work (AIB-168j).
+
+    The steps are small stand-ins that write real files, so git is what is
+    under test: a runner checkout, its origin, and a second clone that pushes
+    while the run is going.
+    """
+
+    def setUp(self):
+        self.tmp = pathlib.Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.tmp, ignore_errors=True)
+        self.origin, self.work, self.other = (self.tmp / n for n in ("origin.git", "work", "other"))
+        git("init", "--bare", "-b", "main", str(self.origin), cwd=self.tmp)
+        git("clone", str(self.origin), str(self.other), cwd=self.tmp)
+        self.identify(self.other)
+        git("checkout", "-B", "main", cwd=self.other)
+        for name, body in ((f"content/editions/{DATE}.json", self.lines("a", "b")),
+                           ("content/hidden.json", "[]\n"), ("newsletter/data/day.json", "1\n"),
+                           ("README.md", "one\n"), (".gitignore", "logs/\n"),
+                           ("packages/feed-schema/validate.py", STUB_COUNTING_VALIDATE)):
+            path = self.other / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(body)
+        self.commit(self.other, "initial")
+        git("clone", str(self.origin), str(self.work), cwd=self.tmp)
+        self.identify(self.work)
+
+        self.recorder = Recorder()
+        patch = mock.patch.object(notify, "send", self.recorder)
+        patch.start()
+        self.addCleanup(patch.stop)
+        self.adds, self.during, self.fetched = ["run"], lambda: None, []
+
+    def identify(self, repo):
+        git("config", "user.email", "test@example.test", cwd=repo)
+        git("config", "user.name", "Test", cwd=repo)
+
+    def commit(self, repo, message):
+        git("add", "-A", cwd=repo)
+        git("commit", "-m", message, cwd=repo)
+        git("push", "origin", "main", cwd=repo)
+
+    def out(self, *args, cwd=None):
+        return subprocess.run(["git", *args], cwd=str(cwd or self.work), check=True,
+                              capture_output=True, text=True).stdout
+
+    @staticmethod
+    def lines(*items, count=None):
+        """An edition as text: its count, padding so that edits to the count
+        and to the items are separate hunks, then one item per line."""
+        pad = "".join(f"pad {n}\n" for n in range(8))
+        return f"count {len(items) if count is None else count}\n{pad}" + "".join(f"{i}\n" for i in items)
+
+    def items(self, repo=None):
+        text = ((repo or self.work) / "content" / "editions" / f"{DATE}.json").read_text()
+        return [l for l in text.splitlines() if not l.startswith(("count", "pad"))]
+
+    def hand_adds(self, *items):
+        """Someone merges a change to the same edition while the run is going."""
+        def push():
+            git("pull", "--ff-only", "origin", "main", cwd=self.other)
+            (self.other / "content" / "editions" / f"{DATE}.json").write_text(self.lines(*items))
+            self.commit(self.other, "by hand")
+        self.during = push
+
+    def run_it(self, push=True, end=None):
+        def fetch(ctx):
+            self.fetched.append(1)
+            (self.work / "newsletter" / "data" / "new.json").write_text("fetched\n")
+
+        def build(ctx):
+            path = self.work / "content" / "editions" / f"{DATE}.json"
+            have = self.items()
+            path.write_text(self.lines(*have, *[a for a in self.adds if a not in have]))
+            ctx.counts = {"News": len(self.items())}
+            self.during()
+            self.during = lambda: None
+            if end:
+                raise cli.StepError("build", end)
+
+        ctx = context(self.work, **({} if push else {"no_push": None}))
+        steps = (("sync", cli.step_sync), ("fetch", fetch), ("build", build), ("publish", cli.step_publish))
+        self.recorder.messages.clear()
+        with mock.patch.object(cli, "STEPS", steps):
+            return cli.run(ctx)
+
+    def assert_untouched_by(self, change, expected):
+        change()
+        before = (self.out("status", "--porcelain", "-uall"), self.out("diff", "--cached"), self.out("diff"),
+                  self.out("rev-parse", "HEAD"), self.out("stash", "list"), self.out("rev-parse", "main", cwd=self.origin))
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn(expected, self.recorder.only)
+        self.assertIn("at step `sync`", self.recorder.only)
+        self.assertEqual(self.fetched, [])
+        self.assertEqual(before, (
+            self.out("status", "--porcelain", "-uall"), self.out("diff", "--cached"), self.out("diff"),
+            self.out("rev-parse", "HEAD"), self.out("stash", "list"), self.out("rev-parse", "main", cwd=self.origin)))
+
+    def test_it_will_not_start_over_a_staged_edit(self):
+        def stage():
+            (self.work / "README.md").write_text("mine\n")
+            git("add", "README.md", cwd=self.work)
+        self.assert_untouched_by(stage, "README.md")
+
+    def test_it_will_not_start_over_a_local_edit_where_it_writes(self):
+        self.assert_untouched_by(lambda: (self.work / "content" / "hidden.json").write_text("[1]\n"),
+                                 "content/hidden.json")
+
+    def test_it_will_not_start_over_an_untracked_file_where_it_writes(self):
+        self.assert_untouched_by(lambda: (self.work / "content" / "new thing.json").write_text("1\n"),
+                                 "content/new thing.json")
+
+    def test_an_unstaged_edit_elsewhere_is_fine_and_survives(self):
+        (self.work / "README.md").write_text("mine\n")
+        self.assertEqual(self.run_it(), 0)
+        self.assertEqual((self.work / "README.md").read_text(), "mine\n")
+        self.assertEqual(self.out("show", "main:README.md", cwd=self.origin), "one\n")
+
+    def test_something_staged_during_the_run_is_not_committed(self):
+        def stage():
+            (self.work / "README.md").write_text("mine\n")
+            git("add", "README.md", cwd=self.work)
+        self.during = stage
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn("README.md", self.recorder.only)
+        self.assertEqual(self.out("diff", "--cached", "--name-only"), "README.md\n")
+        self.assertEqual((self.work / "README.md").read_text(), "mine\n")
+        self.assertEqual(self.out("log", "--oneline", "main").count("\n"), 1)
+
+    def test_a_failed_run_stashes_its_files_and_the_next_one_starts(self):
+        (self.work / "README.md").write_text("mine\n")
+        self.assertEqual(self.run_it(end="broke"), 1)
+        self.assertIn("broke; its files are in the stash", self.recorder.only)
+        self.assertIn(f"aibytes run {DATE} failed at build", self.out("stash", "list"))
+        self.assertEqual(self.out("status", "--porcelain", "-uall"), " M README.md\n")
+        self.assertIn("newsletter/data/new.json", self.out(
+            "show", "--name-only", "--format=", "stash@{0}^3"))
+        self.assertEqual(self.run_it(), 0)
+        self.assertEqual(self.items(), ["a", "b", "run"])
+
+    def test_no_push_neither_refuses_nor_stashes(self):
+        (self.work / "content" / "hidden.json").write_text("[1]\n")
+        self.assertEqual(self.run_it(push=False, end="broke"), 1)
+        self.assertEqual((self.work / "content" / "hidden.json").read_text(), "[1]\n")
+        self.assertTrue((self.work / "newsletter" / "data" / "new.json").exists())
+        self.assertEqual(self.out("stash", "list"), "")
+
+    def test_a_conflict_undoes_only_the_runs_commit_and_the_next_run_merges(self):
+        self.hand_adds("a", "b", "hand")
+        before = self.out("rev-parse", "HEAD")
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn("the rebase onto origin/main failed; nothing was pushed", self.recorder.only)
+        self.assertRegex(self.recorder.only, r"its commit [0-9a-f]{7,} was undone")
+        self.assertEqual(self.out("rev-parse", "HEAD"), before)
+        self.assertEqual(self.out("status", "--porcelain", "-uall"), "")
+        self.assertEqual(self.out("log", "-1", "--format=%s", "main", cwd=self.origin), "by hand\n")
+        self.assertEqual(self.run_it(), 0)
+        git("pull", "origin", "main", cwd=self.other)
+        self.assertEqual(self.items(self.other), ["a", "b", "hand", "run"])
+
+    def test_a_clean_rebase_into_an_invalid_tree_is_not_pushed(self):
+        # Both sides count to 3 and add a line in a different place: git merges
+        # that without a conflict, and the count is wrong.
+        self.hand_adds("hand", "a", "b")
+        before = self.out("rev-parse", "HEAD")
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn("not valid after the rebase", self.recorder.only)
+        self.assertEqual(self.out("rev-parse", "HEAD"), before)
+        self.assertEqual(self.items(self.other), ["hand", "a", "b"])
+        self.assertEqual(self.run_it(), 0)
+        git("pull", "origin", "main", cwd=self.other)
+        self.assertEqual(self.items(self.other), ["hand", "a", "b", "run"])
+
+    def test_a_commit_to_other_files_is_rebased_over_and_pushed(self):
+        def push():
+            (self.other / "README.md").write_text("two\n")
+            self.commit(self.other, "docs")
+        self.during = push
+        self.assertEqual(self.run_it(), 0)
+        self.assertEqual(self.out("log", "--format=%s", "main", cwd=self.origin).splitlines()[1], "docs")
+
+    def test_an_edit_the_undo_would_overwrite_is_kept(self):
+        # Someone edits the same edition file by hand between the commit and
+        # the undo: git refuses, and the message says how to finish.
+        ctx = context(self.work)
+        ctx.log = cli.Log(self.tmp / "run.log", echo=False)
+        self.addCleanup(ctx.log.close)
+        before = self.out("rev-parse", "HEAD").strip()
+        path = self.work / "content" / "editions" / f"{DATE}.json"
+        path.write_text(self.lines("a", "b", "run"))
+        git("commit", "-am", "edition", cwd=self.work)
+        path.write_text(self.lines("a", "b", "run", "mine"))
+        ctx.sha = "abc1234"
+        said = cli._undo(ctx, before)
+        self.assertIn("abc1234 could not be undone", said)
+        self.assertIn(f"git reset --keep {before[:12]}", said)
+        self.assertEqual(self.items(), ["a", "b", "run", "mine"])
+
+
+STUB_COUNTING_VALIDATE = """import pathlib, sys
+for path in pathlib.Path(sys.argv[2], "editions").glob("*.json"):
+    lines = path.read_text().splitlines()
+    items = [l for l in lines if not l.startswith(("count", "pad"))]
+    if lines[0] != "count %d" % len(items):
+        raise SystemExit("counts are wrong")
+"""
+
+
 # --------------------------------------------------------------------------
 # End to end, against stub executables
 # --------------------------------------------------------------------------

@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:22:49.850Z
+updated_at: 2026-12-31T12:23:38.312Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -37,12 +37,12 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 3.1 content/manual.json: schema, validate.py check, Grok Build item back-filled <!-- longclaw:item=ck_7fabf889 -->
 - [x] 3.2 gists.py add: one item and its gist into the latest edition; checked on a copy; --dry-run <!-- longclaw:item=ck_e9423381 -->
 - [x] 3.3 --figure: copy and size-check the image, set figure.url <!-- longclaw:item=ck_ea080980 -->
-- [ ] 4. Runs merge into a published edition <!-- longclaw:item=ck_24f393ba -->
+- [x] 4. Runs merge into a published edition <!-- longclaw:item=ck_24f393ba -->
 - [x] 4.1 Curate merge: published items kept as they are, new ones at the end of their category <!-- longclaw:item=ck_f9d3e34c -->
 - [x] 4.2 Gists step leaves existing gists alone and retries missing ones <!-- longclaw:item=ck_f1dcb5ac -->
 - [x] 4.3 Runner: nothing-new path, Slack wording <!-- longclaw:item=ck_fc3a415a -->
 - [x] 4.4 run.py --item ID: redo one item <!-- longclaw:item=ck_45ba92db -->
-- [ ] 4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges <!-- longclaw:item=ck_050dc889 -->
+- [x] 4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges <!-- longclaw:item=ck_050dc889 -->
 - [ ] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
 - [ ] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
 - [ ] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
@@ -532,6 +532,38 @@ actor:
   name: Claude Code
 changes:
   - field: checklist.ck_45ba92db.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_d7004cfb
+kind: update
+occurred_at: 2026-12-31T12:23:38.291Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_050dc889.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_37aa5d82
+kind: update
+occurred_at: 2026-12-31T12:23:38.312Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_24f393ba.checked
     from: "false"
     to: "true"
 -->

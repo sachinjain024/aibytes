@@ -204,6 +204,9 @@ class Context:
         self.counts = {}
         self.sha = ""
         self.warnings = []
+        # True once a pushing run has seen the publish paths and the index
+        # clean, so whatever is there later is its own.
+        self.clean_start = False
         self.log = None
 
     @property
@@ -280,6 +283,7 @@ def step_sync(ctx):
     if branch != BRANCH:
         raise StepError("sync", f"on branch {branch}, not {BRANCH}; "
                                 "refusing to curate with another branch's code")
+    _require_clean_start(ctx)
     pulled = run_command(ctx, "sync", ["git", "pull", "--ff-only", "origin", BRANCH],
                          check=False)
     if pulled.returncode != 0:
@@ -287,6 +291,42 @@ def step_sync(ctx):
                                 "fix the checkout, then re-run")
     sha = run_command(ctx, "sync", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
     ctx.log.line(f"curating with {sha}")
+
+
+def _require_clean_start(ctx):
+    """Refuse to start on top of someone's work.
+
+    `git commit` takes the whole index, and a push that collides is undone
+    (_undo), so the edition commit must hold only what this run wrote.
+    """
+    staged, local = _staged(ctx), _changed(ctx)
+    if staged:
+        raise StepError("sync", "these are staged, and the edition commit would take them: "
+                                f"{_some(staged)}. Commit or unstage them, then re-run")
+    if local:
+        raise StepError("sync", f"local changes where the run writes: {_some(local)}. "
+                                "Commit or stash them, then re-run")
+    ctx.clean_start = True
+
+
+def _git(ctx, *args):
+    """A git command whose output is an answer, not something to log."""
+    return subprocess.run(["git", *args], cwd=ctx.repo, capture_output=True, text=True)
+
+
+def _staged(ctx):
+    return [name for name in _git(ctx, "diff", "--cached", "--name-only", "-z").stdout.split("\0") if name]
+
+
+def _changed(ctx, paths=PUBLISH_PATHS):
+    """What git status lists under these paths, untracked files included."""
+    out = _git(ctx, "status", "--porcelain", "-z", "--no-renames", "--untracked-files=all", "--", *paths).stdout
+    return [line[3:] for line in out.split("\0") if line]
+
+
+def _some(names, limit=5):
+    more = f" and {len(names) - limit} more" if len(names) > limit else ""
+    return ", ".join(names[:limit]) + more
 
 
 def step_fetch(ctx):
@@ -609,6 +649,11 @@ def step_publish(ctx):
         raise StepError("publish",
                         f"on branch {branch}, not {BRANCH}; refusing to push")
 
+    staged = _staged(ctx)
+    if staged:
+        raise StepError("publish", "something was staged while the run was going, and the "
+                                   f"edition commit would take it: {_some(staged)}")
+    before = run_command(ctx, "publish", ["git", "rev-parse", "HEAD"]).stdout.strip()
     run_command(ctx, "publish", ["git", "add", "--"] + list(PUBLISH_PATHS))
     staged = subprocess.run(
         ["git", "diff", "--cached", "--quiet"], cwd=ctx.repo)
@@ -621,17 +666,19 @@ def step_publish(ctx):
         "git", "commit", "-m", f"edition {ctx.date} ({total} items)"])
     ctx.sha = run_command(
         ctx, "publish", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
-    _push(ctx)
+    _push(ctx, before)
     ctx.log.line(f"pushed {ctx.sha} to {BRANCH}")
 
 
-def _push(ctx):
+def _push(ctx, before):
     """Push, and rebase once if someone else got there first.
 
-    The scheduled job is the only writer on most days, but the Actions fallback
-    and a manual commit can both land between this run's fetch and its push. A
-    single rebase-and-retry handles that; anything worse is a human's problem
-    and the notification says so.
+    The scheduled job is the only writer on most days, but a hand-added gist
+    can merge between this run's sync and its push. A single rebase-and-retry
+    handles a commit that touches other files. One that touched the same
+    edition conflicts, or merges into a tree whose counts and ranks are wrong,
+    so the tree is validated again. When any of it fails, the run's own commit
+    is undone: the next run then syncs and merges onto what landed (AIB-168j).
     """
     first = subprocess.run(["git", "push", "origin", BRANCH],
                            cwd=ctx.repo, capture_output=True, text=True)
@@ -639,10 +686,50 @@ def _push(ctx):
         return
     ctx.log.block("push rejected", (first.stdout or "") + (first.stderr or ""))
     ctx.log.line("rebasing onto origin/main and retrying once")
-    run_command(ctx, "publish", ["git", "pull", "--rebase", "origin", BRANCH])
-    run_command(ctx, "publish", ["git", "push", "origin", BRANCH])
+    try:
+        for problem, argv in (
+            ("the rebase onto origin/main failed", ["git", "pull", "--rebase", "origin", BRANCH]),
+            ("content/ is not valid after the rebase", [
+                ctx.python, "packages/feed-schema/validate.py", "--content-root", ctx.content_root]),
+            ("the second push was rejected", ["git", "push", "origin", BRANCH]),
+        ):
+            if run_command(ctx, "publish", argv, check=False).returncode != 0:
+                raise StepError("publish", problem)
+    except StepError as exc:
+        raise StepError("publish", f"{exc.detail}; {_undo(ctx, before)}") from exc
     ctx.sha = run_command(
         ctx, "publish", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
+
+
+def _undo(ctx, before):
+    """Take back this run's own commit. Says what happened to it.
+
+    `--keep` refuses rather than overwrite an edit someone has in the checkout.
+    """
+    commit, ctx.sha = ctx.sha, ""
+    _git(ctx, "rebase", "--abort")  # fails when none is in progress, which is fine
+    done = _git(ctx, "reset", "--keep", before)
+    if done.returncode != 0:
+        ctx.log.block("git reset --keep", done.stderr)
+        return (f"nothing was pushed, and its commit {commit} could not be undone. "
+                f"Move your own edits aside, then run `git reset --keep {before[:12]}`")
+    return f"nothing was pushed, and its commit {commit} was undone. Re-run to merge onto the new main"
+
+
+def _set_aside(ctx, step):
+    """Stash what a failed run left in the publish paths, so the next one can
+    start. Returns the line to report, or None when there is nothing."""
+    if not (ctx.push and ctx.clean_start):
+        return None
+    paths = [path for path in PUBLISH_PATHS if _changed(ctx, [path])]
+    if not paths:
+        return None
+    name = f"aibytes run {ctx.date} failed at {step}, {datetime.datetime.now():%Y-%m-%d %H:%M:%S}"
+    done = _git(ctx, "stash", "push", "--include-untracked", "-m", name, "--", *paths)
+    if done.returncode != 0:
+        ctx.log.block("git stash", done.stderr)
+        return f"its files are still in {', '.join(paths)} (git stash failed); clear them before the next run"
+    return f'its files are in the stash "{name}"'
 
 
 STEPS = (
@@ -705,6 +792,13 @@ def _refresh_line(ctx):
 
 def _fail(ctx, step, detail):
     ctx.log.line(f"FAILED at {step}: {detail}")
+    try:
+        aside = _set_aside(ctx, step)
+    except Exception as exc:  # noqa: BLE001 - the failure still has to be reported
+        aside = f"its files could not be stashed: {exc!r}"
+    if aside:
+        ctx.log.line(aside)
+        detail = f"{detail}; {aside}"
     notify.send(
         notify.failed(ctx.date, step, detail, ctx.log.tail(),
                       ctx.shown(ctx.log_path), ctx.rerun),
