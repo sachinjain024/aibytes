@@ -1,0 +1,484 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2026-12-31",
+  "window": {
+    "postedAfter": "2026-12-30T00:00:00Z",
+    "postedBefore": "2027-01-01T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 27,
+  "posts": [
+    {
+      "id": "1348439",
+      "name": "Dingbat",
+      "tagline": "A free Mac widget that tells you which app just dinged",
+      "description": "Heard a ding and can't tell where it came from? Dingbat is a free Mac widget that names the app or website and takes you back to it. It also sorts your last day of notifications into what needs you now and what can wait. Your history stays on your Mac.",
+      "slug": "dingbat",
+      "votesCount": 233,
+      "commentsCount": 30,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/7KMBK3M6WGC5HY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-30T08:01:00Z",
+      "createdAt": "2026-12-30T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/98118577-8fb9-4274-8053-5326c98a0321/45e8b31074b7a47ce82c493cabc6507aa37daf3c2d2b388233c949e27f03f9d5.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1029250e-c058-411f-aa06-21b49fe1fd7c/01bc8d921d76e80024d43c6e11b674b7e03fc81097a9ca7ba6fba5eb493a18e3.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/af5e9ec4-1836-4a1f-9f72-35703637698f/2d2d6e6d933cc654d04fa803ef383ce7f1346b091d66b3a8b26506ce61549f73.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1c0f9e5d-5062-4837-a244-f0071de1d5cc/9902040278ffc22a6321a5a2815308639bad0a00cb1ece3378740a8740d345c0.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/9fc875f3-33fe-4a61-a53d-1a034ff0b049.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=rVBWanNPltc"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/7KMBK3M6WGC5HY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Mac",
+            "slug": "mac"
+          },
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Menu Bar Apps",
+            "slug": "menu-bar-apps"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Julia Weinberg",
+          "username": "julia_weinberg",
+          "headline": "Partnerships & BizOps at Product Hunt",
+          "url": "https://www.producthunt.com/@julia_weinberg?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "joujouvin"
+        }
+      ],
+      "user": {
+        "name": "Julia Weinberg",
+        "username": "julia_weinberg",
+        "headline": "Partnerships & BizOps at Product Hunt",
+        "url": "https://www.producthunt.com/@julia_weinberg?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1390754",
+      "name": "Wislet",
+      "tagline": "Your weather as a small living 3D island",
+      "description": "Wislet shows your weather as a small 3D island. Palms bend with the wind, the water follows the tide, and the sun and moon stand where they stand outside. An old man lives there. He fishes in the morning and goes home when it rains. There are widgets and alerts for rain, tropical storms and earthquakes. The music is composed on your iPhone as it plays. Free, with no ads, account or tracking",
+      "slug": "wislet",
+      "votesCount": 189,
+      "commentsCount": 37,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 8,
+      "url": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-30T08:01:00Z",
+      "createdAt": "2026-12-30T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/5aa4571b-02f7-42fb-82ce-5e3e882d7f0d/ebd8f92e90d63a4b70048f27001f8898561b6919984d152136f78f732b3d41de.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/437a827c-7800-412a-93f8-b21b15337a68/281edbc8ca7d21c260f228c69cfc38893ff48ad9af38174e7490ea3669e17330.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/cf0b0a64-7a3b-4966-a603-8502e90f14f2/0300f9f711d717adbadc25d34bfc2b86e8b401856ad32772b2a902b4f8653e2f.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/6302d550-6216-452b-a9d2-59cef4ecaf98/0408934ee2c6b4d53d3e49c78c9ef29e4d4368fce3eeda34ad528f3cdf7aa531.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/51c82933-ae2c-468c-ac90-e527a44a5ed4/31c0fd5e2fe0f7d7f9ab30cb84eae6b5ab9988ccf70bb06bafac69ec145f56cb.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/371325bb-b149-41a5-b039-201cc5727f2d/114bdf829f5c00cb3a0f1ab0b816d9b4c1f9aca6cc9c5de247589114ea7200d5.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/06ede24a-b815-4a36-908f-5c21ca7638b3/7ae5fb12e36ebbcfd0c70c2f37033ca31c444942d3d8f66550ce2b0e7dfafab5.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/550256f9-8833-4c2e-bece-8b603c929d2f/6897051cdea3bb44d9ebf1635441b47dc3a8142cc44b0a339a470370787cddd2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/0f1ac596-ec6c-4c86-a0e5-fc493f3a3187/44499ae22754e931c61465b4b08e759eb3bab1a46be557cc34da9f9ab97a4d78.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/6305068a-ed5a-405d-9313-776acc21889f/db67ccbec1c8c031493bab71c293efcaf66bd9b15849b229c33fe7bb73ac6f5c.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "App Store",
+          "url": "https://www.producthunt.com/r/ZPDKTJLQVVUDOV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/44VB462VGRDWIP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "iOS",
+            "slug": "ios"
+          },
+          {
+            "name": "Weather",
+            "slug": "weather"
+          },
+          {
+            "name": "Design",
+            "slug": "design"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Egor Sazanov",
+          "username": "ca33u",
+          "headline": "Founder, addicted.sh \u2014 shipping Daisy",
+          "url": "https://www.producthunt.com/@ca33u?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "ca33u"
+        }
+      ],
+      "user": {
+        "name": "Egor Sazanov",
+        "username": "ca33u",
+        "headline": "Founder, addicted.sh \u2014 shipping Daisy",
+        "url": "https://www.producthunt.com/@ca33u?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1390441",
+      "name": "Bloodmotion",
+      "tagline": "Open-source software to turn HTML to video without a browser",
+      "description": "Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP into MP4, WebM, MOV or GIF from the command line. It has its own rendering engine, so there is no Chrome to install or start. In draft quality our first launch film renders 3.0x as fast as with HyperFrames. Change one word and only the frames that look different are drawn again. Runs on Linux, macOS and Windows, works with AI coding agents, Apache-2.0.",
+      "slug": "bloodmotion",
+      "votesCount": 173,
+      "commentsCount": 19,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 11,
+      "url": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/3H65WDHSUUJWIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-30T08:01:00Z",
+      "createdAt": "2026-12-30T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/fb961ab9-f5d2-47d3-b7b5-3bb3aa1deebf.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/af321879-6ee7-49c4-997e-e63cc12daf48.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/c9274b78-7bb0-4222-917a-410dd542838c.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d2a63851-b156-4809-9566-6ee5d767d4ca.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a0792612-ed65-427e-812f-666b485815b2.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/c28241e5-e774-4efe-b859-c95fd94f350a.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a5ae1274-6887-4cd3-bde1-e842c4dbf16c.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/3H65WDHSUUJWIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/VTXMDD33LX2VFL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Video",
+            "slug": "video"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Ginanjar Noviawan",
+          "username": "gnoviawan",
+          "headline": "Founder of pawbytes.io",
+          "url": "https://www.producthunt.com/@gnoviawan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Ginanjar Noviawan",
+        "username": "gnoviawan",
+        "headline": "Founder of pawbytes.io",
+        "url": "https://www.producthunt.com/@gnoviawan?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1390140",
+      "name": "Firecrawl People Search",
+      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+      "description": "Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.",
+      "slug": "firecrawl-people-search",
+      "votesCount": 170,
+      "commentsCount": 17,
+      "reviewsRating": 5.0,
+      "reviewsCount": 20,
+      "dailyRank": 1,
+      "weeklyRank": 13,
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/eed71365-67aa-4375-b90e-8ef52205ae2b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/14857d23-232b-4fad-a4aa-08a09513dc0d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/37d3e27c-bc0f-4edb-b6fa-594ddef5f4aa.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/w5NsB_2PnO4?si=S61xLGF-gKOs8RHF"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/3GQJUDHKZLHPCN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/HGMPULTO73MUQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/UDKNNR7VUHRC7M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Sales",
+            "slug": "sales"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Eric Ciarla",
+          "username": "ericciarla",
+          "headline": "Co-Founder @ Firecrawl (YC S22)",
+          "url": "https://www.producthunt.com/@ericciarla?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Shivam\ud83d\udc7e",
+        "username": "shivam696",
+        "headline": "Product Hunter | AI & SaaS Marketer",
+        "url": "https://www.producthunt.com/@shivam696?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1392298",
+      "name": "0security",
+      "tagline": "Open source AI agents that find and fix security holes",
+      "description": "0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
+      "slug": "0security",
+      "votesCount": 145,
+      "commentsCount": 10,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 15,
+      "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/670a8ad3-d9c2-49b8-b4a8-a1737eaec26b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4c374ce9-3c28-4b88-ba73-618715ed7207.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/303f3c78-1f49-4fb4-a27e-8a2bb7c55088/98aa157f6bb34dc343877258e8885123ce3ec03b85caa04575cc38d4f12daa2e.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/4fa41386-98fe-46c9-a0a2-04db63f98717/3e8d044de119308f3690376038d79095574e115b01f79ec457f370878eaaf1e6.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/9c38081a-a7ac-4c22-85c0-d86864ab77dd/9b8e079622aba87fd6a0f006ce22c50fdb93a366ed8cfe132d9a0a2bc075dfe1.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/2LZLRYKPYZEOLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/CLXJLKETSQOID2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Nico Lumma",
+        "username": "nico",
+        "headline": "Managing Partner NMA.vc",
+        "url": "https://www.producthunt.com/@nico?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

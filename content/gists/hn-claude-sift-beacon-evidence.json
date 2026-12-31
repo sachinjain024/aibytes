@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-claude-sift-beacon-evidence",
+  "kind": "hn",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "source_url": "https://news.ycombinator.com/item?id=51130170",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Privacy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "David Bellamy published cache files from the Claude Desktop app on macOS that, the repository says, show the fraud tracker Sift receiving private chat titles in plain text along with account and device identifiers.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The README says Sift's script loads through s-cdn.anthropic.com, an Anthropic subdomain that points to a third-party host by CNAME.",
+        "The published beacon is said to tie chat titles, one of them a personal health query, to an account UUID, a chat URL and about 75 fingerprint parameters.",
+        "The README states that message body text was not in this beacon.",
+        "It also notes that Anthropic names Sift on its public subprocessor list, for fraud and abuse detection.",
+        "Hashes and shell commands are included so others can verify the files and check their own Mac's cache."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "One commenter calls sending private conversation titles indefensible and wonders what the Claude Code binary contains.",
+          "url": "https://news.ycombinator.com/item?id=51130552"
+        },
+        {
+          "stance": "theme",
+          "text": "A former Sift employee, taking no side, explains that customers set a fraud threshold and users who cross it get an extra login check.",
+          "url": "https://news.ycombinator.com/item?id=51134291"
+        },
+        {
+          "stance": "theme",
+          "text": "Some draw a broader lesson about telemetry: if any is present, assume everything is being collected.",
+          "url": "https://news.ycombinator.com/item?id=51132581"
+        },
+        {
+          "stance": "theme",
+          "text": "Asked whether uninstalling is enough, a reply says deleting the Claude application support folder clears the cached script but cannot recall data already sent.",
+          "url": "https://news.ycombinator.com/item?id=51130618"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "GitHub - DavidBellamy/claude-sift-beacon-evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "role": "discussion",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://news.ycombinator.com/item?id=51130170"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-claude-sift-beacon-evidence-2026-12-31",
+      "edition_date": "2026-12-31"
+    }
+  ],
+  "created_at": "2026-12-31T16:19:05Z",
+  "updated_at": "2026-12-31T16:19:05Z",
+  "stats": {
+    "points": 996,
+    "comments": 375,
+    "submitted_by": "jacquesm",
+    "posted_at": "2026-12-31T08:50:46Z"
+  },
+  "stats_as_of": "2026-12-31T16:18:19Z",
+  "front_page": true
+}

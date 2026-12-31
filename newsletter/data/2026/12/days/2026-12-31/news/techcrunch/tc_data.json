@@ -1,0 +1,27 @@
+{
+  "source": "techcrunch",
+  "section": "ai-news",
+  "fetched_at": "2026-12-31",
+  "window": {
+    "after": "2026-12-30",
+    "before": "2027-01-01"
+  },
+  "query_params": {
+    "category": "artificial-intelligence",
+    "count": 10,
+    "ranking": "hackernews_points,recency"
+  },
+  "totalCount": 1,
+  "articles": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_at": "2026-12-30T15:27:00Z",
+      "author": "Amanda Silberling",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+      "reading_time": "4 minutes",
+      "hackernews": null
+    }
+  ]
+}

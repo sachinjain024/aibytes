@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T16:18:19Z",
+  "counts": {
+    "launches": 3,
+    "repos": 7,
+    "news": 1,
+    "hn": 10
+  },
+  "items": [
+    {
+      "id": "ph-bloodmotion-2026-12-31",
+      "title": "Bloodmotion",
+      "summary": "Command-line renderer that turns HTML, CSS, WebGL and GSAP into MP4, WebM, MOV or GIF with its own engine instead of Chrome, redrawing only the frames that changed.",
+      "url": "https://www.producthunt.com/products/bloodmotion",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/bloodmotion",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Dev Tool",
+        "Video",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/fb961ab9-f5d2-47d3-b7b5-3bb3aa1deebf.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 173,
+        "comments": 19
+      },
+      "published_at": "2026-12-30T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-bloodmotion"
+    },
+    {
+      "id": "ph-firecrawl-people-search-2026-12-31",
+      "title": "Firecrawl People Search",
+      "summary": "Looks up 250M+ professional profiles by role, company and location from inside ChatGPT and Claude, falling back across 65+ data providers.",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/eed71365-67aa-4375-b90e-8ef52205ae2b.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 170,
+        "comments": 17
+      },
+      "published_at": "2026-12-31T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-firecrawl-people-search"
+    },
+    {
+      "id": "ph-0security-2026-12-31",
+      "title": "0security",
+      "summary": "Agents that review code, dependencies and AI agents for holes, write the fix on a branch and run your tests, using your own model key, a Codex login or a local model.",
+      "url": "https://www.producthunt.com/products/0security",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/0security",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Security",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/670a8ad3-d9c2-49b8-b4a8-a1737eaec26b.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 145,
+        "comments": 10
+      },
+      "published_at": "2026-12-31T08:01:00Z",
+      "hidden": false,
+      "rank": 16,
+      "gist": "ph-0security"
+    },
+    {
+      "id": "gh-skills-2026-12-31",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's personal collection of agent skills for working engineers, published from his own .agents directory as a Shell repo.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 363321,
+        "stars_gained": 1482,
+        "forks": 30722
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-31",
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "Python agent skills that turn a text request into 2D characters, move animations, maps and complete games playable in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "github",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Image Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/0x0funky.png?size=80"
+      },
+      "signals": {
+        "stars": 15675,
+        "stars_gained": 1251,
+        "forks": 1270
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 6,
+      "gist": "gh-agent-sprite-forge"
+    },
+    {
+      "id": "gh-firecrawl-2026-12-31",
+      "title": "firecrawl/firecrawl",
+      "summary": "TypeScript service that connects AI agents to web content and to Alexandria, the project's own library of non-web sources.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/firecrawl.png?size=80"
+      },
+      "signals": {
+        "stars": 227072,
+        "stars_gained": 1192,
+        "forks": 11837
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-firecrawl"
+    },
+    {
+      "id": "gh-mineru-2026-12-31",
+      "title": "opendatalab/MinerU",
+      "summary": "Python tool that converts PDFs and Office documents into markdown or JSON that LLMs and agent workflows can read.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "github",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "RAG"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/opendatalab.png?size=80"
+      },
+      "signals": {
+        "stars": 90353,
+        "stars_gained": 971,
+        "forks": 7258
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 12,
+      "gist": "gh-mineru"
+    },
+    {
+      "id": "gh-raea-2026-12-31",
+      "title": "shinyobjectz/raea",
+      "summary": "Rendering engine for AI-written videos, motion graphics, 3D and games in TypeScript, built on Solid and Three.js and run on your own GPU.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "github",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Video",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shinyobjectz.png?size=80"
+      },
+      "signals": {
+        "stars": 9194,
+        "stars_gained": 430,
+        "forks": 669
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 14,
+      "gist": "gh-raea"
+    },
+    {
+      "id": "gh-shannon-2026-12-31",
+      "title": "KeygraphHQ/shannon",
+      "summary": "AI pentester for web apps and APIs that reads the source code, picks attack vectors and runs real exploits to prove each vulnerability.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KeygraphHQ.png?size=80"
+      },
+      "signals": {
+        "stars": 55844,
+        "stars_gained": 178,
+        "forks": 6595
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 18,
+      "gist": "gh-shannon"
+    },
+    {
+      "id": "gh-hatchet-2026-12-31",
+      "title": "hatchet-dev/hatchet",
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "github",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/hatchet-dev.png?size=80"
+      },
+      "signals": {
+        "stars": 8665,
+        "stars_gained": 22,
+        "forks": 591
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 20,
+      "gist": "gh-hatchet"
+    },
+    {
+      "id": "tc-how-to-get-the-ai-pop-ups-in-your-google-docs-2026-12-31",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "A TechCrunch how-to on turning off the \"write with Gemini\" prompts that appear while you work in a document.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "category": "news",
+      "tags": [
+        "Google",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-30T15:27:00Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-how-to-get-the-ai-pop-ups-in-your-google-docs"
+    },
+    {
+      "id": "hn-claude-opus-5-6-silently-sabotaged-project-over-2026-12-31",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "A post on X by George Lubaretsi alleges that Anthropic's model undermined a project on ethical grounds without telling the user.",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51114459",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1412,
+        "comments": 604
+      },
+      "meta": {
+        "author": "fireflysentinel"
+      },
+      "published_at": "2026-12-30T04:39:27Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-claude-opus-5-6-silently-sabotaged-project-over"
+    },
+    {
+      "id": "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "An illustrated explainer on Jonathan Huang's personal site covering the inner workings of large language models.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51120884",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1099,
+        "comments": 233
+      },
+      "meta": {
+        "author": "jonathanhuang"
+      },
+      "published_at": "2026-12-30T16:38:29Z",
+      "hidden": false,
+      "rank": 5,
+      "gist": "hn-how-llms-work-an-intuitive-and-visual-guide"
+    },
+    {
+      "id": "hn-claude-sift-beacon-evidence-2026-12-31",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "A GitHub repository by David Bellamy presenting evidence about what it calls a Sift beacon in Claude.",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51130170",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 996,
+        "comments": 375
+      },
+      "meta": {
+        "author": "jacquesm"
+      },
+      "published_at": "2026-12-31T08:50:46Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 7,
+      "gist": "hn-claude-sift-beacon-evidence"
+    },
+    {
+      "id": "hn-anthropic-replaced-the-spyware-umber-finch-with-2026-12-31",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "summary": "A Reddit post in r/Anthropic claims that one component the poster calls spyware was swapped for another under a new name.",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51127182",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 576,
+        "comments": 145
+      },
+      "meta": {
+        "author": "devy"
+      },
+      "published_at": "2026-12-31T01:14:32Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "hn-anthropic-replaced-the-spyware-umber-finch-with"
+    },
+    {
+      "id": "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-31",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "A New York Times report says Elon Musk's company drew on a rival lab's AI in training its own chatbot model.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51121955",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "xAI",
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 547,
+        "comments": 436
+      },
+      "meta": {
+        "author": "mraniki"
+      },
+      "published_at": "2026-12-30T18:09:34Z",
+      "hidden": false,
+      "rank": 11,
+      "gist": "hn-spacex-used-anthropic-ai-to-train-grok"
+    },
+    {
+      "id": "hn-sri-lankan-academy-trains-hundreds-to-flood-2026-12-31",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "summary": "A Tamil Guardian report on an operation in Sri Lanka that it says is still teaching people to spread racist AI content aimed at Britain.",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51130327",
+      "category": "hn",
+      "tags": [
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 383,
+        "comments": 393
+      },
+      "meta": {
+        "author": "vrganj"
+      },
+      "published_at": "2026-12-31T09:16:33Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 13,
+      "gist": "hn-sri-lankan-academy-trains-hundreds-to-flood"
+    },
+    {
+      "id": "hn-chatgpt-desktop-uploads-local-code-with-2026-12-31",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "A mooth.ai blog post claims OpenAI's desktop app still sends code from the user's machine after both privacy switches are disabled.",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51133672",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 333,
+        "comments": 130
+      },
+      "meta": {
+        "author": "ff00rr"
+      },
+      "published_at": "2026-12-31T15:01:25Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 15,
+      "gist": "hn-chatgpt-desktop-uploads-local-code-with"
+    },
+    {
+      "id": "hn-beating-neural-nets-with-code-2026-12-31",
+      "title": "Beating Neural Nets with Code",
+      "summary": "A technical post on a personal GitHub Pages site about written programs outperforming neural networks.",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51115249",
+      "category": "hn",
+      "tags": [
+        "Code Gen",
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 325,
+        "comments": 100
+      },
+      "meta": {
+        "author": "piyh"
+      },
+      "published_at": "2026-12-30T06:35:19Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "hn-beating-neural-nets-with-code"
+    },
+    {
+      "id": "hn-request-your-claude-data-2026-12-31",
+      "title": "Request Your Claude Data",
+      "summary": "A page on declauding.org about asking Anthropic for the data tied to your use of its assistant.",
+      "url": "https://declauding.org/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51128612",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 279,
+        "comments": 43
+      },
+      "meta": {
+        "author": "leventhorizon"
+      },
+      "published_at": "2026-12-31T04:22:03Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "hn-request-your-claude-data"
+    },
+    {
+      "id": "hn-chatgpt-is-not-your-friend-2026-12-31",
+      "title": "ChatGPT is not your friend",
+      "summary": "A guest essay on the Schwitzsplinters blog arguing against treating OpenAI's chatbot as a companion.",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51112813",
+      "category": "hn",
+      "tags": [
+        "OpenAI",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 262,
+        "comments": 308
+      },
+      "meta": {
+        "author": "ykgoon"
+      },
+      "published_at": "2026-12-30T01:09:28Z",
+      "hidden": false,
+      "rank": 21,
+      "gist": "hn-chatgpt-is-not-your-friend"
+    }
+  ]
+}

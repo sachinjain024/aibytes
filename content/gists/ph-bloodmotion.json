@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "ph-bloodmotion",
+  "kind": "launch",
+  "title": "Bloodmotion",
+  "url": "https://www.producthunt.com/products/bloodmotion",
+  "source_url": "https://www.producthunt.com/products/bloodmotion",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Video",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/fb961ab9-f5d2-47d3-b7b5-3bb3aa1deebf.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Bloodmotion renders web pages to video files from the command line with its own HTML and CSS engine, so a server needs neither Chrome nor a GPU. After an edit, it redraws only the frames whose picture changed.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Input can be HTML, CSS, SVG, canvas, WebGL or GSAP; output is MP4, WebM, MOV or GIF.",
+        "In the launch comment's 1080p draft-quality test, a 24-second film took 1.0 s, against 2.6 s for fframes and 9.0 s for HyperFrames.",
+        "After a one-word edit, the same film re-rendered in 0.3 s, while fframes took 3.9 s because it has to recompile.",
+        "It loses on heavy blurs and shadows: 4.3 s, against 2.6 s for fframes on the GPU. WebGL on macOS is the main gap today.",
+        "It reads the same pages as HyperFrames, and `bloodmotion check` lists anything in a page that it cannot draw."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who write HTML, revise a video often, or render on servers without Chrome or a GPU. A skill file lets Claude Code, Codex or Cursor produce the film."
+    },
+    {
+      "key": "pricing",
+      "text": "Free and open source under Apache-2.0, for Linux, Windows and macOS on Apple silicon."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Bloodmotion on Product Hunt",
+      "url": "https://www.producthunt.com/products/bloodmotion"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-bloodmotion-2026-12-31",
+      "edition_date": "2026-12-31"
+    }
+  ],
+  "created_at": "2026-12-31T16:19:05Z",
+  "updated_at": "2026-12-31T16:19:05Z",
+  "launch_id": "1390441",
+  "stats": {
+    "upvotes": 173,
+    "comments": 19
+  },
+  "stats_as_of": "2026-12-31T16:18:19Z"
+}

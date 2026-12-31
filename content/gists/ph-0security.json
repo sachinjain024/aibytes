@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "ph-0security",
+  "kind": "launch",
+  "title": "0security",
+  "url": "https://www.producthunt.com/products/0security",
+  "source_url": "https://www.producthunt.com/products/0security",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Agents",
+    "Security",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/670a8ad3-d9c2-49b8-b4a8-a1737eaec26b.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "0security runs agents over a repository or pull request, shows evidence for each security hole and puts a proposed fix on a branch. With Docker or Podman present, it can also try the exploit in an isolated container.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It reviews code, dependencies and AI agents, including what an agent is permitted to do and whether it can be tricked.",
+        "It runs in the terminal, in the browser or on each pull request, and runs the project's own tests after writing a fix.",
+        "The labels differ: \"confirmed\" means the model believes the finding, while \"verified\" means the exploit check passed. With no model connected, it returns only unverified leads.",
+        "The model provider sees parts of the code unless a local model is used.",
+        "Anonymous usage data is sent by default; setting DO_NOT_TRACK=1 turns that off."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams whose coding agents produce more code than people can review, and developers who want to red-team an AI app or compare its prompts."
+    },
+    {
+      "key": "pricing",
+      "text": "The core is free under Apache-2.0 and uses your own model key, a Codex login or a local model. Company features have a separate licence and price, which the launch does not state."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "0security on Product Hunt",
+      "url": "https://www.producthunt.com/products/0security"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-0security-2026-12-31",
+      "edition_date": "2026-12-31"
+    }
+  ],
+  "created_at": "2026-12-31T16:19:05Z",
+  "updated_at": "2026-12-31T16:19:05Z",
+  "launch_id": "1392298",
+  "stats": {
+    "upvotes": 145,
+    "comments": 10
+  },
+  "stats_as_of": "2026-12-31T16:18:19Z"
+}

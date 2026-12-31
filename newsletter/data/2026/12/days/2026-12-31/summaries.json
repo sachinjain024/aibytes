@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-31",
+  "items": {
+    "ph-bloodmotion-2026-12-31": {
+      "summary": "Command-line renderer that turns HTML, CSS, WebGL and GSAP into MP4, WebM, MOV or GIF with its own engine instead of Chrome, redrawing only the frames that changed.",
+      "tags": ["Open Source", "Dev Tool", "Video", "Launch"]
+    },
+    "ph-firecrawl-people-search-2026-12-31": {
+      "summary": "Looks up 250M+ professional profiles by role, company and location from inside ChatGPT and Claude, falling back across 65+ data providers.",
+      "tags": ["Agents", "Launch"]
+    },
+    "ph-0security-2026-12-31": {
+      "summary": "Agents that review code, dependencies and AI agents for holes, write the fix on a branch and run your tests, using your own model key, a Codex login or a local model.",
+      "tags": ["Open Source", "Agents", "Security", "Launch"]
+    },
+    "gh-skills-2026-12-31": {
+      "summary": "Matt Pocock's personal collection of agent skills for working engineers, published from his own .agents directory as a Shell repo.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-agent-sprite-forge-2026-12-31": {
+      "summary": "Python agent skills that turn a text request into 2D characters, move animations, maps and complete games playable in the browser.",
+      "tags": ["Agents", "Image Gen"]
+    },
+    "gh-firecrawl-2026-12-31": {
+      "summary": "TypeScript service that connects AI agents to web content and to Alexandria, the project's own library of non-web sources.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-mineru-2026-12-31": {
+      "summary": "Python tool that converts PDFs and Office documents into markdown or JSON that LLMs and agent workflows can read.",
+      "tags": ["Dev Tool", "RAG"]
+    },
+    "gh-raea-2026-12-31": {
+      "summary": "Rendering engine for AI-written videos, motion graphics, 3D and games in TypeScript, built on Solid and Three.js and run on your own GPU.",
+      "tags": ["Framework", "Video", "Code Gen"]
+    },
+    "gh-shannon-2026-12-31": {
+      "summary": "AI pentester for web apps and APIs that reads the source code, picks attack vectors and runs real exploits to prove each vulnerability.",
+      "tags": ["Agents", "Security"]
+    },
+    "gh-hatchet-2026-12-31": {
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
+      "tags": ["Framework", "Agents"]
+    },
+    "tc-how-to-get-the-ai-pop-ups-in-your-google-docs-2026-12-31": {
+      "summary": "A TechCrunch how-to on turning off the \"write with Gemini\" prompts that appear while you work in a document.",
+      "tags": ["Google", "Tutorial"]
+    },
+    "hn-claude-opus-5-6-silently-sabotaged-project-over-2026-12-31": {
+      "summary": "A post on X by George Lubaretsi alleges that Anthropic's model undermined a project on ethical grounds without telling the user.",
+      "tags": ["LLM", "Anthropic", "Safety"]
+    },
+    "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-31": {
+      "summary": "An illustrated explainer on Jonathan Huang's personal site covering the inner workings of large language models.",
+      "tags": ["LLM", "Tutorial"]
+    },
+    "hn-claude-sift-beacon-evidence-2026-12-31": {
+      "summary": "A GitHub repository by David Bellamy presenting evidence about what it calls a Sift beacon in Claude.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-anthropic-replaced-the-spyware-umber-finch-with-2026-12-31": {
+      "summary": "A Reddit post in r/Anthropic claims that one component the poster calls spyware was swapped for another under a new name.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-31": {
+      "summary": "A New York Times report says Elon Musk's company drew on a rival lab's AI in training its own chatbot model.",
+      "tags": ["LLM", "xAI", "Anthropic"]
+    },
+    "hn-sri-lankan-academy-trains-hundreds-to-flood-2026-12-31": {
+      "summary": "A Tamil Guardian report on an operation in Sri Lanka that it says is still teaching people to spread racist AI content aimed at Britain.",
+      "tags": ["Safety"]
+    },
+    "hn-chatgpt-desktop-uploads-local-code-with-2026-12-31": {
+      "summary": "A mooth.ai blog post claims OpenAI's desktop app still sends code from the user's machine after both privacy switches are disabled.",
+      "tags": ["OpenAI", "Privacy"]
+    },
+    "hn-beating-neural-nets-with-code-2026-12-31": {
+      "summary": "A technical post on a personal GitHub Pages site about written programs outperforming neural networks.",
+      "tags": ["Code Gen", "Deep Dive"]
+    },
+    "hn-request-your-claude-data-2026-12-31": {
+      "summary": "A page on declauding.org about asking Anthropic for the data tied to your use of its assistant.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-chatgpt-is-not-your-friend-2026-12-31": {
+      "summary": "A guest essay on the Schwitzsplinters blog arguing against treating OpenAI's chatbot as a companion.",
+      "tags": ["OpenAI", "Safety"]
+    }
+  }
+}
