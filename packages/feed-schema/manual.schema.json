@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aibytes.io/content/manual.schema.json",
+  "title": "aiBytes hand-added items",
+  "description": "content/manual.json - the items the publisher added to an edition by hand, with `gists.py add`. The site and the extension read the edition, never this file. It is what lets a later run of the daily pipeline put a hand-added item back if its edition no longer carries it. Optional: a tree without the file is valid.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "manual"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Bumped only for a breaking change."
+    },
+    "manual": {
+      "type": "array",
+      "description": "Newest first. Empty is valid.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "edition_date",
+          "added_at",
+          "item"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*-\\d{4}-\\d{2}-\\d{2}$",
+            "description": "The item id, as it appears in the edition. Unique in this file."
+          },
+          "edition_date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+            "description": "The edition the item was added to. Matches the id's date suffix."
+          },
+          "added_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "UTC timestamp of the first add."
+          },
+          "item": {
+            "type": "object",
+            "description": "The item as published: the `item` of edition.schema.json, which validate.py checks it against. Without `rank`, which is the edition's and moves; `hidden` is always false, because hidden.json is the hide log.",
+            "not": {
+              "required": [
+                "rank"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 - **Ticket:** AIB-168j
 - **Status:** open questions answered by the publisher on 31 Dec 2026 (see
-  Decisions); the plan awaits review
+  Decisions); plan approved
 - **Follows:** AIB-167e (the hand-written "Cursor becomes Grok Build" gist),
   `docs/decisions/product/AIB-167e-gist-figure.md`
 - **Touches:** `packages/gists`, `packages/curate`, `packages/runner`,

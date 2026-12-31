@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T10:46:39.516Z
+updated_at: 2026-12-31T12:09:29.636Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -32,9 +32,9 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 ## Checklist
 
 - [x] 1. Ticket and topic branch <!-- longclaw:item=ck_9f4ac05c -->
-- [ ] 2. Spec (docs/specs) and plan + todo (docs/plans); publisher approves <!-- longclaw:item=ck_abcbbd6d -->
+- [x] 2. Spec (docs/specs) and plan + todo (docs/plans); publisher approves <!-- longclaw:item=ck_abcbbd6d -->
 - [ ] 3. gists.py add: item-scoped command <!-- longclaw:item=ck_276a6b41 -->
-- [ ] 3.1 content/manual.json: schema, validate.py check, Grok Build item back-filled <!-- longclaw:item=ck_7fabf889 -->
+- [x] 3.1 content/manual.json: schema, validate.py check, Grok Build item back-filled <!-- longclaw:item=ck_7fabf889 -->
 - [ ] 3.2 gists.py add: one item and its gist into the latest edition; checked on a copy; --dry-run <!-- longclaw:item=ck_e9423381 -->
 - [ ] 3.3 --figure: copy and size-check the image, set figure.url <!-- longclaw:item=ck_ea080980 -->
 - [ ] 4. Runs merge into a published edition <!-- longclaw:item=ck_24f393ba -->
@@ -42,7 +42,7 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [ ] 4.2 Gists step leaves existing gists alone and retries missing ones <!-- longclaw:item=ck_f1dcb5ac -->
 - [ ] 4.3 Runner: nothing-new path, Slack wording <!-- longclaw:item=ck_fc3a415a -->
 - [ ] 4.4 run.py --item ID: redo one item <!-- longclaw:item=ck_45ba92db -->
-- [ ] 4.5 A push that collides with a hand-added gist fails cleanly; a re-run merges <!-- longclaw:item=ck_050dc889 -->
+- [ ] 4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges <!-- longclaw:item=ck_050dc889 -->
 - [ ] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
 - [ ] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
 - [ ] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
@@ -385,6 +385,56 @@ actor:
   name: Claude Code
 changes:
   - field: description
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_39370531
+kind: update
+occurred_at: 2026-12-31T12:06:29.457Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_050dc889.text
+    from: 4.5 A push that collides with a hand-added gist fails cleanly; a re-run merges
+    to: "4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_4f0f6d03
+kind: update
+occurred_at: 2026-12-31T12:06:29.478Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_abcbbd6d.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Publisher approved the plan on 2026-12-31 after two review rounds on PR #117. Building starts at 3.1.
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_c313f281
+kind: update
+occurred_at: 2026-12-31T12:09:29.636Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_7fabf889.checked
+    from: "false"
+    to: "true"
 -->
 ### Claude Code updated this ticket
 <!-- /longclaw:event -->

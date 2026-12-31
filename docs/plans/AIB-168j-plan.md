@@ -1,6 +1,6 @@
 # Implementation Plan: AIB-168j, incremental gists
 
-Status: **for the publisher's review**.
+Status: **approved 31 Dec 2026**.
 Spec: `docs/specs/AIB-168j-incremental-gists.md`.
 Ticket: `.longclaw/tickets/AIB-168j/ticket.md`. Task list: `docs/plans/AIB-168j-todo.md`.
 The ticket's checklist uses the same numbers.

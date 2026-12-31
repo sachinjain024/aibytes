@@ -6,10 +6,10 @@ Every task also passes the full suite and `validate.py` before its commit.
 ## 3. `gists.py add`
 
 ### 3.1 `content/manual.json` and its contract
-- [ ] `manual.schema.json`, a `feed.d.ts` type and a `validate.py` check: every
+- [x] `manual.schema.json`, a `feed.d.ts` type and a `validate.py` check: every
       entry's item exists in its edition. A missing file is valid.
-- [ ] The Grok Build item (2026-12-01) is back-filled.
-- [ ] Tests: valid, orphan entry, malformed, missing file.
+- [x] The Grok Build item (2026-12-01) is back-filled.
+- [x] Tests: valid, orphan entry, malformed, missing file.
 - Files: `packages/feed-schema/`, `content/manual.json`, `tests/test_feed_schema.py`
 
 ### 3.2 Add or replace one item and its gist
