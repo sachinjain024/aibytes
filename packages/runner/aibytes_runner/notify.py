@@ -95,16 +95,18 @@ def _clip(text):
 # The three messages. Each one is written to be read on a phone.
 # --------------------------------------------------------------------------
 
-def published(date, counts, sha, log_path, warnings=(), gists=""):
+def published(date, counts, sha, log_path, warnings=(), gists="", refresh=None):
     """One line, so that silence means something.
 
     Warnings ride along on the success message rather than getting their own:
     a partial fetch still published an edition, and two messages for one run
-    trains you to ignore both.
+    trains you to ignore both. `refresh` says what a run on an edition that was
+    already out did to it: "2 added", or "nothing new".
     """
     total = sum(counts.values()) if counts else 0
     split = "  ".join(f"{name} {n}" for name, n in (counts or {}).items() if n)
-    parts = [f":white_check_mark: *aiBytes_ {date}* published - {total} item(s)"]
+    headline = f"{refresh} - {total} item(s) in the edition" if refresh else f"published - {total} item(s)"
+    parts = [f":white_check_mark: *aiBytes_ {date}* {headline}"]
     if split:
         parts.append(f"    {split}")
     if gists:

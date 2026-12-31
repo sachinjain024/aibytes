@@ -21,7 +21,24 @@ python3 packages/gists/gists.py draft --date 2026-11-11
 python3 packages/gists/gists.py build --date 2026-11-11 --gists .cache/gists/2026-11-11/gists.json
 ```
 
-Weekly, after `.cache/gists/issue-N/items.json` exists:
+A daily draft skips items that already have their gist. To write one again, use
+`draft --item ID`, or `run.py --item ID` for its summary as well.
+
+## One story by hand
+
+```bash
+python3 packages/gists/gists.py add --item item.json --gist gist.json \
+  [--date D] [--figure picture.jpg --alt "..."] [--rank top|N] --dry-run
+```
+
+It goes into the latest edition, at the top of its category, and into
+`content/manual.json` so later runs keep it. Running it again with the same id
+replaces the item in place. `/proj-add-gist` is the whole routine, from a link
+to a live page (AIB-168j).
+
+## Weekly
+
+After `.cache/gists/issue-N/items.json` exists:
 
 ```bash
 python3 packages/gists/gists.py draft --issue issue-19
@@ -42,8 +59,9 @@ Weekly X posts are `preview` gists with no Claude file. The skill wrapper is
 |---|---|
 | `draft.py` | New vs repeat vs skip; fetch material; write `draft.json` |
 | `build.py` | Check Claude's prose, copy preview gists, write files atomically |
+| `add.py` | One item and its gist into a published edition, with rollback |
 | `copying.py` | Verbatim-run check against the fetched material |
-| `cli.py` | `--date` or `--issue` |
+| `cli.py` | `draft` and `build` with `--date` or `--issue`, and `add` |
 
 ## Things that are load-bearing
 

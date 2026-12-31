@@ -10,6 +10,10 @@ so a failed run would look exactly like a good one. `build` and `validate.py`
 are the gates that actually decide whether an edition is real, and they are
 plain Python that already refuses to publish anything the contract rejects.
 
+A date that already has an edition is refreshed, not rebuilt (AIB-168j):
+curate adds only the stories that are not in it. `draft` says how many there
+are, and with none the Claude and build steps are skipped.
+
 Claude gets Read and Write and nothing else here - no Bash, no network, no git.
 It reads `curation.json`, writes `summaries.json`, and stops. The script does
 every other step itself.
@@ -175,7 +179,9 @@ class Context:
         self.claude = args.claude
         self.model = args.model
         self.max_turns = args.max_turns
-        self.skip_fetch = args.skip_fetch
+        # One item is redone from what the day already saved.
+        self.item = args.item
+        self.skip_fetch = args.skip_fetch or bool(args.item)
         self.skip_gists = args.skip_gists
         self.push = args.push
         self.env_file = args.env_file
@@ -190,14 +196,30 @@ class Context:
             self.content_root, self.date)
         self.gists_dir = self.repo / GISTS_CACHE_ROOT / self.date
         self.gists_line = ""
+        # What `draft` found to do. `published` is how many items the edition
+        # already had, 0 on a first build.
+        self.published = 0
+        self.new = 0
+        self.repairs = []
         self.counts = {}
         self.sha = ""
         self.warnings = []
+        # True from when a pushing run has seen the publish paths and the index
+        # clean until it commits: what turns up there in between is its own.
+        self.clean_start = False
+        # True from the run's own `git add` on. Until then, anything staged is
+        # someone else's.
+        self.staging = False
         self.log = None
 
     @property
     def rerun(self):
-        return f"python3 packages/runner/run.py --date {self.date}"
+        item = f" --item {self.item}" if self.item else ""
+        return f"python3 packages/runner/run.py --date {self.date}{item}"
+
+    @property
+    def item_args(self):
+        return ["--item", self.item] if self.item else []
 
     def shown(self, path):
         try:
@@ -264,6 +286,7 @@ def step_sync(ctx):
     if branch != BRANCH:
         raise StepError("sync", f"on branch {branch}, not {BRANCH}; "
                                 "refusing to curate with another branch's code")
+    _require_clean_start(ctx)
     pulled = run_command(ctx, "sync", ["git", "pull", "--ff-only", "origin", BRANCH],
                          check=False)
     if pulled.returncode != 0:
@@ -271,6 +294,42 @@ def step_sync(ctx):
                                 "fix the checkout, then re-run")
     sha = run_command(ctx, "sync", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
     ctx.log.line(f"curating with {sha}")
+
+
+def _require_clean_start(ctx):
+    """Refuse to start on top of someone's work.
+
+    `git commit` takes the whole index, and a push that collides is undone
+    (_undo), so the edition commit must hold only what this run wrote.
+    """
+    staged, local = _staged(ctx), _changed(ctx)
+    if staged:
+        raise StepError("sync", "these are staged, and the edition commit would take them: "
+                                f"{_some(staged)}. Commit or unstage them, then re-run")
+    if local:
+        raise StepError("sync", f"local changes where the run writes: {_some(local)}. "
+                                "Commit or stash them, then re-run")
+    ctx.clean_start = True
+
+
+def _git(ctx, *args):
+    """A git command whose output is an answer, not something to log."""
+    return subprocess.run(["git", *args], cwd=ctx.repo, capture_output=True, text=True)
+
+
+def _staged(ctx):
+    return [name for name in _git(ctx, "diff", "--cached", "--name-only", "-z").stdout.split("\0") if name]
+
+
+def _changed(ctx, paths=PUBLISH_PATHS):
+    """What git status lists under these paths, untracked files included."""
+    out = _git(ctx, "status", "--porcelain", "-z", "--no-renames", "--untracked-files=all", "--", *paths).stdout
+    return [line[3:] for line in out.split("\0") if line]
+
+
+def _some(names, limit=5):
+    more = f" and {len(names) - limit} more" if len(names) > limit else ""
+    return ", ".join(names[:limit]) + more
 
 
 def step_fetch(ctx):
@@ -284,7 +343,7 @@ def step_fetch(ctx):
     better message: `draft` has no snapshots at all and says so.
     """
     if ctx.skip_fetch:
-        ctx.log.line("skipping fetch (--skip-fetch); re-using the day's snapshots")
+        ctx.log.line("skipping fetch; re-using the day's snapshots")
         return
     done = run_command(ctx, "fetch", [
         ctx.python, "packages/fetchers/fetch.py",
@@ -310,9 +369,16 @@ def step_draft(ctx):
         "--date", ctx.date,
         "--data-root", ctx.data_root,
         "--content-root", ctx.content_root,
+        *ctx.item_args,
     ])
     if not pathlib.Path(ctx.curation).exists():
         raise StepError("draft", f"{ctx.shown(ctx.curation)} was not written")
+    request = json.loads(pathlib.Path(ctx.curation).read_text())
+    ctx.new = len(request.get("items") or [])
+    ctx.repairs = request.get("repairs") or []
+    ctx.published = request.get("published") or 0
+    if not (ctx.new or ctx.repairs or ctx.published):
+        raise StepError("draft", "no story in the snapshots belongs in an edition")
 
 
 def _claude_env(ctx):
@@ -336,6 +402,12 @@ def _claude_env(ctx):
 
 def step_summaries(ctx):
     """The one step that needs a model. Everything around it is deterministic."""
+    if not ctx.new:
+        ctx.log.line("no new stories, so there is nothing to summarise")
+        return
+    summaries = pathlib.Path(ctx.summaries)
+    if summaries.exists():
+        summaries.unlink()  # an earlier run's file must not pass for this one's
     prompt = PROMPT.format(
         date=ctx.date,
         curation=ctx.shown(ctx.curation),
@@ -413,12 +485,17 @@ def step_build(ctx):
     missing id) goes back to Claude with build's own words, once, and the
     second build is final. Any other build failure fails the run as before.
     """
+    if not (ctx.new or ctx.repairs):
+        ctx.log.line("nothing new, so the edition stays as it is")
+        ctx.counts = _counts(ctx.edition)
+        return
     argv = [
         ctx.python, "packages/curate/curate.py", "build",
         "--date", ctx.date,
-        "--summaries", str(ctx.summaries),
+        *(["--summaries", str(ctx.summaries)] if ctx.new else []),
         "--data-root", ctx.data_root,
         "--content-root", ctx.content_root,
+        *ctx.item_args,
     ]
     done = run_command(ctx, "build", argv, check=False)
     if done.returncode != 0:
@@ -483,11 +560,36 @@ def _gists(ctx):
               "--cache-root", str(ctx.repo / GISTS_CACHE_ROOT)]
     run_command(ctx, "gists draft", [
         ctx.python, "packages/gists/gists.py", "draft", *common, "--data-root", ctx.data_root,
+        *ctx.item_args,
     ], timeout=GISTS_DRAFT_TIMEOUT)
 
+    draft = json.loads((ctx.gists_dir / "draft.json").read_text())
+    if not (draft["new"] or draft["repeats"]):
+        if ctx.item:
+            why = "; ".join(s["reason"] for s in draft.get("skipped") or [])
+            ctx.warnings.append(f"gists: {ctx.item} was not rewritten: {why}")
+        else:
+            ctx.log.line("every item has its gist")
+        return
     written = ctx.gists_dir / "gists.json"
     if written.exists():
         written.unlink()  # a stale file from an earlier run must not be built
+    if draft["new"]:
+        _write_gists(ctx, written)
+    else:
+        # Only stories with a gist from an earlier edition: nothing to write.
+        written.write_text(json.dumps({"date": ctx.date, "gists": {}}) + "\n")
+
+    built = run_command(ctx, "gists build", [
+        ctx.python, "packages/gists/gists.py", "build", *common, "--gists", str(written),
+    ], timeout=GISTS_BUILD_TIMEOUT)
+    for line in reversed((built.stdout or "").splitlines()):
+        if line.startswith(f"gists build {ctx.date}: "):
+            ctx.gists_line = line.split(": ", 1)[1]
+            break
+
+
+def _write_gists(ctx, written):
     prompt = GISTS_PROMPT.format(date=ctx.date, draft=ctx.shown(ctx.gists_dir / "draft.json"),
                                  gists=ctx.shown(written))
     done = run_command(ctx, "gists claude", [
@@ -506,14 +608,6 @@ def _gists(ctx):
         raise StepError("gists claude", exc.detail) from exc
     if not written.exists():
         raise StepError("gists claude", "Claude finished without writing gists.json")
-
-    built = run_command(ctx, "gists build", [
-        ctx.python, "packages/gists/gists.py", "build", *common, "--gists", str(written),
-    ], timeout=GISTS_BUILD_TIMEOUT)
-    for line in reversed((built.stdout or "").splitlines()):
-        if line.startswith(f"gists build {ctx.date}: "):
-            ctx.gists_line = line.split(": ", 1)[1]
-            break
 
 
 def _save(content, edition, to):
@@ -558,6 +652,12 @@ def step_publish(ctx):
         raise StepError("publish",
                         f"on branch {branch}, not {BRANCH}; refusing to push")
 
+    staged = _staged(ctx)
+    if staged:
+        raise StepError("publish", "something was staged while the run was going, and the "
+                                   f"edition commit would take it: {_some(staged)}")
+    before = run_command(ctx, "publish", ["git", "rev-parse", "HEAD"]).stdout.strip()
+    ctx.staging = True
     run_command(ctx, "publish", ["git", "add", "--"] + list(PUBLISH_PATHS))
     staged = subprocess.run(
         ["git", "diff", "--cached", "--quiet"], cwd=ctx.repo)
@@ -568,19 +668,24 @@ def step_publish(ctx):
     total = sum(ctx.counts.values())
     run_command(ctx, "publish", [
         "git", "commit", "-m", f"edition {ctx.date} ({total} items)"])
+    # The commit holds everything the run wrote. From here on, any change in
+    # the checkout is someone else's, so a failure must not stash it.
+    ctx.clean_start = False
     ctx.sha = run_command(
         ctx, "publish", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
-    _push(ctx)
+    _push(ctx, before)
     ctx.log.line(f"pushed {ctx.sha} to {BRANCH}")
 
 
-def _push(ctx):
+def _push(ctx, before):
     """Push, and rebase once if someone else got there first.
 
-    The scheduled job is the only writer on most days, but the Actions fallback
-    and a manual commit can both land between this run's fetch and its push. A
-    single rebase-and-retry handles that; anything worse is a human's problem
-    and the notification says so.
+    The scheduled job is the only writer on most days, but a hand-added gist
+    can merge between this run's sync and its push. A single rebase-and-retry
+    handles a commit that touches other files. One that touched the same
+    edition conflicts, or merges into a tree whose counts and ranks are wrong,
+    so the tree is validated again. When any of it fails, the run's own commit
+    is undone: the next run then syncs and merges onto what landed (AIB-168j).
     """
     first = subprocess.run(["git", "push", "origin", BRANCH],
                            cwd=ctx.repo, capture_output=True, text=True)
@@ -588,10 +693,61 @@ def _push(ctx):
         return
     ctx.log.block("push rejected", (first.stdout or "") + (first.stderr or ""))
     ctx.log.line("rebasing onto origin/main and retrying once")
-    run_command(ctx, "publish", ["git", "pull", "--rebase", "origin", BRANCH])
-    run_command(ctx, "publish", ["git", "push", "origin", BRANCH])
+    try:
+        for problem, argv in (
+            ("the rebase onto origin/main failed", ["git", "pull", "--rebase", "origin", BRANCH]),
+            ("content/ is not valid after the rebase", [
+                ctx.python, "packages/feed-schema/validate.py", "--content-root", ctx.content_root]),
+            ("the second push was rejected", ["git", "push", "origin", BRANCH]),
+        ):
+            if run_command(ctx, "publish", argv, check=False).returncode != 0:
+                raise StepError("publish", problem)
+    except StepError as exc:
+        raise StepError("publish", f"{exc.detail}; {_undo(ctx, before)}") from exc
     ctx.sha = run_command(
         ctx, "publish", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
+
+
+def _undo(ctx, before):
+    """Take back this run's own commit. Says what happened to it.
+
+    `--keep` refuses rather than overwrite an edit someone has in the checkout,
+    but it does empty the index, so it is not run over something staged.
+    """
+    commit, ctx.sha = ctx.sha, ""
+    _git(ctx, "rebase", "--abort")  # fails when none is in progress, which is fine
+    by_hand = f"Stash your own edits, then run `git reset --keep {before[:12]}`"
+    staged = _staged(ctx)
+    if staged:
+        return (f"nothing was pushed, and its commit {commit} is still here, because someone staged "
+                f"{_some(staged)} during the run. {by_hand}")
+    done = _git(ctx, "reset", "--keep", before)
+    if done.returncode != 0:
+        ctx.log.block("git reset --keep", done.stderr)
+        return f"nothing was pushed, and its commit {commit} could not be undone. {by_hand}"
+    return f"nothing was pushed, and its commit {commit} was undone. Re-run to merge onto the new main"
+
+
+def _set_aside(ctx, step):
+    """Stash what a failed run left in the publish paths, so the next one can
+    start. Returns the line to report, or None when there is nothing."""
+    if not (ctx.push and ctx.clean_start):
+        return None
+    paths = [path for path in PUBLISH_PATHS if _changed(ctx, [path])]
+    if not paths:
+        return None
+    staged = [] if ctx.staging else _staged(ctx)
+    if staged:
+        # Someone is working in this checkout, and a stash by path would take
+        # their edit along with the run's files.
+        return (f"nothing was stashed, because someone staged {_some(staged)} during the run. The run's own "
+                f"files are still in {', '.join(paths)}; keep what is yours and clear the rest before the next run")
+    name = f"aibytes run {ctx.date} failed at {step}, {datetime.datetime.now():%Y-%m-%d %H:%M:%S}"
+    done = _git(ctx, "stash", "push", "--include-untracked", "-m", name, "--", *paths)
+    if done.returncode != 0:
+        ctx.log.block("git stash", done.stderr)
+        return f"its files are still in {', '.join(paths)} (git stash failed); clear them before the next run"
+    return f'its files are in the stash "{name}"'
 
 
 STEPS = (
@@ -630,14 +786,37 @@ def run(ctx):
     ctx.log.line(f"done in {took:.0f}s")
     notify.send(
         notify.published(ctx.date, ctx.counts, ctx.sha, ctx.shown(ctx.log_path),
-                         ctx.warnings, gists=ctx.gists_line),
+                         ctx.warnings, gists=ctx.gists_line,
+                         refresh=_refresh_line(ctx)),
         env_file=ctx.env_file)
     ctx.log.close()
     return 0
 
 
+def _refresh_line(ctx):
+    """What this run did to an edition that was already out, or None on a
+    first build."""
+    if not ctx.published:
+        return None
+    if ctx.item:
+        return f"redid {ctx.item}"
+    done = []
+    if ctx.new:
+        done.append(f"{ctx.new} added")
+    if ctx.repairs:
+        done.append(f"{len(ctx.repairs)} hand-added put back")
+    return ", ".join(done) or "nothing new"
+
+
 def _fail(ctx, step, detail):
     ctx.log.line(f"FAILED at {step}: {detail}")
+    try:
+        aside = _set_aside(ctx, step)
+    except Exception as exc:  # noqa: BLE001 - the failure still has to be reported
+        aside = f"its files could not be stashed: {exc!r}"
+    if aside:
+        ctx.log.line(aside)
+        detail = f"{detail}; {aside}"
     notify.send(
         notify.failed(ctx.date, step, detail, ctx.log.tail(),
                       ctx.shown(ctx.log_path), ctx.rerun),
@@ -668,6 +847,9 @@ def build_parser(prog="run.py"):
                         help="the working tree to run in")
     parser.add_argument("--skip-fetch", action="store_true",
                         help="re-use the day's snapshots instead of fetching")
+    parser.add_argument("--item", default=None, metavar="ID",
+                        help="redo this one published item from the saved snapshots, "
+                             "and change nothing else (implies --skip-fetch)")
     parser.add_argument("--skip-gists", action="store_true",
                         help="publish the edition without writing or updating gists")
     parser.add_argument("--no-push", dest="push", action="store_false",

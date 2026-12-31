@@ -3,13 +3,29 @@ paths:
   - "packages/curate/**"
   - ".claude/skills/curate-edition/**"
   - "tests/test_curate_edition.py"
+  - "tests/test_curate_merge.py"
 ---
 
 # The curate step
 
 `packages/curate` turns one day's raw snapshots into one published edition. It
-is the only writer of `content/editions/`, which makes it the place a bad
-edition would come from.
+is the writer of `content/editions/`, which makes it the place a bad edition
+would come from. `gists` adds each item's `gist` to it, and `gists.py add` one
+hand-picked item.
+
+## A published item is never rewritten or dropped
+
+On a date that already has an edition, `draft` and `build` start from it
+(`merge.py`, AIB-168j) and add only the stories that are not there. There is no
+full-rebuild mode, because that is the one thing that could lose items.
+
+- **The same story means the same source page or the same link**, never the
+  same id: ids come from titles, and sources edit those.
+- New items go last: next in `rank`, so last in their category too.
+- Items in `content/manual.json` are put back if they are missing. `draft`
+  lists them as `repairs`, and `build` needs no summaries file for those.
+- `--item ID` redoes one item's summary and tags and changes nothing else. An
+  item added by hand, or no longer in the snapshots, is refused.
 
 ## The split with Claude
 
@@ -70,7 +86,7 @@ together, then the whole tree is re-validated as a backstop - the same
 discipline `hide.py` uses. A rejected run must leave the published tree exactly
 as it was.
 
-**A hide survives a re-curate.** `hidden.json` is applied to the newly built
-items. If a logged hide names an item the new run no longer produces, `build`
+**A hide survives a re-curate.** `hidden.json` is applied to the merged
+items. If a logged hide names an item that is neither published nor in the run, `build`
 refuses: publishing would leave `hidden.json` describing an item that is not
 there.

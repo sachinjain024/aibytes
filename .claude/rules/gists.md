@@ -3,12 +3,15 @@ paths:
   - "packages/gists/**"
   - ".claude/skills/write-gists/**"
   - "tests/test_gists.py"
+  - "tests/test_gists_add.py"
+  - ".claude/skills/proj-add-gist/**"
 ---
 
 # The gists step
 
 `packages/gists` turns a built edition (or a weekly `items.json`) into gist
-files under `content/gists/`. It is the only writer of that tree. Specs:
+files under `content/gists/`. It is the only writer of that tree, through
+`build` and, for one story at a time, `add`. Specs:
 `docs/specs/AIB-145y-gist-generate.md` and
 `docs/specs/AIB-145y-newsletter-gist-links.md`. Caps and keys live in
 `packages/feed-schema/gist_contract.py`; import them, do not restate them.
@@ -49,6 +52,22 @@ The source page's normalised URL is the key in `content/gists/index.json`. A
 repeat is never fetched and never shown to Claude. `build` appends the
 appearance, refreshes stats, may set `front_page`, and bumps `updated_at`.
 A slug never changes once it is in the index.
+
+In a daily edition, an item that already names its gist is not a repeat: `draft`
+leaves it out, so running a date again only does what is missing, and a gist
+that failed is tried again (AIB-168j). `draft --item ID` writes one item's gist
+again: new prose, tags and `updated_at`, everything else kept. A full gist is
+never replaced by a brief one because its source could not be read that day.
+
+## One story by hand: `gists.py add`
+
+The unit of change is one item (AIB-168j). `add` puts an item and its gist into
+the latest published edition, or `--date`, and moves everything that must agree
+with them: counts, the index total, the gist index, `manual.json` and the
+figure. No other item changes, except the ranks below it. Never hand-edit those
+files; to correct an item, run `add` again with the same id. It checks a copy
+first and puts both `content/` and `apps/web/public/gist-images/` back if a
+write fails. The routine around it is `/proj-add-gist`.
 
 A weekly X post whose URL another gist lists as a `source` link reuses that
 gist instead of getting a preview of its own (`gist_contract.linked_sources`,

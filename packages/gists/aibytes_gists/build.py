@@ -233,17 +233,23 @@ def make_preview_gist(entry, item, issue_slug, now, stats_as_of, tag_names):
     return gist, gist_contract.gist_problems(gist, tag_names=tag_names), []
 
 
+def add_appearance(gist, appearance):
+    """Add one appearance to `gist` in place, unless it is there: editions
+    oldest first, then weekly issues."""
+    if any(a.get("item_id") == appearance["item_id"] for a in gist["appearances"]):
+        return
+    gist["appearances"].append(appearance)
+    dated = [a for a in gist["appearances"] if "edition_date" in a]
+    weekly = [a for a in gist["appearances"] if "issue_slug" in a]
+    dated.sort(key=lambda a: a["edition_date"])
+    weekly.sort(key=lambda a: int(str(a["issue_slug"]).split("-")[-1] or 0))
+    gist["appearances"] = dated + weekly
+
+
 def refresh(gist, item, kind, date, now, stats_as_of, facts=None, issue_slug=None, post=None):
     """A repeat: one more appearance, fresh stats, the badge if earned."""
     gist = json.loads(json.dumps(gist))
-    appearance = _appearance(item["id"], date, issue_slug)
-    if not any(a.get("item_id") == item["id"] for a in gist["appearances"]):
-        gist["appearances"].append(appearance)
-        dated = [a for a in gist["appearances"] if "edition_date" in a]
-        weekly = [a for a in gist["appearances"] if "issue_slug" in a]
-        dated.sort(key=lambda a: a["edition_date"])
-        weekly.sort(key=lambda a: int(str(a["issue_slug"]).split("-")[-1] or 0))
-        gist["appearances"] = dated + weekly
+    add_appearance(gist, _appearance(item["id"], date, issue_slug))
     old = gist.get("stats") or {}
     stats = stats_for(kind, item, facts, post=post)
     # Refresh what this item carries and keep the rest: a repo's fetched facts,
@@ -255,6 +261,15 @@ def refresh(gist, item, kind, date, now, stats_as_of, facts=None, issue_slug=Non
     if item.get("front_page") is True and kind == "hn":
         gist["front_page"] = True
     gist["updated_at"] = now
+    return gist
+
+
+def rewrite(old, fresh):
+    """The published gist with new prose. Its slug, links, picture, stats,
+    appearances and `created_at` stay (AIB-168j)."""
+    gist = json.loads(json.dumps(old))
+    for key in ("tags", "depth", "lede", "sections", "updated_at"):
+        gist[key] = fresh[key]
     return gist
 
 
@@ -361,6 +376,12 @@ def build(date=None, gists_path=None, content_root=DEFAULT_CONTENT_ROOT, cache_r
         if fatal:
             report["failed"][item_id] = fatal
             continue
+        if entry.get("rewrite"):
+            path = root / "gists" / f"{entry['slug']}.json"
+            if item.get("gist") != entry["slug"] or not path.exists():
+                report["failed"][item_id] = [f"its gist {entry['slug']} not found"]
+                continue
+            gist = rewrite(_read(path), gist)
         files[entry["slug"]] = gist
         entries.append({"slug": entry["slug"], "source_key": gist_contract.source_key(item["source_url"]),
                         "path": f"gists/{entry['slug']}.json", "created_at": now})

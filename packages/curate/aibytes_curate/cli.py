@@ -7,6 +7,10 @@
 `rank` is not part of the daily run: it adds `rank` to an edition published
 before `build` wrote one, and changes nothing else.
 
+On a date that already has an edition, both work from it (merge.py, AIB-168j):
+published items are kept as they are, and only stories that are not there yet
+are written up and added.
+
 Both start by re-deriving the day's drafts from the snapshots, so `build` never
 trusts the curation request as state - a stale or hand-edited curation.json
 cannot change what gets published, it can only be out of date, and then `build`
@@ -18,7 +22,7 @@ import json
 import pathlib
 import sys
 
-from . import adapters, edition as edition_mod, links, rank, relevance, summaries as summaries_mod
+from . import adapters, edition as edition_mod, links, merge, rank, relevance, summaries as summaries_mod
 # `contract` is packages/feed-schema/validate.py, which edition.py puts on the
 # path; going through it keeps one copy of that import in the package.
 from .edition import contract, CurateError, REPO_ROOT
@@ -60,7 +64,9 @@ def _resolve_links(args, drafts):
                                 edition_mod.LINKS_FILENAME, args.cadence)
     cache = edition_mod.read_links(path)
     before = dict(cache)
-    if not args.no_resolve_links:
+    # Redoing one item reads the saved links and never adds to them: it may be
+    # refused, and a refusal promises that nothing was written.
+    if not (args.no_resolve_links or getattr(args, "item", None)):
         links.lookup(drafts, cache)
     upgraded = links.apply_cache(drafts, cache)
     if cache != before:
@@ -71,11 +77,17 @@ def _resolve_links(args, drafts):
 
 def cmd_draft(args):
     kept, rejected, missing, resolved = prepare(args)
+    if args.item:
+        return _draft_item(args, kept)
+    planned = merge.plan(kept, args.content_root, args.date)
     stamp = edition_mod.now_stamp()
     tags_doc = edition_mod.read_json(
         pathlib.Path(args.content_root) / "tags.json", "tags.json")
 
-    request = summaries_mod.curation_request(kept, tags_doc, args.date, stamp)
+    request = summaries_mod.curation_request(planned.new, tags_doc, args.date, stamp)
+    # The runner reads these two: they decide whether Claude and build run.
+    request["published"] = planned.carried
+    request["repairs"] = [item["id"] for item in planned.repairs]
     request_path = edition_mod.write_json(
         edition_mod.day_path(args.data_root, args.date,
                              edition_mod.CURATION_FILENAME, args.cadence),
@@ -88,12 +100,64 @@ def cmd_draft(args):
     _report_sources(missing)
     if resolved:
         print(f"resolved {resolved} launch link(s) to the product's own site")
-    print(f"wrote {_shown(request_path)} ({len(kept)} item(s) needing a summary and tags)")
+    print(f"wrote {_shown(request_path)} ({len(planned.new)} item(s) needing a summary and tags)")
+    if planned.published:
+        print(f"{planned.carried} item(s) already published for {args.date}; they stay as they are")
+    for item in planned.repairs:
+        print(f"hand-added item to put back: {item['id']}")
     print(f"wrote {_shown(rejected_path)} ({len(rejected)} rejected)")
-    _report_counts(edition_mod.tally([d.item for d in kept]))
+    _report_counts(edition_mod.tally([d.item for d in planned.new]))
     _report_rejections(rejected)
-    print("\nnext: write the summaries file, then run "
-          f"`build --date {args.date} --summaries <file>`")
+    if planned.new:
+        print("\nnext: write the summaries file, then run "
+              f"`build --date {args.date} --summaries <file>`")
+    elif planned.repairs:
+        print(f"\nnext: no summaries needed; run `build --date {args.date}`")
+    else:
+        print("\nnothing new to add")
+    return 0
+
+
+def _draft_item(args, kept):
+    """The curation request for one published item (AIB-168j)."""
+    published, _, draft = merge.find(kept, args.content_root, args.date, args.item)
+    tags_doc = edition_mod.read_json(
+        pathlib.Path(args.content_root) / "tags.json", "tags.json")
+    request = summaries_mod.curation_request(
+        [draft], tags_doc, args.date, edition_mod.now_stamp())
+    request["published"] = len(published["items"])
+    request["repairs"] = []
+    path = edition_mod.day_path(
+        args.data_root, args.date, edition_mod.CURATION_FILENAME, args.cadence)
+    edition_mod.write_json(path, request)
+    print(f"wrote {_shown(path)} (1 item to redo: {args.item})")
+    return 0
+
+
+def _build_item(args, kept):
+    """One item's new summary and tags, and nothing else in the edition."""
+    if not args.summaries:
+        raise CurateError("--item needs --summaries")
+    published, item, draft = merge.find(kept, args.content_root, args.date, args.item)
+    content_root = pathlib.Path(args.content_root)
+    tags_doc = edition_mod.read_json(content_root / "tags.json", "tags.json")
+    written = summaries_mod.load(args.summaries)
+    tag_names = contract.tag_names(tags_doc)
+    problems, warnings = summaries_mod.check(written, [draft], tag_names)
+    for warning in warnings:
+        print(f"warning: {warning}")
+    if problems:
+        print(f"{args.summaries} does not match the 1 item(s) in this edition, "
+              "so nothing was written:\n" + "\n".join(problems), file=sys.stderr)
+        return 1
+    item["summary"] = written[args.item]["summary"].strip()
+    item["tags"] = list(written[args.item]["tags"])
+    index = edition_mod.read_json(content_root / "index.json", "index.json")
+    edition_mod.check(published, index, tag_names)
+    path = edition_mod.edition_path(content_root, args.date)
+    edition_mod.write_json(path, published)
+    contract.validate_content_root(content_root)
+    print(f"wrote {_shown(path)}; only {args.item} changed")
     return 0
 
 
@@ -101,38 +165,55 @@ def cmd_build(args):
     # The resolved-link count is draft's news, not build's: by here the cache
     # normally answers every hint and nothing was looked up.
     kept, rejected, missing, _ = prepare(args)
+    if args.item:
+        return _build_item(args, kept)
     stamp = edition_mod.now_stamp()
     content_root = pathlib.Path(args.content_root)
+    planned = merge.plan(kept, content_root, args.date)
 
     tags_doc = edition_mod.read_json(content_root / "tags.json", "tags.json")
     tag_names = contract.tag_names(tags_doc)
 
-    written = summaries_mod.load(args.summaries)
-    problems, warnings = summaries_mod.check(written, kept, tag_names)
+    if planned.new and not args.summaries:
+        raise CurateError(f"{len(planned.new)} new item(s) need a summary; pass --summaries")
+    written = summaries_mod.load(args.summaries) if args.summaries else {}
+    if planned.published:
+        already = {item["id"] for item in planned.published["items"]} & set(written)
+        already -= {draft.id for draft in planned.new}
+        if already:
+            print(f"{len(already)} summary(ies) ignored: those items are already published")
+            written = {i: entry for i, entry in written.items() if i not in already}
+    problems, warnings = summaries_mod.check(written, planned.new, tag_names)
     if problems:
         raise CurateError(
-            f"{args.summaries} does not match the {len(kept)} item(s) in this "
+            f"{args.summaries} does not match the {len(planned.new)} item(s) in this "
             f"edition, so nothing was written:\n" + "\n".join(problems))
     for warning in warnings:
         print(f"warning: {warning}", file=sys.stderr)
 
-    items = summaries_mod.merge(kept, written)
-    # Last key, after `hidden`, so existing diffs stay small. Ranked over every
-    # kept item before any hide is applied, so a hide never renumbers.
-    ranks = rank.assign(kept)
-    for item in items:
-        item["rank"] = ranks[item["id"]]
+    # Ranked before any hide is applied, so a hide never renumbers.
+    items = merge.assemble(planned, summaries_mod.merge(planned.new, written))
     hidden_doc = edition_mod.read_json(content_root / "hidden.json", "hidden.json")
     items, orphans = edition_mod.apply_hidden(items, hidden_doc, args.date)
     if orphans:
         raise CurateError(
-            "hidden.json logs item(s) this run no longer produces, so nothing "
-            "was written. Un-hide them first, or restore the snapshot they "
-            "came from:\n" + "\n".join(f"  {i}" for i in orphans))
+            "hidden.json logs item(s) that are neither published nor in this "
+            "run, so nothing was written. Un-hide them first, or restore the "
+            "snapshot they came from:\n" + "\n".join(f"  {i}" for i in orphans))
 
-    document = edition_mod.build(items, args.date, stamp)
-    index = edition_mod.update_index(
-        edition_mod.read_json(content_root / "index.json", "index.json"), document)
+    old_index = edition_mod.read_json(content_root / "index.json", "index.json")
+    if planned.published and items == planned.published["items"]:
+        # Same items, so the same edition: its "updated" time does not move.
+        document = planned.published
+        index = edition_mod.update_index(old_index, document)
+        if index["editions"] == old_index.get("editions"):
+            _report_sources(missing)
+            print(f"nothing new for {args.date}; the edition is unchanged")
+            _report_counts(document["counts"])
+            return 0
+    else:
+        document = edition_mod.build(items, args.date, stamp)
+        index = edition_mod.update_index(old_index, document)
     edition_mod.check(document, index, tag_names)
 
     edition_path = edition_mod.write_json(
@@ -155,6 +236,9 @@ def cmd_build(args):
     _report_sources(missing)
     total = sum(document["counts"].values())
     print(f"wrote {_shown(edition_path)} ({total} visible item(s))")
+    if planned.published:
+        print(f"added {len(planned.new)}, put back {len(planned.repairs)}, "
+              f"kept {planned.carried} as published")
     print(f"wrote {_shown(content_root / 'index.json')}")
     _report_counts(document["counts"])
     hidden_now = sum(1 for i in items if i.get("hidden"))
@@ -312,10 +396,15 @@ def build_parser():
         )
         sub.set_defaults(handler=handler)
 
+    for name in ("draft", "build"):
+        subparsers.choices[name].add_argument(
+            "--item", default=None, metavar="ID",
+            help="redo the summary and tags of this one published item")
     build_sub = subparsers.choices["build"]
     build_sub.add_argument(
-        "--summaries", required=True,
-        help="the summaries file: {id: {summary, tags}} written by Claude",
+        "--summaries", default=None,
+        help="the summaries file: {id: {summary, tags}} written by Claude "
+             "(needed when there are new items)",
     )
     subparsers.choices["rank"].add_argument(
         "--force", action="store_true",

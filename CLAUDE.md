@@ -25,7 +25,7 @@ matching files — this file stays a map.
 | `packages/runner/` | The daily runner: the scheduled job that publishes an edition, the GitHub Actions workflows that schedule it (launchd agents as a fallback), and the watchdog |
 | `packages/subscribers/` | Export, mark and count app subscribers in the `aibytes` Firestore database. Prints counts and paths only |
 | `packages/feed-schema/` | The contract for everything in `content/`: schemas, `feed.d.ts`, `validate.py`, `hide.py` |
-| `content/` | The published data — `editions/YYYY-MM-DD.json`, `index.json`, `tags.json`, `hidden.json`, `gists/` |
+| `content/` | The published data — `editions/YYYY-MM-DD.json`, `index.json`, `tags.json`, `hidden.json`, `manual.json` (items added by hand), `gists/` |
 | `.claude/skills/` | Claude Code skills. Stays at the repo root — nested skill dirs are not in autocomplete until a file in them is touched |
 | `.claude/rules/` | Path-scoped conventions, loaded on demand |
 | `apps/web/` | The aibytes.io daily-edition app: Vite + React, a static build for GitHub Pages served from the root, with `content/` at `/content/` *(scaffold; AIB-8h phase 4)* |
@@ -62,11 +62,15 @@ python3 packages/curate/curate.py rank --date 2026-08-31   # back-fill rank only
 python3 packages/gists/gists.py draft --date 2026-11-11
 python3 packages/gists/gists.py build --date 2026-11-11 --gists .cache/gists/2026-11-11/gists.json
 python3 packages/gists/gists.py draft --issue issue-19
+# One story by hand, into the latest edition (or --date). /proj-add-gist is the full routine.
+python3 packages/gists/gists.py add --item item.json --gist gist.json --dry-run
 python3 .claude/skills/generate-newsletter-content/scripts/publish_gists.py --issue issue-19 --wait 600
 
 # The daily runner: sync main -> fetch -> curate -> validate -> commit -> push, then Slack.
-# This is what the edition workflow calls at 13:30 IST (08:00 UTC); --date backfills or re-runs a day.
+# This is what the edition workflow calls at 13:30 IST (08:00 UTC); --date backfills a day, or adds what
+# is new to one already published; it never rewrites or drops a published item.
 python3 packages/runner/run.py --date 2026-08-31
+python3 packages/runner/run.py --date 2026-08-31 --item ID   # redo one item, nothing else
 python3 packages/runner/run.py --skip-fetch --no-push   # rehearse, change nothing
 python3 packages/runner/check.py                        # is today's edition published?
 bash packages/runner/aibytes_runner/launchd/install.sh  # fallback only: (re)install the launchd agents
@@ -189,5 +193,6 @@ Three special cases:
   `content/` and `newsletter/data/` straight to `main`; GitHub Pages deploys on
   push. That is the one case where generated content bypasses review. It stages
   only those two paths - never `git add -A` - and it refuses to push from any
-  branch but `main`. It fast-forwards to `origin/main` before it fetches, so a
+  branch but `main`, or to start when anything is staged or those two paths have
+  local changes. It fast-forwards to `origin/main` before it fetches, so a
   merged curate change reaches the next edition.
