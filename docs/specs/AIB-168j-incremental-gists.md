@@ -1,7 +1,8 @@
 # Spec: incremental gists and item-scoped edition runs
 
 - **Ticket:** AIB-168j
-- **Status:** draft, for the publisher's review
+- **Status:** open questions answered by the publisher on 31 Dec 2026 (see
+  Decisions); the plan awaits review
 - **Follows:** AIB-167e (the hand-written "Cursor becomes Grok Build" gist),
   `docs/decisions/product/AIB-167e-gist-figure.md`
 - **Touches:** `packages/gists`, `packages/curate`, `packages/runner`,
@@ -36,15 +37,17 @@ idea a person touched the edition.
 **The rule this spec sets:** *the unit of change is one item.* That means its
 edition entry, its gist file, its `gists/index.json` entry, the edition's
 `counts`, and the `index.json` total. A run never rewrites an item it did not
-change. Every write is checked on a copy first and lands entirely or not at
-all.
+change, and never drops a published item. Every write is checked on a copy
+first and lands entirely or not at all.
 
 ### User stories and acceptance
 
-**S1. Add one gist to a published edition.**
+**S1. Add one gist to the latest edition.**
 As the publisher, I run
-`gists.py add --date D --item item.json --gist gist.json [--figure img.jpg]`
-and the item and its gist appear in edition D.
+`gists.py add --item item.json --gist gist.json [--figure img.jpg]`
+and the item and its gist appear in the latest published edition: the newest
+date in `index.json`. `--date D` overrides that, and is refused when D has no
+edition.
 - The item goes at the top of its category. Every published item ranked at or
   below that position moves down by one, and no other field of any other item
   changes (byte-for-byte, apart from `rank`).
@@ -72,40 +75,49 @@ exits non-zero and the content tree is byte-identical to before.
 has no image, it also sets the item's and the gist's `image` to that URL as a
 `thumbnail`, which feeds the large share card (AIB-167e D1).
 
-**S5. The runner leaves a published date alone.**
-`run.py --date D` for a date that already has a published edition exits 0
-without changing anything. The Slack message reads "already published, skipped"
-and no failure is reported. This means a late scheduled run after a manual
-change, or a duplicate dispatch, does nothing.
+**S5. Every run on a published date is a merge.**
+`run.py --date D`, scheduled or by hand, on a date that already has an edition
+fetches again and adds only the items that are not in it yet.
+- Every published item stays exactly as it is: summary, tags, signals, rank,
+  `gist` and `hidden`. This holds even when the item is no longer in the new
+  snapshots.
+- A new item goes at the end: it takes the next rank after the current last
+  one, which also makes it the last item in its category. No existing rank
+  moves.
+- With nothing new and every item's gist written, `content/` is byte-identical, Claude is not called, and
+  Slack says "nothing new".
+- Running it any number of times loses nothing and duplicates nothing.
 
-**S6. Re-runs are explicit and narrow.**
-- `run.py --date D --refresh` fetches again and adds only items that are not
-  yet in the edition: Claude summarises those and gists those, and every
-  published item is kept exactly as it is.
-- `run.py --date D --item ID` redoes one item's summary and gist and nothing
-  else.
-- `run.py --date D --force` is the old full rebuild. Hand-added items still
-  survive it (S7).
+**S6. Redo one item.**
+`run.py --date D --item ID` rewrites one item's summary, tags and gist prose
+from the day's saved snapshots, and touches nothing else. Its rank, gist slug,
+appearances and `created_at` stay.
 
-**S7. Hand-added items survive every rebuild.**
-`gists.py add` records the item in `content/manual.json`. `curate build`
-carries every manual item for D into any rebuild, with its rank position and
-`gist`, the same way `hidden.json` carries hides forward today.
+**S7. Hand-added items and gists are permanent.**
+- `gists.py add` records the item in `content/manual.json`. A build merges
+  published items, manual items and new snapshot items, so a hand-added item
+  comes back even if the edition file has to be rebuilt from nothing.
+- No run deletes a gist file, changes its slug or removes an appearance, so
+  its URL keeps working. Hiding (`hide.py`) stays the only way to take one
+  down.
 
 **S8. A repeatable skill.**
-`/proj-add-gist <url> [image] [--date D]` runs the AIB-167e flow end to end. It
-stops for the publisher's approval before anything is written to `content/`.
+`/proj-add-gist <url> [image] [--date D]` runs the AIB-167e flow end to end,
+into the latest edition by default. It stops for the publisher's approval before
+anything is written to `content/`.
 
 ## Design
 
 ### `gists.py add` (packages/gists, new `aibytes_gists/add.py`)
 
 ```
-gists.py add --date D --item item.json --gist gist.json
+gists.py add --item item.json --gist gist.json [--date D]
              [--figure IMG --alt TEXT] [--rank top|N] [--dry-run]
              [--content-root content] [--public-root apps/web/public]
 ```
 
+- **Date.** The newest edition in `index.json`, unless `--date` is given. The
+  command does not run git, so the skill updates from `origin/main` first.
 - **Inputs.**
   - `item.json` is one edition item. Its id is derived with
     `feed-schema/item_id.py` when left out.
@@ -113,8 +125,7 @@ gists.py add --date D --item item.json --gist gist.json
     what the file says: `slug` (taken from the index when the source key is
     already there), `appearances` (appended), `created_at` (kept when present),
     `updated_at`, and `figure.url`.
-- **Refuses** when edition D is not published yet. This is the v1 behaviour;
-  see open question Q2.
+- **Refuses** an explicit `--date` with no published edition.
 - **Checks on a copy.** It writes the whole changed tree to a temporary copy
   of `content/`, runs `validate_content_root` on it, and copies the changed
   files back only after it passes. This is the same pattern as `hide.py` and
@@ -156,32 +167,41 @@ gists.py add --date D --item item.json --gist gist.json
 
 ### Curate: build merges (packages/curate)
 
-`curate build --date D` now reads the published `editions/D.json` when it
-exists:
+When `editions/D.json` exists, `draft` and `build` work from it:
 
-| Mode | Existing items | New snapshot items | Manual items |
+| Mode | Published items | New snapshot items | Manual items |
 |---|---|---|---|
-| default (`--merge`, new default) | kept verbatim, including summary, tags, rank and `gist` | summarised and appended; ranked among themselves after the current last rank | kept |
-| `--item ID` | only ID is replaced (new summary, same rank) | ignored | kept |
-| `--fresh` (what `--force` uses) | rebuilt as today | rebuilt as today | carried in at the top of their category |
+| default | kept verbatim | summarised, ranked among themselves, numbered on from the last rank | kept; put back at the top of their category if missing |
+| `--item ID` | only ID gets a new summary and tags | ignored | kept |
 
-- `curate draft` gets the same switch, so Claude is asked only about new items,
-  or about the single item.
+With no published edition, a build works as it does today, plus any manual
+items for D. There is no full-rebuild mode: it is the one thing that could lose
+items.
+
+- **"Already published"** means the same `source_key(source_url)`, or the same
+  `dedup_key(url)`, as an item in the edition. Ids are not enough: they come
+  from titles, which HN and TechCrunch edit. A genuinely new item whose id is
+  taken gets the next free suffix.
+- `curate draft` asks Claude only about the new items, or the single item.
 - `hidden.json` keeps working as it does now.
 - `rank` stays 1..N in every mode.
 
 ### Runner (packages/runner, edition.yml)
 
-- **Before fetching**, the runner checks for a published edition. If
-  `content/editions/D.json` is on `origin/main` after the sync step and none of
-  `--refresh`, `--item` or `--force` is given, the run exits 0 with a skipped
-  Slack line.
-- **New flags:** `--refresh`, `--item ID` and `--force`, passed through to
-  curate and gists. The gists step only drafts items without a `gist`, and
-  `--item` limits the draft to that one id.
-- **`edition.yml` `workflow_dispatch`** gains a `mode` choice input (`skip`, the
-  default, plus `refresh` and `force`) and an `item` string input. The
-  scheduled cron run always uses `skip`.
+- **Nothing new:** when `draft` finds no new items, the summaries and build
+  steps are skipped. The gists step still runs if a published item has no gist,
+  so one that failed earlier is retried. The refreshed snapshots may still be committed.
+- **Gists step:** drafts only items with no `gist`. Today it treats every item
+  whose gist exists as a repeat and rewrites that gist's stats and
+  `updated_at`, so a second run would touch the whole edition.
+- **`--item ID`** passes through to curate and gists, and implies
+  `--skip-fetch`. `edition.yml` gains an `item` input.
+- **Push race.** A hand-added gist can merge while a run is in progress, and
+  both change the same edition file. If the rebase in `_push` conflicts, the
+  run aborts the rebase, pushes nothing and reports the failure. Running it
+  again merges onto the new `main`.
+- The cron is unchanged: one run a day, for that day's date. A refresh
+  therefore happens on a repeat, late or manual run; this adds no extra runs.
 
 ### Skill `/proj-add-gist` (.claude/skills/proj-add-gist/)
 
@@ -192,10 +212,12 @@ The steps in `SKILL.md`:
    announcement and the community reaction, using `packages/fetchers` where a
    fetcher exists.
 3. Draft `item.json` and `gist.json` in the write-gists voice and caps.
-4. Run `gists.py add --dry-run`.
+4. Update from `origin/main` and run `gists.py add --dry-run`.
 5. Preview the gist on the dev server, then stop for the publisher's approval.
-6. Run `gists.py add`.
-7. Commit, open the PR and squash-merge it.
+6. Update from `origin/main` again and run `gists.py add`, so an edition
+   published during the review is the one that gets the item.
+7. Commit, open the PR and squash-merge it. If a newer edition or a refresh
+   lands first, reset the branch to `origin/main` and repeat step 6.
 8. Check the live URL and its `og:image`.
 
 `scripts/` holds the mechanical parts: `make_item.py` builds `item.json` from a
@@ -214,15 +236,13 @@ tags. Both take `--content-root`.
 
 ```bash
 # The new command
-python3 packages/gists/gists.py add --date 2026-12-01 \
+python3 packages/gists/gists.py add \
   --item .cache/gists/add/item.json --gist .cache/gists/add/gist.json \
   --figure ~/Downloads/shot.jpg --alt "..." --dry-run
 
-# Runner modes
-python3 packages/runner/run.py --date 2026-12-01                       # skips if published
-python3 packages/runner/run.py --date 2026-12-01 --refresh --no-push   # new items only
-python3 packages/runner/run.py --date 2026-12-01 --item ID --no-push   # one item
-python3 packages/runner/run.py --date 2026-12-01 --force --no-push     # full rebuild
+# Runner
+python3 packages/runner/run.py --date 2026-12-01 --no-push             # merge in new items
+python3 packages/runner/run.py --date 2026-12-01 --item ID --no-push   # redo one item
 
 # Gates
 python3 packages/feed-schema/validate.py
@@ -235,12 +255,12 @@ npm test -w @aibytes/web
 ```
 packages/gists/aibytes_gists/add.py          the add command (new)
 packages/gists/aibytes_gists/cli.py          `add` subcommand
-packages/curate/aibytes_curate/merge.py      merge/item/fresh over a published edition (new)
-packages/curate/aibytes_curate/cli.py        --merge (default), --item, --fresh
-packages/runner/aibytes_runner/cli.py        skip-if-published, --refresh/--item/--force
+packages/curate/aibytes_curate/merge.py      merge over a published edition (new)
+packages/curate/aibytes_curate/cli.py        merge by default, --item
+packages/runner/aibytes_runner/cli.py        nothing-new path, --item, push race
 packages/feed-schema/manual.schema.json      new; validate.py checks it
 content/manual.json                          new; Grok Build item back-filled
-.github/workflows/edition.yml                mode + item inputs
+.github/workflows/edition.yml                item input
 .claude/skills/proj-add-gist/                SKILL.md + scripts/
 tests/test_gists_add.py, test_curate_merge.py, test_runner.py (extended),
 tests/test_proj_add_gist.py, tests/test_feed_schema.py (manual.json)
@@ -284,16 +304,20 @@ def add(content_root, date, item, gist, figure=None, rank="top", dry_run=False):
   - an invalid gist leaves the tree byte-identical;
   - `--dry-run` writes nothing;
   - running twice is a no-op apart from timestamps;
-  - an edition that is not published yet is refused.
+  - the latest edition is the default date, and a date with no edition is
+    refused.
 - **Curate merge:**
-  - existing summaries and ranks are kept;
-  - new items are appended after the last rank;
+  - published items are byte-identical after a merge, including ones missing
+    from the new snapshots;
+  - new items are numbered on from the last rank, and ranks stay 1..N;
+  - a story whose title, id or source changed is not added twice;
   - `--item` changes one item;
-  - `--fresh` keeps manual and hidden items;
-  - ranks stay 1..N.
-- **Runner:** a published date is skipped and nothing runs after sync; each
-  flag is passed through to curate and gists; a duplicate run is a no-op. These
-  use the existing fake `claude` and fake git.
+  - a manual item missing from the edition is put back; a hidden one stays
+    hidden.
+- **Runner:** a second run with the same snapshots changes nothing in
+  `content/` and never calls Claude; a run with one new item writes one item
+  and one gist; `--item` is passed through; a conflicting push fails cleanly
+  and a re-run succeeds. These use the existing fake `claude` and fake git.
 - **Contract:** a valid `manual.json` passes; an orphan entry fails; the schema
   and `validate.py` agree.
 - **Skill:** the scripts are covered offline in `tests/test_proj_add_gist.py`.
@@ -315,44 +339,37 @@ def add(content_root, date, item, gist, figure=None, rank="top", dry_run=False):
 - **Never:**
   - make a gist failure fatal to `run.py`;
   - let the runner push from a branch other than `main`;
+  - drop a published item, or delete a gist file, in any run;
   - put fetched third-party text under `content/`;
   - reference aiBytes-hub.
 
 ## Success criteria
 
-1. With the Grok Build item in `manual.json`:
-   - `run.py --date 2026-12-01 --skip-fetch --no-push` is a no-op;
-   - `--force --no-push` rebuilds and keeps that item and its gist;
-   - `validate.py` passes after both.
+1. On 2026-12-01, `run.py --skip-fetch --no-push` run twice keeps every
+   published item, including the hand-added Grok Build one, unchanged. The
+   second run changes nothing, and `validate.py` passes after both.
 2. Re-creating AIB-167e with `gists.py add` reproduces today's
    `editions/2026-12-01.json` and the gist files byte-for-byte, apart from
    `updated_at`.
 3. A failing `add` leaves `git status` clean.
-4. A dispatched or scheduled run on an already-published date shows
-   "skipped" in Slack and pushes nothing.
+4. A repeat run that finds new stories adds them at the end of their
+   categories; one that finds none says "nothing new" in Slack.
 5. `/proj-add-gist` takes a URL to a merged PR and a live, checked gist, with
    exactly one approval stop.
 6. All tests pass, and `.claude/rules/gists.md` and `feed-schema.md` describe
    `gists.py add` and the one-item rule.
 
-## Open questions
+## Decisions (publisher, 31 Dec 2026)
 
-- **Q1. Should a scheduled run on a published date skip, or refresh?**
-  - *Skip* (proposed) is the safest, but stories posted later in the day only
-    get in through a manual `--refresh`.
-  - *Refresh* picks them up automatically, at the cost of appending items
-    after people have already seen the edition.
-- **Q2. Should `add` work before the date's edition exists?**
-  - Proposed: refuse in v1.
-  - The alternative is to queue the item in `manual.json` alone and let the
-    run's merge insert it and build its gist. That is nicer, but the gist
-    would publish later than the item.
-- **Q3. Where should new items go in a `--refresh`?**
-  - Proposed: after the current last rank, so nothing the reader has seen
-    moves.
-  - The alternative is to merge them into the full ranking, which renumbers
-    existing items.
-- **Q4. `manual.json` or a field on each item?**
-  - A `"manual": true` field on the item is simpler to read, but it widens the
-    item schema that the shipped extension reads.
-  - A separate file keeps the item schema untouched. It is proposed.
+- **Q1. A run on a published date refreshes it.** It merges, so nothing is lost
+  however often it runs, and gists stay reachable by URL. This replaces the
+  draft's "skip", and removes `--refresh` and `--force`: merging is now the only
+  behaviour.
+- **Q2. An ad hoc link goes into the latest existing edition.** There is always
+  one, so nothing is queued.
+- **Q3. New items from a refresh go at the end of their category.**
+- **Q4. Hand-added items are recorded in `content/manual.json`,** which the
+  merge also reads.
+
+A hand-added item still goes to the top of its category (S1), as in AIB-167e:
+the publisher chose it. Q3 covers items a refresh finds.

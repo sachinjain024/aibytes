@@ -1,0 +1,56 @@
+# Implementation Plan: AIB-168j, incremental gists
+
+Status: **for the publisher's review**.
+Spec: `docs/specs/AIB-168j-incremental-gists.md`.
+Ticket: `.longclaw/tickets/AIB-168j/ticket.md`. Task list: `docs/plans/AIB-168j-todo.md`.
+The ticket's checklist uses the same numbers.
+
+## Overview
+
+One branch (`AIB-168j-incremental-gists`), one commit per task, one
+squash-merged PR.
+
+| Phase | What works at the end |
+|---|---|
+| 3. `gists.py add` | A gist goes into the latest edition with one command |
+| 4. Runs merge | Running a date again adds new stories and loses nothing |
+| 5. `/proj-add-gist` | A link becomes a live gist, with one approval stop |
+| 6-7. Rules and ship | Docs match, everything passes, the PR is merged |
+
+## Order
+
+```
+3.1 manual.json ─┬─ 3.2 add ── 3.3 figure ─────────────┬─ 5.1 ── 5.2 ── 6 ── 7
+                 └─ 4.1 merge ─┬─ 4.3 runner ── 4.5 ───┘
+                    4.2 gists ─┘        └─ 4.4 --item
+```
+
+Checkpoints: after 3.3 and after 4.5, run the full suite and `validate.py`, and
+rehearse on a copy of the real `content/`.
+
+## Decisions
+
+- **Merging is the only behaviour.** No skip, refresh or force modes.
+- **Published items are copied, never rebuilt.** The merge starts from the
+  edition file and appends, so no code path can drop an item.
+- **Match by source page, then by link, not by id.** Ids come from titles, and a
+  retitled story would otherwise appear twice.
+- **`--item` goes last in its phase.** Nothing else depends on it, so it can be
+  cut if the PR gets too big.
+
+## Risks
+
+| Risk | Handling |
+|---|---|
+| A second run today rewrites every gist's stats and `updated_at` | 4.2 drafts only items with no `gist` |
+| A run with no new items fails today: an empty summaries file is an error | 4.3 skips those steps |
+| A hand-added gist merges while a run is in progress | 4.5: the push fails cleanly; a re-run merges |
+| `hide.py` and curate write JSON with different escaping, so an edit could rewrite a whole file | 3.2 and 4.1 keep each file's existing style, as `curate.py rank` does |
+| The day's snapshots and curation files are overwritten by a refresh | Accepted: the edition holds the published items, and git holds the old files |
+| `curate.py rank` refuses a refreshed date, whose snapshots no longer match | Accepted: it only back-fills editions that have no rank |
+
+## Not in this plan
+
+- More scheduled runs. The cron stays at once a day.
+- Updating votes or stars on published items during a refresh.
+- Removing a hand-added item; use `hide.py`.
