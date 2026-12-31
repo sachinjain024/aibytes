@@ -53,7 +53,8 @@ Product Hunt launch is the exception: every launch of a product shares one
 page, so its key is the page plus `#` and Product Hunt's launch id, which the
 gist also stores as `launch_id` (AIB-180j). Don't key on the slug: Product
 Hunt renames it. Launch gists from before that keep their plain key and are
-matched by `launch_id`. A
+matched by `launch_id`. An item gets a snapshot post's id only when the post's
+name or slug matches it, even if it is the only post on the page. A
 repeat is never fetched and never shown to Claude. `build` appends the
 appearance, refreshes stats, may set `front_page`, and bumps `updated_at`.
 A slug never changes once it is in the index.

@@ -82,7 +82,7 @@ class Tree:
         ph = self.root / "data" / "2026" / "11" / "days" / DATE / "producthunt"
         ph.mkdir(parents=True)
         (ph / "ph_data.json").write_text(json.dumps({"posts": [
-            {"id": "1288148", "name": "Alsona", "createdAt": "2026-11-10T08:01:00Z",
+            {"id": "1288148", "name": "Alsona", "slug": "alsona", "createdAt": "2026-11-10T08:01:00Z",
              "url": "https://www.producthunt.com/products/alsona?utm_campaign=producthunt-api"}]}))
         self.cache = self.root / ".cache" / "gists"
 
@@ -355,6 +355,16 @@ class TestLaunchesOfOneProduct(unittest.TestCase):
         result, _ = self.draft([self.MEETINGS, self.OPUS], [], [known])
         self.assertEqual([r["slug"] for r in result["repeats"]], ["ph-claude-meetings"])
         self.assertEqual(result["new"], [])
+        self.assertEqual(result["skipped"], [{"item_id": self.OPUS["id"], "reason": "launch not in the snapshot"}])
+
+    def test_the_only_post_on_a_page_still_has_to_be_this_launch(self):
+        # A weekly draft reads every snapshot, so an old Meetings post can be
+        # the only one on the page of an Opus row.
+        row = {"id": "ph-claude-opus-5-6-issue-25", "title": "Claude Opus 5.6", "source_url": CLAUDE_PAGE}
+        self.assertIsNone(draft_mod.launch_post(row, {CLAUDE_PAGE: self.POSTS[:1]}))
+        known = launch_gist("ph-claude-meetings", "Claude Meetings", "1314781")
+        result, _ = self.draft([self.OPUS], self.POSTS[:1], [known])
+        self.assertEqual((result["new"], result["repeats"]), ([], []))
         self.assertEqual(result["skipped"], [{"item_id": self.OPUS["id"], "reason": "launch not in the snapshot"}])
 
     def test_the_newer_of_two_posts_with_one_name_is_the_one_meant(self):

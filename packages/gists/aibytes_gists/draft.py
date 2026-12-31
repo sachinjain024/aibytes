@@ -100,10 +100,9 @@ def _ph_posts_at(path):
 def launch_post(item, ph_by_page):
     """The snapshot post behind a Product Hunt item, or None when it can't be
     told apart from the product's other launches. The name decides, then the
-    slug in the item id; a name used twice means the newer launch."""
+    slug in the item id; a name used twice means the newer launch. A page's
+    only post has to match too: it can be an older launch of the product."""
     posts = ph_by_page.get(_page(item.get("source_url"))) or []
-    if len(posts) == 1:
-        return posts[0]
     title = _plain(item.get("title"))
     slug = gist_contract.slug_from_item_id(item["id"])
     named = ([p for p in posts if _plain(p.get("name")) == title]
