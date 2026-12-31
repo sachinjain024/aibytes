@@ -557,6 +557,18 @@ class TestValidateManual(unittest.TestCase):
         self.rejects({"schema_version": 1, "manual": ["x"]}, "must be an object")
         self.rejects(manual(added_at="yesterday"), "added_at")
 
+    def test_a_null_is_not_a_value(self):
+        self.rejects({"schema_version": 1, "manual": None}, "manual must be an array")
+        for key in contract.MANUAL_ENTRY_REQUIRED:
+            with self.subTest(key):
+                self.rejects(manual(**{key: None}), f"{key} must not be null")
+
+    def test_a_null_log_is_an_error_for_the_whole_tree_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (pathlib.Path(tmp) / "manual.json").write_text('{"schema_version": 1, "manual": null}')
+            with self.assertRaisesRegex(contract.FeedValidationError, "manual must be an array"):
+                contract.validate_content_root(tmp)
+
 
 class TestValidateContentRoot(unittest.TestCase):
     """The four files must also agree with each other."""

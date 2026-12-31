@@ -590,7 +590,7 @@ def validate_manual(manual, *, tag_names=None):
     problems = _missing(manual, MANUAL_REQUIRED) + _version(manual)
 
     entries = manual.get("manual")
-    if entries is not None and not isinstance(entries, list):
+    if "manual" in manual and not isinstance(entries, list):
         problems.append("manual must be an array")
     elif entries:
         seen = set()
@@ -612,6 +612,7 @@ def _manual_entry_problems(entry, tag_names):
         return ["must be an object"]
     problems = _missing(entry, MANUAL_ENTRY_REQUIRED)
     problems += [f"unknown key: {key}" for key in entry if key not in MANUAL_ENTRY_REQUIRED]
+    problems += [f"{key} must not be null" for key in MANUAL_ENTRY_REQUIRED if key in entry and entry[key] is None]
 
     date = entry.get("edition_date")
     if date is not None and not _is_date(date):
