@@ -31,6 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[3]
 sys.path.insert(0, str(REPO_ROOT / "packages" / "feed-schema"))
 from gist_contract import source_key  # noqa: E402
+from item_id import weekly_item_id  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("substack_export", HERE / "substack_export.py")
 substack_export = importlib.util.module_from_spec(_spec)
@@ -54,6 +55,41 @@ def gist_slugs(content_root):
     return {g["source_key"]: g["slug"] for g in index["gists"]}
 
 
+def launch_slugs(content_root, num):
+    """Product page key -> [(title, item id, slug)] for the launch gists in
+    issue `num`.
+
+    Every launch of a product links the same Product Hunt page, so the page
+    alone can't name the gist; being in this issue, by name, does (AIB-180j)."""
+    root = pathlib.Path(content_root)
+    index = json.loads((root / "gists" / "index.json").read_text(encoding="utf-8"))
+    found = {}
+    for entry in index["gists"]:
+        key = entry["source_key"].split("#")[0]
+        path = root / "gists" / f"{entry['slug']}.json"
+        if not key.startswith("producthunt.com/") or not path.exists():
+            continue
+        gist = json.loads(path.read_text(encoding="utf-8"))
+        for appearance in gist["appearances"]:
+            if appearance.get("issue_slug") == f"issue-{num}":
+                found.setdefault(key, []).append((gist["title"], appearance["item_id"], entry["slug"]))
+    return found
+
+
+def _launch_slug(li, key, num, launches):
+    """The gist of the launch this row names, or None. The row's name has to be
+    the gist's title or the one its item id in this issue was made from: another
+    launch's gist is worse than a link left pending."""
+    bold = re.search(r"<(b|strong)>(.*?)</\1>", li, re.S)
+    if not bold:
+        return None
+    name = " ".join(html.unescape(re.sub(r"<[^>]+>", "", bold.group(2))).split())
+    item_id = weekly_item_id("producthunt", name, num)
+    found = {slug for title, row_id, slug in launches.get(key, [])
+             if title.casefold() == name.casefold() or row_id == item_id}
+    return found.pop() if len(found) == 1 else None
+
+
 def _header(inner):
     """An <h2>'s inner HTML -> its text, with any logo swapped for the section's emoji."""
     name = re.sub(r"<[^>]+>", "", inner).strip()
@@ -65,11 +101,14 @@ def _header(inner):
     return name
 
 
-def _link_row(li, num, slugs, missing):
+def _link_row(li, num, slugs, missing, launches):
     """Point a row's Summary link at its gist; the row's other links are its sources."""
     hrefs = [html.unescape(h) for h in re.findall(r'<a href="([^"]*)"', li)]
     sources = [h for h in hrefs if h.startswith("http") and "aibytes.io/gists/" not in h]
-    slug = next((slugs[k] for k in map(source_key, sources) if k in slugs), None)
+    keys = [source_key(h) for h in sources]
+    # A Product Hunt page's own key belongs to one of its launches, not to this row's.
+    found = (_launch_slug(li, k, num, launches) if k.startswith("producthunt.com/") else slugs.get(k) for k in keys)
+    slug = next((s for s in found if s), None)
 
     def summary(m):
         if not slug:
@@ -91,7 +130,7 @@ def convert(src, content_root):
     title = html.unescape(re.search(r"<h1>(.*?)</h1>", s, re.S).group(1).strip())
     subtitle = html.unescape(re.search(r'<p class="sub">(.*?)</p>', s, re.S).group(1).strip())
     num = int(re.search(r"aiBytes_ #(\d+)", s).group(1))
-    slugs = gist_slugs(content_root)
+    slugs, launches = gist_slugs(content_root), launch_slugs(content_root, num)
 
     out, counts, missing, section = [], {}, [], None
     body = s[s.find('<div class="intro">'):] if '<div class="intro">' in s else s
@@ -108,7 +147,7 @@ def convert(src, content_root):
             out.append(f"<p>{substack_export.clean(m.group(2))}</p>")
         else:
             lis = re.findall(r"<li[^>]*>(.*?)</li>", m.group(3), re.S)
-            rows = [_link_row(substack_export.clean(li), num, slugs, missing) for li in lis]
+            rows = [_link_row(substack_export.clean(li), num, slugs, missing, launches) for li in lis]
             out += ["<ul>", *(f"<li>{r}</li>" for r in rows), "</ul>"]
             if section:
                 counts[section] = len(rows)

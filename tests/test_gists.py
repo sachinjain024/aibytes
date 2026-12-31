@@ -82,7 +82,7 @@ class Tree:
         ph = self.root / "data" / "2026" / "11" / "days" / DATE / "producthunt"
         ph.mkdir(parents=True)
         (ph / "ph_data.json").write_text(json.dumps({"posts": [
-            {"id": "1288148", "name": "Alsona", "createdAt": "2026-11-10T08:01:00Z",
+            {"id": "1288148", "name": "Alsona", "slug": "alsona", "createdAt": "2026-11-10T08:01:00Z",
              "url": "https://www.producthunt.com/products/alsona?utm_campaign=producthunt-api"}]}))
         self.cache = self.root / ".cache" / "gists"
 
@@ -285,6 +285,116 @@ class TestDraft(unittest.TestCase):
             result = tree.draft()
         self.assertEqual(len(result["new"]), 1)
         self.assertEqual(result["skipped"][0]["item_id"], "tc-model-ships-again-2026-11-11")
+
+
+CLAUDE_PAGE = "https://www.producthunt.com/products/claude"
+
+
+def ph_post(post_id, slug, name, created="2026-11-10T08:00:00Z"):
+    return {"id": post_id, "slug": slug, "name": name, "createdAt": created,
+            "url": CLAUDE_PAGE + "?utm_campaign=producthunt-api"}
+
+
+def launch_gist(slug, title, launch_id=None):
+    gist = {"slug": slug, "kind": "launch", "title": title, "source_url": CLAUDE_PAGE,
+            "created_at": "2026-11-01T08:30:00Z"}
+    return dict(gist, launch_id=launch_id) if launch_id else gist
+
+
+class TestLaunchesOfOneProduct(unittest.TestCase):
+    """AIB-180j: every Claude launch has the page /products/claude, so Claude
+    Opus 5.6 opened the Claude Meetings gist."""
+
+    def draft(self, items, posts, gists=()):
+        tree = Tree(items=items, index_entries=[index_entry(g["slug"], CLAUDE_PAGE) for g in gists[:1]])
+        self.addCleanup(tree.close)
+        (tree.content / "gists").mkdir(exist_ok=True)
+        for gist in gists:
+            (tree.content / "gists" / f"{gist['slug']}.json").write_text(json.dumps(gist))
+        snapshot = tree.root / "data" / "2026" / "11" / "days" / DATE / "producthunt" / "ph_data.json"
+        snapshot.write_text(json.dumps({"posts": posts}))
+        with Fetchers() as fetchers:
+            return tree.draft(), fetchers
+
+    MEETINGS = item("ph-claude-meetings-2026-11-11", "producthunt", CLAUDE_PAGE, title="Claude Meetings")
+    OPUS = item("ph-claude-opus-5-6-2026-11-11", "producthunt", CLAUDE_PAGE, title="Claude Opus 5.6")
+    POSTS = [ph_post("1314781", "claude-meetings", "Claude Meetings"),
+             ph_post("1375417", "claude-opus-5-6", "Claude Opus 5.6")]
+
+    def test_a_second_launch_gets_its_own_gist(self):
+        for known in (launch_gist("ph-claude-meetings", "Claude Meetings", "1314781"),
+                      launch_gist("ph-claude-meetings", "Claude Meetings")):
+            result, _ = self.draft([self.OPUS], self.POSTS[1:], [known])
+            self.assertEqual(result["repeats"], [])
+            self.assertEqual([(e["slug"], e["launch_id"]) for e in result["new"]],
+                             [("ph-claude-opus-5-6", "1375417")])
+
+    def test_two_launches_on_one_day_get_two_gists_from_their_own_posts(self):
+        result, fetchers = self.draft([self.MEETINGS, self.OPUS], self.POSTS)
+        self.assertEqual([e["launch_id"] for e in result["new"]], ["1314781", "1375417"])
+        self.assertEqual([args[0]["id"] for name, args in fetchers.calls if name == "launch"],
+                         ["1314781", "1375417"])
+
+    def test_the_same_launch_on_another_day_is_a_repeat_even_when_renamed(self):
+        # Pushary: Product Hunt changed the slug and the name overnight, not the id.
+        known = launch_gist("ph-claude-opus-5-6", "Claude Opus 5.6", "1375417")
+        renamed = item("ph-claude-opus-new-2026-11-11", "producthunt", CLAUDE_PAGE, title="Opus, renamed")
+        result, _ = self.draft([renamed], [ph_post("1375417", "claude-opus-new", "Opus, renamed")], [known])
+        self.assertEqual(result["new"], [])
+        self.assertEqual(result["repeats"], [{"item_id": renamed["id"], "slug": "ph-claude-opus-5-6"}])
+
+    def test_the_same_name_launched_again_is_a_new_gist(self):
+        # Claude Duet launched in October and again in December.
+        known = launch_gist("ph-claude-duet", "Claude Duet", "1288350")
+        duet = item("ph-claude-duet-3-2026-11-11", "producthunt", CLAUDE_PAGE, title="Claude Duet")
+        result, _ = self.draft([duet], [ph_post("1355028", "claude-duet-3", "Claude Duet")], [known])
+        self.assertEqual([e["launch_id"] for e in result["new"]], ["1355028"])
+
+    def test_without_a_snapshot_post_only_the_same_name_is_a_repeat(self):
+        known = launch_gist("ph-claude-meetings", "Claude Meetings", "1314781")
+        result, _ = self.draft([self.MEETINGS, self.OPUS], [], [known])
+        self.assertEqual([r["slug"] for r in result["repeats"]], ["ph-claude-meetings"])
+        self.assertEqual(result["new"], [])
+        self.assertEqual(result["skipped"], [{"item_id": self.OPUS["id"], "reason": "launch not in the snapshot"}])
+
+    def test_the_only_post_on_a_page_still_has_to_be_this_launch(self):
+        # A weekly draft reads every snapshot, so an old Meetings post can be
+        # the only one on the page of an Opus row.
+        row = {"id": "ph-claude-opus-5-6-issue-25", "title": "Claude Opus 5.6", "source_url": CLAUDE_PAGE}
+        self.assertIsNone(draft_mod.launch_post(row, {CLAUDE_PAGE: self.POSTS[:1]}))
+        known = launch_gist("ph-claude-meetings", "Claude Meetings", "1314781")
+        result, _ = self.draft([self.OPUS], self.POSTS[:1], [known])
+        self.assertEqual((result["new"], result["repeats"]), ([], []))
+        self.assertEqual(result["skipped"], [{"item_id": self.OPUS["id"], "reason": "launch not in the snapshot"}])
+
+    def test_the_newer_of_two_posts_with_one_name_is_the_one_meant(self):
+        old = ph_post("1288350", "claude-duet", "Claude Duet", "2026-10-23T08:00:00Z")
+        new = ph_post("1355028", "claude-duet-3", "Claude Duet", "2026-12-12T08:00:00Z")
+        row = {"id": "ph-claude-duet-issue-23", "title": "Claude Duet", "source_url": CLAUDE_PAGE}
+        self.assertEqual(draft_mod.launch_post(row, {CLAUDE_PAGE: [new, old]})["id"], "1355028")
+
+    def test_build_writes_the_id_and_a_key_of_its_own(self):
+        rows = [dict(weekly_hn(f"ph-{slug}-issue-19", title, CLAUDE_PAGE), source_url=CLAUDE_PAGE,
+                     source="producthunt", category="launches", signals={"upvotes": 5, "comments": 1})
+                for slug, title in (("fixture-one", "Fixture One"), ("fixture-two", "Fixture Two"))]
+        tree = WeeklyTree(self, rows)
+        path = tree.root / "data" / "2026" / "11" / "weeks" / "week-47" / "producthunt" / "ph_data.json"
+        path.parent.mkdir(parents=True)
+        path.write_text(json.dumps({"posts": [ph_post("91", "fixture-one", "Fixture One"),
+                                              ph_post("92", "fixture-two", "Fixture Two")]}))
+        with Fetchers():
+            tree.draft()
+        tree.write_gists({row["id"]: {"depth": "full", "lede": lede("launch"), "sections": good_sections("launch")}
+                          for row in rows})
+        report = tree.build()
+        self.assertEqual((report["failed"], len(report["written"])), ({}, 2))
+        self.assertEqual(tree.gist("ph-fixture-two")["launch_id"], "92")
+        keys = {e["slug"]: e["source_key"]
+                for e in json.loads((tree.content / "gists" / "index.json").read_text())["gists"]}
+        self.assertEqual(keys["ph-fixture-two"], "producthunt.com/products/claude#92")
+        with Fetchers() as fetchers:  # and a rerun finds both
+            again = tree.draft()
+        self.assertEqual((again["new"], len(again["repeats"]), fetchers.names()), ([], 2, []))
 
 
 class TestCli(unittest.TestCase):
@@ -832,7 +942,7 @@ class TestWeeklyDraft(unittest.TestCase):
                        category="news", source_url="https://news.example/a")
             new = []
             with Fetchers(story={"id": 9900002, "points": 5, "comments": 1}) as fetchers:
-                draft_mod._classify_item(row, {}, set(), {}, new, [], [], {}, None, 100,
+                draft_mod._classify_item(row, {}, set(), {}, new, [], [], {}, ({}, {}), None, 100,
                                          lambda: elapsed, 0, lambda *_: None, weekly=weekly)
             return new[0]["kind"], fetchers.names()
         kind, calls = classify(weekly=False)  # a daily run cannot save what it found
@@ -872,7 +982,7 @@ class TestWeeklyDraft(unittest.TestCase):
             write("2026/10/weeks/week-40/producthunt/ph_data.json", "old")
             write("2026/11/weeks/week-47/producthunt/ph_data.json", "new")
             posts = draft_mod.ph_posts_under(root)
-            self.assertEqual(posts[url]["name"], "new")
+            self.assertEqual([p["name"] for p in posts[url]], ["new"])
 
     def test_missing_items_json_is_fatal(self):
         with tempfile.TemporaryDirectory() as tmp:

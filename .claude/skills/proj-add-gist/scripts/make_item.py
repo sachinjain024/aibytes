@@ -114,13 +114,24 @@ def notes(item, content_root):
         out.append("still to pick: tags, from content/tags.json")
     key = gist_contract.source_key(item["source_url"])
     index = json.loads((root / "gists" / "index.json").read_text())
-    slug = next((e["slug"] for e in index["gists"] if e["source_key"] == key), None)
-    if slug:
-        out.append(f"this source already has a gist, {slug}: adding will update it")
+    launch = item["source"] == "producthunt"
+    published = []  # more than one only for launches
+    for entry in index["gists"]:
+        if entry["source_key"].split("#")[0] == key:
+            published.append(entry["slug"])
+    if launch:
+        out.append("still to find: launch_id for gist.json, Product Hunt's number for this launch"
+                   + (f"; its page already has {', '.join(sorted(published))}" if published else ""))
+    elif published:
+        out.append(f"this source already has a gist, {min(published)}: adding will update it")
     latest = max(e["date"] for e in json.loads((root / "index.json").read_text())["editions"])
     edition = json.loads((root / "editions" / f"{latest}.json").read_text())
     for other in edition["items"]:
-        if gist_contract.source_key(other["source_url"]) == key:
+        same_page = gist_contract.source_key(other["source_url"]) == key
+        if same_page and launch and other["title"].casefold() != item["title"].casefold():
+            out.append(f"the latest edition, {latest}, already carries another launch of this product, "
+                       f"{other['id']}: adding will be refused, so use another date")
+        elif same_page:
             out.append(f"the latest edition, {latest}, already carries it as {other['id']}: "
                        "adding will replace that item")
         elif merge.keys(other) & merge.keys(item):

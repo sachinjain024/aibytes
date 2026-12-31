@@ -18,7 +18,7 @@
         "additionalProperties": false,
         "properties": {
           "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 80 },
-          "source_key": { "type": "string", "minLength": 1, "description": "The gist's source_url normalised: no scheme, lower-case host without www., no fragment, no tracking parameters, no trailing slash. Stored, so a later change to the rules never changes what an old key meant. See docs/specs/AIB-145y-gist-contract.md." },
+          "source_key": { "type": "string", "minLength": 1, "description": "The gist's source_url normalised: no scheme, lower-case host without www., no fragment, no tracking parameters, no trailing slash. A Product Hunt launch adds # and its launch_id, since every launch of a product shares a page (AIB-180j); launch gists from before that keep the plain key. Stored, so a later change to the rules never changes what an old key meant. See docs/specs/AIB-145y-gist-contract.md." },
           "path": { "type": "string", "pattern": "^gists/[a-z0-9]+(?:-[a-z0-9]+)*\\.json$", "description": "Relative to content/: gists/<slug>.json." },
           "created_at": { "type": "string", "format": "date-time" }
         }

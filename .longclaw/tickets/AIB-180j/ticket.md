@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: b7062afe-0f76-47ee-91b7-d931800a7c35
 key: AIB-180j
 title: "Gists: separate Product Hunt launches of one product share a gist (Claude Opus 5.6 opens Claude Meetings)"
-status: todo
+status: in_review
 priority: p1
 labels:
   - app
 type: bug
 created_at: 2026-12-28T11:26:24.137Z
-updated_at: 2026-12-28T11:26:24.137Z
+updated_at: 2026-12-30T09:58:47.428Z
 ---
 
 Every Claude launch on Product Hunt lands on the same gist, "Claude Meetings", so readers who open the gist for Claude Opus 5.6 get a page about a different product.
@@ -44,10 +44,10 @@ Each launch gets its own gist. The same launch seen again on another day is stil
 
 ## Checklist
 
-- [ ] 1. Identify a Product Hunt launch by its own id or slug, not the shared product URL <!-- longclaw:item=ck_d2056cbf -->
-- [ ] 2. Test: two launches of one product get two gists; the same launch on two days stays one <!-- longclaw:item=ck_fb624640 -->
-- [ ] 3. Audit existing Product Hunt gists for appearances that belong to other launches <!-- longclaw:item=ck_9efae735 -->
-- [ ] 4. Write gists for Claude Duet 3, Claude Opus 5.6 and Claude 3D Builds, and move their appearances <!-- longclaw:item=ck_b06320f9 -->
+- [x] 1. Identify a Product Hunt launch by its own id or slug, not the shared product URL <!-- longclaw:item=ck_d2056cbf -->
+- [x] 2. Test: two launches of one product get two gists; the same launch on two days stays one <!-- longclaw:item=ck_fb624640 -->
+- [x] 3. Audit existing Product Hunt gists for appearances that belong to other launches <!-- longclaw:item=ck_9efae735 -->
+- [x] 4. Write gists for Claude Duet 3, Claude Opus 5.6 and Claude 3D Builds, and move their appearances <!-- longclaw:item=ck_b06320f9 -->
 - [ ] 5. Run validate.py and confirm the live pages <!-- longclaw:item=ck_1aaf5ef6 -->
 
 ## Activity
@@ -62,4 +62,48 @@ actor:
   name: Claude Code
 -->
 ### Claude Code created this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_e3c8b569
+kind: update
+occurred_at: 2026-12-28T13:39:49.625Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: todo
+    to: in_progress
+  - field: checklist.ck_d2056cbf.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_fb624640.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_9efae735.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_b06320f9.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_dd0efdde
+kind: update
+occurred_at: 2026-12-30T09:58:47.428Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: in_review
+-->
+### Claude Code updated this ticket
 <!-- /longclaw:event -->

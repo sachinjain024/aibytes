@@ -100,6 +100,7 @@ here, before T5 writes any of it in code.
 | `front_page` | `true` | no | D5. `kind: "hn"` only. Never `false`: absent means "not seen there". Once set, never removed. |
 | `preview` | `XPreview` | `x_post` only | See "X post previews". |
 | `links` | `Link[]` | yes | One to eight. See "Links". |
+| `launch_id` | string of digits | no | `kind: "launch"` only. Product Hunt's id for the launch. *(Added 28 Dec 2026, AIB-180j.)* |
 | `appearances` | `Appearance[]` | yes | At least one. Oldest first; the first is "first covered". |
 | `created_at` | timestamp | yes | When the gist was first written. |
 | `updated_at` | timestamp | yes | The last change of any kind (a new appearance, refreshed stats). At or after `created_at`. |
@@ -218,6 +219,12 @@ Made from the item's `source_url`:
 `github.com/owner/Repo`. The path keeps its case, since GitHub and many sites
 treat it as significant.
 
+**Product Hunt launches** add `#` and the launch's id:
+`producthunt.com/products/claude#1375417`. Every launch of a product shares
+one page, so the page alone made each new Claude launch a repeat of the first.
+Launch gists written before this keep their plain key and are matched by
+`launch_id`. *(Added 28 Dec 2026, AIB-180j.)*
+
 The function lives in the contract package (`packages/feed-schema`), so the
 generator and the validator share one copy, and it has its own tests.
 
@@ -283,7 +290,7 @@ Across files:
     source keys.
 12. Every index entry has its file, and every file has its index entry.
 13. Every index entry's `source_key` equals the key computed from its gist's
-    `source_url`.
+    `source_url`, or for a launch gist that key plus `#` and its `launch_id`.
 14. Every item's `gist` names a gist in the index.
 15. Every appearance names an item that exists, in that edition or issue,
     whose `gist` names this gist. And every item with a `gist` is one of that

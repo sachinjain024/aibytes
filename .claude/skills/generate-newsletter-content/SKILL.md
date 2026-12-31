@@ -57,7 +57,7 @@ If a bucket has no data at all, omit that section from the output rather than in
 
    Don't run `gists build` in the issue checkout. Doing so leaves `content/gists/` changes there that block the sync, and puts gists in the issue PR again. If a row changes during review, write its gist and rerun the script; a rerun publishes only what changed (timestamp-only rebuilds are ignored) and does nothing when the gists are already live. "dropped ...: not in draft.json's new list" on a rerun is expected: that gist is already published. `--dry-run` builds and reports without pushing; `--no-merge` leaves the PR open for review.
 
-Print the publish report (new / updated / the gists PR). Per-gist failures are warnings; the issue is still written. Look up each row's slug in `content/gists/index.json` by `source_key(source_url)`. A row whose gist was written gets this title href (three UTM tags, nothing else):
+Print the publish report (new / updated / the gists PR). Per-gist failures are warnings; the issue is still written. Look up each row's slug in `content/gists/index.json` by `source_key(source_url)`; a Product Hunt launch's key also ends in `#<launch id>`, so take the entry whose gist lists this issue in its `appearances`. A row whose gist was written gets this title href (three UTM tags, nothing else):
 
 ```
 https://aibytes.io/gists/<slug>?utm_source=newsletter&utm_medium=email&utm_campaign=issue-{num}

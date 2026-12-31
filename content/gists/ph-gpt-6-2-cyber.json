@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-gpt-6-2-cyber",
+  "kind": "launch",
+  "title": "GPT-6.2 Cyber",
+  "url": "https://www.producthunt.com/products/openai",
+  "source_url": "https://www.producthunt.com/products/openai",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Model Release",
+    "Security",
+    "OpenAI"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/ed17b936-26eb-4ebc-9937-1062383635c0.jpeg?auto=format"
+  },
+  "depth": "full",
+  "lede": "GPT-6.2 Cyber is OpenAI's model for vulnerability research: it finds exploits, patches the flaws behind them and attacks its own fixes, and it can do so on compiled binaries with no source code.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "It analyzes and patches firmware and binaries, then tries each fix on a physical device or in an emulator it builds for the job.",
+        "It can chain flaws across security boundaries and get past defenses such as ASLR and stack canaries, starting from little more than a threat model and a goal.",
+        "On ExploitBench Plus, which tests code execution in Chrome's renderer, the launch comment lists 82.7% for it and 63.5% for Gemini Titanium.",
+        "Only selected Daybreak Red customers get the model. The larger Daybreak Blue group instead tries GPT-6 Astra and GPT-6.1 Sol, both set to refuse less often.",
+        "Controls still block high-risk activity for approved users, and OpenAI says legitimate security research may be flagged by mistake."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Vulnerability researchers, reverse engineers and defensive security teams at organizations that can apply to OpenAI's Daybreak program."
+    },
+    {
+      "key": "pricing",
+      "text": "OpenAI has not stated a price. Access is by application, and some customers can use the model through Amazon Bedrock."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "GPT-6.2 Cyber on Product Hunt",
+      "url": "https://www.producthunt.com/products/openai"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-gpt-6-2-cyber-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-28T13:35:54Z",
+  "updated_at": "2026-12-28T13:35:54Z",
+  "launch_id": "1375472",
+  "stats": {
+    "upvotes": 183,
+    "comments": 3
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

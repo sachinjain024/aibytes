@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "slug": "ph-loglane",
+  "kind": "launch",
+  "title": "Loglane",
+  "url": "https://www.producthunt.com/products/polylane",
+  "source_url": "https://www.producthunt.com/products/polylane",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Open Source",
+    "Dev Tool",
+    "Agents",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/66e9252b-45a1-4ebf-b0a3-03712fc671c4.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Loglane, from Polylane, stores OpenTelemetry logs, traces and metrics together and lets a coding agent query them over MCP, so it can trace a failure and confirm its own fix.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A person or an agent can start at a slow request, find the service or dependency that held it up, and see what the last deploy changed.",
+        "Agents connect through MCP and get read-only access unless you change it.",
+        "Self-hosting runs on your own Cloudflare account, with events kept in an R2 bucket you control.",
+        "The code is open source. A hosted version, Loglane Cloud, is taking early access sign-ups.",
+        "Commenters ask what the launch text leaves open: how to cap Cloudflare costs when an agent queries all day, and how it limits noisy logs."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "Teams already sending OpenTelemetry data who debug with a coding agent and are tired of pasting telemetry from dashboards into a chat."
+    },
+    {
+      "key": "pricing",
+      "text": "Free to run yourself, though Cloudflare usage is on your own account. No price is given for the hosted version."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Loglane on Product Hunt",
+      "url": "https://www.producthunt.com/products/polylane"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-loglane-2026-12-27",
+      "edition_date": "2026-12-27"
+    }
+  ],
+  "created_at": "2026-12-28T13:35:54Z",
+  "updated_at": "2026-12-28T13:35:54Z",
+  "launch_id": "1379261",
+  "stats": {
+    "upvotes": 151,
+    "comments": 7
+  },
+  "stats_as_of": "2026-12-27T15:16:11Z"
+}

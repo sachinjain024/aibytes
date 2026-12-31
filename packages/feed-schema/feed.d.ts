@@ -411,6 +411,11 @@ export interface Gist {
   preview?: XPreview;
   /** Never on an x_post. Absent on almost every gist. */
   figure?: GistFigure;
+  /**
+   * Launch gists only: Product Hunt's id for the launch, digits. Launches of
+   * one product share a `source_url`; this tells them apart (AIB-180j).
+   */
+  launch_id?: string;
   /** 1 to 8. */
   links: GistLink[];
   /** At least one. The gist is shown while any of these items is visible. */
@@ -422,7 +427,7 @@ export interface Gist {
 /** One entry in `content/gists/index.json`. */
 export interface GistIndexEntry {
   slug: string;
-  /** The gist's `source_url` normalised; see the contract spec. */
+  /** The gist's `source_url` normalised, plus `#launch_id` for a launch; see the contract spec. */
   source_key: string;
   /** Relative to `content/`: `gists/{slug}.json`. */
   path: string;

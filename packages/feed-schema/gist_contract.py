@@ -27,7 +27,7 @@ GIST_REQUIRED = ("schema_version", "slug", "kind", "title", "url", "source_url",
                  "image", "depth", "sections", "links", "appearances", "created_at",
                  "updated_at")
 GIST_OPTIONAL = ("source", "category", "lede", "stats", "stats_as_of", "front_page",
-                 "preview", "figure")
+                 "preview", "figure", "launch_id")
 
 KINDS = ("news", "hn", "repo", "launch", "x_post")
 DEPTHS = ("full", "brief", "preview")
@@ -39,6 +39,11 @@ DEPTHS = ("full", "brief", "preview")
 # news, or, with no thread, a news gist from hackernews (AIB-145y, Issue 18).
 KIND_SOURCE = {"news": (("techcrunch", "hackernews"), ("news",)), "hn": (("hackernews",), ("hn", "launches", "news")),
                "repo": (("github",), ("repos",)), "launch": (("producthunt",), ("launches",))}
+
+# Product Hunt's own id for a launch (AIB-180j). Its slug can change after
+# launch day and its URL is shared by every launch of the product; the id is
+# neither.
+LAUNCH_ID_RE = re.compile(r"^[0-9]+$")
 
 GIST_SLUG_RE = contract.SLUG_RE
 GIST_SLUG_MAX = contract.GIST_SLUG_MAX
@@ -149,6 +154,11 @@ def gist_problems(gist, *, tag_names=None):
     found += _kind_problems(gist, kind, depth)
     if "figure" in gist:
         found += _figure_problems(gist["figure"])
+    if "launch_id" in gist:
+        if kind is not None and kind != "launch":
+            found.append("launch_id is for launch gists only")
+        if not is_launch_id(gist["launch_id"]):
+            found.append(f"launch_id {gist['launch_id']!r} must be a string of digits")
 
     if "lede" in gist:
         lede = gist["lede"]
@@ -533,7 +543,11 @@ def _gist_index(root, gists):
                 expected = source_key(gists[slug].get("source_url"))
             except ValueError:
                 expected = None  # the gist file's own check reports the URL
-            if expected is not None and key != expected:
+            # A launch gist from before AIB-180j keeps its plain key.
+            allowed = [expected]
+            if expected is not None and is_launch_id(gists[slug].get("launch_id")):
+                allowed.append(launch_key(gists[slug]["source_url"], gists[slug]["launch_id"]))
+            if expected is not None and key not in allowed:
                 found.append(f"{at}: source_key {key!r} does not match the gist's source_url ({expected!r})")
     plain = [s for s in slugs if isinstance(s, str)]
     if plain != sorted(plain):
@@ -659,6 +673,18 @@ def source_key(url):
             if not _is_tracking(pair[0])]
     query = urllib.parse.urlencode(kept)
     return host + path + ("?" + query if query else "")
+
+
+def is_launch_id(value):
+    return isinstance(value, str) and bool(LAUNCH_ID_RE.match(value))
+
+
+def launch_key(url, launch_id):
+    """The source key of one Product Hunt launch: the product page's key, `#`,
+    and the launch's id. Every launch of a product has the same page, so the
+    page alone made Claude Opus 5.6 a repeat of Claude Meetings (AIB-180j).
+    source_key drops fragments, so no plain key can contain a `#`."""
+    return f"{source_key(url)}#{launch_id}"
 
 
 def linked_sources(gists_dir):

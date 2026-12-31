@@ -165,6 +165,8 @@ def make_gist(entry, written, item, date, now, stats_as_of, tag_names, issue_slu
         "appearances": [_appearance(item["id"], date, issue_slug)],
         "created_at": now, "updated_at": now,
     }
+    if entry.get("launch_id"):
+        gist["launch_id"] = entry["launch_id"]
     stats = stats_for(kind, item, facts)
     if stats:
         gist["stats"], gist["stats_as_of"] = stats, stats_as_of
@@ -383,7 +385,10 @@ def build(date=None, gists_path=None, content_root=DEFAULT_CONTENT_ROOT, cache_r
                 continue
             gist = rewrite(_read(path), gist)
         files[entry["slug"]] = gist
-        entries.append({"slug": entry["slug"], "source_key": gist_contract.source_key(item["source_url"]),
+        key = gist_contract.source_key(item["source_url"])
+        if entry.get("launch_id"):
+            key = gist_contract.launch_key(item["source_url"], entry["launch_id"])
+        entries.append({"slug": entry["slug"], "source_key": key,
                         "path": f"gists/{entry['slug']}.json", "created_at": now})
         if edition is not None:
             item["gist"] = entry["slug"]

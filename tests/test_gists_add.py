@@ -230,6 +230,72 @@ class TestReplace(AddTest):
         self.assertIs(self.get("manual.json")["manual"][0]["item"]["hidden"], False)
 
 
+CLAUDE = "https://www.producthunt.com/products/claude"
+
+
+def launch(title, **extra):
+    return new_item(title=title, url=CLAUDE, source="producthunt", source_url=CLAUDE,
+                    category="launches", **extra)
+
+
+def launch_text(launch_id=None, **extra):
+    gist = new_gist(kind="launch", stats={"upvotes": 5},
+                    links=[{"role": "discussion", "title": "On Product Hunt", "url": CLAUDE}], **extra)
+    return dict(gist, launch_id=launch_id) if launch_id else gist
+
+
+class TestLaunches(AddTest):
+    """AIB-180j: every launch of a product has the same page."""
+
+    def setUp(self):
+        super().setUp()
+        self.add(launch("Claude Meetings"), launch_text("11"), date=OLD)
+
+    def keys(self):
+        return {e["slug"]: e["source_key"] for e in self.get("gists/index.json")["gists"]}
+
+    def test_a_second_launch_gets_its_own_gist(self):
+        first = (self.root / "gists/ph-claude-meetings.json").read_bytes()
+        self.add(launch("Claude Opus"), launch_text("22"))
+        self.assertEqual(self.keys(), {"ph-claude-meetings": "producthunt.com/products/claude#11",
+                                       "ph-claude-opus": "producthunt.com/products/claude#22"})
+        self.assertEqual((self.root / "gists/ph-claude-meetings.json").read_bytes(), first)
+        self.assertEqual(self.get("gists/ph-claude-opus.json")["launch_id"], "22")
+        before = self.files()
+        self.assertIn("nothing to do", self.add(launch("Claude Opus"), launch_text("22"), now=LATER)[0])
+        self.assertEqual(self.files(), before)
+
+    def test_the_same_launch_is_found_by_its_id_or_its_name(self):
+        self.add(launch("Meetings, renamed"), launch_text("11"))
+        self.assertEqual(list(self.keys()), ["ph-claude-meetings"])
+        self.assertEqual(len(self.get("gists/ph-claude-meetings.json")["appearances"]), 2)
+        self.add(launch("Claude Meetings", summary="Corrected."), launch_text(), date=OLD, now=LATER)
+        self.assertEqual(self.get("gists/ph-claude-meetings.json")["launch_id"], "11")
+
+    def test_a_correction_without_a_gist_file_keeps_the_gist(self):
+        add_mod.add(launch("Claude Meetings", summary="Corrected."), content_root=self.root, date=OLD, now=LATER)
+        self.assertEqual(self.get(f"editions/{OLD}.json")["items"][0]["gist"], "ph-claude-meetings")
+
+    def test_a_gist_from_before_ids_takes_one_and_keeps_its_key(self):
+        gist = self.get("gists/ph-claude-meetings.json")
+        del gist["launch_id"]
+        self.put("gists/ph-claude-meetings.json", gist)
+        index = self.get("gists/index.json")
+        index["gists"][0]["source_key"] = "producthunt.com/products/claude"
+        self.put("gists/index.json", index)
+        self.add(launch("Claude Meetings"), launch_text("11"))
+        self.assertEqual(self.keys(), {"ph-claude-meetings": "producthunt.com/products/claude"})
+        self.assertEqual(self.get("gists/ph-claude-meetings.json")["launch_id"], "11")
+
+    def test_what_cannot_be_told_apart_is_refused(self):
+        self.refused("needs its launch_id", launch("Claude Opus"), launch_text())
+        self.refused("must be a string of digits", launch("Claude Opus"), launch_text("claude-opus"))
+        # One edition holds one item per product page, as in curate.
+        self.refused("already carries Claude Meetings", launch("Claude Opus"), launch_text("22"), date=OLD)
+        self.refused("is another launch", launch("Claude Opus", id=f"ph-claude-meetings-{OLD}"),
+                     launch_text("22"), date=OLD)
+
+
 class TestRefusals(AddTest):
     def test_what_does_not_validate_changes_nothing(self):
         self.refused("would not validate", new_item(summary="x" * 201))

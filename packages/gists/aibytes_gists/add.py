@@ -19,6 +19,7 @@ import tempfile
 
 from . import DEFAULT_CONTENT_ROOT, DEFAULT_PUBLIC_ROOT, resolve
 from . import build as build_mod
+from . import draft as draft_mod
 import gist_contract
 import validate as contract
 
@@ -31,7 +32,7 @@ FROM_ITEM = ("title", "url", "source_url", "source", "category", "tags", "image"
 # The order a gist file is written in; a key not listed goes last.
 KEY_ORDER = ("schema_version", "slug", "kind", "title", "url", "source_url", "source", "category",
              "tags", "image", "depth", "lede", "sections", "figure", "links", "appearances",
-             "created_at", "updated_at", "stats", "stats_as_of", "front_page")
+             "created_at", "updated_at", "stats", "stats_as_of", "front_page", "launch_id")
 # A gist's picture (AIB-167e): served from apps/web/public, as content/ is JSON only.
 FIGURE_DIR = "gist-images"
 FIGURE_URL = "https://aibytes.io/" + FIGURE_DIR + "/"
@@ -63,7 +64,7 @@ def add(item, gist=None, *, date=None, rank=None, figure=None, alt=None, dry_run
     edition = tree.read(f"editions/{date}.json")
 
     item, old = _item(item, edition["items"], date)
-    slug, pictures = _gist(tree, item, gist, date, now, picture, public)
+    slug, pictures = _gist(tree, item, old, gist, date, now, picture, public)
     item["gist"] = slug
     try:
         merge.place(edition["items"], item, old, rank)
@@ -122,6 +123,11 @@ def _item(given, items, date):
     key = _source_key(item, "item.json")
     same_source = next((i for i in items if gist_contract.source_key(i["source_url"]) == key), None)
 
+    if (same_source is not None and item.get("source") == "producthunt" and not item.get("id")
+            and not _same_name(same_source, item)):
+        raise AddError(f"{date} already carries {same_source['title']} from this product's page, and an edition "
+                       f"holds one launch per product. Add this one to another date, or give the id "
+                       f"{same_source['id']} if it is the same launch under a new name")
     if not item.get("id"):
         item["id"] = same_source["id"] if same_source else _new_id(item, items, date)
     old = next((i for i in items if i["id"] == item["id"]), None)
@@ -148,14 +154,51 @@ def _new_id(item, items, date):
     source = item.get("source")
     if source not in contract.SOURCES:
         raise AddError(f"item.json: source {source!r} not one of {contract.SOURCES}")
-    # A repo or a launch is known by the last part of its page, as in curate.
+    # A repo is known by the last part of its page, as in curate. A launch is
+    # not: every launch of a product has the same page (AIB-180j).
     name = item.get("title")
-    if source in ("github", "producthunt"):
+    if source == "github":
         name = item["source_url"].split("?")[0].rstrip("/").rsplit("/", 1)[-1]
     item_id = adapters._identify(source, item, date, name, {i["id"] for i in items})
     if item_id is None:
         raise AddError("item.json: no id could be made from the title; give it an `id`")
     return item_id
+
+
+def _same_name(one, other):
+    return draft_mod._plain(one.get("title")) == draft_mod._plain(other.get("title"))
+
+
+def _known_launch(tree, index, item, old, given, key):
+    """(the index entry of this launch's gist or None, the key a new one gets).
+
+    Launches of one product share a page, so the id in gist.json decides, then
+    the gist the replaced item already has, then the name (AIB-180j)."""
+    launch_id = given.get("launch_id") if isinstance(given, dict) else None
+    if launch_id is not None and not gist_contract.is_launch_id(launch_id):
+        raise AddError(f"gist.json: launch_id {launch_id!r} must be a string of digits")
+    on_page = [(e, tree.read(e["path"])) for e in index["gists"] if e["source_key"].split("#")[0] == key]
+    by_id = [e for e, gist in on_page if launch_id and gist.get("launch_id") == launch_id]
+    mine = [(e, gist) for e, gist in on_page if old and old.get("gist") == e["slug"]]
+    if mine:
+        entry, gist = mine[0]
+        if launch_id and (by_id and by_id[0] is not entry
+                          or gist.get("launch_id") not in (None, launch_id)):
+            raise AddError(f"{old['id']} has the gist {entry['slug']}, and launch {launch_id} is another launch; "
+                           "an edition holds one launch per product, so add it to another date")
+        return entry, None
+    if by_id:
+        return by_id[0], None
+    named = [e for e, gist in on_page if _same_name(gist, item)
+             and not (launch_id and gist.get("launch_id"))]
+    if len(named) == 1:
+        return named[0], None
+    if launch_id:
+        return None, gist_contract.launch_key(item["source_url"], launch_id)
+    if on_page and given is not None:
+        raise AddError("this product page already has " + ", ".join(e["slug"] for e, _ in on_page)
+                       + "; gist.json needs its launch_id, Product Hunt's id for the launch, to tell them apart")
+    return None, key
 
 
 def _picture(figure, alt):
@@ -184,12 +227,16 @@ def _picture(figure, alt):
     return kind[0], data, alt.strip()
 
 
-def _gist(tree, item, given, date, now, picture, public):
+def _gist(tree, item, old_item, given, date, now, picture, public):
     """Write or update the item's gist. Returns its slug, and the change that
     puts its picture in place as a list of none or one."""
     index = tree.read("gists/index.json")
     key = _source_key(item, "item.json")
-    known = next((e for e in index["gists"] if e["source_key"] == key), None)
+    new_key = key
+    if item.get("source") == "producthunt":
+        known, new_key = _known_launch(tree, index, item, old_item, given, key)
+    else:
+        known = next((e for e in index["gists"] if e["source_key"] == key), None)
     path = known and known["path"]
     existing = tree.read(path) if known else None
 
@@ -205,8 +252,9 @@ def _gist(tree, item, given, date, now, picture, public):
             gist.setdefault(field, item.get(field))
         if _source_key(gist, "gist.json") != key:
             raise AddError("gist.json and item.json have different source_url pages")
-        if existing and "figure" in existing:
-            gist.setdefault("figure", existing["figure"])
+        for field in ("figure", "launch_id"):
+            if existing and field in existing:
+                gist.setdefault(field, existing[field])
         if gist.get("stats") and "stats_as_of" not in gist:
             same = existing is not None and existing.get("stats") == gist["stats"]
             gist["stats_as_of"] = existing["stats_as_of"] if same else now
@@ -218,7 +266,7 @@ def _gist(tree, item, given, date, now, picture, public):
             gist_contract.slug_from_item_id(item["id"]), {e["slug"] for e in index["gists"]})
         path = f"gists/{slug}.json"
         index["gists"] = sorted(index["gists"] + [{
-            "slug": slug, "source_key": key, "path": path, "created_at": now}],
+            "slug": slug, "source_key": new_key, "path": path, "created_at": now}],
             key=lambda e: e["slug"])
         index["generated_at"] = now
         tree.write("gists/index.json", index)

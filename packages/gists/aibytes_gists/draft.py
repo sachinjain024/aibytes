@@ -1,7 +1,8 @@
 """`gists draft`: decide what each item of a built edition needs, fetch the
 material for new items, and write the one file Claude reads (spec T13).
 
-A repeat (its source key is already in content/gists/index.json) is never
+A repeat (its source key is already in content/gists/index.json, or for a
+Product Hunt launch its launch id is already on a gist) is never
 fetched and never shown to Claude; `build` only adds its appearance and
 refreshes its stats. In a daily edition, an item that already names its gist
 is left out altogether, so running a date again only does what is missing
@@ -39,6 +40,22 @@ def load_index(content_root):
     return {entry["source_key"]: entry for entry in document.get("gists") or []}
 
 
+def launch_gists(content_root):
+    """What a Product Hunt item is matched against: ({launch_id: slug},
+    {page's source key: [gist, ...]}, newest first)."""
+    by_id, by_page = {}, {}
+    for path in gist_contract.gist_files(resolve(content_root)):
+        gist = json.loads(path.read_text())
+        if gist.get("kind") != "launch":
+            continue
+        if gist.get("launch_id"):
+            by_id[gist["launch_id"]] = gist["slug"]
+        by_page.setdefault(gist_contract.source_key(gist["source_url"]), []).append(gist)
+    for gists in by_page.values():
+        gists.sort(key=lambda gist: gist["created_at"], reverse=True)
+    return by_id, by_page
+
+
 def load_edition(content_root, date):
     path = resolve(content_root) / "editions" / f"{date}.json"
     if not path.exists():
@@ -47,7 +64,8 @@ def load_edition(content_root, date):
 
 
 def ph_posts(data_root, date):
-    """The day's PH snapshot posts, keyed by their launch page without its query."""
+    """The day's PH snapshot posts: {product page without its query: [post, ...]}.
+    A product that launches again keeps its page, so one page can hold several."""
     day = dt.date.fromisoformat(date)
     path = (resolve(data_root) / f"{day.year:04d}" / f"{day.month:02d}" / "days" / date
             / "producthunt" / "ph_data.json")
@@ -61,7 +79,10 @@ def ph_posts_under(data_root):
     if not root.exists():
         return found
     for path in sorted(root.rglob("ph_data.json")):
-        found.update(_ph_posts_at(path))
+        for page, posts in _ph_posts_at(path).items():
+            # A launch seen again replaces its older copy.
+            ids = {post.get("id") for post in posts}
+            found[page] = [p for p in found.get(page, []) if p.get("id") not in ids] + posts
     return found
 
 
@@ -69,7 +90,28 @@ def _ph_posts_at(path):
     if not path.exists():
         return {}
     posts = json.loads(path.read_text()).get("posts") or []
-    return {_page(post.get("url")): post for post in posts if post.get("url")}
+    found = {}
+    for post in posts:
+        if post.get("url"):
+            found.setdefault(_page(post["url"]), []).append(post)
+    return found
+
+
+def launch_post(item, ph_by_page):
+    """The snapshot post behind a Product Hunt item, or None when it can't be
+    told apart from the product's other launches. The name decides, then the
+    slug in the item id; a name used twice means the newer launch. A page's
+    only post has to match too: it can be an older launch of the product."""
+    posts = ph_by_page.get(_page(item.get("source_url"))) or []
+    title = _plain(item.get("title"))
+    slug = gist_contract.slug_from_item_id(item["id"])
+    named = ([p for p in posts if _plain(p.get("name")) == title]
+             or [p for p in posts if f"ph-{p.get('slug')}" == slug])
+    return max(named, key=lambda p: p.get("createdAt") or "") if named else None
+
+
+def _plain(text):
+    return " ".join((text or "").split()).casefold()
 
 
 def _page(url):
@@ -107,8 +149,9 @@ def _is_hn_page(url):
     return host == "news.ycombinator.com"
 
 
-def material_for(kind, item, ph_by_page, ph_token):
-    """(depth, material, facts, unreadable) for one new item.
+def material_for(kind, item, post, ph_token):
+    """(depth, material, facts, unreadable) for one new item. `post` is a
+    launch's snapshot post, None for every other kind.
 
     `material` is what Claude may write from; `facts` is what only the script
     publishes (stats, link titles). Every fetch is one the spec names."""
@@ -155,7 +198,6 @@ def material_for(kind, item, ph_by_page, ph_token):
                         "issues": repo["issues"]}, facts, None
 
     if kind == "launch":
-        post = ph_by_page.get(_page(item.get("source_url")))
         if post is None:
             return "brief", {}, {}, "no_snapshot_post"
         site = item["url"] if item["url"] != item["source_url"] else None
@@ -246,6 +288,7 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
     index = load_index(content_root)
     taken = {entry["slug"] for entry in index.values()}
     ph_by_page = ph_posts(data_root, date)
+    launches = launch_gists(content_root)
     if ph_token is None and any(item.get("source") == "producthunt" for item in edition["items"]):
         ph_token = ph_launch.token_from_env()
 
@@ -262,7 +305,7 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
             # Its own gist must not make it a repeat, so it is matched against
             # nothing and then given its slug back.
             _classify_item(items[0], {}, set(), seen_keys, new, repeats, skipped,
-                           ph_by_page, ph_token, budget, clock, start, log)
+                           ph_by_page, ({}, {}), ph_token, budget, clock, start, log)
             _rewrite(content_root, items[0]["gist"], new, skipped, log)
             items = []
     for item in items:
@@ -270,7 +313,7 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
             done += 1
             continue
         _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
-                       ph_by_page, ph_token, budget, clock, start, log)
+                       ph_by_page, launches, ph_token, budget, clock, start, log)
 
     if done:
         log(f"  {done} item(s) already have their gist; left as they are")
@@ -300,6 +343,7 @@ def _draft_issue(issue, content_root, data_root, cache_root, ph_token, budget, c
     linked = gist_contract.linked_sources(resolve(content_root) / "gists")
     taken = {entry["slug"] for entry in index.values()}
     ph_by_page = ph_posts_under(data_root)
+    launches = launch_gists(content_root)
     if ph_token is None and any(item.get("source") == "producthunt" for item in items):
         ph_token = ph_launch.token_from_env()
 
@@ -312,7 +356,7 @@ def _draft_issue(issue, content_root, data_root, cache_root, ph_token, budget, c
                         new, repeats, skipped, log, linked=linked)
             continue
         _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
-                       ph_by_page, ph_token, budget, clock, start, log, weekly=True)
+                       ph_by_page, launches, ph_token, budget, clock, start, log, weekly=True)
 
     _save_threads(items, items_path)
     result = {"issue": issue, "new": new, "repeats": repeats, "skipped": skipped}
@@ -374,7 +418,7 @@ def _classify_x(item, issue, issue_number, index, taken, seen_keys, new, repeats
 
 
 def _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
-                   ph_by_page, ph_token, budget, clock, start, log, weekly=False):
+                   ph_by_page, launches, ph_token, budget, clock, start, log, weekly=False):
     if item.get("hidden"):
         skipped.append({"item_id": item["id"], "reason": "hidden"})
         return
@@ -390,8 +434,23 @@ def _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
         if not (weekly and clock() - start < budget and link_thread(item)):
             kind = "news"
     key = gist_contract.source_key(item["source_url"])
-    if key in index:
-        repeats.append({"item_id": item["id"], "slug": index[key]["slug"]})
+    post, launch_id = None, None
+    if kind == "launch":
+        post = launch_post(item, ph_by_page)
+        launch_id = str(post["id"]) if post and post.get("id") else None
+        reused = _launch_repeat(item, key, launch_id, launches)
+        if launch_id:
+            key = gist_contract.launch_key(item["source_url"], launch_id)
+        elif not reused and key in index:
+            # Another launch holds the page's key and this one has no id of its
+            # own. No gist is better than the wrong one.
+            skipped.append({"item_id": item["id"], "reason": "launch not in the snapshot"})
+            log(f"  skipped  {item['id']}  (which launch of {key} it is can't be told)")
+            return
+    else:
+        reused = index[key]["slug"] if key in index else None
+    if reused:
+        repeats.append({"item_id": item["id"], "slug": reused})
         return
     if key in seen_keys:
         skipped.append({"item_id": item["id"], "reason": f"same source as {seen_keys[key]}"})
@@ -404,15 +463,30 @@ def _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
         depth, material, facts, unreadable = "brief", {}, {}, "time_limit"
     else:
         try:
-            depth, material, facts, unreadable = material_for(kind, item, ph_by_page, ph_token)
+            depth, material, facts, unreadable = material_for(kind, item, post, ph_token)
         except Exception as exc:  # one bad source must never stop the draft
             depth, material, facts, unreadable = "brief", {}, {}, f"error: {type(exc).__name__}"
-    new.append({
+    entry = {
         "item_id": item["id"], "slug": slug, "kind": kind, "depth": depth,
         "title": item["title"], "summary": item.get("summary"), "tags": item.get("tags", []),
         "material": material, "facts": facts, "unreadable": unreadable,
-    })
+    }
+    if launch_id:
+        entry["launch_id"] = launch_id
+    new.append(entry)
     log(f"  {depth:5}  {slug}" + (f"  ({unreadable})" if unreadable else ""))
+
+
+def _launch_repeat(item, key, launch_id, launches):
+    """The slug of the gist this launch already has, or None."""
+    by_id, by_page = launches
+    if launch_id in by_id:
+        return by_id[launch_id]
+    # When either side lacks the id, the same page and name is the same launch.
+    # Two different ids never are.
+    title = _plain(item.get("title"))
+    return next((gist["slug"] for gist in by_page.get(key, []) if _plain(gist["title"]) == title
+                 and not (launch_id and gist.get("launch_id"))), None)
 
 
 def _write_draft(result, path, label, log):
