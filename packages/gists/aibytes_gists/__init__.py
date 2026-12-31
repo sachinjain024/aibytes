@@ -22,6 +22,7 @@ for _sibling in ("fetchers", "feed-schema", "curate"):
         _sys.path.insert(0, _path)
 
 DEFAULT_CONTENT_ROOT = "content"
+DEFAULT_PUBLIC_ROOT = "apps/web/public"
 DEFAULT_DATA_ROOT = "newsletter/data"
 DEFAULT_CACHE_ROOT = ".cache/gists"
 

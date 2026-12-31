@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31T13:08:15Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "gh-raea-2026-12-30",
+      "title": "shinyobjectz/raea",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "source_text": "shinyobjectz/raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. TypeScript",
+      "signals": {
+        "stars": 9030,
+        "stars_gained": 1489,
+        "forks": 660
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-shannon-2026-12-30",
+      "title": "KeygraphHQ/shannon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "source_text": "KeygraphHQ/shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. TypeScript",
+      "signals": {
+        "stars": 55784,
+        "stars_gained": 178,
+        "forks": 6589
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-hatchet-2026-12-30",
+      "title": "hatchet-dev/hatchet",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "source_text": "hatchet-dev/hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows Go",
+      "signals": {
+        "stars": 8616,
+        "stars_gained": 22,
+        "forks": 589
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-30",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source_url": "https://news.ycombinator.com/item?id=51120884",
+      "source_text": "How LLMs work, an intuitive and visual guide",
+      "signals": {
+        "points": 1071,
+        "comments": 228
+      },
+      "meta": {
+        "author": "jonathanhuang"
+      },
+      "published_at": "2026-12-30T16:38:29Z"
+    },
+    {
+      "id": "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-30",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source_url": "https://news.ycombinator.com/item?id=51121955",
+      "source_text": "SpaceX used Anthropic AI to train Grok",
+      "signals": {
+        "points": 536,
+        "comments": 428
+      },
+      "meta": {
+        "author": "mraniki"
+      },
+      "published_at": "2026-12-30T18:09:34Z"
+    }
+  ],
+  "published": 30,
+  "repairs": []
+}

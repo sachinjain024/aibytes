@@ -40,6 +40,8 @@ INDEX_ENTRY_REQUIRED = ("date", "path", "total", "generated_at")
 TAGS_REQUIRED = ("schema_version", "groups")
 HIDDEN_REQUIRED = ("schema_version", "hidden")
 HIDDEN_ENTRY_REQUIRED = ("id", "edition_date", "hidden_at")
+MANUAL_REQUIRED = ("schema_version", "manual")
+MANUAL_ENTRY_REQUIRED = ("id", "edition_date", "added_at", "item")
 WEEKLY_REQUIRED = ("schema_version", "issues")
 WEEKLY_ENTRY_REQUIRED = ("number", "slug", "title", "description", "published_on", "source", "path")
 WEEKLY_ISSUE_REQUIRED = ("schema_version", "number", "slug", "title", "description",
@@ -217,6 +219,7 @@ def _item_problems(item, edition_date, tag_names, *, issue_number=None):
     if not isinstance(item, dict):
         return ["must be an object"]
     problems = _missing(item, ITEM_REQUIRED)
+    problems += [f"{key} must not be null" for key in ITEM_REQUIRED if key in item and item[key] is None]
     for key in item:
         if key not in ITEM_REQUIRED + ITEM_OPTIONAL:
             problems.append(f"unknown key: {key}")
@@ -574,6 +577,69 @@ def _hidden_entry_problems(entry):
 
 
 # --------------------------------------------------------------------------
+# Hand-added items
+# --------------------------------------------------------------------------
+
+def validate_manual(manual, *, tag_names=None):
+    """Raise FeedValidationError listing every problem; return manual if clean.
+
+    content/manual.json: the items the publisher added by hand (AIB-168j), so a
+    build that merges into an edition can put back one that has gone missing.
+    """
+    if not isinstance(manual, dict):
+        raise FeedValidationError("manual must be a JSON object")
+    problems = _missing(manual, MANUAL_REQUIRED) + _version(manual)
+
+    entries = manual.get("manual")
+    if "manual" in manual and not isinstance(entries, list):
+        problems.append("manual must be an array")
+    elif entries:
+        seen = set()
+        for i, entry in enumerate(entries):
+            problems += (f"manual[{i}]: {p}" for p in _manual_entry_problems(entry, tag_names))
+            entry_id = entry.get("id") if isinstance(entry, dict) else None
+            if isinstance(entry_id, str):
+                if entry_id in seen:
+                    problems.append(f"manual[{i}]: duplicate id {entry_id!r}")
+                seen.add(entry_id)
+
+    if problems:
+        raise FeedValidationError("\n".join(problems))
+    return manual
+
+
+def _manual_entry_problems(entry, tag_names):
+    if not isinstance(entry, dict):
+        return ["must be an object"]
+    problems = _missing(entry, MANUAL_ENTRY_REQUIRED)
+    problems += [f"unknown key: {key}" for key in entry if key not in MANUAL_ENTRY_REQUIRED]
+    problems += [f"{key} must not be null" for key in MANUAL_ENTRY_REQUIRED if key in entry and entry[key] is None]
+
+    date = entry.get("edition_date")
+    if date is not None and not _is_date(date):
+        problems.append(f"edition_date {date!r} is not a YYYY-MM-DD date")
+        date = None
+    when = entry.get("added_at")
+    if when is not None and not _is_datetime(when):
+        problems.append(f"added_at {when!r} is not an ISO 8601 timestamp")
+
+    item = entry.get("item")
+    if item is None:
+        return problems
+    problems += (f"item: {p}" for p in _item_problems(item, date, tag_names))
+    if isinstance(item, dict):
+        if item.get("id") != entry.get("id"):
+            problems.append(f"id {entry.get('id')!r} is not its item's id {item.get('id')!r}")
+        # Both belong to the edition: rank moves when items are added above it,
+        # and hidden.json is what says an item is hidden.
+        if "rank" in item:
+            problems.append("item: rank belongs in the edition, not here")
+        if item.get("hidden") is True:
+            problems.append("item: hidden must be false; hidden.json is the hide log")
+    return problems
+
+
+# --------------------------------------------------------------------------
 # The whole content tree
 # --------------------------------------------------------------------------
 
@@ -582,8 +648,8 @@ def validate_content_root(root):
 
     Each file is valid on its own and the set is consistent: the index lists
     exactly the editions on disk with matching totals, every hidden entry
-    points at an item actually flipped to hidden, and every tag is in
-    tags.json. Raises FeedValidationError with every problem found.
+    points at an item actually flipped to hidden, every hand-added item is in
+    its edition, and every tag is in tags.json. Raises FeedValidationError with every problem found.
     """
     root = pathlib.Path(root)
     problems = []
@@ -629,6 +695,7 @@ def validate_content_root(root):
 
     problems += _index_agrees_with_editions(documents.get("index"), editions)
     problems += _hidden_agrees_with_editions(documents.get("hidden"), editions)
+    problems += _manual_problems(root, editions, tags_doc)
     problems += _weekly_index_problems(root, tags_doc)
     problems += _gist_problems(root, tags_doc)
 
@@ -636,6 +703,31 @@ def validate_content_root(root):
     if problems:
         raise FeedValidationError("\n".join(problems))
     return True
+
+
+def _manual_problems(root, editions, tag_names):
+    """Optional content/manual.json (AIB-168j), and that its editions carry
+    every item it lists. Absent is fine: nothing has been added by hand."""
+    path = root / "manual.json"
+    if not path.exists():
+        return []
+    try:
+        document = json.loads(path.read_text())
+    except ValueError as exc:
+        return [f"manual.json: not valid JSON: {exc}"]
+    try:
+        validate_manual(document, tag_names=tag_names)
+    except FeedValidationError as exc:
+        return [f"manual.json: {line}" for line in str(exc).splitlines()]
+
+    problems = []
+    for entry in document["manual"]:
+        edition = editions.get(f"editions/{entry['edition_date']}.json")
+        items = edition.get("items") if isinstance(edition, dict) else None
+        ids = {i.get("id") for i in items if isinstance(i, dict)} if isinstance(items, list) else set()
+        if entry["id"] not in ids:
+            problems.append(f"manual.json: {entry['id']} is not in editions/{entry['edition_date']}.json")
+    return problems
 
 
 def _gist_problems(root, tag_names):

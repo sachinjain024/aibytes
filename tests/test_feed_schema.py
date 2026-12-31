@@ -97,6 +97,17 @@ def hidden(**overrides):
     return base
 
 
+def manual(**overrides):
+    entry = {
+        "id": "ph-chatcut-2026-08-27",
+        "edition_date": "2026-08-27",
+        "added_at": "2026-08-27T09:00:00Z",
+        "item": item(),
+    }
+    entry.update(overrides)
+    return {"schema_version": 1, "manual": [entry]}
+
+
 class TestValidatorMatchesSchemas(unittest.TestCase):
     """The validator is hand-written; the schema files are the contract of record."""
 
@@ -106,6 +117,7 @@ class TestValidatorMatchesSchemas(unittest.TestCase):
         self.index = contract.load_schema("index")
         self.tags = contract.load_schema("tags")
         self.hidden = contract.load_schema("hidden")
+        self.manual = contract.load_schema("manual")
 
     def test_required_keys_agree(self):
         pairs = [
@@ -118,6 +130,9 @@ class TestValidatorMatchesSchemas(unittest.TestCase):
             (self.hidden["required"], contract.HIDDEN_REQUIRED),
             (self.hidden["properties"]["hidden"]["items"]["required"],
              contract.HIDDEN_ENTRY_REQUIRED),
+            (self.manual["required"], contract.MANUAL_REQUIRED),
+            (self.manual["properties"]["manual"]["items"]["required"],
+             contract.MANUAL_ENTRY_REQUIRED),
         ]
         for schema_required, validator_required in pairs:
             with self.subTest(required=sorted(schema_required)):
@@ -509,6 +524,58 @@ class TestValidateHidden(unittest.TestCase):
         self.assertIn("duplicate id", str(ctx.exception))
 
 
+class TestValidateManual(unittest.TestCase):
+    """content/manual.json, the hand-added items (AIB-168j)."""
+
+    def rejects(self, document, message):
+        with self.assertRaises(contract.FeedValidationError) as caught:
+            contract.validate_manual(document)
+        self.assertIn(message, str(caught.exception))
+
+    def test_accepts_an_entry_and_an_empty_file(self):
+        contract.validate_manual(manual())
+        contract.validate_manual({"schema_version": 1, "manual": []})
+
+    def test_the_entry_and_its_item_must_be_the_same_one(self):
+        self.rejects(manual(id="ph-other-2026-08-27"), "is not its item's id")
+        self.rejects(manual(edition_date="2026-08-28"), "must end with the edition date")
+
+    def test_the_item_follows_the_edition_contract(self):
+        self.rejects(manual(item=item(summary="x" * 201)), "over the 200 cap")
+        self.rejects(manual(item=item(score=1)), "unknown key: score")
+
+    def test_rank_and_hidden_stay_in_the_edition(self):
+        self.rejects(manual(item=item(rank=1)), "rank belongs in the edition")
+        self.rejects(manual(item=item(hidden=True)), "hidden.json is the hide log")
+
+    def test_rejects_a_repeated_id_an_unknown_key_and_a_wrong_shape(self):
+        twice = manual()
+        twice["manual"] *= 2
+        self.rejects(twice, "duplicate id")
+        self.rejects(manual(note="x"), "unknown key: note")
+        self.rejects({"schema_version": 1, "manual": {}}, "manual must be an array")
+        self.rejects({"schema_version": 1, "manual": ["x"]}, "must be an object")
+        self.rejects(manual(added_at="yesterday"), "added_at")
+
+    def test_an_item_field_that_is_null_is_rejected(self):
+        for key in contract.ITEM_REQUIRED:
+            with self.subTest(key):
+                self.assertIn(f"{key} must not be null", contract._item_problems(item(**{key: None}), None, None))
+        self.rejects(manual(item=item(summary=None)), "item: summary must not be null")
+
+    def test_a_null_is_not_a_value(self):
+        self.rejects({"schema_version": 1, "manual": None}, "manual must be an array")
+        for key in contract.MANUAL_ENTRY_REQUIRED:
+            with self.subTest(key):
+                self.rejects(manual(**{key: None}), f"{key} must not be null")
+
+    def test_a_null_log_is_an_error_for_the_whole_tree_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (pathlib.Path(tmp) / "manual.json").write_text('{"schema_version": 1, "manual": null}')
+            with self.assertRaisesRegex(contract.FeedValidationError, "manual must be an array"):
+                contract.validate_content_root(tmp)
+
+
 class TestValidateContentRoot(unittest.TestCase):
     """The four files must also agree with each other."""
 
@@ -608,6 +675,19 @@ class TestValidateContentRoot(unittest.TestCase):
         with self.assertRaises(contract.FeedValidationError) as ctx:
             contract.validate_content_root(self.root)
         self.assertIn("not in tags.json", str(ctx.exception))
+
+    def test_a_hand_added_item_must_be_in_its_edition(self):
+        self.write("manual.json", manual())
+        self.assertTrue(contract.validate_content_root(self.root))
+        gone = manual(id="ph-gone-2026-08-27", item=item(id="ph-gone-2026-08-27"))
+        self.write("manual.json", gone)
+        with self.assertRaisesRegex(contract.FeedValidationError,
+                                    "ph-gone-2026-08-27 is not in editions/2026-08-27.json"):
+            contract.validate_content_root(self.root)
+        self.write("manual.json", manual(
+            id="ph-x-2026-08-20", edition_date="2026-08-20", item=item(id="ph-x-2026-08-20")))
+        with self.assertRaisesRegex(contract.FeedValidationError, "is not in editions/2026-08-20.json"):
+            contract.validate_content_root(self.root)
 
     def test_a_missing_file_is_caught(self):
         (self.root / "tags.json").unlink()

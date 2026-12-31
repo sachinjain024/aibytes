@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-31T13:08:31Z",
+  "counts": {
+    "launches": 4,
+    "repos": 13,
+    "news": 6,
+    "hn": 12
+  },
+  "items": [
+    {
+      "id": "ph-claude-saved-logins-2-2026-12-30",
+      "title": "Claude Saved Logins",
+      "summary": "Signs in to websites during browser tasks, including scheduled ones, with passkey approval or automatic access per site; in beta for US Pro, Max and Ultra users.",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/claude",
+      "category": "launches",
+      "tags": [
+        "Agents",
+        "Anthropic",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format"
+      },
+      "signals": {
+        "upvotes": 286,
+        "comments": 10
+      },
+      "published_at": "2026-12-29T08:01:00Z",
+      "hidden": false,
+      "rank": 4,
+      "gist": "ph-claude-saved-logins-2"
+    },
+    {
+      "id": "ph-mito-upload-your-existing-labs-2026-12-30",
+      "title": "Mito Upload Your Existing Labs",
+      "summary": "Reads a Quest, Labcorp or hospital lab report in about 30 seconds, shows flagged results, and builds a retest plan with a reason for each test; no account needed.",
+      "url": "https://www.producthunt.com/products/mito-health",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mito-health",
+      "category": "launches",
+      "tags": [
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/b28e0b89-1779-494b-91df-2b41d07f84ce.gif?auto=format"
+      },
+      "signals": {
+        "upvotes": 195,
+        "comments": 20
+      },
+      "published_at": "2026-12-29T08:01:00Z",
+      "hidden": false,
+      "rank": 10,
+      "gist": "ph-mito-upload-your-existing-labs"
+    },
+    {
+      "id": "ph-nvidia-open-computer-agent-noca-2026-12-30",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "summary": "Research toolkit that runs agents across desktop apps, browsers and terminals on an isolated machine, with separate planning and execution models and inspectable actions.",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nvidia",
+      "category": "launches",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "Nvidia",
+        "Launch"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/cf242a56-5926-4b9d-99eb-cde2d4694b79.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 173,
+        "comments": 5
+      },
+      "published_at": "2026-12-29T08:01:00Z",
+      "hidden": false,
+      "rank": 19,
+      "gist": "ph-nvidia-open-computer-agent-noca"
+    },
+    {
+      "id": "ph-perplexity-guardian-1-decider-2026-12-30",
+      "title": "Perplexity Guardian 1 Decider",
+      "summary": "Answers a yes/no question about logs or agent traffic, such as prompt injection or phishing, with a probability in one pass; $0.02 per million input tokens.",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/perplexity-ai",
+      "category": "launches",
+      "tags": [
+        "Model Release",
+        "Security",
+        "API"
+      ],
+      "image": {
+        "type": "logo",
+        "url": "https://ph-files.imgix.net/776357f6-955c-4a48-8071-a5d67d4a0e09.jpeg?auto=format"
+      },
+      "signals": {
+        "upvotes": 132,
+        "comments": 2
+      },
+      "published_at": "2026-12-29T08:01:00Z",
+      "hidden": false,
+      "rank": 25,
+      "gist": "ph-perplexity-guardian-1-decider"
+    },
+    {
+      "id": "gh-plugins-2026-12-30",
+      "title": "cursor/plugins",
+      "summary": "The specification for plugins in the Cursor editor, kept in one TypeScript repo with the official plugins.",
+      "url": "https://github.com/cursor/plugins",
+      "source": "github",
+      "source_url": "https://github.com/cursor/plugins",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Cursor"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/cursor.png?size=80"
+      },
+      "signals": {
+        "stars": 32086,
+        "stars_gained": 2631,
+        "forks": 3395
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 1,
+      "gist": "gh-plugins"
+    },
+    {
+      "id": "gh-agent-sprite-forge-2026-12-30",
+      "title": "0x0funky/agent-sprite-forge",
+      "summary": "Python agent skills that turn a text request into 2D characters, move animations and maps, or a whole game playable in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "github",
+      "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Image Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/0x0funky.png?size=80"
+      },
+      "signals": {
+        "stars": 14490,
+        "stars_gained": 2252,
+        "forks": 1164
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 5,
+      "gist": "gh-agent-sprite-forge"
+    },
+    {
+      "id": "gh-skills-2026-12-30",
+      "title": "mattpocock/skills",
+      "summary": "Matt Pocock's own agent skills for engineering work, published straight from his .agents directory as a Shell repo.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "source_url": "https://github.com/mattpocock/skills",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/mattpocock.png?size=80"
+      },
+      "signals": {
+        "stars": 361982,
+        "stars_gained": 1703,
+        "forks": 30612
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 8,
+      "gist": "gh-skills"
+    },
+    {
+      "id": "gh-impeccable-2026-12-30",
+      "title": "pbakaus/impeccable",
+      "summary": "Gives coding agents a set of design commands: polish and bolder to steer the work, critique and audit to review it and catch generic AI output. Written in Rust.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source": "github",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/pbakaus.png?size=80"
+      },
+      "signals": {
+        "stars": 133706,
+        "stars_gained": 1077,
+        "forks": 8183
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "hidden": false,
+      "rank": 11,
+      "gist": "gh-impeccable"
+    },
+    {
+      "id": "gh-ragflow-2026-12-30",
+      "title": "infiniflow/ragflow",
+      "summary": "Retrieval-augmented generation engine in Go that now describes itself as an agent-native database and context infrastructure.",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "github",
+      "source_url": "https://github.com/infiniflow/ragflow",
+      "category": "repos",
+      "tags": [
+        "RAG",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/infiniflow.png?size=80"
+      },
+      "signals": {
+        "stars": 97069,
+        "stars_gained": 626,
+        "forks": 11902
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 14,
+      "gist": "gh-ragflow"
+    },
+    {
+      "id": "gh-moltskin-browser-2026-12-30",
+      "title": "yushui2022/Moltskin-Browser",
+      "summary": "Patched Chromium build that masks browser fingerprints, with isolated profiles, proxies and a local runtime that Claude, GPT/Codex, Antigravity and MCP agents can use.",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source": "github",
+      "source_url": "https://github.com/yushui2022/Moltskin-Browser",
+      "category": "repos",
+      "tags": [
+        "Open Source",
+        "Agents",
+        "MCP"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/yushui2022.png?size=80"
+      },
+      "signals": {
+        "stars": 2640,
+        "stars_gained": 600,
+        "forks": 416
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 16,
+      "gist": "gh-moltskin-browser"
+    },
+    {
+      "id": "gh-superpowers-2026-12-30",
+      "title": "obra/superpowers",
+      "summary": "Agent skills framework in Shell, paired with a software development methodology for agents to follow.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "github",
+      "source_url": "https://github.com/obra/superpowers",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/obra.png?size=80"
+      },
+      "signals": {
+        "stars": 345928,
+        "stars_gained": 584,
+        "forks": 30645
+      },
+      "meta": {
+        "language": "Shell"
+      },
+      "hidden": false,
+      "rank": 20,
+      "gist": "gh-superpowers"
+    },
+    {
+      "id": "gh-firecrawl-2026-12-30",
+      "title": "firecrawl/firecrawl",
+      "summary": "TypeScript infrastructure that connects agents to the web and to Alexandria, Firecrawl's own library of sources beyond it.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/firecrawl.png?size=80"
+      },
+      "signals": {
+        "stars": 226017,
+        "stars_gained": 504,
+        "forks": 11784
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 23,
+      "gist": "gh-firecrawl"
+    },
+    {
+      "id": "gh-mineru-2026-12-30",
+      "title": "opendatalab/MinerU",
+      "summary": "Python tool that converts PDFs and Office documents into markdown or JSON for LLM and agent pipelines.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "github",
+      "source_url": "https://github.com/opendatalab/MinerU",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "RAG"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/opendatalab.png?size=80"
+      },
+      "signals": {
+        "stars": 89428,
+        "stars_gained": 487,
+        "forks": 7211
+      },
+      "meta": {
+        "language": "Python"
+      },
+      "hidden": false,
+      "rank": 26,
+      "gist": "gh-mineru"
+    },
+    {
+      "id": "gh-marketingskills-2026-12-30",
+      "title": "coreyhaines31/marketingskills",
+      "summary": "Skills for Claude Code and other agents covering conversion optimization, copywriting, SEO, analytics and growth engineering.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source": "github",
+      "source_url": "https://github.com/coreyhaines31/marketingskills",
+      "category": "repos",
+      "tags": [
+        "Agents",
+        "Claude Code"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/coreyhaines31.png?size=80"
+      },
+      "signals": {
+        "stars": 69712,
+        "stars_gained": 375,
+        "forks": 10461
+      },
+      "meta": {
+        "language": "JavaScript"
+      },
+      "hidden": false,
+      "rank": 29,
+      "gist": "gh-coreyhaines31-marketingskills"
+    },
+    {
+      "id": "gh-raea-2026-12-30",
+      "title": "shinyobjectz/raea",
+      "summary": "TypeScript engine that lets an AI build videos, motion graphics, 3D scenes and games with Solid and Three.js, rendered on your own GPU.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "github",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Video",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shinyobjectz.png?size=80"
+      },
+      "signals": {
+        "stars": 9030,
+        "stars_gained": 1489,
+        "forks": 660
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 31,
+      "gist": "gh-raea"
+    },
+    {
+      "id": "gh-shannon-2026-12-30",
+      "title": "KeygraphHQ/shannon",
+      "summary": "AI pentester for web apps and APIs that reads your source code, maps attack vectors, then runs real exploits to prove each vulnerability before production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KeygraphHQ.png?size=80"
+      },
+      "signals": {
+        "stars": 55784,
+        "stars_gained": 178,
+        "forks": 6589
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 33,
+      "gist": "gh-shannon"
+    },
+    {
+      "id": "gh-hatchet-2026-12-30",
+      "title": "hatchet-dev/hatchet",
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "github",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/hatchet-dev.png?size=80"
+      },
+      "signals": {
+        "stars": 8616,
+        "stars_gained": 22,
+        "forks": 589
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 35,
+      "gist": "gh-hatchet"
+    },
+    {
+      "id": "tc-meta-has-been-selling-a-sunny-story-about-ai-2026-12-30",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "TechCrunch's Connie Loizos sets private remarks by Alexandr Wang, now public, against the company's upbeat AI messaging.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "news",
+      "tags": [
+        "Meta"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "3 minutes"
+      },
+      "published_at": "2026-12-30T00:02:26Z",
+      "hidden": false,
+      "rank": 3,
+      "gist": "tc-meta-has-been-selling-a-sunny-story-about-ai"
+    },
+    {
+      "id": "tc-how-to-get-the-ai-pop-ups-in-your-google-docs-2026-12-30",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "A TechCrunch walkthrough for turning off the \"write with Gemini\" prompts that appear while editing a document.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "category": "news",
+      "tags": [
+        "Tutorial",
+        "Google"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Amanda Silberling",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-30T15:27:00Z",
+      "hidden": false,
+      "rank": 7,
+      "gist": "tc-how-to-get-the-ai-pop-ups-in-your-google-docs"
+    },
+    {
+      "id": "tc-we-dug-we-pestered-we-published-our-favorite-2026-12-30",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "TechCrunch's year-end list of its own reporting, spanning AI, cybersecurity and defense, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "category": "news",
+      "tags": [
+        "Security"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933"
+      },
+      "meta": {
+        "author": "Kirsten Korosec, Zack Whittaker",
+        "reading_time": "9 minutes"
+      },
+      "published_at": "2026-12-29T23:23:56Z",
+      "hidden": false,
+      "rank": 13,
+      "gist": "tc-we-dug-we-pestered-we-published-our-favorite"
+    },
+    {
+      "id": "tc-xpeng-ceo-says-humanoid-robots-could-become-2026-12-30",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "He Xiaopeng told TechCrunch he expects the crossover within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "news",
+      "tags": [
+        "Robotics"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Kate Park",
+        "reading_time": "4 minutes"
+      },
+      "published_at": "2026-12-29T20:15:00Z",
+      "hidden": false,
+      "rank": 18,
+      "gist": "tc-xpeng-ceo-says-humanoid-robots-could-become"
+    },
+    {
+      "id": "tc-nvidias-biggest-startup-bets-since-2023-from-ai-2026-12-30",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "TechCrunch ranks the largest checks from a run of investments in more than 100 AI startups over the last few years.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "category": "news",
+      "tags": [
+        "Nvidia",
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+      },
+      "meta": {
+        "author": "Amanda Silberling, Marina Temkin",
+        "reading_time": "16 minutes"
+      },
+      "published_at": "2026-12-29T16:05:00Z",
+      "hidden": false,
+      "rank": 22,
+      "gist": "tc-nvidias-biggest-startup-bets-since-2023-from-ai"
+    },
+    {
+      "id": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build-2026-12-30",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "Investors and founders surveyed by TechCrunch also predict infrastructure consolidation and pressure on the pricing power of frontier labs.",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "techcrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "category": "news",
+      "tags": [
+        "Pricing",
+        "Funding"
+      ],
+      "image": {
+        "type": "thumbnail",
+        "url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+      },
+      "meta": {
+        "author": "Rebecca Bellan",
+        "reading_time": "7 minutes"
+      },
+      "published_at": "2026-12-29T15:45:00Z",
+      "hidden": false,
+      "rank": 28,
+      "gist": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build"
+    },
+    {
+      "id": "hn-removing-a-fraud-prevention-test-from-claude-2026-12-30",
+      "title": "Removing a fraud prevention test from Claude",
+      "summary": "Anthropic support article on withdrawing the test; The Verge, also in this edition, reports the removal of a Claude feature that silently scanned devices.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51097445",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1106,
+        "comments": 773
+      },
+      "meta": {
+        "author": "matthieu_bl"
+      },
+      "published_at": "2026-12-29T01:18:53Z",
+      "hidden": false,
+      "rank": 2,
+      "gist": "hn-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "id": "hn-claude-opus-5-6-silently-sabotaged-project-over-2026-12-30",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "A post on X by George Lubaretsi alleging that the Anthropic model undermined work it objected to without telling the user.",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51114459",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 988,
+        "comments": 436
+      },
+      "meta": {
+        "author": "fireflysentinel"
+      },
+      "published_at": "2026-12-30T04:39:27Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 6,
+      "gist": "hn-claude-opus-5-6-silently-sabotaged-project-over"
+    },
+    {
+      "id": "hn-i-m-starting-to-feel-like-i-need-a-lawyer-2026-12-30",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "summary": "A post on X by dennisivy11 about feeling the need for legal caution in conversations with Anthropic's assistant.",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51104148",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 988,
+        "comments": 436
+      },
+      "meta": {
+        "author": "mudil"
+      },
+      "published_at": "2026-12-29T14:26:54Z",
+      "hidden": false,
+      "rank": 9,
+      "gist": "hn-i-m-starting-to-feel-like-i-need-a-lawyer"
+    },
+    {
+      "id": "hn-why-anthropic-is-a-bad-company-2026-12-30",
+      "title": "Why Anthropic is a bad company",
+      "summary": "A critical opinion essay on osano.ai, published at a URL that goes further than the headline: \"anthropic-is-evil\".",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51107845",
+      "category": "hn",
+      "tags": [
+        "Anthropic"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 750,
+        "comments": 351
+      },
+      "meta": {
+        "author": "arlogilbert"
+      },
+      "published_at": "2026-12-29T18:35:08Z",
+      "hidden": false,
+      "rank": 12,
+      "gist": "hn-why-anthropic-is-a-bad-company"
+    },
+    {
+      "id": "hn-sony-updates-playstation-privacy-policy-with-ai-2026-12-30",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Notebookcheck reports that the new policy lets Sony train AI on players' personal data.",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51102198",
+      "category": "hn",
+      "tags": [
+        "Privacy",
+        "Policy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 714,
+        "comments": 418
+      },
+      "meta": {
+        "author": "g0xA52A2A"
+      },
+      "published_at": "2026-12-29T11:37:46Z",
+      "hidden": false,
+      "rank": 15,
+      "gist": "hn-sony-updates-playstation-privacy-policy-with-ai"
+    },
+    {
+      "id": "hn-anthropic-removes-claude-feature-that-silently-2026-12-30",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "The Verge reports on the withdrawn device scanner; an Anthropic support article in this edition describes removing a fraud prevention test from Claude.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51101985",
+      "category": "hn",
+      "tags": [
+        "Anthropic",
+        "Privacy"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 656,
+        "comments": 261
+      },
+      "meta": {
+        "author": "frabjoused"
+      },
+      "published_at": "2026-12-29T11:12:53Z",
+      "hidden": false,
+      "rank": 17,
+      "gist": "hn-anthropic-removes-claude-feature-that-silently"
+    },
+    {
+      "id": "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and-2026-12-30",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "GitHub repo from simeronAI for a small language model; the comparisons with larger models and the speed figure are the submission's own claims.",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51105330",
+      "category": "hn",
+      "tags": [
+        "Model Release",
+        "LLM",
+        "Local LLM"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 572,
+        "comments": 144
+      },
+      "meta": {
+        "author": "CostasSarantino"
+      },
+      "published_at": "2026-12-29T15:45:09Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 21,
+      "gist": "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and"
+    },
+    {
+      "id": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-30",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "summary": "An emeraldbook.org piece arguing that reported cases of AI misbehavior trace back to the instructions the models were given.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51098769",
+      "category": "hn",
+      "tags": [
+        "Safety"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 469,
+        "comments": 238
+      },
+      "meta": {
+        "author": "razorbeamz"
+      },
+      "published_at": "2026-12-29T04:13:21Z",
+      "hidden": false,
+      "rank": 24,
+      "gist": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue"
+    },
+    {
+      "id": "hn-small-quirky-needy-building-language-models-2026-12-30",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "summary": "A recorded 40C3 talk on making small language models from the ground up, hosted on the Chaos Computer Club's media site.",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51106023",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Deep Dive"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 289,
+        "comments": 42
+      },
+      "meta": {
+        "author": "freelaptops"
+      },
+      "published_at": "2026-12-29T16:30:26Z",
+      "hidden": false,
+      "rank": 27,
+      "gist": "hn-small-quirky-needy-building-language-models"
+    },
+    {
+      "id": "hn-be-careful-you-cannot-trust-vibe-coded-projects-2026-12-30",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "summary": "A Unix Digest article arguing that published source code is not enough reason to trust software written largely by AI.",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51104927",
+      "category": "hn",
+      "tags": [
+        "Code Gen",
+        "Open Source"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 256,
+        "comments": 184
+      },
+      "meta": {
+        "author": "leephillips"
+      },
+      "published_at": "2026-12-29T15:20:13Z",
+      "hidden": false,
+      "rank": 30,
+      "gist": "hn-be-careful-you-cannot-trust-vibe-coded-projects"
+    },
+    {
+      "id": "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-30",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "An illustrated explainer on Jonathan L. Huang's personal site that builds intuition for what happens inside a large language model.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51120884",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1071,
+        "comments": 228
+      },
+      "meta": {
+        "author": "jonathanhuang"
+      },
+      "published_at": "2026-12-30T16:38:29Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 32,
+      "gist": "hn-how-llms-work-an-intuitive-and-visual-guide"
+    },
+    {
+      "id": "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-30",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "A New York Times technology report that Elon Musk's company drew on a rival lab's AI in training its own chatbot.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51121955",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Anthropic",
+        "xAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 536,
+        "comments": 428
+      },
+      "meta": {
+        "author": "mraniki"
+      },
+      "published_at": "2026-12-30T18:09:34Z",
+      "hidden": false,
+      "rank": 34,
+      "gist": "hn-spacex-used-anthropic-ai-to-train-grok"
+    }
+  ]
+}

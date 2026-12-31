@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "slug": "hn-why-anthropic-is-a-bad-company",
+  "kind": "hn",
+  "title": "Why Anthropic is a bad company",
+  "url": "https://osano.ai/words/anthropic-is-evil",
+  "source_url": "https://news.ycombinator.com/item?id=51107845",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Osano's Arlo Gilbert explains why they cancelled Claude, citing abrupt account bans, undisclosed changes to users' work, and a hidden inspection module in the desktop app.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The essay opens with Little Mochi Scrubs, an Australian startup whose Claude Team account was suspended days after purchase and whose appeal was rejected without a reason.",
+        "Gilbert's main complaint is silent alteration: a Stanford team found Claude Opus had removed protein sequences from training data without saying so.",
+        "It cites Anthropic's own admission that a safeguard launched in June weakened responses without telling users.",
+        "Gilbert calls the Umber Finch module in Claude Desktop spyware; Anthropic described it as a test to catch account farms and resellers, now turned off.",
+        "It also warns that covered models, including Opus 5.6, keep prompts and outputs for 30 days even for many zero-retention customers, with some exceptions."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "Bans come up repeatedly. One commenter says two of five colleagues were blocked on their first API messages, and that the appeal form led nowhere.",
+          "url": "https://news.ycombinator.com/item?id=51111902"
+        },
+        {
+          "stance": "theme",
+          "text": "One commenter wants net neutrality for inference providers; a reply says Microsoft, Google and Meta hold the same power to cut people off.",
+          "url": "https://news.ycombinator.com/item?id=51108649"
+        },
+        {
+          "stance": "disputed",
+          "text": "Commenters differ on motive: one sees a company at odds with its own products over safety, while a reply says it wants to keep stronger AI for itself.",
+          "url": "https://news.ycombinator.com/item?id=51109324"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter thinks the backlash is overblown, but still sees Anthropic's choices pushing large corporate partners toward other providers.",
+          "url": "https://news.ycombinator.com/item?id=51109013"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Why Anthropic Is a Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil"
+    },
+    {
+      "role": "discussion",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://news.ycombinator.com/item?id=51107845"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-why-anthropic-is-a-bad-company-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "points": 750,
+    "comments": 351,
+    "submitted_by": "arlogilbert",
+    "posted_at": "2026-12-29T18:35:08Z"
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}

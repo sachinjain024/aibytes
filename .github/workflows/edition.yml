@@ -17,6 +17,10 @@ on:
         description: "Re-use committed snapshots instead of fetching"
         type: boolean
         default: false
+      item:
+        description: "Redo only this item id of the date's edition. Blank means a normal run."
+        required: false
+        default: ""
 
 # A manual run and a scheduled run must not push the same edition at once.
 concurrency:
@@ -87,9 +91,11 @@ jobs:
           # The gists step's GitHub API calls (AIB-145y): 5,000 an hour with
           # the run's own token, against 60 for a shared runner address.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ITEM: ${{ inputs.item }}
         run: |
           git config user.name "The Infin8y"
           git config user.email "the.infin8y@gmail.com"
           python3 packages/runner/run.py \
             ${{ inputs.date && format('--date {0}', inputs.date) || '' }} \
-            ${{ inputs.skip_fetch && '--skip-fetch' || '' }}
+            ${{ inputs.skip_fetch && '--skip-fetch' || '' }} \
+            ${ITEM:+--item "$ITEM"}

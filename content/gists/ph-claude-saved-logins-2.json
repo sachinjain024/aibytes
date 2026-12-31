@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "slug": "ph-claude-saved-logins-2",
+  "kind": "launch",
+  "title": "Claude Saved Logins",
+  "url": "https://www.producthunt.com/products/claude",
+  "source_url": "https://www.producthunt.com/products/claude",
+  "source": "producthunt",
+  "category": "launches",
+  "tags": [
+    "Agents",
+    "Anthropic",
+    "Launch"
+  ],
+  "image": {
+    "type": "logo",
+    "url": "https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format"
+  },
+  "depth": "full",
+  "lede": "Claude can now reuse a website login you saved during an earlier browser task, so it can sign in and carry on, scheduled runs included, without being shown the password.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "You save a login in the middle of a browser task by ticking \"Save for next time\"; nothing has to be set up beforehand.",
+        "The browser fills in the password, and Claude cannot see that field.",
+        "Saved passwords are locked with your passkey by default, so each sign-in waits for your approval.",
+        "\"Always allow\" is a choice you make login by login. Anthropic holds the encryption key for those, and the launch comment advises picking such sites with care.",
+        "Commenters ask what Claude can read once it is signed in, and what happens when a site wants a one-time code. The launch page does not answer either."
+      ]
+    },
+    {
+      "key": "who_its_for",
+      "text": "People who hand Claude browser chores behind a login, such as a repeat grocery order. It runs on the web, iOS and Mac (macOS 15 or later), with no Windows, Android or Chrome extension support yet."
+    },
+    {
+      "key": "pricing",
+      "text": "In beta for US subscribers on Claude Pro, Max and Ultra. No separate price is given."
+    }
+  ],
+  "links": [
+    {
+      "role": "discussion",
+      "title": "Claude Saved Logins on Product Hunt",
+      "url": "https://www.producthunt.com/products/claude"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "ph-claude-saved-logins-2-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-31T13:18:38Z",
+  "updated_at": "2026-12-31T13:18:38Z",
+  "launch_id": "1386100",
+  "stats": {
+    "upvotes": 286,
+    "comments": 10
+  },
+  "stats_as_of": "2026-12-31T13:08:31Z"
+}

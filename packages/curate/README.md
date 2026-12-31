@@ -27,12 +27,17 @@ voice and tagging rules - the part a script cannot do.
 `curation.json`, so the snapshots are the single source of truth and a stale
 draft cannot change what gets published.
 
+On a date that already has an edition, both work from it: published items stay
+as they are, and only new stories are written up and added at the end
+(AIB-168j). `--item ID` on both redoes one item's summary and tags.
+
 ## Modules
 
 | Module | What it owns |
 |---|---|
 | `adapters.py` | Four raw snapshot shapes into the contract's one shape: ids, category, images, signals, meta |
 | `relevance.py` | Which items are in the edition, and why the rest are not: the AI filter and dedup |
+| `merge.py` | A run over a published edition: what is new, what to put back, and where each item goes |
 | `summaries.py` | The handover to Claude: the curation request, and the checks on what comes back |
 | `links.py` | Product Hunt's `/r/` redirect into the product's real URL, and the day's resolved-link cache. The only network call |
 | `rank.py` | Each item's `rank`: the day's one reading order across every source, by standing within its own source |

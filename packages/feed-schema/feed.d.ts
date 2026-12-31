@@ -213,6 +213,25 @@ export interface HiddenLog {
   hidden: HiddenEntry[];
 }
 
+export interface ManualEntry {
+  id: string;
+  /** Matches the id's date suffix. */
+  edition_date: string;
+  added_at: string;
+  /** The item as published. Its rank is in the edition, and moves. */
+  item: Omit<EditionItem, "rank">;
+}
+
+/**
+ * `content/manual.json` - items the publisher added by hand (AIB-168j), newest
+ * first. For the pipeline, not for readers: the edition carries the items.
+ * Optional, so a tree without it is valid.
+ */
+export interface ManualLog {
+  schema_version: SchemaVersion;
+  manual: ManualEntry[];
+}
+
 /** One published weekly issue in `content/weekly/index.json` (AIB-105j). */
 export interface WeeklyIssueRef {
   /** The issue number, 1 up. */

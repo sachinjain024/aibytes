@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-anthropic-removes-claude-feature-that-silently",
+  "kind": "hn",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source_url": "https://news.ycombinator.com/item?id=51101985",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Anthropic",
+    "Privacy"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Anthropic has pulled Umber Finch, an undisclosed Claude Desktop module that collected details about some users' computers, after a developer exposed it and critics called it spyware.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The developer WildVariable found the module ran 153 system queries on their PC and built a report with 136 data fields.",
+        "The data covered hardware specifications, security software and user activity, according to The Verge.",
+        "Anthropic calls it a fraud prevention test that ran from December 15th to 27th on under 10 percent of Free, Pro, Max and Ultra accounts.",
+        "The company says it did not read chats, documents or typed text, and that it was a response to fake accounts being created and resold.",
+        "Anthropic says the code is gone and the data is being deleted, and concedes the code was broader than the test needed."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "disputed",
+          "text": "One commenter compares it to ordinary feature flags, telemetry and bot detection; a reply objects to software that can send data out without consent.",
+          "url": "https://news.ycombinator.com/item?id=51104901"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Another argues that labels like malware and keylogger are wrong, and that this was fingerprinting for common anti-fraud purposes.",
+          "url": "https://news.ycombinator.com/item?id=51103573"
+        },
+        {
+          "stance": "theme",
+          "text": "Trust is the sticking point for some: one commenter uninstalled the app at once and does not plan to return to it soon.",
+          "url": "https://news.ycombinator.com/item?id=51105539"
+        },
+        {
+          "stance": "theme",
+          "text": "Open questions remain about scope, including whether the server could only switch collection on or could send arbitrary instructions.",
+          "url": "https://news.ycombinator.com/item?id=51102394"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "role": "discussion",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://news.ycombinator.com/item?id=51101985"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-anthropic-removes-claude-feature-that-silently-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "points": 656,
+    "comments": 261,
+    "submitted_by": "frabjoused",
+    "posted_at": "2026-12-29T11:12:53Z"
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}

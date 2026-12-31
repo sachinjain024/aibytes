@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "slug": "hn-small-quirky-needy-building-language-models",
+  "kind": "hn",
+  "title": "Small, quirky, needy: building language models from scratch [video]",
+  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "source_url": "https://news.ycombinator.com/item?id=51106023",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Deep Dive"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Aurelie Herbelot's talk asks what language technology would look like if people built it collectively, and presents a framework for training tiny chatbots from scratch on self-made data.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Herbelot contrasts the diversity of individual human language with corporate LLMs that pool everyone's data into one monolithic system.",
+        "The resulting chatbots are faulty, incomplete and personal by design, which the talk compares to human speakers.",
+        "Working with such small systems is presented as a way to understand the corporate models and to experiment with the process.",
+        "One example is Botchen, a tiny model made for the philosophical series Maschinenraum der Zukunft at the Schauspielhaus Hamburg.",
+        "A second system was built for display, a digital space based in Frankfurt."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "A viewer's recap describes a Flask app for training a 10M-parameter model through conversation, and reads the project as partly an art piece.",
+          "url": "https://news.ycombinator.com/item?id=51110962"
+        },
+        {
+          "stance": "theme",
+          "text": "Hardware needs look modest: asked about 8 GB of VRAM, a reply says the talk's 10M model was trained on a laptop CPU.",
+          "url": "https://news.ycombinator.com/item?id=51107579"
+        },
+        {
+          "stance": "disputed",
+          "text": "One commenter rejects the idea that a downloaded model creates corporate dependency; a reply says the aim is a distinct, quirky voice.",
+          "url": "https://news.ycombinator.com/item?id=51113371"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One commenter likes the idea of many small expert models trained on laptops, but doubts it will happen soon and raises privacy and performance.",
+          "url": "https://news.ycombinator.com/item?id=51114879"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Small, quirky, needy: building language models from scratch",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    },
+    {
+      "role": "discussion",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://news.ycombinator.com/item?id=51106023"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-small-quirky-needy-building-language-models-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-30T16:00:26Z",
+  "updated_at": "2026-12-30T16:00:26Z",
+  "stats": {
+    "points": 289,
+    "comments": 42,
+    "submitted_by": "freelaptops",
+    "posted_at": "2026-12-29T16:30:26Z"
+  },
+  "stats_as_of": "2026-12-30T15:59:15Z"
+}
