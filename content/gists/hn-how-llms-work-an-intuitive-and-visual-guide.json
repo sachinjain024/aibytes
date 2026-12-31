@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "slug": "hn-how-llms-work-an-intuitive-and-visual-guide",
+  "kind": "hn",
+  "title": "How LLMs work, an intuitive and visual guide",
+  "url": "https://www.jonathanlhuang.com/llms/",
+  "source_url": "https://news.ycombinator.com/item?id=51120884",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "LLM",
+    "Tutorial"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Jonathan Huang's illustrated guide starts with a simple next-word lookup table, shows where it breaks, then walks through one forward pass of a transformer using the prompt \"The capital of France is\".",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "A bigram model picks the next token from the current one alone, so prompts about France and Germany that both end in \"is\" get identical odds.",
+        "Looking back over more tokens makes the table grow exponentially and leaves many sequences never seen in training.",
+        "A transformer instead computes fresh probabilities for each input, using weights learned during training.",
+        "Attention moves information between tokens by matching queries to keys, while the MLP works on each token separately.",
+        "RoPE rotates queries and keys to encode position, so sentences with the same words in a different order can be told apart."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The presentation draws praise, with one commenter wishing their school math textbooks had looked like this.",
+          "url": "https://news.ycombinator.com/item?id=51121222"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "One critic says the guide lists steps without explaining why LLMs are built this way or how the weights are learned.",
+          "url": "https://news.ycombinator.com/item?id=51126582"
+        },
+        {
+          "stance": "disputed",
+          "text": "The advice to repeat instructions at the end of a prompt is challenged as outdated for reasoning models.",
+          "url": "https://news.ycombinator.com/item?id=51121896"
+        },
+        {
+          "stance": "theme",
+          "text": "Some want to know how next-token prediction handles worked problems, such as a baking soda and vinegar calculation, rather than recalled facts.",
+          "url": "https://news.ycombinator.com/item?id=51124872"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "How LLMs work · Jonathan Huang",
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "role": "discussion",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://news.ycombinator.com/item?id=51120884"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-31T13:08:58Z",
+  "updated_at": "2026-12-31T13:08:58Z",
+  "stats": {
+    "points": 1071,
+    "comments": 228,
+    "submitted_by": "jonathanhuang",
+    "posted_at": "2026-12-30T16:38:29Z"
+  },
+  "stats_as_of": "2026-12-31T13:08:31Z",
+  "front_page": true
+}

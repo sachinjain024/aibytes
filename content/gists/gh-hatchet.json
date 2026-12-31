@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "slug": "gh-hatchet",
+  "kind": "repo",
+  "title": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "source_url": "https://github.com/hatchet-dev/hatchet",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Framework",
+    "Agents"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/hatchet-dev.png?size=80"
+  },
+  "depth": "full",
+  "lede": "Hatchet runs background tasks, AI agents and long-running workflows on one platform, using Postgres to persist both task execution and observability data so that it stays simple to self-host.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "Applications can be written in Python, TypeScript, Go or Ruby, against either the hosted Hatchet Cloud or a self-hosted server.",
+        "Durable tasks recover after a failure and can pause on a sleep or an event; DAGs cover data pipelines and simpler workflows.",
+        "Scheduling controls include priorities, per-user rate limits, concurrency keys, worker slots and routing by worker label or affinity.",
+        "Unlike Celery or BullMQ, it keeps execution history for a set retention period. The README says this uses more resources and that Redis or RabbitMQ systems can reach much higher throughput.",
+        "A web UI covers monitoring, logs and alerts, with OpenTelemetry and Prometheus support; one instance can serve several teams."
+      ]
+    },
+    {
+      "key": "try_it",
+      "command": "curl -fsSL https://install.hatchet.run/install.sh | bash"
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-hatchet-2026-12-30",
+      "edition_date": "2026-12-30"
+    }
+  ],
+  "created_at": "2026-12-31T13:08:58Z",
+  "updated_at": "2026-12-31T13:08:58Z",
+  "stats": {
+    "stars": 8616,
+    "forks": 589,
+    "language": "Go",
+    "license": "MIT",
+    "created_on": "2023-12-15",
+    "contributors": 97,
+    "last_release": {
+      "tag": "v0.123.4",
+      "published_on": "2026-12-07"
+    },
+    "open_issues": 30,
+    "stars_gained": 22
+  },
+  "stats_as_of": "2026-12-31T13:08:31Z"
+}

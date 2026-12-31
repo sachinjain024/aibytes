@@ -1,16 +1,24 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T15:59:15Z",
+  "generated_at": "2026-12-31T13:08:31Z",
   "counts": {
-    "kept": 30,
-    "rejected": 1
+    "kept": 26,
+    "rejected": 2
   },
   "rejected": [
     {
-      "id": "ph-cloudy-2dc2679c-e3e2-4ddc-bb5e-7de8b4f253cb-2026-12-30",
+      "id": "ph-dingbat-2026-12-30",
       "source": "producthunt",
-      "title": "Cloudy",
-      "url": "https://www.producthunt.com/products/cloudy-7",
+      "title": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
+      "reason": "not-ai",
+      "detail": "no AI keyword or domain in the tagline, description or topics"
+    },
+    {
+      "id": "ph-wislet-2026-12-30",
+      "source": "producthunt",
+      "title": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet",
       "reason": "not-ai",
       "detail": "no AI keyword or domain in the tagline, description or topics"
     }

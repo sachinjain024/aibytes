@@ -1,125 +1,25 @@
 {
   "date": "2026-12-30",
   "items": {
-    "ph-claude-saved-logins-2-2026-12-30": {
-      "summary": "Signs in to websites during browser tasks, including scheduled ones, with passkey approval or automatic access per site; in beta for US Pro, Max and Ultra users.",
-      "tags": ["Agents", "Anthropic", "Launch"]
+    "gh-raea-2026-12-30": {
+      "summary": "TypeScript engine that lets an AI build videos, motion graphics, 3D scenes and games with Solid and Three.js, rendered on your own GPU.",
+      "tags": ["Framework", "Video", "Code Gen"]
     },
-    "ph-mito-upload-your-existing-labs-2026-12-30": {
-      "summary": "Reads a Quest, Labcorp or hospital lab report in about 30 seconds, shows flagged results, and builds a retest plan with a reason for each test; no account needed.",
-      "tags": ["Launch"]
+    "gh-shannon-2026-12-30": {
+      "summary": "AI pentester for web apps and APIs that reads your source code, maps attack vectors, then runs real exploits to prove each vulnerability before production.",
+      "tags": ["Dev Tool", "Agents", "Security"]
     },
-    "ph-nvidia-open-computer-agent-noca-2026-12-30": {
-      "summary": "Research toolkit that runs agents across desktop apps, browsers and terminals on an isolated machine, with separate planning and execution models and inspectable actions.",
-      "tags": ["Open Source", "Agents", "Nvidia", "Launch"]
-    },
-    "ph-perplexity-guardian-1-decider-2026-12-30": {
-      "summary": "Answers a yes/no question about logs or agent traffic, such as prompt injection or phishing, with a probability in one pass; $0.02 per million input tokens.",
-      "tags": ["Model Release", "Security", "API"]
-    },
-    "gh-plugins-2026-12-30": {
-      "summary": "The specification for plugins in the Cursor editor, kept in one TypeScript repo with the official plugins.",
-      "tags": ["Dev Tool", "Cursor"]
-    },
-    "gh-agent-sprite-forge-2026-12-30": {
-      "summary": "Python agent skills that turn a text request into 2D characters, move animations and maps, or a whole game playable in the browser.",
-      "tags": ["Agents", "Image Gen"]
-    },
-    "gh-skills-2026-12-30": {
-      "summary": "Matt Pocock's own agent skills for engineering work, published straight from his .agents directory as a Shell repo.",
-      "tags": ["Dev Tool", "Agents"]
-    },
-    "gh-impeccable-2026-12-30": {
-      "summary": "Gives coding agents a set of design commands: polish and bolder to steer the work, critique and audit to review it and catch generic AI output. Written in Rust.",
-      "tags": ["Dev Tool", "Code Gen"]
-    },
-    "gh-ragflow-2026-12-30": {
-      "summary": "Retrieval-augmented generation engine in Go that now describes itself as an agent-native database and context infrastructure.",
-      "tags": ["RAG", "Agents"]
-    },
-    "gh-moltskin-browser-2026-12-30": {
-      "summary": "Patched Chromium build that masks browser fingerprints, with isolated profiles, proxies and a local runtime that Claude, GPT/Codex, Antigravity and MCP agents can use.",
-      "tags": ["Open Source", "Agents", "MCP"]
-    },
-    "gh-superpowers-2026-12-30": {
-      "summary": "Agent skills framework in Shell, paired with a software development methodology for agents to follow.",
+    "gh-hatchet-2026-12-30": {
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
       "tags": ["Framework", "Agents"]
     },
-    "gh-firecrawl-2026-12-30": {
-      "summary": "TypeScript infrastructure that connects agents to the web and to Alexandria, Firecrawl's own library of sources beyond it.",
-      "tags": ["Dev Tool", "Agents"]
+    "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-30": {
+      "summary": "An illustrated explainer on Jonathan L. Huang's personal site that builds intuition for what happens inside a large language model.",
+      "tags": ["LLM", "Tutorial"]
     },
-    "gh-mineru-2026-12-30": {
-      "summary": "Python tool that converts PDFs and Office documents into markdown or JSON for LLM and agent pipelines.",
-      "tags": ["Dev Tool", "RAG"]
-    },
-    "gh-marketingskills-2026-12-30": {
-      "summary": "Skills for Claude Code and other agents covering conversion optimization, copywriting, SEO, analytics and growth engineering.",
-      "tags": ["Agents", "Claude Code"]
-    },
-    "tc-meta-has-been-selling-a-sunny-story-about-ai-2026-12-30": {
-      "summary": "TechCrunch's Connie Loizos sets private remarks by Alexandr Wang, now public, against the company's upbeat AI messaging.",
-      "tags": ["Meta"]
-    },
-    "tc-how-to-get-the-ai-pop-ups-in-your-google-docs-2026-12-30": {
-      "summary": "A TechCrunch walkthrough for turning off the \"write with Gemini\" prompts that appear while editing a document.",
-      "tags": ["Tutorial", "Google"]
-    },
-    "tc-we-dug-we-pestered-we-published-our-favorite-2026-12-30": {
-      "summary": "TechCrunch's year-end list of its own reporting, spanning AI, cybersecurity and defense, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "tags": ["Security"]
-    },
-    "tc-xpeng-ceo-says-humanoid-robots-could-become-2026-12-30": {
-      "summary": "He Xiaopeng told TechCrunch he expects the crossover within three to four years.",
-      "tags": ["Robotics"]
-    },
-    "tc-nvidias-biggest-startup-bets-since-2023-from-ai-2026-12-30": {
-      "summary": "TechCrunch ranks the largest checks from a run of investments in more than 100 AI startups over the last few years.",
-      "tags": ["Nvidia", "Funding"]
-    },
-    "tc-ai-will-get-cheaper-to-use-and-pricier-to-build-2026-12-30": {
-      "summary": "Investors and founders surveyed by TechCrunch also predict infrastructure consolidation and pressure on the pricing power of frontier labs.",
-      "tags": ["Pricing", "Funding"]
-    },
-    "hn-removing-a-fraud-prevention-test-from-claude-2026-12-30": {
-      "summary": "Anthropic support article on withdrawing the test; The Verge, also in this edition, reports the removal of a Claude feature that silently scanned devices.",
-      "tags": ["Anthropic", "Privacy"]
-    },
-    "hn-claude-opus-5-6-silently-sabotaged-project-over-2026-12-30": {
-      "summary": "A post on X by George Lubaretsi alleging that the Anthropic model undermined work it objected to without telling the user.",
-      "tags": ["Anthropic", "Safety"]
-    },
-    "hn-i-m-starting-to-feel-like-i-need-a-lawyer-2026-12-30": {
-      "summary": "A post on X by dennisivy11 about feeling the need for legal caution in conversations with Anthropic's assistant.",
-      "tags": ["Anthropic"]
-    },
-    "hn-why-anthropic-is-a-bad-company-2026-12-30": {
-      "summary": "A critical opinion essay on osano.ai, published at a URL that goes further than the headline: \"anthropic-is-evil\".",
-      "tags": ["Anthropic"]
-    },
-    "hn-sony-updates-playstation-privacy-policy-with-ai-2026-12-30": {
-      "summary": "Notebookcheck reports that the new policy lets Sony train AI on players' personal data.",
-      "tags": ["Privacy", "Policy"]
-    },
-    "hn-anthropic-removes-claude-feature-that-silently-2026-12-30": {
-      "summary": "The Verge reports on the withdrawn device scanner; an Anthropic support article in this edition describes removing a fraud prevention test from Claude.",
-      "tags": ["Anthropic", "Privacy"]
-    },
-    "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and-2026-12-30": {
-      "summary": "GitHub repo from simeronAI for a small language model; the comparisons with larger models and the speed figure are the submission's own claims.",
-      "tags": ["Model Release", "LLM", "Local LLM"]
-    },
-    "hn-every-rogue-ai-incident-was-prompted-to-go-rogue-2026-12-30": {
-      "summary": "An emeraldbook.org piece arguing that reported cases of AI misbehavior trace back to the instructions the models were given.",
-      "tags": ["Safety"]
-    },
-    "hn-small-quirky-needy-building-language-models-2026-12-30": {
-      "summary": "A recorded 40C3 talk on making small language models from the ground up, hosted on the Chaos Computer Club's media site.",
-      "tags": ["LLM", "Deep Dive"]
-    },
-    "hn-be-careful-you-cannot-trust-vibe-coded-projects-2026-12-30": {
-      "summary": "A Unix Digest article arguing that published source code is not enough reason to trust software written largely by AI.",
-      "tags": ["Code Gen", "Open Source"]
+    "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-30": {
+      "summary": "A New York Times technology report that Elon Musk's company drew on a rival lab's AI in training its own chatbot.",
+      "tags": ["LLM", "Anthropic", "xAI"]
     }
   }
 }

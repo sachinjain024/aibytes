@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T15:59:15Z",
+  "generated_at": "2026-12-31T13:08:31Z",
   "counts": {
     "launches": 4,
-    "repos": 10,
+    "repos": 13,
     "news": 6,
-    "hn": 10
+    "hn": 12
   },
   "items": [
     {
@@ -392,6 +392,92 @@
       "hidden": false,
       "rank": 29,
       "gist": "gh-coreyhaines31-marketingskills"
+    },
+    {
+      "id": "gh-raea-2026-12-30",
+      "title": "shinyobjectz/raea",
+      "summary": "TypeScript engine that lets an AI build videos, motion graphics, 3D scenes and games with Solid and Three.js, rendered on your own GPU.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "source": "github",
+      "source_url": "https://github.com/shinyobjectz/raea",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Video",
+        "Code Gen"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/shinyobjectz.png?size=80"
+      },
+      "signals": {
+        "stars": 9030,
+        "stars_gained": 1489,
+        "forks": 660
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 31,
+      "gist": "gh-raea"
+    },
+    {
+      "id": "gh-shannon-2026-12-30",
+      "title": "KeygraphHQ/shannon",
+      "summary": "AI pentester for web apps and APIs that reads your source code, maps attack vectors, then runs real exploits to prove each vulnerability before production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Security"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/KeygraphHQ.png?size=80"
+      },
+      "signals": {
+        "stars": 55784,
+        "stars_gained": 178,
+        "forks": 6589
+      },
+      "meta": {
+        "language": "TypeScript"
+      },
+      "hidden": false,
+      "rank": 33,
+      "gist": "gh-shannon"
+    },
+    {
+      "id": "gh-hatchet-2026-12-30",
+      "title": "hatchet-dev/hatchet",
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "github",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "category": "repos",
+      "tags": [
+        "Framework",
+        "Agents"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/hatchet-dev.png?size=80"
+      },
+      "signals": {
+        "stars": 8616,
+        "stars_gained": 22,
+        "forks": 589
+      },
+      "meta": {
+        "language": "Go"
+      },
+      "hidden": false,
+      "rank": 35,
+      "gist": "gh-hatchet"
     },
     {
       "id": "tc-meta-has-been-selling-a-sunny-story-about-ai-2026-12-30",
@@ -809,6 +895,62 @@
       "hidden": false,
       "rank": 30,
       "gist": "hn-be-careful-you-cannot-trust-vibe-coded-projects"
+    },
+    {
+      "id": "hn-how-llms-work-an-intuitive-and-visual-guide-2026-12-30",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "An illustrated explainer on Jonathan L. Huang's personal site that builds intuition for what happens inside a large language model.",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51120884",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Tutorial"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 1071,
+        "comments": 228
+      },
+      "meta": {
+        "author": "jonathanhuang"
+      },
+      "published_at": "2026-12-30T16:38:29Z",
+      "hidden": false,
+      "front_page": true,
+      "rank": 32,
+      "gist": "hn-how-llms-work-an-intuitive-and-visual-guide"
+    },
+    {
+      "id": "hn-spacex-used-anthropic-ai-to-train-grok-2026-12-30",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "A New York Times technology report that Elon Musk's company drew on a rival lab's AI in training its own chatbot.",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hackernews",
+      "source_url": "https://news.ycombinator.com/item?id=51121955",
+      "category": "hn",
+      "tags": [
+        "LLM",
+        "Anthropic",
+        "xAI"
+      ],
+      "image": {
+        "type": "none"
+      },
+      "signals": {
+        "points": 536,
+        "comments": 428
+      },
+      "meta": {
+        "author": "mraniki"
+      },
+      "published_at": "2026-12-30T18:09:34Z",
+      "hidden": false,
+      "rank": 34,
+      "gist": "hn-spacex-used-anthropic-ai-to-train-grok"
     }
   ]
 }
