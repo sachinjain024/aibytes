@@ -172,6 +172,9 @@ items link to the products rather than to Product Hunt.
   that cache, so it publishes the URLs you saw in `curation.json` and needs no
   network at all. `--no-resolve-links` skips the lookups entirely, and the item
   keeps its launch page as the destination.
+- **A date that is already published is added to, not rebuilt.** `draft` lists
+  only the stories that are not in the edition, and `build` leaves the others
+  exactly as they are. To redo one item, pass `--item ID` to both.
 - **Re-running is safe.** The same snapshots, link cache and summaries produce
   a byte-identical edition apart from `generated_at`, so a re-run diffs cleanly.
 - **`rank` is for back-filling, not the daily run.** `build` writes `rank`

@@ -24,7 +24,7 @@ Keys are `snake_case` throughout, following the shape in the product spec.
 This differs from the fetcher envelopes, which are mixed — the two are separate
 contracts and neither should be reshaped to match the other.
 
-## Four files that must agree
+## Files that must agree
 
 Changing one usually means changing another:
 
@@ -33,6 +33,7 @@ Changing one usually means changing another:
 - an item's `tags`, and the names in `tags.json`
 - an item's `gist`, the gist file it names, that gist's `appearances`, and
   its entry in `gists/index.json` (keyed by the normalised source URL)
+- an entry in `manual.json`, and the item it logs in that date's edition
 
 `validate.py` checks all of it, including the cross-file invariants. Run it
 before committing anything under `content/`:
@@ -41,10 +42,14 @@ before committing anything under `content/`:
 python3 packages/feed-schema/validate.py
 ```
 
-Gists are never hand-written: the run's gists step writes the file, the index
-entry and the item's `gist` together. A gist's slug and index entry never
+Gists are never edited by hand: the run's gists step, or `gists.py add` for one
+story, writes the file, the index entry and the item's `gist` together. A gist's slug and index entry never
 change once published. Whether a gist is shown is worked out from its items'
 `hidden` flags; nothing about hiding is stored in the gist.
+
+`manual.json` logs every item added by hand, as published, so a run can put it
+back if an edition is ever rebuilt (AIB-168j). `gists.py add` writes it. Hiding
+is not logged there: `hidden.json` applies over it.
 
 Never hand-edit a `hidden` flag — `hide.py` exists so all three files move
 together, and it writes nothing unless the whole change validates.

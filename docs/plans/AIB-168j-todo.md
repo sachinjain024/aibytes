@@ -101,7 +101,7 @@ Every task also passes the full suite and `validate.py` before its commit.
       `tests/test_proj_add_gist.py`.
 
 ## 6. Rules and docs
-- [ ] `gists.md`, `feed-schema.md`, `curate.md` and `CLAUDE.md` describe
+- [x] `gists.md`, `feed-schema.md`, `curate.md` and `CLAUDE.md` describe
       `gists.py add`, `manual.json` and merging runs.
 
 ## 7. Ship

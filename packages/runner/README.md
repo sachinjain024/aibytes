@@ -35,6 +35,32 @@ without `rank`.
   `run.py` is already loaded when it pulls. Every other step is a subprocess
   and runs the pulled code.
 
+## Running a date again adds to it
+
+A run on a date that already has an edition never rewrites or drops an item. It
+fetches, adds the stories that are not there yet, puts back any hand-added item
+that is missing, and retries gists that failed (AIB-168j). With nothing to do,
+Claude is not called and Slack says "nothing new".
+
+`--item ID` redoes one item's summary, tags and gist from the day's saved
+snapshots. An item added by hand, or one a refresh dropped from the snapshots,
+is refused; correct those with `gists.py add` and the same id.
+
+## A pushing run starts clean and cleans up
+
+- **It refuses to start** if anything is staged, or if `content/` or
+  `newsletter/data/` has local changes, and says what. Unstaged edits elsewhere
+  are fine. The edition commit then holds only what the run wrote.
+- **A failed run stashes its own files** and names the stash in the log and in
+  Slack, so the next run can start. `git stash list` finds it.
+- **A push that collides is undone.** If someone merged a change while the run
+  was going, it rebases, validates the result and pushes. If the rebase
+  conflicts or the result is not valid, it takes back its own commit, pushes
+  nothing and says so. Run it again and it merges onto the new `main`.
+- An edit you make in those two folders while a run is going, in the same
+  checkout, can't be told apart from the run's own. Use another worktree.
+- `--no-push` does none of this.
+
 ## Why the script drives Claude, and not the other way round
 
 `claude -p` exits 0 whenever the model finishes its turn, whether or not the
@@ -96,7 +122,8 @@ on mains power with `sleep 0`, so the session is always there.
 
 ```bash
 python3 packages/runner/run.py                        # today
-python3 packages/runner/run.py --date 2026-08-31      # backfill or re-run
+python3 packages/runner/run.py --date 2026-08-31      # backfill, or add what is new
+python3 packages/runner/run.py --date 2026-08-31 --item ID  # redo one item, nothing else
 python3 packages/runner/run.py --skip-fetch --no-push # rehearse on today's snapshots
 python3 packages/runner/run.py --date 2026-08-31 --skip-gists  # re-run without touching gists
 python3 packages/runner/check.py --date 2026-08-31    # is that edition published?

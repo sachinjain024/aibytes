@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:28:08.664Z
+updated_at: 2026-12-31T12:28:50.471Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -46,7 +46,7 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
 - [x] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
 - [x] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
-- [ ] 6. Rules: feed-schema.md + gists.md name the sanctioned path and the incremental rule <!-- longclaw:item=ck_25343cd7 -->
+- [x] 6. Rules: feed-schema.md + gists.md name the sanctioned path and the incremental rule <!-- longclaw:item=ck_25343cd7 -->
 - [ ] 7. Full test suite + validate.py pass; PR opened and merged <!-- longclaw:item=ck_66fee0e9 -->
 
 ## Activity
@@ -612,6 +612,22 @@ actor:
   name: Claude Code
 changes:
   - field: checklist.ck_69be2248.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_d894c43c
+kind: update
+occurred_at: 2026-12-31T12:28:50.471Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_25343cd7.checked
     from: "false"
     to: "true"
 -->
