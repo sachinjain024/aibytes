@@ -31,6 +31,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = HERE.parents[3]
 sys.path.insert(0, str(REPO_ROOT / "packages" / "feed-schema"))
 from gist_contract import source_key  # noqa: E402
+from item_id import weekly_item_id  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("substack_export", HERE / "substack_export.py")
 substack_export = importlib.util.module_from_spec(_spec)
@@ -55,10 +56,11 @@ def gist_slugs(content_root):
 
 
 def launch_slugs(content_root, num):
-    """Product page key -> [(title, slug)] for the launch gists in issue `num`.
+    """Product page key -> [(title, item id, slug)] for the launch gists in
+    issue `num`.
 
     Every launch of a product links the same Product Hunt page, so the page
-    alone can't name the gist; being in this issue does (AIB-180j)."""
+    alone can't name the gist; being in this issue, by name, does (AIB-180j)."""
     root = pathlib.Path(content_root)
     index = json.loads((root / "gists" / "index.json").read_text(encoding="utf-8"))
     found = {}
@@ -68,18 +70,24 @@ def launch_slugs(content_root, num):
         if not key.startswith("producthunt.com/") or not path.exists():
             continue
         gist = json.loads(path.read_text(encoding="utf-8"))
-        if any(a.get("issue_slug") == f"issue-{num}" for a in gist["appearances"]):
-            found.setdefault(key, []).append((gist["title"], entry["slug"]))
+        for appearance in gist["appearances"]:
+            if appearance.get("issue_slug") == f"issue-{num}":
+                found.setdefault(key, []).append((gist["title"], appearance["item_id"], entry["slug"]))
     return found
 
 
-def _launch_slug(li, keys, launches):
-    """The issue's gist for a row that links a Product Hunt page, or None."""
-    rows = [row for key in keys for row in launches.get(key, [])]
-    if len(rows) > 1:  # two launches of one product in one issue
-        text = html.unescape(re.sub(r"<[^>]+>", "", li))
-        rows = sorted((r for r in rows if r[0] in text), key=lambda r: -len(r[0]))
-    return rows[0][1] if rows else None
+def _launch_slug(li, key, num, launches):
+    """The gist of the launch this row names, or None. The row's name has to be
+    the gist's title or the one its item id in this issue was made from: another
+    launch's gist is worse than a link left pending."""
+    bold = re.search(r"<(b|strong)>(.*?)</\1>", li, re.S)
+    if not bold:
+        return None
+    name = " ".join(html.unescape(re.sub(r"<[^>]+>", "", bold.group(2))).split())
+    item_id = weekly_item_id("producthunt", name, num)
+    found = {slug for title, row_id, slug in launches.get(key, [])
+             if title.casefold() == name.casefold() or row_id == item_id}
+    return found.pop() if len(found) == 1 else None
 
 
 def _header(inner):
@@ -98,7 +106,9 @@ def _link_row(li, num, slugs, missing, launches):
     hrefs = [html.unescape(h) for h in re.findall(r'<a href="([^"]*)"', li)]
     sources = [h for h in hrefs if h.startswith("http") and "aibytes.io/gists/" not in h]
     keys = [source_key(h) for h in sources]
-    slug = _launch_slug(li, keys, launches) or next((slugs[k] for k in keys if k in slugs), None)
+    # A Product Hunt page's own key belongs to one of its launches, not to this row's.
+    found = (_launch_slug(li, k, num, launches) if k.startswith("producthunt.com/") else slugs.get(k) for k in keys)
+    slug = next((s for s in found if s), None)
 
     def summary(m):
         if not slug:

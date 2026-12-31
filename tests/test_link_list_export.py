@@ -57,7 +57,14 @@ def content_root(tmp, slugs=SLUGS):
     gists.mkdir(parents=True)
     index = {"schema_version": 1, "gists": [{"slug": s, "source_key": lx.source_key(u)} for u, s in slugs.items()]}
     (gists / "index.json").write_text(json.dumps(index), encoding="utf-8")
+    launch(gists, "ph-prod", "Prod", "issue-23")
     return tmp
+
+
+def launch(gists, slug, title, issue):
+    """A launch's gist file: a Product Hunt row is matched to its issue and name."""
+    (gists / f"{slug}.json").write_text(json.dumps(
+        {"title": title, "appearances": [{"item_id": "x", "issue_slug": issue}]}))
 
 
 class ConvertTests(unittest.TestCase):
@@ -113,12 +120,17 @@ class SharedLaunchPageTests(unittest.TestCase):
             content_root(tmp)
             folder = pathlib.Path(tmp) / "gists"
             index = json.loads((folder / "index.json").read_text())
+            launch(folder, "ph-prod", "Prod", "issue-22")  # the page's own key, on an older launch
             for slug, title, issue in gists:
                 index["gists"].append({"slug": slug, "source_key": f"{lx.source_key(self.PAGE)}#{len(slug)}"})
-                (folder / f"{slug}.json").write_text(json.dumps(
-                    {"title": title, "appearances": [{"item_id": "x", "issue_slug": issue}]}))
+                launch(folder, slug, title, issue)
             (folder / "index.json").write_text(json.dumps(index))
-            return lx.convert(issue_html(**override), tmp)["body"]
+            self.result = lx.convert(issue_html(**override), tmp)
+            return self.result["body"]
+
+    def rows(self, *names):
+        row = '<li><b>{}</b> - a tagline. ' + PENDING + f'<a href="{self.PAGE}">Product&nbsp;Hunt</a></li>'
+        return "\n".join(row.format(name) for name in names)
 
     def test_the_launch_in_this_issue_wins_over_the_page(self):
         body = self.convert([("ph-prod-two", "Prod", "issue-23"), ("ph-prod-later", "Prod", "issue-24")])
@@ -126,10 +138,24 @@ class SharedLaunchPageTests(unittest.TestCase):
         self.assertNotIn("/gists/ph-prod?", body)
 
     def test_two_launches_in_one_issue_are_told_apart_by_name(self):
-        row = '<li><b>{}</b> - a tagline. ' + PENDING + f'<a href="{self.PAGE}">Product&nbsp;Hunt</a></li>'
         body = self.convert([("ph-prod-a", "Prod Alpha", "issue-23"), ("ph-prod-be", "Prod Beta", "issue-23")],
-                            LAUNCH_ROWS=row.format("Prod Beta") + "\n" + row.format("Prod Alpha"))
+                            LAUNCH_ROWS=self.rows("Prod Beta", "Prod Alpha"))
         self.assertLess(body.index("/gists/ph-prod-be?"), body.index("/gists/ph-prod-a?"))
+
+    def test_a_launch_that_failed_stays_pending_and_is_reported(self):
+        # The page's plain key is still there, on an older launch's gist.
+        for published, pending in ([], 2), ([("ph-prod-a", "Prod Alpha", "issue-23")], 1):
+            with self.subTest(published=len(published)):
+                body = self.convert(published, LAUNCH_ROWS=self.rows("Prod Alpha", "Prod Beta"))
+                self.assertEqual(body.count("/gists/ph-prod-a?"), len(published))
+                self.assertNotIn("/gists/ph-prod?", body)
+                self.assertEqual((body.count("#gist-pending"), len(self.result["missing"])), (pending, pending))
+                self.assertIn("Prod Beta", self.result["missing"][-1])
+
+    def test_a_name_in_the_tagline_is_not_a_match(self):
+        row = self.rows("Prod Beta").replace("a tagline", "what Prod Alpha should have been")
+        self.assertNotIn("/gists/", self.convert([("ph-prod-a", "Prod Alpha", "issue-23")], LAUNCH_ROWS=row)
+                         .split("New AI Products")[1].split("<h2>")[0])
 
 
 class EdgeTests(unittest.TestCase):
