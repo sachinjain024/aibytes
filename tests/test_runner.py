@@ -645,7 +645,8 @@ STUB_CURATE = r'''#!/usr/bin/env python3
 """Stands in for packages/curate/curate.py: draft writes a curation request,
 build turns a summaries file into an edition. STUB_BUILD_REJECT: once (rejects
 the first summaries file, accepts Claude's fix), always, other (not a summaries
-problem)."""
+problem). STUB_CURATE_FOUND: "published,new,repairs", three counts for the
+draft to report."""
 import json, os, pathlib, sys
 
 args = sys.argv[1:]
@@ -659,9 +660,14 @@ content = pathlib.Path(value("--content-root"))
 data.mkdir(parents=True, exist_ok=True)
 
 if command == "draft":
+    published, new, repairs = map(int, os.environ.get("STUB_CURATE_FOUND", "0,1,0").split(","))
     (data / "curation.json").write_text(json.dumps(
-        {"date": date, "items": [{"id": "hn-1", "title": "A thing"}]}))
+        {"date": date, "items": [{"id": "hn-1", "title": "A thing"}][:new],
+         "published": published, "repairs": ["hn-hand"] * repairs}))
     print("wrote curation.json (1 item)")
+elif "--summaries" not in args:
+    (content / "editions" / (date + ".json")).write_text(json.dumps(
+        {"date": date, "counts": {"HN": 2}, "repaired": True}))
 else:
     written = json.loads(pathlib.Path(value("--summaries")).read_text())
     assert set(written["items"]) == {"hn-1"}, written
@@ -721,7 +727,8 @@ print(json.dumps({"is_error": False, "num_turns": 4, "total_cost_usd": 0.31,
 
 STUB_GISTS = r'''#!/usr/bin/env python3
 """Stands in for packages/gists/gists.py. STUB_GISTS_MODE picks a failure:
-draft-fails, build-fails (after writing half its output), slow."""
+draft-fails, build-fails (after writing half its output), slow; or what the
+draft finds: done (every item has its gist), repeats (no new ones)."""
 import json, os, pathlib, sys, time
 
 args = sys.argv[1:]
@@ -738,7 +745,9 @@ if command == "draft":
     if mode == "slow":
         time.sleep(5)
     cache.mkdir(parents=True, exist_ok=True)
-    (cache / "draft.json").write_text(json.dumps({"date": date, "new": [], "repeats": []}))
+    (cache / "draft.json").write_text(json.dumps({
+        "date": date, "new": [] if mode in ("done", "repeats") else [{"item_id": "hn-1"}],
+        "repeats": [{"item_id": "hn-1", "slug": "hn-1"}] if mode == "repeats" else []}))
     print("gists draft: 1 new")
 else:
     json.loads(pathlib.Path(value("--gists")).read_text())
@@ -926,6 +935,70 @@ class EndToEndTest(unittest.TestCase):
     def test_claude_never_sees_the_github_token(self):
         with mock.patch.dict(os.environ, {"GITHUB_TOKEN": "ghs_secret"}):
             self.assertNotIn("GITHUB_TOKEN", cli._claude_env(context(self.tmp)))
+
+    def publish_first(self):
+        """An edition is already out, as the run before this one left it."""
+        self.assertEqual(self.run_it(), 0)
+        self.recorder.messages.clear()
+        for path in (self.argv_file, pathlib.Path(str(self.argv_file) + ".gists")):
+            path.unlink()
+
+    def content(self):
+        return {str(p): p.read_bytes() for p in (self.tmp / "content").rglob("*") if p.is_file()}
+
+    def test_a_repeat_run_with_nothing_new_never_calls_claude(self):
+        self.publish_first()
+        before = self.content()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,0,0", "STUB_GISTS_MODE": "done"}):
+            self.assertEqual(self.run_it(), 0)
+        self.assertEqual(self.content(), before)
+        self.assertFalse(self.argv_file.exists())
+        self.assertFalse(pathlib.Path(str(self.argv_file) + ".gists").exists())
+        self.assertIn("nothing new - 1 item(s)", self.recorder.only)
+        self.assertNotIn("Gists", self.recorder.only)
+        self.assertNotIn(":warning:", self.recorder.only)
+
+    def test_a_gist_that_failed_is_tried_again_with_nothing_new(self):
+        self.publish_first()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,0,0"}):
+            self.assertEqual(self.run_it(), 0)
+        self.assertFalse(self.argv_file.exists())
+        self.assertTrue(pathlib.Path(str(self.argv_file) + ".gists").exists())
+        self.assertIn("Gists: 1 new", self.recorder.only)
+
+    def test_a_story_with_an_older_gist_needs_no_claude(self):
+        self.publish_first()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,0,0", "STUB_GISTS_MODE": "repeats"}):
+            self.assertEqual(self.run_it(), 0)
+        self.assertFalse(pathlib.Path(str(self.argv_file) + ".gists").exists())
+        self.assertTrue(self.edition()["gist_touched"])
+        self.assertNotIn(":warning:", self.recorder.only)
+
+    def test_a_repair_builds_without_claude(self):
+        self.publish_first()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,0,1", "STUB_GISTS_MODE": "done"}):
+            self.assertEqual(self.run_it(), 0)
+        self.assertTrue(self.edition()["repaired"])
+        self.assertFalse(self.argv_file.exists())
+        self.assertIn("1 hand-added put back - 2 item(s)", self.recorder.only)
+
+    def test_a_refresh_says_how_many_it_added(self):
+        self.publish_first()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,1,0"}):
+            self.assertEqual(self.run_it(), 0)
+        self.assertIn("1 added", self.recorder.only)
+
+    def test_a_first_run_with_no_stories_fails_before_claude(self):
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "0,0,0"}):
+            self.assertEqual(self.run_it(), 1)
+        self.assertIn("at step `draft`", self.recorder.only)
+        self.assertFalse(self.argv_file.exists())
+
+    def test_a_stale_summaries_file_does_not_pass_for_this_runs(self):
+        self.publish_first()
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,1,0", "STUB_CLAUDE_WRITE": "0"}):
+            self.assertEqual(self.run_it(), 1)
+        self.assertIn("without writing", self.recorder.only)
 
     def test_skip_fetch_reuses_the_days_snapshots(self):
         (self.tmp / "packages" / "fetchers" / "fetch.py").write_text(

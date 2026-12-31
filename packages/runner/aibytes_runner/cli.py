@@ -10,6 +10,10 @@ so a failed run would look exactly like a good one. `build` and `validate.py`
 are the gates that actually decide whether an edition is real, and they are
 plain Python that already refuses to publish anything the contract rejects.
 
+A date that already has an edition is refreshed, not rebuilt (AIB-168j):
+curate adds only the stories that are not in it. `draft` says how many there
+are, and with none the Claude and build steps are skipped.
+
 Claude gets Read and Write and nothing else here - no Bash, no network, no git.
 It reads `curation.json`, writes `summaries.json`, and stops. The script does
 every other step itself.
@@ -190,6 +194,11 @@ class Context:
             self.content_root, self.date)
         self.gists_dir = self.repo / GISTS_CACHE_ROOT / self.date
         self.gists_line = ""
+        # What `draft` found to do. `published` is how many items the edition
+        # already had, 0 on a first build.
+        self.published = 0
+        self.new = 0
+        self.repairs = []
         self.counts = {}
         self.sha = ""
         self.warnings = []
@@ -313,6 +322,12 @@ def step_draft(ctx):
     ])
     if not pathlib.Path(ctx.curation).exists():
         raise StepError("draft", f"{ctx.shown(ctx.curation)} was not written")
+    request = json.loads(pathlib.Path(ctx.curation).read_text())
+    ctx.new = len(request.get("items") or [])
+    ctx.repairs = request.get("repairs") or []
+    ctx.published = request.get("published") or 0
+    if not (ctx.new or ctx.repairs or ctx.published):
+        raise StepError("draft", "no story in the snapshots belongs in an edition")
 
 
 def _claude_env(ctx):
@@ -336,6 +351,12 @@ def _claude_env(ctx):
 
 def step_summaries(ctx):
     """The one step that needs a model. Everything around it is deterministic."""
+    if not ctx.new:
+        ctx.log.line("no new stories, so there is nothing to summarise")
+        return
+    summaries = pathlib.Path(ctx.summaries)
+    if summaries.exists():
+        summaries.unlink()  # an earlier run's file must not pass for this one's
     prompt = PROMPT.format(
         date=ctx.date,
         curation=ctx.shown(ctx.curation),
@@ -413,10 +434,14 @@ def step_build(ctx):
     missing id) goes back to Claude with build's own words, once, and the
     second build is final. Any other build failure fails the run as before.
     """
+    if not (ctx.new or ctx.repairs):
+        ctx.log.line("nothing new, so the edition stays as it is")
+        ctx.counts = _counts(ctx.edition)
+        return
     argv = [
         ctx.python, "packages/curate/curate.py", "build",
         "--date", ctx.date,
-        "--summaries", str(ctx.summaries),
+        *(["--summaries", str(ctx.summaries)] if ctx.new else []),
         "--data-root", ctx.data_root,
         "--content-root", ctx.content_root,
     ]
@@ -485,9 +510,29 @@ def _gists(ctx):
         ctx.python, "packages/gists/gists.py", "draft", *common, "--data-root", ctx.data_root,
     ], timeout=GISTS_DRAFT_TIMEOUT)
 
+    draft = json.loads((ctx.gists_dir / "draft.json").read_text())
+    if not (draft["new"] or draft["repeats"]):
+        ctx.log.line("every item has its gist")
+        return
     written = ctx.gists_dir / "gists.json"
     if written.exists():
         written.unlink()  # a stale file from an earlier run must not be built
+    if draft["new"]:
+        _write_gists(ctx, written)
+    else:
+        # Only stories with a gist from an earlier edition: nothing to write.
+        written.write_text(json.dumps({"date": ctx.date, "gists": {}}) + "\n")
+
+    built = run_command(ctx, "gists build", [
+        ctx.python, "packages/gists/gists.py", "build", *common, "--gists", str(written),
+    ], timeout=GISTS_BUILD_TIMEOUT)
+    for line in reversed((built.stdout or "").splitlines()):
+        if line.startswith(f"gists build {ctx.date}: "):
+            ctx.gists_line = line.split(": ", 1)[1]
+            break
+
+
+def _write_gists(ctx, written):
     prompt = GISTS_PROMPT.format(date=ctx.date, draft=ctx.shown(ctx.gists_dir / "draft.json"),
                                  gists=ctx.shown(written))
     done = run_command(ctx, "gists claude", [
@@ -506,14 +551,6 @@ def _gists(ctx):
         raise StepError("gists claude", exc.detail) from exc
     if not written.exists():
         raise StepError("gists claude", "Claude finished without writing gists.json")
-
-    built = run_command(ctx, "gists build", [
-        ctx.python, "packages/gists/gists.py", "build", *common, "--gists", str(written),
-    ], timeout=GISTS_BUILD_TIMEOUT)
-    for line in reversed((built.stdout or "").splitlines()):
-        if line.startswith(f"gists build {ctx.date}: "):
-            ctx.gists_line = line.split(": ", 1)[1]
-            break
 
 
 def _save(content, edition, to):
@@ -630,10 +667,24 @@ def run(ctx):
     ctx.log.line(f"done in {took:.0f}s")
     notify.send(
         notify.published(ctx.date, ctx.counts, ctx.sha, ctx.shown(ctx.log_path),
-                         ctx.warnings, gists=ctx.gists_line),
+                         ctx.warnings, gists=ctx.gists_line,
+                         refresh=_refresh_line(ctx)),
         env_file=ctx.env_file)
     ctx.log.close()
     return 0
+
+
+def _refresh_line(ctx):
+    """What this run did to an edition that was already out, or None on a
+    first build."""
+    if not ctx.published:
+        return None
+    done = []
+    if ctx.new:
+        done.append(f"{ctx.new} added")
+    if ctx.repairs:
+        done.append(f"{len(ctx.repairs)} hand-added put back")
+    return ", ".join(done) or "nothing new"
 
 
 def _fail(ctx, step, detail):

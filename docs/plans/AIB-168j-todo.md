@@ -56,12 +56,12 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/gists/aibytes_gists/draft.py`, `tests/test_gists.py`
 
 ### 4.3 The runner handles a repeat run
-- [ ] Repairs but nothing new: build runs, Claude is not called for summaries, and
+- [x] Repairs but nothing new: build runs, Claude is not called for summaries, and
       validation passes.
-- [ ] Nothing new, no repairs and no gist missing: Claude is not called, `content/` is unchanged, and Slack says
+- [x] Nothing new, no repairs and no gist missing: Claude is not called, `content/` is unchanged, and Slack says
       "nothing new".
-- [ ] New items: Slack says how many were added.
-- [ ] A stale `summaries.json` is removed before Claude runs.
+- [x] New items: Slack says how many were added.
+- [x] A stale `summaries.json` is removed before Claude runs.
 - Files: `packages/runner/aibytes_runner/cli.py`, `notify.py`, `tests/test_runner.py`
 
 ### 4.4 `--item ID`
