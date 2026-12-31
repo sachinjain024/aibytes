@@ -11,9 +11,9 @@ One item changes: its edition entry, its gist, the counts, and its line in
 `content/manual.json`, which lets later runs keep it. `gists.py add` does all of
 that and nothing else. Never edit those files by hand.
 
-There is **one approval stop**, after the preview. Before it, nothing under
-`content/` is committed. A yes there covers the commit, the PR and its
-squash-merge.
+There is **one approval stop**, after the preview. Until a yes, this checkout's
+`content/` and pictures are not touched: the preview happens in a throwaway
+worktree. A yes covers the commit, the PR and its squash-merge.
 
 ## 1. Ticket and branch
 
@@ -64,29 +64,41 @@ of at most 200 KB; the refusal prints the command that shrinks it.
 
 ## 5. Preview, then stop
 
-Run the same command without `--dry-run`, start `npm run dev:web`, and open the
-gist and its edition. The gist's picture shows as broken here, because its
+Add it for real in a throwaway worktree, never in this checkout:
+
+```bash
+P=$PWD/.cache/gists/add/preview
+git worktree add --detach "$P" HEAD && ln -s "$PWD/node_modules" "$P/node_modules"
+python3 packages/gists/gists.py add --item .cache/gists/add/item.json \
+  --gist .cache/gists/add/gist.json [--date D] [--figure IMAGE --alt "..."] \
+  --content-root "$P/content" --public-root "$P/apps/web/public"
+npm run dev:web --prefix "$P"
+```
+
+Open the gist and its edition on the address it prints. The gist's picture shows as broken here, because its
 address is the live site's: open `/gist-images/<file>` on the dev server to
 see it.
 
 Show the publisher the title, summary, lede and sections, where the item lands,
 and the preview address. **Stop and wait for a yes.** For changes, edit the
-JSON files and run `add` again; it replaces the item in place.
+JSON files and run the preview's `add` again; it replaces the item in place.
+
+Whatever the answer, stop the dev server and remove the preview. After a no,
+that is all there is to undo:
+
+```bash
+git worktree remove --force .cache/gists/add/preview
+```
 
 ## 6. Add it to the current latest edition
 
-An edition may have been published during the review, so start again from what
-is live. The preview's changes are this skill's own; check that `git status`
-shows nothing else under these paths before clearing them:
+An edition may have been published during the review, so update first:
 
 ```bash
-git status --short
-git restore content apps/web/public/gist-images
-git clean -f content apps/web/public/gist-images
 git fetch origin && git rebase origin/main
 ```
 
-Then run `add` once more, and `python3 packages/feed-schema/validate.py`.
+Then run step 4's `add` in this checkout, without `--dry-run`, and `python3 packages/feed-schema/validate.py`.
 
 ## 7. Ship
 
