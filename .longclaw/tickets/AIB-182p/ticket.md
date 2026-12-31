@@ -3,10 +3,10 @@ format: longclaw.ticket/v1
 id: 5bf644c9-eb1c-4bc6-aa88-67dfcdf72311
 key: AIB-182p
 title: Add a gist for rtk-ai/rtk to the latest edition
-status: in_progress
+status: done
 priority: none
 created_at: 2026-12-31T13:57:09.429Z
-updated_at: 2026-12-31T14:06:43.540Z
+updated_at: 2026-12-31T14:10:03.384Z
 ---
 
 Add the RTK (Rust Token Killer) repo, https://github.com/rtk-ai/rtk, and its gist to the latest published edition with /proj-add-gist. The publisher supplied a screenshot from the RTK site for the gist's picture.
@@ -19,8 +19,8 @@ Add the RTK (Rust Token Killer) repo, https://github.com/rtk-ai/rtk, and its gis
 - [x] 4. Dry run passes <!-- longclaw:item=ck_24372e33 -->
 - [x] 5. Preview, then the publisher's approval <!-- longclaw:item=ck_39305462 -->
 - [x] 6. Add it to the current latest edition and validate <!-- longclaw:item=ck_8aeceeff -->
-- [ ] 7. PR squash-merged <!-- longclaw:item=ck_24396d13 -->
-- [ ] 8. Live page checked <!-- longclaw:item=ck_f72752c6 -->
+- [x] 7. PR squash-merged <!-- longclaw:item=ck_24396d13 -->
+- [x] 8. Live page checked <!-- longclaw:item=ck_f72752c6 -->
 
 ## Activity
 
@@ -87,4 +87,27 @@ changes:
     to: "true"
 -->
 ### You updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_0ace3c7b
+kind: update
+occurred_at: 2026-12-31T14:10:03.384Z
+actor:
+  type: human
+  id: local
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_24396d13.checked
+    from: "false"
+    to: "true"
+  - field: checklist.ck_f72752c6.checked
+    from: "false"
+    to: "true"
+-->
+### You updated this ticket
+
+Live at https://aibytes.io/gists/gh-rtk/ (PR #120).
 <!-- /longclaw:event -->
