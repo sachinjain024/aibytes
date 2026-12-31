@@ -3,10 +3,10 @@ format: longclaw.ticket/v1
 id: 72f21df3-5b53-498b-a74a-d6e6d75ae7cc
 key: AIB-168j
 title: "Incremental gists: add one gist to an edition, and item-scoped runner re-runs"
-status: in_progress
+status: done
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:28:50.471Z
+updated_at: 2026-12-31T13:10:18.174Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -47,7 +47,7 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
 - [x] 5.2 scripts/ plus tests/test_proj_add_gist.py <!-- longclaw:item=ck_05605401 -->
 - [x] 6. Rules: feed-schema.md + gists.md name the sanctioned path and the incremental rule <!-- longclaw:item=ck_25343cd7 -->
-- [ ] 7. Full test suite + validate.py pass; PR opened and merged <!-- longclaw:item=ck_66fee0e9 -->
+- [x] 7. Full test suite + validate.py pass; PR opened and merged <!-- longclaw:item=ck_66fee0e9 -->
 
 ## Activity
 
@@ -632,4 +632,25 @@ changes:
     to: "true"
 -->
 ### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_2fc751b6
+kind: update
+occurred_at: 2026-12-31T13:10:18.174Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_progress
+    to: done
+  - field: checklist.ck_66fee0e9.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+
+Merged in PR #117 (9a18f3b). Repeat run on Actions for 2026-12-30 (run 52970163924): all 30 published items unchanged, 5 new items added at the end with their gists, content valid. PR #116 still has to teach gists.py add to match a Product Hunt launch by its id.
 <!-- /longclaw:event -->
