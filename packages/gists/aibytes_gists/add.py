@@ -1,8 +1,9 @@
 """`gists add`: put one item and its gist into a published edition (AIB-168j).
 
 The unit of change is one item. Its edition entry, its gist, the gist index,
-the edition's counts, the index total and content/manual.json change together;
-no other item changes, except that the ranks below a new one move down by one.
+the edition's counts, the index total and content/manual.json change together,
+with the gist's picture when it has one; no other item changes, except that the
+ranks below a new one move down by one.
 
 Everything is worked out in memory and checked on a copy of the tree. The real
 tree is written only when that copy passes, and put back if a write fails, so
@@ -12,10 +13,11 @@ an add that does not succeed changes nothing.
 import difflib
 import json
 import pathlib
+import shlex
 import shutil
 import tempfile
 
-from . import DEFAULT_CONTENT_ROOT, resolve
+from . import DEFAULT_CONTENT_ROOT, DEFAULT_PUBLIC_ROOT, resolve
 from . import build as build_mod
 import gist_contract
 import validate as contract
@@ -30,22 +32,30 @@ FROM_ITEM = ("title", "url", "source_url", "source", "category", "tags", "image"
 KEY_ORDER = ("schema_version", "slug", "kind", "title", "url", "source_url", "source", "category",
              "tags", "image", "depth", "lede", "sections", "figure", "links", "appearances",
              "created_at", "updated_at", "stats", "stats_as_of", "front_page")
+# A gist's picture (AIB-167e): served from apps/web/public, as content/ is JSON only.
+FIGURE_DIR = "gist-images"
+FIGURE_URL = "https://aibytes.io/" + FIGURE_DIR + "/"
+FIGURE_MAX = 200 * 1024
+FIGURE_TYPES = {".jpg": (".jpg", b"\xff\xd8\xff"), ".jpeg": (".jpg", b"\xff\xd8\xff"),
+                ".png": (".png", b"\x89PNG"), ".webp": (".webp", b"RIFF")}
 
 
 class AddError(Exception):
     """The add was refused. Nothing was written, unless the message says so."""
 
 
-def add(item, gist=None, *, date=None, rank=None, dry_run=False,
-        content_root=DEFAULT_CONTENT_ROOT, now=None):
+def add(item, gist=None, *, date=None, rank=None, figure=None, alt=None, dry_run=False,
+        content_root=DEFAULT_CONTENT_ROOT, public_root=DEFAULT_PUBLIC_ROOT, now=None):
     """Insert or replace one item and its gist. Returns the lines to print.
 
     `date` defaults to the newest published edition. `rank` is "top" (of its
     category) or a position; by default a new item goes to the top and a
     replaced one keeps its place. `gist` may be left out when the item's source
-    already has one.
+    already has one. `figure` is an image file, shown on the gist's page, and
+    `alt` describes it.
     """
-    root = resolve(content_root)
+    root, public = resolve(content_root), resolve(public_root)
+    picture = _picture(figure, alt)
     now = now or build_mod._now()
     tree = _Tree(root)
     index = tree.read("index.json")
@@ -53,7 +63,7 @@ def add(item, gist=None, *, date=None, rank=None, dry_run=False,
     edition = tree.read(f"editions/{date}.json")
 
     item, old = _item(item, edition["items"], date)
-    slug = _gist(tree, item, gist, date, now)
+    slug, pictures = _gist(tree, item, gist, date, now, picture, public)
     item["gist"] = slug
     _place(edition["items"], item, old, rank)
 
@@ -66,10 +76,11 @@ def add(item, gist=None, *, date=None, rank=None, dry_run=False,
     tree.write(f"editions/{date}.json", edition)
     tree.write("index.json", index)
 
-    changes = tree.changes()
+    # The picture first, so no edition ever names an image that is not there.
+    changes = pictures + tree.changes()
     if not changes:
         return [f"{item['id']} is already in {date} exactly like this; nothing to do"]
-    _check(root, changes)
+    _check(root, public, slug, changes)
     verb = "replaced in" if old else "added to"
     summary = f"{item['id']} {verb} {date}; gist https://aibytes.io/gists/{slug}/"
     if dry_run:
@@ -171,8 +182,35 @@ def _place(items, item, old, rank):
     items.insert(first, item)
 
 
-def _gist(tree, item, given, date, now):
-    """Write or update the item's gist. Returns its slug."""
+def _picture(figure, alt):
+    """(extension, bytes, alt), or None when there is no figure."""
+    if figure is None:
+        if alt is not None:
+            raise AddError("--alt describes a --figure, and there is none")
+        return None
+    path = pathlib.Path(figure).expanduser()
+    if not (alt or "").strip():
+        raise AddError("--figure needs --alt, the words for someone who cannot see it")
+    kind = FIGURE_TYPES.get(path.suffix.lower())
+    if kind is None:
+        raise AddError(f"{path.name}: a figure must be a .jpg, .png or .webp file")
+    try:
+        data = path.read_bytes()
+    except OSError as exc:
+        raise AddError(f"cannot read the figure: {exc}")
+    if not data.startswith(kind[1]):
+        raise AddError(f"{path.name} is not really a {kind[0]} image")
+    if len(data) > FIGURE_MAX:
+        raise AddError(
+            f"{path.name} is {len(data) // 1024} KB; a figure is at most {FIGURE_MAX // 1024} KB. "
+            f"Shrink it first:\n  sips -Z 1200 -s format jpeg -s formatOptions 75 "
+            f"{shlex.quote(str(path))} --out {shlex.quote(str(path.with_name(path.stem + '-small.jpg')))}")
+    return kind[0], data, alt.strip()
+
+
+def _gist(tree, item, given, date, now, picture, public):
+    """Write or update the item's gist. Returns its slug, and the change that
+    puts its picture in place as a list of none or one."""
     index = tree.read("gists/index.json")
     key = _source_key(item, "item.json")
     known = next((e for e in index["gists"] if e["source_key"] == key), None)
@@ -209,6 +247,20 @@ def _gist(tree, item, given, date, now):
         index["generated_at"] = now
         tree.write("gists/index.json", index)
 
+    pictures = []
+    if picture:
+        extension, data, alt = picture
+        target = public / FIGURE_DIR / (slug + extension)
+        gist["figure"] = {"url": FIGURE_URL + target.name, "alt": alt}
+        # With no image of its own, the picture is also the card's thumbnail,
+        # which is what gives the shared link a large preview (AIB-167e D1).
+        for document in (item, gist):
+            if (document.get("image") or {}).get("type", "none") == "none":
+                document["image"] = {"type": "thumbnail", "url": gist["figure"]["url"]}
+        old = target.read_bytes() if target.exists() else None
+        if old != data:
+            pictures.append((target, old, data))
+
     if item.get("front_page") is True:
         gist["front_page"] = True
     gist["schema_version"] = gist_contract.GIST_SCHEMA_VERSION
@@ -222,7 +274,7 @@ def _gist(tree, item, given, date, now):
     if gist != existing:
         tree.write(path, {k: gist[k] for k in sorted(
             gist, key=lambda k: KEY_ORDER.index(k) if k in KEY_ORDER else len(KEY_ORDER))})
-    return slug
+    return slug, pictures
 
 
 def _log(tree, item, date, now):
@@ -296,20 +348,28 @@ def _dumps(document, escape):
     return json.dumps(document, indent=2, ensure_ascii=escape) + "\n"
 
 
-def _check(root, changes):
-    """validate.py over a copy of the tree with every change applied."""
+def _check(root, public, slug, changes):
+    """validate.py over a copy of the tree with every change applied, and the
+    gist's picture there to be served."""
     with tempfile.TemporaryDirectory() as tmp:
-        staged = pathlib.Path(tmp) / "content"
+        staged, served = pathlib.Path(tmp) / "content", pathlib.Path(tmp) / "public"
         shutil.copytree(root, staged)
         build_mod.copy_weekly_sources(root, pathlib.Path(tmp))
+        if (public / FIGURE_DIR).is_dir():
+            shutil.copytree(public / FIGURE_DIR, served / FIGURE_DIR)
         for path, _, new in changes:
-            target = staged / path.relative_to(root)
+            target = (staged / path.relative_to(root) if root in path.parents
+                      else served / path.relative_to(public))
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(new)
         try:
             contract.validate_content_root(staged)
         except contract.FeedValidationError as exc:
             raise AddError(f"the content tree would not validate; nothing written:\n{exc}")
+        url = json.loads((staged / "gists" / f"{slug}.json").read_text()).get("figure", {}).get("url", "")
+        if url.startswith(FIGURE_URL) and not (served / FIGURE_DIR / url[len(FIGURE_URL):]).is_file():
+            raise AddError(f"the gist's figure {url} has no file in {public / FIGURE_DIR}; "
+                           "pass it with --figure. Nothing written.")
 
 
 def _write_bytes(path, data):
@@ -350,6 +410,9 @@ def _roll_back(started):
 def _diff(changes):
     lines = []
     for path, old, new in changes:
+        if path.suffix != ".json":
+            lines.append(f"{'new' if old is None else 'changed'} picture {path} ({len(new)} bytes)")
+            continue
         lines += difflib.unified_diff(
             (old or b"").decode("utf-8").splitlines(), new.decode("utf-8").splitlines(),
             str(path) if old is not None else "/dev/null", str(path), lineterm="")

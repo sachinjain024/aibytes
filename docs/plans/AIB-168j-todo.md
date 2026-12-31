@@ -26,12 +26,12 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/gists/aibytes_gists/add.py`, `cli.py`, `tests/test_gists_add.py`
 
 ### 3.3 `--figure`
-- [ ] Copies a jpg, png or webp of up to 200 KB to `gist-images/<slug>.<ext>`,
+- [x] Copies a jpg, png or webp of up to 200 KB to `gist-images/<slug>.<ext>`,
       and sets the figure and, if the item has none, its image.
-- [ ] The figure is staged with the JSON and written first. A failed figure copy
+- [x] The figure is staged with the JSON and written first. A failed figure copy
       or later JSON write restores `content/` and `gist-images/` alike.
-- [ ] A larger file is refused with the `sips` command that shrinks it.
-- [ ] Re-creating AIB-167e on a copy matches the published files, apart from
+- [x] A larger file is refused with the `sips` command that shrinks it.
+- [x] Re-creating AIB-167e on a copy matches the published files, apart from
       `updated_at`.
 
 **Checkpoint:** rehearse an add on a copy of `content/` and view it on the dev server.

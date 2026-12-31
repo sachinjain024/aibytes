@@ -5,7 +5,7 @@ import json
 import pathlib
 import sys
 
-from . import DEFAULT_CACHE_ROOT, DEFAULT_CONTENT_ROOT, DEFAULT_DATA_ROOT
+from . import DEFAULT_CACHE_ROOT, DEFAULT_CONTENT_ROOT, DEFAULT_DATA_ROOT, DEFAULT_PUBLIC_ROOT
 from . import add as add_mod
 from . import build as build_mod
 from . import draft as draft_mod
@@ -39,6 +39,10 @@ def parser():
     add.add_argument("--date", default=None, help="the edition (default: the latest published one)")
     add.add_argument("--rank", type=_rank, default=None,
                      help="top (of its category) or a position; default top, or its place if already there")
+    add.add_argument("--figure", default=None, help="a picture for the gist's page: jpg, png or webp, up to 200 KB")
+    add.add_argument("--alt", default=None, help="what the picture shows, in words")
+    add.add_argument("--public-root", default=DEFAULT_PUBLIC_ROOT,
+                     help=f"where the site serves files from (default {DEFAULT_PUBLIC_ROOT})")
     add.add_argument("--dry-run", action="store_true", help="check it and print the diff; write nothing")
     add.add_argument("--content-root", default=DEFAULT_CONTENT_ROOT,
                      help=f"the published content tree (default {DEFAULT_CONTENT_ROOT})")
@@ -68,7 +72,8 @@ def main(argv=None):
         elif args.command == "add":
             print("\n".join(add_mod.add(
                 _load(args.item), _load(args.gist) if args.gist else None, date=args.date,
-                rank=args.rank, dry_run=args.dry_run, content_root=args.content_root)))
+                rank=args.rank, figure=args.figure, alt=args.alt, dry_run=args.dry_run,
+                content_root=args.content_root, public_root=args.public_root)))
     except (draft_mod.DraftError, build_mod.BuildError, add_mod.AddError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1

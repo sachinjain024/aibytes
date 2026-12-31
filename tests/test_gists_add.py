@@ -88,10 +88,14 @@ class AddTest(unittest.TestCase):
         return json.loads((self.root / name).read_text())
 
     def files(self):
-        return {str(p.relative_to(self.root)): p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
+        """Both roots, so a check that nothing changed covers the pictures too."""
+        top = self.root.parent
+        return {str(p.relative_to(top)): p.read_bytes()
+                for part in ("content", "public") for p in (top / part).rglob("*") if p.is_file()}
 
     def add(self, given=None, gist=None, **kw):
         kw.setdefault("now", NOW)
+        kw.setdefault("public_root", self.root.parent / "public")
         return add_mod.add(given or new_item(), new_gist() if gist is None else gist,
                            content_root=self.root, **kw)
 
@@ -253,6 +257,63 @@ class TestRefusals(AddTest):
         self.assertEqual(self.files(), before)
         self.assertIn('+      "title": "Big News"', out)
         self.assertIn("nothing written", out)
+
+
+class TestFigure(AddTest):
+    URL = "https://aibytes.io/gist-images/hn-big-news.jpg"
+
+    def picture(self, name="shot.jpeg", data=b"\xff\xd8\xff" + b"x" * 50):
+        path = self.root.parent / name
+        path.write_bytes(data)
+        return path
+
+    def test_it_is_copied_and_named_in_the_gist_and_the_item(self):
+        self.add(figure=self.picture(), alt="A screenshot")
+        self.assertTrue((self.root.parent / "public/gist-images/hn-big-news.jpg").is_file())
+        gist = self.get("gists/hn-big-news.json")
+        self.assertEqual(gist["figure"], {"url": self.URL, "alt": "A screenshot"})
+        self.assertEqual(gist["image"], {"type": "thumbnail", "url": self.URL})
+        self.assertEqual(self.get("manual.json")["manual"][0]["item"]["image"], gist["image"])
+
+    def test_an_item_with_an_image_keeps_it(self):
+        image = {"type": "thumbnail", "url": "https://example.com/a.png"}
+        self.add(new_item(image=image), figure=self.picture(), alt="A screenshot")
+        self.assertEqual(self.get("gists/hn-big-news.json")["image"], image)
+
+    def test_a_later_add_without_one_keeps_the_figure(self):
+        self.add(figure=self.picture(), alt="A screenshot")
+        self.add(gist=new_gist(stats={"points": 99}), now=LATER)
+        self.assertEqual(self.get("gists/hn-big-news.json")["figure"]["url"], self.URL)
+
+    def test_what_cannot_be_used_is_refused(self):
+        self.refused("needs --alt", figure=self.picture())
+        self.refused("--alt describes", alt="x")
+        self.refused("must be a .jpg", figure=self.picture("a.gif"), alt="x")
+        self.refused("not really a .png", figure=self.picture("a.png"), alt="x")
+        self.refused("cannot read", figure="/nope/a.jpg", alt="x")
+        big = self.picture(data=b"\xff\xd8\xff" + b"x" * 210 * 1024)
+        self.refused("210 KB; a figure is at most 200 KB.*\n  sips ", figure=big, alt="x")
+        self.refused("has no file in", gist=new_gist(figure={"url": self.URL, "alt": "x"}))
+
+    def test_any_write_that_fails_puts_both_folders_back(self):
+        picture = self.picture()
+        before = self.files()
+        real = add_mod._write_bytes
+        # The picture, the gist index, the gist, the log, the edition, the index.
+        for fail_at in range(1, 7):
+            calls = []
+
+            def flaky(path, data):
+                calls.append(path)
+                if len(calls) == fail_at:
+                    raise OSError("disk full")
+                real(path, data)
+            with self.subTest(fail_at=fail_at), mock.patch.object(add_mod, "_write_bytes", flaky):
+                with self.assertRaisesRegex(add_mod.AddError, "everything was put back"):
+                    self.add(figure=picture, alt="x")
+                self.assertEqual(len(calls), fail_at)
+                self.assertEqual(calls[0].suffix, ".jpg")
+                self.assertEqual(self.files(), before)
 
 
 class TestCommandLine(AddTest):
