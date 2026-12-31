@@ -2,6 +2,38 @@
   "schema_version": 1,
   "manual": [
     {
+      "id": "gh-rtk-2026-12-30",
+      "edition_date": "2026-12-30",
+      "added_at": "2026-12-31T14:06:41Z",
+      "item": {
+        "title": "rtk-ai/rtk",
+        "url": "https://github.com/rtk-ai/rtk",
+        "source": "github",
+        "source_url": "https://github.com/rtk-ai/rtk",
+        "category": "repos",
+        "tags": [
+          "Dev Tool",
+          "Agents",
+          "Open Source"
+        ],
+        "image": {
+          "type": "avatar",
+          "url": "https://github.com/rtk-ai.png?size=80"
+        },
+        "signals": {
+          "stars": 91962,
+          "forks": 5981
+        },
+        "meta": {
+          "language": "Rust"
+        },
+        "summary": "Rust CLI proxy that compresses test, git and build output before a coding agent reads it, with hooks for Claude Code, Cursor and Codex.",
+        "id": "gh-rtk-2026-12-30",
+        "hidden": false,
+        "gist": "gh-rtk"
+      }
+    },
+    {
       "id": "hn-cursor-becomes-grok-build-2026-12-01",
       "edition_date": "2026-12-01",
       "added_at": "2026-12-01T08:45:00Z",

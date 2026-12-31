@@ -4,7 +4,7 @@
   "generated_at": "2026-12-31T13:08:31Z",
   "counts": {
     "launches": 4,
-    "repos": 13,
+    "repos": 14,
     "news": 6,
     "hn": 12
   },
@@ -32,7 +32,7 @@
       },
       "published_at": "2026-12-29T08:01:00Z",
       "hidden": false,
-      "rank": 4,
+      "rank": 5,
       "gist": "ph-claude-saved-logins-2"
     },
     {
@@ -56,7 +56,7 @@
       },
       "published_at": "2026-12-29T08:01:00Z",
       "hidden": false,
-      "rank": 10,
+      "rank": 11,
       "gist": "ph-mito-upload-your-existing-labs"
     },
     {
@@ -83,7 +83,7 @@
       },
       "published_at": "2026-12-29T08:01:00Z",
       "hidden": false,
-      "rank": 19,
+      "rank": 20,
       "gist": "ph-nvidia-open-computer-agent-noca"
     },
     {
@@ -109,8 +109,36 @@
       },
       "published_at": "2026-12-29T08:01:00Z",
       "hidden": false,
-      "rank": 25,
+      "rank": 26,
       "gist": "ph-perplexity-guardian-1-decider"
+    },
+    {
+      "title": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk",
+      "source": "github",
+      "source_url": "https://github.com/rtk-ai/rtk",
+      "category": "repos",
+      "tags": [
+        "Dev Tool",
+        "Agents",
+        "Open Source"
+      ],
+      "image": {
+        "type": "avatar",
+        "url": "https://github.com/rtk-ai.png?size=80"
+      },
+      "signals": {
+        "stars": 91962,
+        "forks": 5981
+      },
+      "meta": {
+        "language": "Rust"
+      },
+      "summary": "Rust CLI proxy that compresses test, git and build output before a coding agent reads it, with hooks for Claude Code, Cursor and Codex.",
+      "id": "gh-rtk-2026-12-30",
+      "hidden": false,
+      "gist": "gh-rtk",
+      "rank": 1
     },
     {
       "id": "gh-plugins-2026-12-30",
@@ -137,7 +165,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 1,
+      "rank": 2,
       "gist": "gh-plugins"
     },
     {
@@ -165,7 +193,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 5,
+      "rank": 6,
       "gist": "gh-agent-sprite-forge"
     },
     {
@@ -193,7 +221,7 @@
         "language": "Shell"
       },
       "hidden": false,
-      "rank": 8,
+      "rank": 9,
       "gist": "gh-skills"
     },
     {
@@ -221,7 +249,7 @@
         "language": "Rust"
       },
       "hidden": false,
-      "rank": 11,
+      "rank": 12,
       "gist": "gh-impeccable"
     },
     {
@@ -249,7 +277,7 @@
         "language": "Go"
       },
       "hidden": false,
-      "rank": 14,
+      "rank": 15,
       "gist": "gh-ragflow"
     },
     {
@@ -278,7 +306,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 16,
+      "rank": 17,
       "gist": "gh-moltskin-browser"
     },
     {
@@ -306,7 +334,7 @@
         "language": "Shell"
       },
       "hidden": false,
-      "rank": 20,
+      "rank": 21,
       "gist": "gh-superpowers"
     },
     {
@@ -334,7 +362,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 23,
+      "rank": 24,
       "gist": "gh-firecrawl"
     },
     {
@@ -362,7 +390,7 @@
         "language": "Python"
       },
       "hidden": false,
-      "rank": 26,
+      "rank": 27,
       "gist": "gh-mineru"
     },
     {
@@ -390,7 +418,7 @@
         "language": "JavaScript"
       },
       "hidden": false,
-      "rank": 29,
+      "rank": 30,
       "gist": "gh-coreyhaines31-marketingskills"
     },
     {
@@ -419,7 +447,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 31,
+      "rank": 32,
       "gist": "gh-raea"
     },
     {
@@ -448,7 +476,7 @@
         "language": "TypeScript"
       },
       "hidden": false,
-      "rank": 33,
+      "rank": 34,
       "gist": "gh-shannon"
     },
     {
@@ -476,7 +504,7 @@
         "language": "Go"
       },
       "hidden": false,
-      "rank": 35,
+      "rank": 36,
       "gist": "gh-hatchet"
     },
     {
@@ -500,7 +528,7 @@
       },
       "published_at": "2026-12-30T00:02:26Z",
       "hidden": false,
-      "rank": 3,
+      "rank": 4,
       "gist": "tc-meta-has-been-selling-a-sunny-story-about-ai"
     },
     {
@@ -525,7 +553,7 @@
       },
       "published_at": "2026-12-30T15:27:00Z",
       "hidden": false,
-      "rank": 7,
+      "rank": 8,
       "gist": "tc-how-to-get-the-ai-pop-ups-in-your-google-docs"
     },
     {
@@ -549,7 +577,7 @@
       },
       "published_at": "2026-12-29T23:23:56Z",
       "hidden": false,
-      "rank": 13,
+      "rank": 14,
       "gist": "tc-we-dug-we-pestered-we-published-our-favorite"
     },
     {
@@ -573,7 +601,7 @@
       },
       "published_at": "2026-12-29T20:15:00Z",
       "hidden": false,
-      "rank": 18,
+      "rank": 19,
       "gist": "tc-xpeng-ceo-says-humanoid-robots-could-become"
     },
     {
@@ -598,7 +626,7 @@
       },
       "published_at": "2026-12-29T16:05:00Z",
       "hidden": false,
-      "rank": 22,
+      "rank": 23,
       "gist": "tc-nvidias-biggest-startup-bets-since-2023-from-ai"
     },
     {
@@ -623,7 +651,7 @@
       },
       "published_at": "2026-12-29T15:45:00Z",
       "hidden": false,
-      "rank": 28,
+      "rank": 29,
       "gist": "tc-ai-will-get-cheaper-to-use-and-pricier-to-build"
     },
     {
@@ -650,7 +678,7 @@
       },
       "published_at": "2026-12-29T01:18:53Z",
       "hidden": false,
-      "rank": 2,
+      "rank": 3,
       "gist": "hn-removing-a-fraud-prevention-test-from-claude"
     },
     {
@@ -678,7 +706,7 @@
       "published_at": "2026-12-30T04:39:27Z",
       "hidden": false,
       "front_page": true,
-      "rank": 6,
+      "rank": 7,
       "gist": "hn-claude-opus-5-6-silently-sabotaged-project-over"
     },
     {
@@ -704,7 +732,7 @@
       },
       "published_at": "2026-12-29T14:26:54Z",
       "hidden": false,
-      "rank": 9,
+      "rank": 10,
       "gist": "hn-i-m-starting-to-feel-like-i-need-a-lawyer"
     },
     {
@@ -730,7 +758,7 @@
       },
       "published_at": "2026-12-29T18:35:08Z",
       "hidden": false,
-      "rank": 12,
+      "rank": 13,
       "gist": "hn-why-anthropic-is-a-bad-company"
     },
     {
@@ -757,7 +785,7 @@
       },
       "published_at": "2026-12-29T11:37:46Z",
       "hidden": false,
-      "rank": 15,
+      "rank": 16,
       "gist": "hn-sony-updates-playstation-privacy-policy-with-ai"
     },
     {
@@ -784,7 +812,7 @@
       },
       "published_at": "2026-12-29T11:12:53Z",
       "hidden": false,
-      "rank": 17,
+      "rank": 18,
       "gist": "hn-anthropic-removes-claude-feature-that-silently"
     },
     {
@@ -813,7 +841,7 @@
       "published_at": "2026-12-29T15:45:09Z",
       "hidden": false,
       "front_page": true,
-      "rank": 21,
+      "rank": 22,
       "gist": "hn-marlin-4b-2-6-gb-model-beating-mistral-24b-and"
     },
     {
@@ -839,7 +867,7 @@
       },
       "published_at": "2026-12-29T04:13:21Z",
       "hidden": false,
-      "rank": 24,
+      "rank": 25,
       "gist": "hn-every-rogue-ai-incident-was-prompted-to-go-rogue"
     },
     {
@@ -866,7 +894,7 @@
       },
       "published_at": "2026-12-29T16:30:26Z",
       "hidden": false,
-      "rank": 27,
+      "rank": 28,
       "gist": "hn-small-quirky-needy-building-language-models"
     },
     {
@@ -893,7 +921,7 @@
       },
       "published_at": "2026-12-29T15:20:13Z",
       "hidden": false,
-      "rank": 30,
+      "rank": 31,
       "gist": "hn-be-careful-you-cannot-trust-vibe-coded-projects"
     },
     {
@@ -921,7 +949,7 @@
       "published_at": "2026-12-30T16:38:29Z",
       "hidden": false,
       "front_page": true,
-      "rank": 32,
+      "rank": 33,
       "gist": "hn-how-llms-work-an-intuitive-and-visual-guide"
     },
     {
@@ -949,7 +977,7 @@
       },
       "published_at": "2026-12-30T18:09:34Z",
       "hidden": false,
-      "rank": 34,
+      "rank": 35,
       "gist": "hn-spacex-used-anthropic-ai-to-train-grok"
     }
   ]
