@@ -66,7 +66,8 @@ gives an identical tree apart from `updated_at`.
 
 **S3. Nothing half-written.**
 If the resulting tree fails `validate.py`, or any input is invalid, the command
-exits non-zero and the content tree is byte-identical to before.
+exits non-zero. The same goes for a write that fails part-way. In each case
+`content/` and the figures folder are byte-identical to before.
 
 **S4. A figure in one flag.**
 `--figure path --alt TEXT` copies the image to
@@ -84,14 +85,20 @@ fetches again and adds only the items that are not in it yet.
 - A new item goes at the end: it takes the next rank after the current last
   one, which also makes it the last item in its category. No existing rank
   moves.
-- With nothing new and every item's gist written, `content/` is byte-identical, Claude is not called, and
-  Slack says "nothing new".
+- With nothing new, nothing to repair and every item's gist written, `content/`
+  is byte-identical, Claude is not called, and Slack says "nothing new".
 - Running it any number of times loses nothing and duplicates nothing.
 
 **S6. Redo one item.**
 `run.py --date D --item ID` rewrites one item's summary, tags and gist prose
-from the day's saved snapshots, and touches nothing else. Its rank, gist slug,
-appearances and `created_at` stay.
+from the day's saved snapshots, and touches nothing else. Its id, rank, gist
+slug, appearances and `created_at` stay.
+- The item is found in the snapshots by source page or link, as in the merge,
+  because a retitled story gets a different id.
+- A refresh replaces the snapshots, so a published story may no longer be in
+  them. The run then stops before calling Claude and writes nothing. The error
+  says so, and says to correct the item with `gists.py add` and the same id,
+  which needs no snapshot. A hand-added item gets the same answer.
 
 **S7. Hand-added items and gists are permanent.**
 - `gists.py add` records the item in `content/manual.json`. A build merges
@@ -126,10 +133,18 @@ gists.py add --item item.json --gist gist.json [--date D]
     already there), `appearances` (appended), `created_at` (kept when present),
     `updated_at`, and `figure.url`.
 - **Refuses** an explicit `--date` with no published edition.
-- **Checks on a copy.** It writes the whole changed tree to a temporary copy
-  of `content/`, runs `validate_content_root` on it, and copies the changed
-  files back only after it passes. This is the same pattern as `hide.py` and
-  `gists build`.
+- **Checks on a copy, then writes with rollback.** It stages both roots,
+  `content/` and `apps/web/public/gist-images/`, in a temporary directory, and
+  runs `validate_content_root` there plus a check that the figure file exists.
+  Only then does it write to the real tree:
+  - it keeps the original bytes of every file it will change, and notes which
+    ones are new;
+  - it writes the figure first and the JSON after, so no edition ever names an
+    image that is missing;
+  - if any write fails, it restores the originals, deletes the files it
+    created, and exits non-zero. If a restore also fails, it lists the files
+    left changed.
+  - A killed process cannot roll back; `git status` shows what it left.
 - **Figure.** Accepts `.jpg`, `.png` and `.webp` up to 200 KB. A larger file is
   refused with the `sips` command that would shrink it. The command does no
   re-encoding of its own, so it needs no new Python dependency and its output
@@ -182,24 +197,45 @@ items.
   `dedup_key(url)`, as an item in the edition. Ids are not enough: they come
   from titles, which HN and TechCrunch edit. A genuinely new item whose id is
   taken gets the next free suffix.
+- Manual items join the published ones before new items are matched, so a
+  snapshot story that is also a missing manual item is put back as the manual
+  item, not added as a new one.
 - `curate draft` asks Claude only about the new items, or the single item.
 - `hidden.json` keeps working as it does now.
 - `rank` stays 1..N in every mode.
 
 ### Runner (packages/runner, edition.yml)
 
-- **Nothing new:** when `draft` finds no new items, the summaries and build
-  steps are skipped. The gists step still runs if a published item has no gist,
-  so one that failed earlier is retried. The refreshed snapshots may still be committed.
+- **What `draft` reports:** new items, and repairs, which are manual items for D
+  that the edition is missing. The runner decides from both:
+
+  | New items | Repairs | Summaries (Claude) | Build |
+  |---|---|---|---|
+  | yes | any | runs | runs |
+  | none | yes | skipped | runs with no summaries, and puts the items back |
+  | none | none | skipped | skipped |
+
+- The gists step runs whenever a published item has no gist, so one that failed
+  earlier is retried. The refreshed snapshots may still be committed.
 - **Gists step:** drafts only items with no `gist`. Today it treats every item
   whose gist exists as a repeat and rewrites that gist's stats and
   `updated_at`, so a second run would touch the whole edition.
 - **`--item ID`** passes through to curate and gists, and implies
   `--skip-fetch`. `edition.yml` gains an `item` input.
 - **Push race.** A hand-added gist can merge while a run is in progress, and
-  both change the same edition file. If the rebase in `_push` conflicts, the
-  run aborts the rebase, pushes nothing and reports the failure. Running it
-  again merges onto the new `main`.
+  both change the same edition file.
+  - `step_publish` records `HEAD` before it commits. After a successful rebase
+    it runs `validate.py` again before the second push: two edits can merge
+    cleanly as text and still leave wrong counts or ranks.
+  - If the rebase conflicts, that check fails, or the second push is rejected,
+    the run aborts any rebase, logs the edition commit's sha, and undoes only
+    its own commit with `git reset --keep <recorded HEAD>`. It pushes nothing
+    and reports the failure.
+  - The checkout is then where it was before the commit, so the next run's
+    fast-forward sync works and the run merges onto the new `main`. `--keep`
+    refuses rather than overwrite someone's uncommitted edits; the failure
+    message then says how to recover by hand. On Actions each run has a fresh
+    checkout anyway.
 - The cron is unchanged: one run a day, for that day's date. A refresh
   therefore happens on a repeat, late or manual run; this adds no extra runs.
 
@@ -273,19 +309,19 @@ Follow the existing packages. That means pure functions over documents, one
 constants imported from `feed-schema`, never restated.
 
 ```python
-def add(content_root, date, item, gist, figure=None, rank="top", dry_run=False):
+def add(content_root, public_root, date, item, gist, figure=None, rank="top", dry_run=False):
     """Insert or replace one item and its gist in a published edition.
 
     Everything is applied to a copy of the tree and validated there; the real
     tree is written only when the copy passes, so a refusal changes nothing.
     """
-    plan = _plan(content_root, date, item, gist, figure, rank)
+    plan = _plan(content_root, public_root, date, item, gist, figure, rank)
     with tempfile.TemporaryDirectory() as tmp:
-        staged = _stage(content_root, plan, pathlib.Path(tmp))
+        staged = _stage(content_root, public_root, plan, pathlib.Path(tmp))
         contract.validate_content_root(staged)  # raises: nothing written
         if dry_run:
             return plan.diff()
-        _commit(content_root, staged, plan.paths)
+        _commit(staged, plan.paths)  # restores both roots if a write fails
     return plan.summary()
 ```
 
@@ -302,6 +338,8 @@ def add(content_root, date, item, gist, figure=None, rank="top", dry_run=False):
   - `manual.json` written;
   - a figure that is copied and sized, and one that is too big and refused;
   - an invalid gist leaves the tree byte-identical;
+  - a figure copy, and a late JSON write, made to fail: both roots match their
+    originals;
   - `--dry-run` writes nothing;
   - running twice is a no-op apart from timestamps;
   - the latest edition is the default date, and a date with no edition is
@@ -312,12 +350,17 @@ def add(content_root, date, item, gist, figure=None, rank="top", dry_run=False):
   - new items are numbered on from the last rank, and ranks stay 1..N;
   - a story whose title, id or source changed is not added twice;
   - `--item` changes one item;
-  - a manual item missing from the edition is put back; a hidden one stays
-    hidden.
+  - a manual item missing from the edition is put back with no new items, also
+    when a snapshot story has the same link; a hidden one stays hidden;
+  - `--item` after a refresh that dropped the story writes nothing and names the
+    recovery.
 - **Runner:** a second run with the same snapshots changes nothing in
   `content/` and never calls Claude; a run with one new item writes one item
-  and one gist; `--item` is passed through; a conflicting push fails cleanly
-  and a re-run succeeds. These use the existing fake `claude` and fake git.
+  and one gist; a repair runs build without Claude; `--item` is passed
+  through. These use the existing fake `claude`. The push race uses real
+  temporary git repos: a conflicting push, then a second full run in the same
+  checkout that syncs and publishes; and a rebase that merges cleanly into an
+  invalid tree, which is not pushed.
 - **Contract:** a valid `manual.json` passes; an orphan entry fails; the schema
   and `validate.py` agree.
 - **Skill:** the scripts are covered offline in `tests/test_proj_add_gist.py`.

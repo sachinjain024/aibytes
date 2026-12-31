@@ -44,9 +44,12 @@ rehearse on a copy of the real `content/`.
 |---|---|
 | A second run today rewrites every gist's stats and `updated_at` | 4.2 drafts only items with no `gist` |
 | A run with no new items fails today: an empty summaries file is an error | 4.3 skips those steps |
-| A hand-added gist merges while a run is in progress | 4.5: the push fails cleanly; a re-run merges |
+| A hand-added gist merges while a run is in progress | 4.5: the run undoes its own commit and fails; a re-run in the same checkout merges |
+| A rebase merges cleanly as text but leaves wrong counts or ranks | 4.5 validates again before the second push |
+| A manual item is missing on a day with no new stories | 4.1 and 4.3: `draft` reports repairs, and build runs without Claude |
+| A write fails half-way through an add | 3.2 and 3.3: both roots are staged, and restored on failure |
 | `hide.py` and curate write JSON with different escaping, so an edit could rewrite a whole file | 3.2 and 4.1 keep each file's existing style, as `curate.py rank` does |
-| The day's snapshots and curation files are overwritten by a refresh | Accepted: the edition holds the published items, and git holds the old files |
+| The day's snapshots and curation files are overwritten by a refresh | Accepted: the edition holds the published items. `--item` on a story no longer in the snapshots writes nothing and points to `gists.py add` (4.4) |
 | `curate.py rank` refuses a refreshed date, whose snapshots no longer match | Accepted: it only back-fills editions that have no rank |
 
 ## Not in this plan

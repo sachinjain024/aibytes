@@ -20,7 +20,8 @@ Every task also passes the full suite and `validate.py` before its commit.
 - [ ] The same id is replaced in place with its rank kept; the same source
       reuses its gist and slug.
 - [ ] Updates counts, the index total, the gist index and `manual.json`.
-- [ ] Checked on a copy; a rejected add leaves the tree byte-identical.
+- [ ] Checked on a copy; a rejected add, or a write that fails part-way, leaves
+      the tree byte-identical (test injects a late failure).
       `--dry-run` writes nothing. A second identical run changes only
       `updated_at`.
 - Files: `packages/gists/aibytes_gists/add.py`, `cli.py`, `tests/test_gists_add.py`
@@ -28,6 +29,8 @@ Every task also passes the full suite and `validate.py` before its commit.
 ### 3.3 `--figure`
 - [ ] Copies a jpg, png or webp of up to 200 KB to `gist-images/<slug>.<ext>`,
       and sets the figure and, if the item has none, its image.
+- [ ] The figure is staged with the JSON and written first. A failed figure copy
+      or later JSON write restores `content/` and `gist-images/` alike.
 - [ ] A larger file is refused with the `sips` command that shrinks it.
 - [ ] Re-creating AIB-167e on a copy matches the published files, apart from
       `updated_at`.
@@ -40,7 +43,9 @@ Every task also passes the full suite and `validate.py` before its commit.
 - [ ] `draft` asks only about new items; `build` keeps published items
       byte-identical and numbers new ones on from the last rank.
 - [ ] A story with a changed title, or seen from a second source, is not added twice.
-- [ ] A missing manual item is put back; hidden items stay hidden.
+- [ ] `draft` reports missing manual items as repairs, and `build` puts them back
+      with no summaries file. Tested with no new stories, and with a snapshot
+      story that has the manual item's link. Hidden items stay hidden.
 - [ ] A date with no edition builds exactly as today.
 - Files: `packages/curate/aibytes_curate/merge.py`, `cli.py`, `tests/test_curate_merge.py`
 
@@ -52,7 +57,9 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/gists/aibytes_gists/draft.py`, `tests/test_gists.py`
 
 ### 4.3 The runner handles a repeat run
-- [ ] Nothing new and no gist missing: Claude is not called, `content/` is unchanged, and Slack says
+- [ ] Repairs but nothing new: build runs, Claude is not called for summaries, and
+      validation passes.
+- [ ] Nothing new, no repairs and no gist missing: Claude is not called, `content/` is unchanged, and Slack says
       "nothing new".
 - [ ] New items: Slack says how many were added.
 - [ ] A stale `summaries.json` is removed before Claude runs.
@@ -60,13 +67,21 @@ Every task also passes the full suite and `validate.py` before its commit.
 
 ### 4.4 `--item ID`
 - [ ] Rewrites one item's summary, tags and gist prose from the saved snapshots.
-      Rank, slug, appearances and `created_at` stay.
+      Id, rank, slug, appearances and `created_at` stay.
+- [ ] The story is found by source page or link. After a refresh that dropped it,
+      nothing is written, Claude is not called, and the error names
+      `gists.py add` with the same id.
 - [ ] An unknown id, or a hand-added one, is refused with what to run instead.
 - [ ] `edition.yml` takes an `item` input.
 
 ### 4.5 A push that collides with a hand-added gist
-- [ ] A rebase conflict is aborted, nothing is pushed, and the run reports it.
-- [ ] Running it again keeps both the hand-added item and the new ones.
+- [ ] On a rebase conflict the run aborts, undoes only its own commit, pushes
+      nothing and reports it with the commit's sha.
+- [ ] A second full run in the same checkout syncs, and keeps both the
+      hand-added item and the new ones (real temporary git repos).
+- [ ] After a clean rebase, `validate.py` runs before the second push; an invalid
+      result is treated like a conflict.
+- [ ] Uncommitted edits in the checkout are never overwritten.
 
 **Checkpoint:** on a copy, run 2026-12-01 twice; the second run changes nothing.
 
