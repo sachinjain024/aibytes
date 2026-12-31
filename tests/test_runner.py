@@ -849,6 +849,48 @@ class CleanStartTest(unittest.TestCase):
         self.assertEqual(self.run_it(), 0)
         self.assertEqual(self.out("log", "--format=%s", "main", cwd=self.origin).splitlines()[1], "docs")
 
+    def edited_while_pushing(self, stage):
+        """The push is rejected, and an edit to content/hidden.json appears
+        between the edition commit and that push."""
+        self.hand_adds("a", "b", "hand")
+        path = self.work / "content" / "hidden.json"
+        push, seen = cli._push, []
+
+        def edit_then_push(ctx, before):
+            path.write_text("[1]\n")
+            if stage:
+                git("add", "content/hidden.json", cwd=self.work)
+            seen.append((self.out("diff", "--cached"), self.out("diff"), ctx.sha))
+            push(ctx, before)
+        with mock.patch.object(cli, "_push", edit_then_push):
+            self.assertEqual(self.run_it(), 1)
+        self.assertEqual((self.out("diff", "--cached"), self.out("diff")), seen[0][:2])
+        self.assertEqual(path.read_text(), "[1]\n")
+        self.assertEqual(self.out("stash", "list"), "")
+        self.assertEqual(self.out("log", "-1", "--format=%s", "main", cwd=self.origin), "by hand\n")
+        return seen[0][2]
+
+    def test_an_edit_staged_while_pushing_stops_the_undo(self):
+        before = self.out("rev-parse", "HEAD").strip()
+        sha = self.edited_while_pushing(stage=True)
+        self.assertEqual(self.out("rev-parse", "--short", "HEAD").strip(), sha)
+        self.assertIn(f"its commit {sha} is still here", self.recorder.only)
+        self.assertIn("content/hidden.json", self.recorder.only)
+        # What the message says to do works, and the next run merges.
+        self.assertIn(f"`git reset --keep {before[:12]}`", self.recorder.only)
+        git("stash", cwd=self.work)
+        git("reset", "--keep", before[:12], cwd=self.work)
+        self.assertEqual(self.run_it(), 0)
+        git("stash", "pop", cwd=self.work)
+        self.assertEqual((self.work / "content" / "hidden.json").read_text(), "[1]\n")
+        self.assertEqual(self.items(), ["a", "b", "hand", "run"])
+
+    def test_an_unstaged_edit_made_while_pushing_is_not_stashed(self):
+        before = self.out("rev-parse", "HEAD")
+        sha = self.edited_while_pushing(stage=False)
+        self.assertIn(f"its commit {sha} was undone", self.recorder.only)
+        self.assertEqual(self.out("rev-parse", "HEAD"), before)
+
     def test_an_edit_the_undo_would_overwrite_is_kept(self):
         # Someone edits the same edition file by hand between the commit and
         # the undo: git refuses, and the message says how to finish.

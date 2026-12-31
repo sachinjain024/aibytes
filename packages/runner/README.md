@@ -58,7 +58,9 @@ is refused; correct those with `gists.py add` and the same id.
 - **A push that collides is undone.** If someone merged a change while the run
   was going, it rebases, validates the result and pushes. If the rebase
   conflicts or the result is not valid, it takes back its own commit, pushes
-  nothing and says so. Run it again and it merges onto the new `main`.
+  nothing and says so. Run it again and it merges onto the new `main`. If you
+  staged something in the meantime, it keeps the commit and tells you how to
+  take it back, because undoing it would unstage your edit.
 - An edit you make in those two folders while a run is going, in the same
   checkout, can't be told apart from the run's own. Use another worktree.
 - `--no-push` does none of this.

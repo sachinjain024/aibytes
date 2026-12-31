@@ -240,7 +240,9 @@ items.
     and names the stash in the log and in Slack. Otherwise every failed run
     would block the next one. If someone staged anything during the run, it
     stashes nothing: a stash by path would take their edit too. It leaves the
-    index and every file as they are, and says what to clear by hand. A stash that fails is reported and leaves the
+    index and every file as they are, and says what to clear by hand. After the
+    edition commit nothing left in the checkout is the run's, so a failed push
+    never stashes, and it leaves its commit in place if something is staged. A stash that fails is reported and leaves the
     files in place.
   - `--no-push` runs skip all of this, and leave git alone as they do today.
 - **Push race.** A hand-added gist can merge while a run is in progress, and

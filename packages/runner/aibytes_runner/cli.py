@@ -204,8 +204,8 @@ class Context:
         self.counts = {}
         self.sha = ""
         self.warnings = []
-        # True once a pushing run has seen the publish paths and the index
-        # clean, so whatever is there later is its own.
+        # True from when a pushing run has seen the publish paths and the index
+        # clean until it commits: what turns up there in between is its own.
         self.clean_start = False
         # True from the run's own `git add` on. Until then, anything staged is
         # someone else's.
@@ -668,6 +668,9 @@ def step_publish(ctx):
     total = sum(ctx.counts.values())
     run_command(ctx, "publish", [
         "git", "commit", "-m", f"edition {ctx.date} ({total} items)"])
+    # The commit holds everything the run wrote. From here on, any change in
+    # the checkout is someone else's, so a failure must not stash it.
+    ctx.clean_start = False
     ctx.sha = run_command(
         ctx, "publish", ["git", "rev-parse", "--short", "HEAD"]).stdout.strip()
     _push(ctx, before)
@@ -708,15 +711,20 @@ def _push(ctx, before):
 def _undo(ctx, before):
     """Take back this run's own commit. Says what happened to it.
 
-    `--keep` refuses rather than overwrite an edit someone has in the checkout.
+    `--keep` refuses rather than overwrite an edit someone has in the checkout,
+    but it does empty the index, so it is not run over something staged.
     """
     commit, ctx.sha = ctx.sha, ""
     _git(ctx, "rebase", "--abort")  # fails when none is in progress, which is fine
+    by_hand = f"Stash your own edits, then run `git reset --keep {before[:12]}`"
+    staged = _staged(ctx)
+    if staged:
+        return (f"nothing was pushed, and its commit {commit} is still here, because someone staged "
+                f"{_some(staged)} during the run. {by_hand}")
     done = _git(ctx, "reset", "--keep", before)
     if done.returncode != 0:
         ctx.log.block("git reset --keep", done.stderr)
-        return (f"nothing was pushed, and its commit {commit} could not be undone. "
-                f"Move your own edits aside, then run `git reset --keep {before[:12]}`")
+        return f"nothing was pushed, and its commit {commit} could not be undone. {by_hand}"
     return f"nothing was pushed, and its commit {commit} was undone. Re-run to merge onto the new main"
 
 
