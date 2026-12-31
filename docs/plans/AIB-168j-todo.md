@@ -70,11 +70,17 @@ Every task also passes the full suite and `validate.py` before its commit.
       Id, rank, slug, appearances and `created_at` stay.
 - [ ] The story is found by source page or link. After a refresh that dropped it,
       nothing is written, Claude is not called, and the error names
-      `gists.py add` with the same id.
+      `gists.py add` with the same id, and says it records the item as hand-added.
 - [ ] An unknown id, or a hand-added one, is refused with what to run instead.
 - [ ] `edition.yml` takes an `item` input.
 
 ### 4.5 A push that collides with a hand-added gist
+- [ ] A pushing run refuses before sync when anything is staged, or when
+      `content/` or `newsletter/data/` has local changes. The staged diff and
+      file bytes are unchanged, and nothing is committed or pushed.
+- [ ] Something staged during the run stops it before its `git add`.
+- [ ] A run that fails after a clean start stashes only its own files, names the
+      stash, and the next run starts. `--no-push` never stashes or refuses.
 - [ ] On a rebase conflict the run aborts, undoes only its own commit, pushes
       nothing and reports it with the commit's sha.
 - [ ] A second full run in the same checkout syncs, and keeps both the

@@ -98,7 +98,9 @@ slug, appearances and `created_at` stay.
 - A refresh replaces the snapshots, so a published story may no longer be in
   them. The run then stops before calling Claude and writes nothing. The error
   says so, and says to correct the item with `gists.py add` and the same id,
-  which needs no snapshot. A hand-added item gets the same answer.
+  which needs no snapshot. A hand-added item gets the same answer. The error
+  adds that this records the item as hand-added, so later edits to it also use
+  `gists.py add`.
 
 **S7. Hand-added items and gists are permanent.**
 - `gists.py add` records the item in `content/manual.json`. A build merges
@@ -222,6 +224,21 @@ items.
   `updated_at`, so a second run would touch the whole edition.
 - **`--item ID`** passes through to curate and gists, and implies
   `--skip-fetch`. `edition.yml` gains an `item` input.
+- **Clean start.** The edition commit must hold only what the run wrote, because
+  `git commit` takes everything already staged and undoing it would then lose
+  someone's work.
+  - A run that will push refuses, before sync, if anything is staged, or if
+    `content/` or `newsletter/data/` has local edits or untracked files. It
+    names them, changes nothing, and reports the failure. Unstaged edits
+    elsewhere are fine.
+  - `step_publish` checks again that nothing is staged just before its own
+    `git add`, in case something was staged during the run.
+  - A run that started clean and then fails stashes its own leftovers in those
+    two paths (`git stash push --include-untracked -- content newsletter/data`)
+    and names the stash in the log and in Slack. Otherwise every failed run
+    would block the next one. A stash that fails is reported and leaves the
+    files in place.
+  - `--no-push` runs skip all of this, and leave git alone as they do today.
 - **Push race.** A hand-added gist can merge while a run is in progress, and
   both change the same edition file.
   - `step_publish` records `HEAD` before it commits. After a successful rebase
@@ -360,7 +377,10 @@ def add(content_root, public_root, date, item, gist, figure=None, rank="top", dr
   through. These use the existing fake `claude`. The push race uses real
   temporary git repos: a conflicting push, then a second full run in the same
   checkout that syncs and publishes; and a rebase that merges cleanly into an
-  invalid tree, which is not pushed.
+  invalid tree, which is not pushed. The clean start uses them too: with a
+  staged edit outside the publish paths, or a local edit inside them, the staged
+  diff and file bytes are unchanged and nothing is fetched, committed or pushed;
+  after a failed run, the next one starts.
 - **Contract:** a valid `manual.json` passes; an orphan entry fails; the schema
   and `validate.py` agree.
 - **Skill:** the scripts are covered offline in `tests/test_proj_add_gist.py`.

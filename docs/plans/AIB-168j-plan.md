@@ -45,6 +45,8 @@ rehearse on a copy of the real `content/`.
 | A second run today rewrites every gist's stats and `updated_at` | 4.2 drafts only items with no `gist` |
 | A run with no new items fails today: an empty summaries file is an error | 4.3 skips those steps |
 | A hand-added gist merges while a run is in progress | 4.5: the run undoes its own commit and fails; a re-run in the same checkout merges |
+| The edition commit sweeps up someone's staged work, and undoing it loses that work | 4.5: a pushing run refuses to start unless the index and publish paths are clean |
+| Refusing on leftovers would block every re-run after a failure | 4.5: a failed run stashes its own files |
 | A rebase merges cleanly as text but leaves wrong counts or ranks | 4.5 validates again before the second push |
 | A manual item is missing on a day with no new stories | 4.1 and 4.3: `draft` reports repairs, and build runs without Claude |
 | A write fails half-way through an add | 3.2 and 3.3: both roots are staged, and restored on failure |
