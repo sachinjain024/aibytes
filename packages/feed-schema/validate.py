@@ -219,6 +219,7 @@ def _item_problems(item, edition_date, tag_names, *, issue_number=None):
     if not isinstance(item, dict):
         return ["must be an object"]
     problems = _missing(item, ITEM_REQUIRED)
+    problems += [f"{key} must not be null" for key in ITEM_REQUIRED if key in item and item[key] is None]
     for key in item:
         if key not in ITEM_REQUIRED + ITEM_OPTIONAL:
             problems.append(f"unknown key: {key}")

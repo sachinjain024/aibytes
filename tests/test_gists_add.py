@@ -236,6 +236,13 @@ class TestRefusals(AddTest):
         self.refused("would not validate", gist=new_gist(lede="Short."))
         self.refused("would not validate", new_item(tags=["Nope"]))
 
+    def test_a_null_is_refused_and_neither_root_changes(self):
+        for key in ("summary", "title", "tags", "image", "url"):
+            with self.subTest(key):
+                self.refused(f"{key} must not be null", new_item(id=f"hn-big-{DATE}", **{key: None}),
+                             gist=new_gist(title="T", url="https://example.com/big", tags=["Agents"],
+                                           image={"type": "none"}))
+
     def test_bad_input_is_named(self):
         self.refused("source_url", new_item(source_url="nope"))
         self.refused("different source_url", gist=new_gist(source_url="https://example.com/else"))

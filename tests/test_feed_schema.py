@@ -557,6 +557,12 @@ class TestValidateManual(unittest.TestCase):
         self.rejects({"schema_version": 1, "manual": ["x"]}, "must be an object")
         self.rejects(manual(added_at="yesterday"), "added_at")
 
+    def test_an_item_field_that_is_null_is_rejected(self):
+        for key in contract.ITEM_REQUIRED:
+            with self.subTest(key):
+                self.assertIn(f"{key} must not be null", contract._item_problems(item(**{key: None}), None, None))
+        self.rejects(manual(item=item(summary=None)), "item: summary must not be null")
+
     def test_a_null_is_not_a_value(self):
         self.rejects({"schema_version": 1, "manual": None}, "manual must be an array")
         for key in contract.MANUAL_ENTRY_REQUIRED:
