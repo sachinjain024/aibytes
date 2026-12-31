@@ -3,13 +3,13 @@ format: longclaw.ticket/v1
 id: b7062afe-0f76-47ee-91b7-d931800a7c35
 key: AIB-180j
 title: "Gists: separate Product Hunt launches of one product share a gist (Claude Opus 5.6 opens Claude Meetings)"
-status: in_review
+status: done
 priority: p1
 labels:
   - app
 type: bug
 created_at: 2026-12-28T11:26:24.137Z
-updated_at: 2026-12-30T09:58:47.428Z
+updated_at: 2026-12-31T13:26:03.891Z
 ---
 
 Every Claude launch on Product Hunt lands on the same gist, "Claude Meetings", so readers who open the gist for Claude Opus 5.6 get a page about a different product.
@@ -48,7 +48,7 @@ Each launch gets its own gist. The same launch seen again on another day is stil
 - [x] 2. Test: two launches of one product get two gists; the same launch on two days stays one <!-- longclaw:item=ck_fb624640 -->
 - [x] 3. Audit existing Product Hunt gists for appearances that belong to other launches <!-- longclaw:item=ck_9efae735 -->
 - [x] 4. Write gists for Claude Duet 3, Claude Opus 5.6 and Claude 3D Builds, and move their appearances <!-- longclaw:item=ck_b06320f9 -->
-- [ ] 5. Run validate.py and confirm the live pages <!-- longclaw:item=ck_1aaf5ef6 -->
+- [x] 5. Run validate.py and confirm the live pages <!-- longclaw:item=ck_1aaf5ef6 -->
 
 ## Activity
 
@@ -106,4 +106,38 @@ changes:
     to: in_review
 -->
 ### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_614f30f0
+kind: update
+occurred_at: 2026-12-31T13:26:03.871Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_1aaf5ef6.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_9fd32afd
+kind: update
+occurred_at: 2026-12-31T13:26:03.891Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: status
+    from: in_review
+    to: done
+-->
+### Claude Code updated this ticket
+
+Merged as #116 (5738917). validate.py passes, and all nine new launch gists are live and match the repo: Claude Duet, Claude Opus 5.6, Claude 3D Builds, Claude Cross-Project Messaging, Claude Saved Logins, GPT-6.3 Astra, GPT-6.2 Cyber, Mistral 5 and Loglane. Claude Meetings is back to its own launch only.
 <!-- /longclaw:event -->
