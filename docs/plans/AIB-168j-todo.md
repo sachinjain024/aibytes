@@ -39,13 +39,13 @@ Every task also passes the full suite and `validate.py` before its commit.
 ## 4. Runs merge
 
 ### 4.1 Curate merges into a published edition
-- [ ] `draft` asks only about new items; `build` keeps published items
-      byte-identical and numbers new ones on from the last rank.
-- [ ] A story with a changed title, or seen from a second source, is not added twice.
-- [ ] `draft` reports missing manual items as repairs, and `build` puts them back
+- [x] `draft` asks only about new items; `build` leaves every
+      published item as it is and numbers new ones on from the last rank.
+- [x] A story with a changed title, or seen from a second source, is not added twice.
+- [x] `draft` reports missing manual items as repairs, and `build` puts them back
       with no summaries file. Tested with no new stories, and with a snapshot
       story that has the manual item's link. Hidden items stay hidden.
-- [ ] A date with no edition builds exactly as today.
+- [x] A date with no edition builds exactly as today.
 - Files: `packages/curate/aibytes_curate/merge.py`, `cli.py`, `tests/test_curate_merge.py`
 
 ### 4.2 The gists step leaves existing gists alone

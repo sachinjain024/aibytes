@@ -151,7 +151,7 @@ class TestInsert(AddTest):
     def test_a_rank_can_be_given(self):
         self.add(rank=1)
         self.assertEqual(self.ranks()["big-news"], 1)
-        self.refused("--rank must be top, or 1 to 6", new_item(
+        self.refused("rank must be top, or 1 to 6", new_item(
             title="Other", source_url="https://news.ycombinator.com/item?id=9"), rank=9)
 
     def test_an_edition_without_ranks_stays_without_them(self):

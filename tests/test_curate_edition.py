@@ -1008,7 +1008,7 @@ class CommandTests(CurateRunTestCase):
              "hidden_at": "2026-08-31T09:00:00Z"}]})
         output = self.run_cli("build", "--date", DATE,
                               "--summaries", self.summaries_for(ids), expect=1)
-        self.assertIn("no longer produces", output)
+        self.assertIn("neither published nor in this run", output)
         self.assertIn(f"ph-vanished-{DATE}", output)
 
     def test_build_writes_a_rank_on_every_item_as_its_last_key(self):
