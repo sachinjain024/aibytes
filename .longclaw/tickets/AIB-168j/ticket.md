@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:09:29.636Z
+updated_at: 2026-12-31T12:11:31.408Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -35,7 +35,7 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 2. Spec (docs/specs) and plan + todo (docs/plans); publisher approves <!-- longclaw:item=ck_abcbbd6d -->
 - [ ] 3. gists.py add: item-scoped command <!-- longclaw:item=ck_276a6b41 -->
 - [x] 3.1 content/manual.json: schema, validate.py check, Grok Build item back-filled <!-- longclaw:item=ck_7fabf889 -->
-- [ ] 3.2 gists.py add: one item and its gist into the latest edition; checked on a copy; --dry-run <!-- longclaw:item=ck_e9423381 -->
+- [x] 3.2 gists.py add: one item and its gist into the latest edition; checked on a copy; --dry-run <!-- longclaw:item=ck_e9423381 -->
 - [ ] 3.3 --figure: copy and size-check the image, set figure.url <!-- longclaw:item=ck_ea080980 -->
 - [ ] 4. Runs merge into a published edition <!-- longclaw:item=ck_24f393ba -->
 - [ ] 4.1 Curate merge: published items kept as they are, new ones at the end of their category <!-- longclaw:item=ck_f9d3e34c -->
@@ -433,6 +433,22 @@ actor:
   name: Claude Code
 changes:
   - field: checklist.ck_7fabf889.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_57ddc1bf
+kind: update
+occurred_at: 2026-12-31T12:11:31.408Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_e9423381.checked
     from: "false"
     to: "true"
 -->

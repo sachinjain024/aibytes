@@ -13,17 +13,16 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/feed-schema/`, `content/manual.json`, `tests/test_feed_schema.py`
 
 ### 3.2 Add or replace one item and its gist
-- [ ] Goes into the newest edition by default; an explicit date with no edition
+- [x] Goes into the newest edition by default; an explicit date with no edition
       is refused.
-- [ ] A new item goes to the top of its category and later ranks move down one;
+- [x] A new item goes to the top of its category and later ranks move down one;
       no other byte of any other item changes.
-- [ ] The same id is replaced in place with its rank kept; the same source
+- [x] The same id is replaced in place with its rank kept; the same source
       reuses its gist and slug.
-- [ ] Updates counts, the index total, the gist index and `manual.json`.
-- [ ] Checked on a copy; a rejected add, or a write that fails part-way, leaves
+- [x] Updates counts, the index total, the gist index and `manual.json`.
+- [x] Checked on a copy; a rejected add, or a write that fails part-way, leaves
       the tree byte-identical (test injects a late failure).
-      `--dry-run` writes nothing. A second identical run changes only
-      `updated_at`.
+      `--dry-run` writes nothing. A second identical run changes nothing.
 - Files: `packages/gists/aibytes_gists/add.py`, `cli.py`, `tests/test_gists_add.py`
 
 ### 3.3 `--figure`
