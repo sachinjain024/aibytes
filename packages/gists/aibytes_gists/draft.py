@@ -3,7 +3,9 @@ material for new items, and write the one file Claude reads (spec T13).
 
 A repeat (its source key is already in content/gists/index.json) is never
 fetched and never shown to Claude; `build` only adds its appearance and
-refreshes its stats. A new item gets a slug, a kind, a depth decided here from
+refreshes its stats. In a daily edition, an item that already names its gist
+is left out altogether, so running a date again only does what is missing
+(AIB-168j). A new item gets a slug, a kind, a depth decided here from
 what could actually be read, and its material.
 """
 
@@ -247,10 +249,16 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
     start = clock()
     new, repeats, skipped = [], [], []
     seen_keys = {}
+    done = 0
     for item in edition["items"]:
+        if item.get("gist") and not item.get("hidden"):
+            done += 1
+            continue
         _classify_item(item, index, taken, seen_keys, new, repeats, skipped,
                        ph_by_page, ph_token, budget, clock, start, log)
 
+    if done:
+        log(f"  {done} item(s) already have their gist; left as they are")
     result = {"date": date, "new": new, "repeats": repeats, "skipped": skipped}
     return _write_draft(result, resolve(cache_root) / date / "draft.json", date, log)
 

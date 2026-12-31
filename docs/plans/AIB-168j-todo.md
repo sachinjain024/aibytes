@@ -49,9 +49,9 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/curate/aibytes_curate/merge.py`, `cli.py`, `tests/test_curate_merge.py`
 
 ### 4.2 The gists step leaves existing gists alone
-- [ ] A daily draft skips items that already have a `gist`. An item whose gist
+- [x] A daily draft skips items that already have a `gist`. An item whose gist
       failed earlier is tried again.
-- [ ] A story from an earlier edition that is new to this one still gets its
+- [x] A story from an earlier edition that is new to this one still gets its
       extra appearance.
 - Files: `packages/gists/aibytes_gists/draft.py`, `tests/test_gists.py`
 

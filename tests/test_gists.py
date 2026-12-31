@@ -157,6 +157,25 @@ class TestDraft(unittest.TestCase):
         urls = [args[0] for name, args in fetchers.calls if name == "article"]
         self.assertFalse(any("old-news" in url for url in urls))
 
+    def test_an_item_with_a_gist_is_left_alone_and_the_rest_are_tried(self):
+        # A second run on the date (AIB-168j): one item has its gist, one is a
+        # story an earlier edition covered, and the others never got theirs.
+        first, _ = self.run_draft()
+        path = self.tree.content / "editions" / f"{DATE}.json"
+        edition = json.loads(path.read_text())
+        done = next(i for i in edition["items"] if i["id"] == first["new"][0]["item_id"])
+        done["gist"] = first["new"][0]["slug"]
+        path.write_text(json.dumps(edition))
+        again, _ = self.run_draft()
+        self.assertEqual([e["item_id"] for e in again["new"]], [e["item_id"] for e in first["new"][1:]])
+        self.assertEqual(again["repeats"], first["repeats"])
+        self.assertTrue(again["repeats"])
+        for item in edition["items"]:
+            item["gist"] = "anything"
+        path.write_text(json.dumps(edition))
+        nothing, fetchers = self.run_draft()
+        self.assertEqual((nothing["new"], nothing["repeats"], fetchers.calls), ([], [], []))
+
     def test_slugs_drop_the_date_and_a_clash_gets_dash_two(self):
         new = self.by_id(self.run_draft()[0])
         self.assertEqual(new["hn-alphaproof-code-2026-11-11"]["slug"], "hn-alphaproof-code")
