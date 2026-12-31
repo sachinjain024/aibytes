@@ -107,6 +107,8 @@ class MakeItemTests(unittest.TestCase):
         item = next(i for i in json.loads((content / "editions" / f"{latest}.json").read_text())["items"])
         said = " ".join(mi.notes(dict(item, tags=["x"]), content))
         self.assertIn(f"already carries it as {item['id']}", said)
+        other = dict(item, tags=["x"], source_url="https://news.ycombinator.com/item?id=1")
+        self.assertIn(f"already carries this link as {item['id']}", " ".join(mi.notes(other, content)))
 
 
 class Answer:

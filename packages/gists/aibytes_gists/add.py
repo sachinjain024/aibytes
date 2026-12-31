@@ -22,7 +22,7 @@ from . import build as build_mod
 import gist_contract
 import validate as contract
 
-from aibytes_curate import adapters, edition as edition_mod, merge  # noqa: E402
+from aibytes_curate import adapters, edition as edition_mod, merge, relevance  # noqa: E402
 
 # What the command decides, whatever gist.json says.
 OWNED = ("schema_version", "slug", "appearances", "created_at", "updated_at")
@@ -128,6 +128,14 @@ def _item(given, items, date):
     if same_source is not None and same_source is not old:
         raise AddError(f"{date} already carries this source as {same_source['id']}; "
                        "leave `id` out, or use that one, to replace it")
+    # The merge takes one link for one story, whichever source it came from
+    # (merge.keys), so a second item with it could never be put back.
+    link = relevance.dedup_key(item.get("url"))
+    same_link = next((i for i in items if i is not old and link
+                      and relevance.dedup_key(i["url"]) == link), None)
+    if same_link is not None:
+        raise AddError(f"{date} already carries this link as {same_link['id']}, from {same_link['source']}; "
+                       "correct that item instead, with its own source_url")
 
     item.setdefault("tags", [])
     item.setdefault("image", {"type": "none"})

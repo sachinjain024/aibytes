@@ -22,7 +22,7 @@ REPO = pathlib.Path(__file__).resolve().parents[4]
 for package in ("gists", "curate", "feed-schema", "fetchers"):
     sys.path.insert(0, str(REPO / "packages" / package))
 
-from aibytes_curate import adapters  # noqa: E402
+from aibytes_curate import adapters, merge  # noqa: E402
 from aibytes_fetchers import article, github_repo, hn_thread  # noqa: E402
 import gist_contract  # noqa: E402
 import validate as contract  # noqa: E402
@@ -119,9 +119,13 @@ def notes(item, content_root):
         out.append(f"this source already has a gist, {slug}: adding will update it")
     latest = max(e["date"] for e in json.loads((root / "index.json").read_text())["editions"])
     edition = json.loads((root / "editions" / f"{latest}.json").read_text())
-    here = next((i["id"] for i in edition["items"] if gist_contract.source_key(i["source_url"]) == key), None)
-    if here:
-        out.append(f"the latest edition, {latest}, already carries it as {here}: adding will replace that item")
+    for other in edition["items"]:
+        if gist_contract.source_key(other["source_url"]) == key:
+            out.append(f"the latest edition, {latest}, already carries it as {other['id']}: "
+                       "adding will replace that item")
+        elif merge.keys(other) & merge.keys(item):
+            out.append(f"the latest edition, {latest}, already carries this link as {other['id']}: "
+                       "adding will be refused, so correct that item instead")
     return out
 
 

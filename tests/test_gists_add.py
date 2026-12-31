@@ -151,7 +151,7 @@ class TestInsert(AddTest):
     def test_a_rank_can_be_given(self):
         self.add(rank=1)
         self.assertEqual(self.ranks()["big-news"], 1)
-        self.refused("rank must be top, or 1 to 6", new_item(
+        self.refused("rank must be top, or 1 to 6", new_item(url="https://example.com/other",
             title="Other", source_url="https://news.ycombinator.com/item?id=9"), rank=9)
 
     def test_an_edition_without_ranks_stays_without_them(self):
@@ -179,6 +179,16 @@ class TestReplace(AddTest):
         before = self.files()
         self.assertIn("nothing to do", self.add(now=LATER)[0])
         self.assertEqual(self.files(), before)
+
+    def test_a_story_already_there_from_another_source_is_refused(self):
+        # An HN thread about an article the edition carries from TechCrunch. A
+        # repair would refuse the pair later, so add refuses it now.
+        lead = self.get(f"editions/{DATE}.json")["items"][1]
+        self.refused("already carries this link as tc-lead", new_item(url=lead["url"] + "/"))
+        self.refused("already carries this link as tc-lead", new_item(id=f"hn-mine-{DATE}", url=lead["url"]))
+        # Nor may a correction move an item onto another one's link.
+        self.add()
+        self.refused("already carries this link as tc-lead", new_item(id=f"hn-big-news-{DATE}", url=lead["url"]))
 
     def test_the_same_source_is_replaced_in_place(self):
         self.add(rank=4)
