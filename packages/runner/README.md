@@ -52,7 +52,9 @@ is refused; correct those with `gists.py add` and the same id.
   `newsletter/data/` has local changes, and says what. Unstaged edits elsewhere
   are fine. The edition commit then holds only what the run wrote.
 - **A failed run stashes its own files** and names the stash in the log and in
-  Slack, so the next run can start. `git stash list` finds it.
+  Slack, so the next run can start. `git stash list` finds it. If you staged
+  something while it was going, it stashes nothing and leaves every file in
+  place, for you to sort out.
 - **A push that collides is undone.** If someone merged a change while the run
   was going, it rebases, validates the result and pushes. If the rebase
   conflicts or the result is not valid, it takes back its own commit, pushes

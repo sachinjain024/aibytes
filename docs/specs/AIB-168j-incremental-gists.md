@@ -134,7 +134,9 @@ gists.py add --item item.json --gist gist.json [--date D]
     what the file says: `slug` (taken from the index when the source key is
     already there), `appearances` (appended), `created_at` (kept when present),
     `updated_at`, and `figure.url`.
-- **Refuses** an explicit `--date` with no published edition.
+- **Refuses** an explicit `--date` with no published edition, and a link the
+  edition already carries under another source, because the merge treats those
+  as one story and could not put the second one back.
 - **Checks on a copy, then writes with rollback.** It stages both roots,
   `content/` and `apps/web/public/gist-images/`, in a temporary directory, and
   runs `validate_content_root` there plus a check that the figure file exists.
@@ -236,7 +238,9 @@ items.
   - A run that started clean and then fails stashes its own leftovers in those
     two paths (`git stash push --include-untracked -- content newsletter/data`)
     and names the stash in the log and in Slack. Otherwise every failed run
-    would block the next one. A stash that fails is reported and leaves the
+    would block the next one. If someone staged anything during the run, it
+    stashes nothing: a stash by path would take their edit too. It leaves the
+    index and every file as they are, and says what to clear by hand. A stash that fails is reported and leaves the
     files in place.
   - `--no-push` runs skip all of this, and leave git alone as they do today.
 - **Push race.** A hand-added gist can merge while a run is in progress, and
@@ -266,7 +270,8 @@ The steps in `SKILL.md`:
    fetcher exists.
 3. Draft `item.json` and `gist.json` in the write-gists voice and caps.
 4. Update from `origin/main` and run `gists.py add --dry-run`.
-5. Preview the gist on the dev server, then stop for the publisher's approval.
+5. Preview the gist on the dev server, from a throwaway worktree, then stop for
+   the publisher's approval. A no leaves the checkout as it was.
 6. Update from `origin/main` again and run `gists.py add`, so an edition
    published during the review is the one that gets the item.
 7. Commit, open the PR and squash-merge it. If a newer edition or a refresh

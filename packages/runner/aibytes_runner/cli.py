@@ -207,6 +207,9 @@ class Context:
         # True once a pushing run has seen the publish paths and the index
         # clean, so whatever is there later is its own.
         self.clean_start = False
+        # True from the run's own `git add` on. Until then, anything staged is
+        # someone else's.
+        self.staging = False
         self.log = None
 
     @property
@@ -654,6 +657,7 @@ def step_publish(ctx):
         raise StepError("publish", "something was staged while the run was going, and the "
                                    f"edition commit would take it: {_some(staged)}")
     before = run_command(ctx, "publish", ["git", "rev-parse", "HEAD"]).stdout.strip()
+    ctx.staging = True
     run_command(ctx, "publish", ["git", "add", "--"] + list(PUBLISH_PATHS))
     staged = subprocess.run(
         ["git", "diff", "--cached", "--quiet"], cwd=ctx.repo)
@@ -724,6 +728,12 @@ def _set_aside(ctx, step):
     paths = [path for path in PUBLISH_PATHS if _changed(ctx, [path])]
     if not paths:
         return None
+    staged = [] if ctx.staging else _staged(ctx)
+    if staged:
+        # Someone is working in this checkout, and a stash by path would take
+        # their edit along with the run's files.
+        return (f"nothing was stashed, because someone staged {_some(staged)} during the run. The run's own "
+                f"files are still in {', '.join(paths)}; keep what is yours and clear the rest before the next run")
     name = f"aibytes run {ctx.date} failed at {step}, {datetime.datetime.now():%Y-%m-%d %H:%M:%S}"
     done = _git(ctx, "stash", "push", "--include-untracked", "-m", name, "--", *paths)
     if done.returncode != 0:

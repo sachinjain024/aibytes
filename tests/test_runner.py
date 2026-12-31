@@ -762,6 +762,41 @@ class CleanStartTest(unittest.TestCase):
         self.assertEqual((self.work / "README.md").read_text(), "mine\n")
         self.assertEqual(self.out("log", "--oneline", "main").count("\n"), 1)
 
+    def staged_content_survives(self, end, step):
+        """Someone stages an edit where the run writes, while it is going."""
+        path = self.work / "content" / "hidden.json"
+
+        def stage():
+            path.write_text("[1]\n")
+            git("add", "content/hidden.json", cwd=self.work)
+        self.during = stage
+        self.assertEqual(self.run_it(end=end), 1)
+        self.assertIn(f"at step `{step}`", self.recorder.only)
+        self.assertIn("nothing was stashed", self.recorder.only)
+        self.assertIn("content/hidden.json", self.recorder.only)
+        self.assertEqual(self.out("stash", "list"), "")
+        self.assertEqual(path.read_text(), "[1]\n")
+        self.assertEqual(self.out("diff", "--cached", "--name-only"), "content/hidden.json\n")
+        # The run's own files stay too, for the person to sort out.
+        self.assertEqual(self.items(), ["a", "b", "run"])
+        self.assertTrue((self.work / "newsletter" / "data" / "new.json").exists())
+        self.assertEqual(self.out("log", "--oneline", "main").count("\n"), 1)
+
+    def test_a_content_edit_staged_during_the_run_is_left_alone(self):
+        self.staged_content_survives(end=None, step="publish")
+
+    def test_it_is_left_alone_when_another_step_fails_too(self):
+        self.staged_content_survives(end="broke", step="build")
+
+    def test_a_commit_that_fails_still_stashes_the_runs_own_staged_files(self):
+        hook = self.work / ".git" / "hooks" / "pre-commit"
+        hook.parent.mkdir(exist_ok=True)
+        hook.write_text("#!/bin/sh\nexit 1\n")
+        hook.chmod(0o755)
+        self.assertEqual(self.run_it(), 1)
+        self.assertIn("its files are in the stash", self.recorder.only)
+        self.assertEqual(self.out("status", "--porcelain", "-uall"), "")
+
     def test_a_failed_run_stashes_its_files_and_the_next_one_starts(self):
         (self.work / "README.md").write_text("mine\n")
         self.assertEqual(self.run_it(end="broke"), 1)
