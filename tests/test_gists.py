@@ -176,6 +176,34 @@ class TestDraft(unittest.TestCase):
         nothing, fetchers = self.run_draft()
         self.assertEqual((nothing["new"], nothing["repeats"], fetchers.calls), ([], [], []))
 
+    def redo(self, depth, **fetched):
+        """Draft one item again, whose published gist has this depth."""
+        item_id = "tc-old-news-2026-11-11"
+        path = self.tree.content / "editions" / f"{DATE}.json"
+        edition = json.loads(path.read_text())
+        next(i for i in edition["items"] if i["id"] == item_id)["gist"] = "tc-first-name"
+        path.write_text(json.dumps(edition))
+        (self.tree.content / "gists" / "tc-first-name.json").write_text(json.dumps({"kind": "news", "depth": depth}))
+        return self.run_draft(Fetchers(**fetched), item_id=item_id)
+
+    def test_one_item_is_drafted_again_under_its_own_slug(self):
+        result, fetchers = self.redo("full")
+        self.assertEqual([(e["item_id"], e["slug"], e["rewrite"]) for e in result["new"]],
+                         [("tc-old-news-2026-11-11", "tc-first-name", True)])
+        self.assertEqual(result["repeats"], [])
+        self.assertEqual(fetchers.names(), ["article"])
+
+    def test_a_full_gist_is_kept_when_its_source_cannot_be_read(self):
+        unreadable = dict(READABLE, readable=False, reason="paywall")
+        result, _ = self.redo("full", page=unreadable)
+        self.assertEqual(result["new"], [])
+        self.assertIn("paywall", result["skipped"][0]["reason"])
+        self.assertEqual(len(self.redo("brief", page=unreadable)[0]["new"]), 1)
+
+    def test_an_item_the_edition_does_not_have_is_refused(self):
+        with self.assertRaises(draft_mod.DraftError):
+            self.run_draft(item_id="tc-nope")
+
     def test_slugs_drop_the_date_and_a_clash_gets_dash_two(self):
         new = self.by_id(self.run_draft()[0])
         self.assertEqual(new["hn-alphaproof-code-2026-11-11"]["slug"], "hn-alphaproof-code")
@@ -590,6 +618,23 @@ class TestBuild(unittest.TestCase):
         self.assertEqual(len(gist["appearances"]), 1)
         self.assertEqual((gist["created_at"], gist["updated_at"]), (NOW, "2026-11-12T08:30:00Z"))
         self.assertTrue(contract.validate_content_root(self.tree.content))
+
+    def test_a_rewrite_changes_the_prose_and_nothing_else(self):
+        self.tree.build()
+        entry = next(e for e in self.tree.new if e["kind"] == "news")
+        path = self.tree.content / "gists" / f"{entry['slug']}.json"
+        old = dict(self.tree.gist(entry["slug"]), figure={"url": "https://aibytes.io/gist-images/x.jpg", "alt": "x"})
+        path.write_text(json.dumps(old, indent=2, ensure_ascii=False) + "\n")
+        before = self.tree.snapshot()
+        self.tree.new, written = [dict(entry, rewrite=True)], self.tree.written[entry["item_id"]]
+        written["lede"] = "Reportedly rewritten, said the company on Tuesday."
+        self.tree.written = {entry["item_id"]: written}
+        report = self.tree.build(now="2026-11-12T08:30:00Z")
+        self.assertEqual((report["written"], report["failed"]), ([entry["slug"]], {}))
+        self.assertEqual(self.tree.gist(entry["slug"]),
+                         dict(old, lede=written["lede"], updated_at="2026-11-12T08:30:00Z"))
+        changed = {name for name, data in self.tree.snapshot().items() if before.get(name) != data}
+        self.assertEqual(changed, {f"gists/{entry['slug']}.json", "gists/index.json"})
 
     def test_refresh_adds_a_later_appearance_and_new_stats(self):
         gist = {"kind": "hn", "appearances": [{"item_id": "hn-x-2026-11-10", "edition_date": "2026-11-10"}],

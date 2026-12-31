@@ -65,13 +65,13 @@ Every task also passes the full suite and `validate.py` before its commit.
 - Files: `packages/runner/aibytes_runner/cli.py`, `notify.py`, `tests/test_runner.py`
 
 ### 4.4 `--item ID`
-- [ ] Rewrites one item's summary, tags and gist prose from the saved snapshots.
+- [x] Rewrites one item's summary, tags and gist prose from the saved snapshots.
       Id, rank, slug, appearances and `created_at` stay.
-- [ ] The story is found by source page or link. After a refresh that dropped it,
+- [x] The story is found by source page or link. After a refresh that dropped it,
       nothing is written, Claude is not called, and the error names
       `gists.py add` with the same id, and says it records the item as hand-added.
-- [ ] An unknown id, or a hand-added one, is refused with what to run instead.
-- [ ] `edition.yml` takes an `item` input.
+- [x] An unknown id, or a hand-added one, is refused with what to run instead.
+- [x] `edition.yml` takes an `item` input.
 
 ### 4.5 A push that collides with a hand-added gist
 - [ ] A pushing run refuses before sync when anything is staged, or when

@@ -264,6 +264,15 @@ def refresh(gist, item, kind, date, now, stats_as_of, facts=None, issue_slug=Non
     return gist
 
 
+def rewrite(old, fresh):
+    """The published gist with new prose. Its slug, links, picture, stats,
+    appearances and `created_at` stay (AIB-168j)."""
+    gist = json.loads(json.dumps(old))
+    for key in ("tags", "depth", "lede", "sections", "updated_at"):
+        gist[key] = fresh[key]
+    return gist
+
+
 def _x_item(entry):
     """A stand-in item for an X post whose row may not yet live in a weekly JSON."""
     post = entry.get("post") or {}
@@ -367,6 +376,12 @@ def build(date=None, gists_path=None, content_root=DEFAULT_CONTENT_ROOT, cache_r
         if fatal:
             report["failed"][item_id] = fatal
             continue
+        if entry.get("rewrite"):
+            path = root / "gists" / f"{entry['slug']}.json"
+            if item.get("gist") != entry["slug"] or not path.exists():
+                report["failed"][item_id] = [f"its gist {entry['slug']} not found"]
+                continue
+            gist = rewrite(_read(path), gist)
         files[entry["slug"]] = gist
         entries.append({"slug": entry["slug"], "source_key": gist_contract.source_key(item["source_url"]),
                         "path": f"gists/{entry['slug']}.json", "created_at": now})

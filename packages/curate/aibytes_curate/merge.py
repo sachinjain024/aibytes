@@ -90,6 +90,30 @@ def plan(drafts, content_root, date):
     return Plan(published, repairs, new)
 
 
+def find(drafts, content_root, date, item_id):
+    """(the edition, its item `item_id`, the snapshot draft of the same story)
+    for a run that redoes one item. Raises when it can't be redone."""
+    published = load_published(content_root, date)
+    if published is None:
+        raise CurateError(f"there is no edition for {date} yet, so there is no item to redo")
+    item = next((i for i in published["items"] if i["id"] == item_id), None)
+    if item is None:
+        raise CurateError(f"{item_id} is not in editions/{date}.json. Nothing was written.")
+    if item.get("hidden"):
+        raise CurateError(f"{item_id} is hidden, so there is nothing to redo. Nothing was written.")
+    by_hand = f"Nothing was written. Correct it with `gists.py add --date {date}` and the same id"
+    if any(i["id"] == item_id for i in load_manual(content_root, date)):
+        raise CurateError(f"{item_id} was added by hand, so it is not in the snapshots. {by_hand}.")
+    # By page and link, since a story that was retitled has another id now.
+    draft = next((d for d in drafts if keys(d.item) & keys(item)), None)
+    if draft is None:
+        raise CurateError(f"{item_id} is no longer in the saved snapshots for {date}. {by_hand}; "
+                          "that records it as hand-added, so later edits go the same way.")
+    # Claude sees the item as published, with the snapshot's words to write from.
+    draft.item = {k: v for k, v in item.items() if k not in ("summary", "tags", "rank", "gist")}
+    return published, item, draft
+
+
 def _free_id(item_id, date, taken):
     """A different story with a title that made the same id: -2, -3, ..."""
     stem = item_id[:-len(date) - 1]

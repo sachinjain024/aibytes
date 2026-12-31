@@ -28,6 +28,8 @@ def parser():
     _common(draft)
     draft.add_argument("--data-root", default=DEFAULT_DATA_ROOT,
                        help=f"the raw snapshots (default {DEFAULT_DATA_ROOT})")
+    draft.add_argument("--item", default=None, metavar="ID",
+                       help="only this item of the edition, writing its gist again if it has one")
     build = subs.add_parser("build", help="check gists.json; write content/gists/, the index and item gists")
     _common(build)
     build.add_argument("--gists", default=None,
@@ -65,7 +67,7 @@ def main(argv=None):
     try:
         if args.command == "draft":
             draft_mod.draft(args.date, issue=args.issue, content_root=args.content_root,
-                            data_root=args.data_root, cache_root=args.cache_root)
+                            data_root=args.data_root, cache_root=args.cache_root, item_id=args.item)
         elif args.command == "build":
             build_mod.build(args.date, issue=args.issue, gists_path=args.gists,
                             content_root=args.content_root, cache_root=args.cache_root)

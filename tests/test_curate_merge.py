@@ -184,5 +184,57 @@ class HandAddedTests(MergeCase):
         self.assertEqual(merge.load_manual(self.content_root, DATE), [])
 
 
+class RedoOneItemTests(MergeCase):
+    def redo(self, item_id, expect=0, **entry):
+        entry = dict({"summary": "Written again.", "tags": ["Agents"]}, **entry)
+        path = self.write(self.content_root.parent / "one.json", {"items": {item_id: entry}})
+        out = self.run_cli("draft", "--date", DATE, "--item", item_id, expect=expect)
+        return out + self.run_cli("build", "--date", DATE, "--item", item_id, "--summaries",
+                                  str(self.content_root.parent / "one.json"), expect=expect)
+
+    def test_only_its_summary_and_tags_change(self):
+        first = self.first_run()
+        target = first["items"][-1]
+        # Retitled at the source since: found by its page, and its id stays.
+        self.write_snapshots(hn=[hn_story(title="A new AI title", hn_url=target["source_url"])])
+        self.redo(target["id"])
+        self.assertEqual(self.wanted(), [target["id"]])
+        self.assertEqual(self.curation()["items"][0]["title"], target["title"])
+        first["items"][-1] = dict(target, summary="Written again.", tags=["Agents"])
+        self.assertEqual(self.edition(), first)
+        contract.validate_content_root(self.content_root)
+
+    def test_what_cannot_be_redone_says_what_to_do(self):
+        first = self.first_run()
+        self.add_manual(manual_item())
+        self.again()
+        import hide
+        hidden = next(i["id"] for i in first["items"] if i["source"] == "github")
+        hide.hide(hidden, content_root=self.content_root)
+        gone = next(i["id"] for i in first["items"] if i["source"] == "techcrunch")
+        self.write_snapshots(tc=[tc_article(title="AI model ships", url="https://techcrunch.com/2026/08/31/m/")])
+        before, request = self.tree(), self.curation()
+        for item_id, expected in ((gone, "no longer in the saved snapshots"), (f"hn-by-hand-{DATE}", "added by hand"),
+                                  (hidden, "is hidden"), ("hn-nope", "is not in")):
+            with self.subTest(item_id):
+                out = self.redo(item_id, expect=1)
+                self.assertIn(expected, out)
+                self.assertIn("Nothing was written", out)
+                if "hand" in expected or "longer" in expected:
+                    self.assertIn(f"gists.py add --date {DATE}", out)
+        self.assertEqual((self.tree(), self.curation()), (before, request))
+
+    def test_a_summary_over_the_cap_is_handed_back(self):
+        first = self.first_run()
+        before = self.tree()
+        self.run_cli("draft", "--date", DATE, "--item", first["items"][-1]["id"])
+        self.write(self.content_root.parent / "one.json",
+                   {"items": {first["items"][-1]["id"]: {"summary": "x" * 300, "tags": ["Agents"]}}})
+        out = self.run_cli("build", "--date", DATE, "--item", first["items"][-1]["id"], "--summaries",
+                           str(self.content_root.parent / "one.json"), expect=1)
+        self.assertIn("does not match the", out)  # what the runner looks for
+        self.assertEqual(self.tree(), before)
+
+
 if __name__ == "__main__":
     unittest.main()

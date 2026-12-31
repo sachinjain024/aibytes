@@ -224,20 +224,23 @@ def _x_title(post):
 
 def draft(date=None, content_root=DEFAULT_CONTENT_ROOT, data_root=DEFAULT_DATA_ROOT,
           cache_root=DEFAULT_CACHE_ROOT, ph_token=None, budget=FETCH_BUDGET,
-          clock=time.monotonic, log=print, issue=None):
-    """Build and write draft.json for a daily edition or a weekly issue."""
+          clock=time.monotonic, log=print, issue=None, item_id=None):
+    """Build and write draft.json for a daily edition or a weekly issue, or for
+    one item of a daily edition whose gist is to be written again."""
     if (date is None) == (issue is None):
         raise DraftError("pass --date or --issue")
+    if item_id is not None and issue is not None:
+        raise DraftError("--item goes with --date")
     if issue is not None:
         return _draft_issue(issue, content_root=content_root, data_root=data_root,
                             cache_root=cache_root, ph_token=ph_token, budget=budget,
                             clock=clock, log=log)
     return _draft_date(date, content_root=content_root, data_root=data_root,
                        cache_root=cache_root, ph_token=ph_token, budget=budget,
-                       clock=clock, log=log)
+                       clock=clock, log=log, item_id=item_id)
 
 
-def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clock, log):
+def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clock, log, item_id=None):
     """Build and write .cache/gists/DATE/draft.json. Returns the draft."""
     edition = load_edition(content_root, date)
     index = load_index(content_root)
@@ -250,7 +253,19 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
     new, repeats, skipped = [], [], []
     seen_keys = {}
     done = 0
-    for item in edition["items"]:
+    items = edition["items"]
+    if item_id is not None:
+        items = [item for item in items if item["id"] == item_id]
+        if not items:
+            raise DraftError(f"{item_id} is not in the edition for {date}")
+        if items[0].get("gist"):
+            # Its own gist must not make it a repeat, so it is matched against
+            # nothing and then given its slug back.
+            _classify_item(items[0], {}, set(), seen_keys, new, repeats, skipped,
+                           ph_by_page, ph_token, budget, clock, start, log)
+            _rewrite(content_root, items[0]["gist"], new, skipped, log)
+            items = []
+    for item in items:
         if item.get("gist") and not item.get("hidden"):
             done += 1
             continue
@@ -261,6 +276,20 @@ def _draft_date(date, content_root, data_root, cache_root, ph_token, budget, clo
         log(f"  {done} item(s) already have their gist; left as they are")
     result = {"date": date, "new": new, "repeats": repeats, "skipped": skipped}
     return _write_draft(result, resolve(cache_root) / date / "draft.json", date, log)
+
+
+def _rewrite(content_root, slug, new, skipped, log):
+    """Turn the one new entry into a rewrite of the gist at `slug`. A full gist
+    is kept when its source can't be read now: a brief one would be a loss."""
+    for entry in list(new):
+        gist = json.loads((resolve(content_root) / "gists" / f"{slug}.json").read_text())
+        if gist["depth"] == "full" and entry["depth"] == "brief":
+            new.remove(entry)
+            skipped.append({"item_id": entry["item_id"],
+                            "reason": f"its source could not be read ({entry['unreadable']}), so its gist stays"})
+            log(f"  kept   {slug}  ({entry['unreadable']})")
+            continue
+        entry["slug"], entry["kind"], entry["rewrite"] = slug, gist["kind"], True
 
 
 def _draft_issue(issue, content_root, data_root, cache_root, ph_token, budget, clock, log):

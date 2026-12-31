@@ -179,7 +179,9 @@ class Context:
         self.claude = args.claude
         self.model = args.model
         self.max_turns = args.max_turns
-        self.skip_fetch = args.skip_fetch
+        # One item is redone from what the day already saved.
+        self.item = args.item
+        self.skip_fetch = args.skip_fetch or bool(args.item)
         self.skip_gists = args.skip_gists
         self.push = args.push
         self.env_file = args.env_file
@@ -206,7 +208,12 @@ class Context:
 
     @property
     def rerun(self):
-        return f"python3 packages/runner/run.py --date {self.date}"
+        item = f" --item {self.item}" if self.item else ""
+        return f"python3 packages/runner/run.py --date {self.date}{item}"
+
+    @property
+    def item_args(self):
+        return ["--item", self.item] if self.item else []
 
     def shown(self, path):
         try:
@@ -293,7 +300,7 @@ def step_fetch(ctx):
     better message: `draft` has no snapshots at all and says so.
     """
     if ctx.skip_fetch:
-        ctx.log.line("skipping fetch (--skip-fetch); re-using the day's snapshots")
+        ctx.log.line("skipping fetch; re-using the day's snapshots")
         return
     done = run_command(ctx, "fetch", [
         ctx.python, "packages/fetchers/fetch.py",
@@ -319,6 +326,7 @@ def step_draft(ctx):
         "--date", ctx.date,
         "--data-root", ctx.data_root,
         "--content-root", ctx.content_root,
+        *ctx.item_args,
     ])
     if not pathlib.Path(ctx.curation).exists():
         raise StepError("draft", f"{ctx.shown(ctx.curation)} was not written")
@@ -444,6 +452,7 @@ def step_build(ctx):
         *(["--summaries", str(ctx.summaries)] if ctx.new else []),
         "--data-root", ctx.data_root,
         "--content-root", ctx.content_root,
+        *ctx.item_args,
     ]
     done = run_command(ctx, "build", argv, check=False)
     if done.returncode != 0:
@@ -508,11 +517,16 @@ def _gists(ctx):
               "--cache-root", str(ctx.repo / GISTS_CACHE_ROOT)]
     run_command(ctx, "gists draft", [
         ctx.python, "packages/gists/gists.py", "draft", *common, "--data-root", ctx.data_root,
+        *ctx.item_args,
     ], timeout=GISTS_DRAFT_TIMEOUT)
 
     draft = json.loads((ctx.gists_dir / "draft.json").read_text())
     if not (draft["new"] or draft["repeats"]):
-        ctx.log.line("every item has its gist")
+        if ctx.item:
+            why = "; ".join(s["reason"] for s in draft.get("skipped") or [])
+            ctx.warnings.append(f"gists: {ctx.item} was not rewritten: {why}")
+        else:
+            ctx.log.line("every item has its gist")
         return
     written = ctx.gists_dir / "gists.json"
     if written.exists():
@@ -679,6 +693,8 @@ def _refresh_line(ctx):
     first build."""
     if not ctx.published:
         return None
+    if ctx.item:
+        return f"redid {ctx.item}"
     done = []
     if ctx.new:
         done.append(f"{ctx.new} added")
@@ -719,6 +735,9 @@ def build_parser(prog="run.py"):
                         help="the working tree to run in")
     parser.add_argument("--skip-fetch", action="store_true",
                         help="re-use the day's snapshots instead of fetching")
+    parser.add_argument("--item", default=None, metavar="ID",
+                        help="redo this one published item from the saved snapshots, "
+                             "and change nothing else (implies --skip-fetch)")
     parser.add_argument("--skip-gists", action="store_true",
                         help="publish the edition without writing or updating gists")
     parser.add_argument("--no-push", dest="push", action="store_false",

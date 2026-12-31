@@ -1000,6 +1000,21 @@ class EndToEndTest(unittest.TestCase):
             self.assertEqual(self.run_it(), 1)
         self.assertIn("without writing", self.recorder.only)
 
+    def test_one_item_is_passed_through_and_never_fetches(self):
+        self.publish_first()
+        (self.tmp / "packages" / "fetchers" / "fetch.py").write_text("raise SystemExit('should not run')\n")
+        with mock.patch.dict(os.environ, {"STUB_CURATE_FOUND": "1,1,0"}):
+            self.assertEqual(self.run_it(["--item", "hn-1"]), 0)
+        log = (self.tmp / cli.LOG_DIR / f"{DATE}.log").read_text().split("=== aiBytes_")[-1]
+        for command in ("curate.py draft", "curate.py build", "gists.py draft"):
+            line = next(l for l in log.splitlines() if command in l)
+            self.assertIn("--item hn-1", line)
+        self.assertNotIn("fetch.py", log)
+        self.assertIn("redid hn-1", self.recorder.only)
+
+    def test_a_failed_item_run_says_how_to_run_it_again(self):
+        self.assertIn("--item hn-1", context(self.tmp, item="hn-1").rerun)
+
     def test_skip_fetch_reuses_the_days_snapshots(self):
         (self.tmp / "packages" / "fetchers" / "fetch.py").write_text(
             "#!/usr/bin/env python3\nraise SystemExit('should not run')\n")

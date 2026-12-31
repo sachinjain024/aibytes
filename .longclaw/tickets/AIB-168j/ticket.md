@@ -6,7 +6,7 @@ title: "Incremental gists: add one gist to an edition, and item-scoped runner re
 status: in_progress
 priority: p2
 created_at: 2026-12-01T10:08:54.436Z
-updated_at: 2026-12-31T12:20:01.095Z
+updated_at: 2026-12-31T12:22:49.850Z
 ---
 
 Add a single gist to a published edition as an incremental change, and make the daily runner incremental too, so a run only overrides the item it is changing and never the rest of the batch.
@@ -41,7 +41,7 @@ AIB-167e added the "Cursor becomes Grok Build" gist by hand. It took scratchpad 
 - [x] 4.1 Curate merge: published items kept as they are, new ones at the end of their category <!-- longclaw:item=ck_f9d3e34c -->
 - [x] 4.2 Gists step leaves existing gists alone and retries missing ones <!-- longclaw:item=ck_f1dcb5ac -->
 - [x] 4.3 Runner: nothing-new path, Slack wording <!-- longclaw:item=ck_fc3a415a -->
-- [ ] 4.4 run.py --item ID: redo one item <!-- longclaw:item=ck_45ba92db -->
+- [x] 4.4 run.py --item ID: redo one item <!-- longclaw:item=ck_45ba92db -->
 - [ ] 4.5 Push safety: clean start, failed runs stash their own files, a colliding push fails cleanly and a re-run merges <!-- longclaw:item=ck_050dc889 -->
 - [ ] 5. /proj-add-gist skill <!-- longclaw:item=ck_69be2248 -->
 - [ ] 5.1 SKILL.md: ticket, research, draft, preview, approval, add, PR, live check <!-- longclaw:item=ck_6fe763d1 -->
@@ -516,6 +516,22 @@ actor:
   name: Claude Code
 changes:
   - field: checklist.ck_fc3a415a.checked
+    from: "false"
+    to: "true"
+-->
+### Claude Code updated this ticket
+<!-- /longclaw:event -->
+
+<!-- longclaw:event
+id: evt_f79bbfc3
+kind: update
+occurred_at: 2026-12-31T12:22:49.850Z
+actor:
+  type: agent
+  id: claude-code
+  name: Claude Code
+changes:
+  - field: checklist.ck_45ba92db.checked
     from: "false"
     to: "true"
 -->

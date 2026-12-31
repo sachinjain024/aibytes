@@ -75,6 +75,8 @@ def _resolve_links(args, drafts):
 
 def cmd_draft(args):
     kept, rejected, missing, resolved = prepare(args)
+    if args.item:
+        return _draft_item(args, kept)
     planned = merge.plan(kept, args.content_root, args.date)
     stamp = edition_mod.now_stamp()
     tags_doc = edition_mod.read_json(
@@ -114,10 +116,55 @@ def cmd_draft(args):
     return 0
 
 
+def _draft_item(args, kept):
+    """The curation request for one published item (AIB-168j)."""
+    published, _, draft = merge.find(kept, args.content_root, args.date, args.item)
+    tags_doc = edition_mod.read_json(
+        pathlib.Path(args.content_root) / "tags.json", "tags.json")
+    request = summaries_mod.curation_request(
+        [draft], tags_doc, args.date, edition_mod.now_stamp())
+    request["published"] = len(published["items"])
+    request["repairs"] = []
+    path = edition_mod.day_path(
+        args.data_root, args.date, edition_mod.CURATION_FILENAME, args.cadence)
+    edition_mod.write_json(path, request)
+    print(f"wrote {_shown(path)} (1 item to redo: {args.item})")
+    return 0
+
+
+def _build_item(args, kept):
+    """One item's new summary and tags, and nothing else in the edition."""
+    if not args.summaries:
+        raise CurateError("--item needs --summaries")
+    published, item, draft = merge.find(kept, args.content_root, args.date, args.item)
+    content_root = pathlib.Path(args.content_root)
+    tags_doc = edition_mod.read_json(content_root / "tags.json", "tags.json")
+    written = summaries_mod.load(args.summaries)
+    tag_names = contract.tag_names(tags_doc)
+    problems, warnings = summaries_mod.check(written, [draft], tag_names)
+    for warning in warnings:
+        print(f"warning: {warning}")
+    if problems:
+        print(f"{args.summaries} does not match the 1 item(s) in this edition, "
+              "so nothing was written:\n" + "\n".join(problems), file=sys.stderr)
+        return 1
+    item["summary"] = written[args.item]["summary"].strip()
+    item["tags"] = list(written[args.item]["tags"])
+    index = edition_mod.read_json(content_root / "index.json", "index.json")
+    edition_mod.check(published, index, tag_names)
+    path = edition_mod.edition_path(content_root, args.date)
+    edition_mod.write_json(path, published)
+    contract.validate_content_root(content_root)
+    print(f"wrote {_shown(path)}; only {args.item} changed")
+    return 0
+
+
 def cmd_build(args):
     # The resolved-link count is draft's news, not build's: by here the cache
     # normally answers every hint and nothing was looked up.
     kept, rejected, missing, _ = prepare(args)
+    if args.item:
+        return _build_item(args, kept)
     stamp = edition_mod.now_stamp()
     content_root = pathlib.Path(args.content_root)
     planned = merge.plan(kept, content_root, args.date)
@@ -347,6 +394,10 @@ def build_parser():
         )
         sub.set_defaults(handler=handler)
 
+    for name in ("draft", "build"):
+        subparsers.choices[name].add_argument(
+            "--item", default=None, metavar="ID",
+            help="redo the summary and tags of this one published item")
     build_sub = subparsers.choices["build"]
     build_sub.add_argument(
         "--summaries", default=None,
