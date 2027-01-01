@@ -54,13 +54,11 @@ export function linkLabel(link) {
   return "Discussion";
 }
 
-/** Where an appearance links, and what it is called. */
-export function appearanceLink(appearance) {
-  if (appearance.edition_date) {
-    return { href: "/" + appearance.edition_date + "/", label: dayLabel(appearance.edition_date + "T00:00:00Z", "UTC") };
-  }
+/** What an appearance is called: an edition's day, or "Issue 9". */
+export function appearanceLabel(appearance) {
+  if (appearance.edition_date) return dayLabel(appearance.edition_date + "T00:00:00Z", "UTC");
   const number = /^issue-(\d+)$/.exec(appearance.issue_slug || "");
-  return { href: "/weekly/" + appearance.issue_slug + "/", label: number ? "Issue " + number[1] : appearance.issue_slug };
+  return number ? "Issue " + number[1] : appearance.issue_slug;
 }
 
 const STANCES = { agreed: "Agreed", disputed: "Disputed", counterpoint: "Counterpoint", theme: "Theme" };
@@ -69,7 +67,8 @@ export const stanceLabel = (stance) => STANCES[stance] || stance;
 /**
  * The cells of the stats grid, in order, as [label, value] pairs. A cell with
  * no value is left out. `stars_gained` and `last_release` are in the file but
- * not shown. Hacker News counts are shown whole; every other count is short.
+ * not shown. The most telling come first: the view shows one row, so the last ones
+ * are hidden where they do not fit. Hacker News counts are shown whole; every other count is short.
  */
 export function statCells(kind, stats = {}, asOf) {
   const has = (key) => stats[key] != null;

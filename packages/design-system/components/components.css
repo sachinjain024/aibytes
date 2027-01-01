@@ -178,7 +178,8 @@
 .gist-code{margin:0;padding:10px 12px;border-radius:6px;background:var(--surface-2);overflow-x:auto;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
 .gist-statshead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
 .gist-asof{font-size:var(--text-12);color:var(--text-2)}
-.gist-statgrid{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}
+/* One row at every width (AIB-183q): the cells that fit show, and the rest fall into zero-height rows that are clipped. */
+.gist-statgrid{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));grid-template-rows:auto;grid-auto-rows:0;gap:0 8px;overflow:hidden}
 .gist-statgrid>div{min-width:0;padding:9px 12px;display:flex;flex-direction:column;gap:2px;border:var(--border-w) solid var(--border);border-radius:var(--radius-chip)}
 .gist-statgrid dt{font-size:11px;color:var(--text-2)}
 .gist-statgrid dd{margin:0;overflow-wrap:anywhere;font-family:var(--font-mono);font-size:15px;font-weight:600;letter-spacing:var(--tracking-mono);font-feature-settings:var(--mono-features)}
@@ -186,7 +187,6 @@
 .gist-post figcaption{display:flex;flex-direction:column;font-size:var(--text-14)}
 .gist-post figcaption span{font-size:var(--text-12);color:var(--text-2)}
 .gist-post blockquote{margin:0;font-size:var(--text-16);line-height:1.5;text-wrap:pretty}
-.gist-seen i{font-style:normal;color:var(--text-2)}
 .gist-figure{margin:0}
 .gist-figure img{display:block;width:100%;max-width:100%;height:auto;border:var(--border-w) solid var(--border);border-radius:var(--radius-card)}
 

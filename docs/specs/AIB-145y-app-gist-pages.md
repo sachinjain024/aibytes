@@ -167,7 +167,7 @@ search indexes").
 ## Success criteria
 
 1. With JavaScript off, a gist page reads in full: title, lede, stats, every
-   section, the buttons and "Appeared in".
+   section and the buttons. *("Appeared in" was removed, AIB-183q.)*
 2. A `full` gist is in `sitemap.xml` with a canonical address and a JSON-LD
    block; a `brief` or `preview` gist is in neither and carries `noindex`.
 3. A hidden gist has no page and is not in the sitemap.

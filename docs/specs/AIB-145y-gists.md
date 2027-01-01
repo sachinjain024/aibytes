@@ -163,7 +163,7 @@ source can support. A whole gist is 150 to 300 words.
    under the title stays. *(Changed 12 Nov 2026, from review of the
    prototype: it was a References list.)*
 6. **Appeared in:** links to each daily edition and weekly issue that carried
-   it.
+   it. *(Removed 31 Dec 2026, AIB-183q: "First covered" at the top is enough.)*
 7. **Actions:** star, reactions, at the end of the gist. *(Picked 12 Nov 2026, D2.)*
 
 | Type | Read by the run | Extra sections |
@@ -180,6 +180,9 @@ every stats block shows a small caption under it: "As of Nov 11, 2026, 1:34 PM
 IST", from the gist's `stats_as_of`, in the publisher's time zone. It moves
 when a later appearance refreshes the stats. *(Added 12 Nov 2026, from review
 of the prototype.)*
+
+**Stats take one row** at every width; the cells that do not fit are hidden.
+*(Added 31 Dec 2026, AIB-183q.)*
 
 **HN front page is a badge, not a stat.** The fetcher will keep the
 `front_page` tag it drops today. It reports where a story is at the moment of

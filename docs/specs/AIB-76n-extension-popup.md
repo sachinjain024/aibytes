@@ -140,8 +140,8 @@ section, and `{ issue_slug }` for a weekly section, as on the site.
 - **Empty Saved:** `pop.empty.title`, `pop.empty.body`. **Left out:** the
   `leftOutNote` line above the sections, as on `/saved`.
 - **Gist view:** `PopupGistBar` (`pop.back.today` / `pop.back.saved`),
-  `GistView as="panel"` with `appearanceHref` returning absolute aibytes.io
-  URLs, `PopupActionBar` (`pop.gist.save` / `pop.gist.saved`, the site link).
+  `GistView as="panel"` (its `appearanceHref` went with "Appeared in",
+  AIB-183q), `PopupActionBar` (`pop.gist.save` / `pop.gist.saved`, the site link).
   The scroll position of the list is kept for Back.
 - **Links:** one click handler on the popup root: any `<a href>` to `http(s)`
   is opened with `chrome.tabs.create({ url })` and the default is prevented,

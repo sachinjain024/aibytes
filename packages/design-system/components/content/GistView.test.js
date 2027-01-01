@@ -4,8 +4,9 @@ import { createRequire } from 'node:module';
 import Module from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
+import { readFileSync } from 'node:fs';
 import { build } from 'esbuild';
-import { age, appearanceLink, dayLabel, linkLabel, monthYear, shortCount, statCells } from './gistFormat.js';
+import { age, appearanceLabel, dayLabel, linkLabel, monthYear, shortCount, statCells } from './gistFormat.js';
 
 // Bundle JSX for Node; exercise the actual exported component, not a copy.
 const result = await build({entryPoints:[new URL('./GistView.jsx',import.meta.url).pathname],
@@ -84,11 +85,11 @@ test('the title carries id="gist-title" by default, and titleId when several gis
 test('section headings sit one level under the title, so neither the page nor the panel skips one (AIB-171i)', () => {
   const page = render(hn, { as: 'page' });
   assert.match(page, /<h2>Stats<\/h2>/);
-  assert.match(page, /<h2>Appeared in<\/h2>/);
+  assert.match(page, /<h2>The discussion<\/h2>/);
   assert.doesNotMatch(page, /<h3/);
   const panel = render(hn);
   assert.match(panel, /<h3>Stats<\/h3>/);
-  assert.match(panel, /<h3>Appeared in<\/h3>/);
+  assert.match(panel, /<h3>The discussion<\/h3>/);
   assert.equal(panel.match(/<h2/g).length, 1);
 });
 test('the image sits just before the title: logo, circle avatar, thumbnail, and the Y mark for Hacker News', () => {
@@ -173,7 +174,7 @@ test('closing buttons are generic: Source filled, then the discussion, each with
 test('an item with only a discussion link (an Ask HN post) has one filled button', () => {
   const ask = { ...hn, links: [hn.links[1]] };
   const html = render(ask);
-  const closing = html.slice(html.indexOf('class="gist-cta"'), html.indexOf('gist-seen'));
+  const closing = html.slice(html.indexOf('class="gist-cta"'));
   assert.equal((closing.match(/<a /g) || []).length, 1);
   assert.match(closing, /ldg-btn--primary[^>]*>HN Discussion</);
 });
@@ -185,17 +186,20 @@ test('an X post draws the post and its counts, with no summary', () => {
   assert.doesNotMatch(html, /gist-lede/);
   assert.match(html, />Discussion<svg/);
 });
-test('Appeared in lists each edition and issue as a link', () => {
+test('the gist does not list where it appeared; only the kicker says where it was first covered (AIB-183q)', () => {
   const html = render(hn);
-  assert.match(html, /<h3>Appeared in<\/h3>/);
-  assert.match(html, /<a href="\/2026-11-05\/">5 Nov 2026<\/a>/);
-  assert.match(html, /<a href="\/weekly\/issue-9\/">Issue 9<\/a>/);
-  assert.deepEqual(appearanceLink({ item_id: 'a', edition_date: '2026-11-05' }), { href: '/2026-11-05/', label: '5 Nov 2026' });
-  assert.match(render(hn, { appearanceHref: (a) => '/x/' + (a.edition_date || a.issue_slug) }), /<a href="\/x\/2026-11-05">/);
+  assert.doesNotMatch(html, /Appeared in|href="\/2026-11-05\/"|href="\/weekly\/issue-9\/"/);
+  assert.equal(appearanceLabel({ item_id: 'a', edition_date: '2026-11-05' }), '5 Nov 2026');
+  assert.equal(appearanceLabel({ item_id: 'a', issue_slug: 'issue-9' }), 'Issue 9');
+});
+test('the stats grid keeps one row and clips the cells that do not fit (AIB-183q)', () => {
+  const css = readFileSync(new URL('../components.css', import.meta.url), 'utf8');
+  const rule = /\.gist-statgrid\{([^}]*)\}/.exec(css)[1];
+  for (const part of ['grid-template-rows:auto', 'grid-auto-rows:0', 'gap:0 8px', 'overflow:hidden']) assert.ok(rule.includes(part), part);
 });
 test('the actions slot comes last, and is absent when not given', () => {
   const html = render(hn, { actions: React.createElement('div', { className: 'my-actions' }, 'Save') });
-  assert.ok(html.indexOf('my-actions') > html.indexOf('Appeared in'));
+  assert.ok(html.indexOf('my-actions') > html.indexOf('class="gist-cta"'));
   assert.doesNotMatch(render(hn), /my-actions/);
 });
 test('date and number helpers are pure and stable', () => {
@@ -217,7 +221,7 @@ test('source links are listed by title under References, after the buttons; none
   const extra = { role: 'source', title: 'The launch post on X', url: 'https://x.com/fixture/status/9' };
   const html = render({ ...hn, links: [...hn.links, extra] });
   const refs = html.indexOf('<h3>References</h3>');
-  assert.ok(refs > html.indexOf('class="gist-cta"') && refs < html.indexOf('<h3>Appeared in</h3>'));
+  assert.ok(refs > html.indexOf('class="gist-cta"'));
   assert.match(html, /<a href="https:\/\/x\.com\/fixture\/status\/9" target="_blank" rel="noopener noreferrer">The launch post on X<\/a>/);
   assert.equal((html.match(/x\.com\/fixture\/status\/9/g) || []).length, 1, 'a source link is not also a button');
   assert.doesNotMatch(render(hn), /References/);
