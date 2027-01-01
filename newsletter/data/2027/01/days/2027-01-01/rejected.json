@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:34:42Z",
+  "counts": {
+    "kept": 24,
+    "rejected": 2
+  },
+  "rejected": [
+    {
+      "id": "ph-blood-dav-2027-01-01",
+      "source": "producthunt",
+      "title": "blood-dav",
+      "url": "https://www.producthunt.com/products/blood-dav",
+      "reason": "not-ai",
+      "detail": "no AI keyword or domain in the tagline, description or topics"
+    },
+    {
+      "id": "hn-claude-sift-beacon-evidence-2-2027-01-01",
+      "source": "hackernews",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "reason": "duplicate",
+      "detail": "same destination as hn-claude-sift-beacon-evidence-2027-01-01 from hackernews"
+    }
+  ]
+}

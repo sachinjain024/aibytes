@@ -1,0 +1,505 @@
+{
+  "source": "producthunt",
+  "fetched_at": "2027-01-01",
+  "window": {
+    "postedAfter": "2026-12-31T00:00:00Z",
+    "postedBefore": "2027-01-02T00:00:00Z"
+  },
+  "query_params": {
+    "first": 5,
+    "order": "VOTES",
+    "featured": true
+  },
+  "totalCount": 31,
+  "posts": [
+    {
+      "id": "1390140",
+      "name": "Firecrawl People Search",
+      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+      "description": "Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection.",
+      "slug": "firecrawl-people-search",
+      "votesCount": 253,
+      "commentsCount": 29,
+      "reviewsRating": 5.0,
+      "reviewsCount": 20,
+      "dailyRank": 1,
+      "weeklyRank": 4,
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/eed71365-67aa-4375-b90e-8ef52205ae2b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/79900c09-d3cf-491a-a663-904979788b89.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/14857d23-232b-4fad-a4aa-08a09513dc0d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/37d3e27c-bc0f-4edb-b6fa-594ddef5f4aa.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/w5NsB_2PnO4?si=S61xLGF-gKOs8RHF"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/3GQJUDHKZLHPCN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/A3SJ6NNFWEPSSH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/HGMPULTO73MUQL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/UDKNNR7VUHRC7M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Productivity",
+            "slug": "productivity"
+          },
+          {
+            "name": "Sales",
+            "slug": "sales"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Caleb Peffer",
+          "username": "caleb_peffer",
+          "headline": "Co-founder at Firecrawl.dev (YC S22)",
+          "url": "https://www.producthunt.com/@caleb_peffer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Nicolas Camara",
+          "username": "nickscamara",
+          "headline": "Co-founder @ Firecrawl (YC S22)",
+          "url": "https://www.producthunt.com/@nickscamara?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        },
+        {
+          "name": "Eric Ciarla",
+          "username": "ericciarla",
+          "headline": "Co-Founder @ Firecrawl (YC S22)",
+          "url": "https://www.producthunt.com/@ericciarla?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Shivam\ud83d\udc7e",
+        "username": "shivam696",
+        "headline": "Product Hunter | AI & SaaS Marketer",
+        "url": "https://www.producthunt.com/@shivam696?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1392298",
+      "name": "0security",
+      "tagline": "Open source AI agents that find and fix security holes",
+      "description": "0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies.",
+      "slug": "0security",
+      "votesCount": 184,
+      "commentsCount": 22,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 2,
+      "weeklyRank": 12,
+      "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/670a8ad3-d9c2-49b8-b4a8-a1737eaec26b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/4c374ce9-3c28-4b88-ba73-618715ed7207.jpeg?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/303f3c78-1f49-4fb4-a27e-8a2bb7c55088/98aa157f6bb34dc343877258e8885123ce3ec03b85caa04575cc38d4f12daa2e.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/4fa41386-98fe-46c9-a0a2-04db63f98717/3e8d044de119308f3690376038d79095574e115b01f79ec457f370878eaaf1e6.gif?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/9c38081a-a7ac-4c22-85c0-d86864ab77dd/9b8e079622aba87fd6a0f006ce22c50fdb93a366ed8cfe132d9a0a2bc075dfe1.png?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/2LZLRYKPYZEOLH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/CLXJLKETSQOID2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/I54RYCQ7RR44Y5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          },
+          {
+            "name": "GitHub",
+            "slug": "github"
+          }
+        ]
+      },
+      "makers": [],
+      "user": {
+        "name": "Nico Lumma",
+        "username": "nico",
+        "headline": "Managing Partner NMA.vc",
+        "url": "https://www.producthunt.com/@nico?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1391870",
+      "name": "blood-dav",
+      "tagline": "WebDAV in one binary. Written in Blood.",
+      "description": "blood-dav is a standalone WebDAV server written in pure Blood. Small and fast enough to spin up a fresh instance for every coding agent or CI job. One binary, no runtime dependencies. Available on macOS and Linux. \ud83e\ude78",
+      "slug": "blood-dav",
+      "votesCount": 178,
+      "commentsCount": 27,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 3,
+      "weeklyRank": 13,
+      "url": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/bf852d23-d97c-4dba-ba31-caf5d294b607.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/52d92ff4-3759-4314-82cf-a790be46606d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/2a1bc5ba-a227-4b4e-9daa-4ec5fa76569e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/fe9bec42-5a65-4647-95b4-05c220d0987f.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/ba62f808-e98c-4038-8b97-dbc6977efb91.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/a63edc82-36d3-4728-a679-222f734d3724.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/7ce547ff-ce20-4656-9ea6-0b765c220065.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=DUzE9Ynqg8w"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/3OJRM5UHOECIJW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Github",
+          "url": "https://www.producthunt.com/r/7I7FANC3R6CLWD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Software Engineering",
+            "slug": "software-engineering"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Andr\u00e9 J",
+          "username": "alchemist_studio",
+          "headline": "\u2764\ufe0f open-source and startup",
+          "url": "https://www.producthunt.com/@alchemist_studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "EonPilot"
+        }
+      ],
+      "user": {
+        "name": "Zac Zuo",
+        "username": "zaczuo",
+        "headline": "Flowtica & AI Frontiers",
+        "url": "https://www.producthunt.com/@zaczuo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1393047",
+      "name": "Unsloth Creative Studio",
+      "tagline": "Create images, video and audio with local AI",
+      "description": "Generate images, video and audio on your own computer. Unsloth Creative Studio is free, open-source and part of Unsloth Desktop.",
+      "slug": "unsloth-creative-studio",
+      "votesCount": 172,
+      "commentsCount": 14,
+      "reviewsRating": 5.0,
+      "reviewsCount": 3,
+      "dailyRank": 4,
+      "weeklyRank": 15,
+      "url": "https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2026-12-31T08:01:00Z",
+      "createdAt": "2026-12-31T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/cf1b2a70-e1d9-43f3-857c-350433c6e28b.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/c6632c92-9e0e-42f2-acc5-65dd3d683902.jpeg?auto=format",
+          "videoUrl": "https://www.youtube.com/watch?v=YIaqW9fhLrY"
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/7d6bf851-6c43-4624-895c-f8bdf99f310d.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/bc2f1df9-61a2-4698-bce8-f48f70b909d4.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/f1d459ae-34d7-4a5f-9ad3-44e81d77a0f6.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d5e1e488-e068-4332-ab42-a379678a5263.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/82704f76-fbbc-40ae-9fd3-de74e44e3c28.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/b2ae5333-8cdf-4d88-bcbe-e7aa8894777a.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/1971093a-f06d-4765-a40a-6dff14a3bef3.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/161925e8-d577-4ec4-8cf4-9d5a53299d0b.webp?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/d01f6b1e-6350-4541-9c61-a3db70898505.jpeg?auto=format",
+          "videoUrl": null
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/TIQZCFUPZRSEBM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Design Tools",
+            "slug": "design-tools"
+          },
+          {
+            "name": "Open Source",
+            "slug": "open-source"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "[REDACTED]",
+          "username": "[REDACTED]",
+          "headline": null,
+          "url": "[REDACTED]",
+          "twitterUsername": null
+        },
+        {
+          "name": "Michael Han",
+          "username": "danielunsloth",
+          "headline": "",
+          "url": "https://www.producthunt.com/@danielunsloth?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": null
+        }
+      ],
+      "user": {
+        "name": "Zac Zuo",
+        "username": "zaczuo",
+        "headline": "Flowtica & AI Frontiers",
+        "url": "https://www.producthunt.com/@zaczuo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    },
+    {
+      "id": "1393436",
+      "name": "Skope",
+      "tagline": "Give your AI agent taste in design",
+      "description": "Skope is a library of design your AI agent can search before it builds. It covers most kinds of UI: websites, app screens, interactions, launch videos and more. A person approves every piece, and each one names its maker and links to the original. Connect Claude Code, Codex or Cursor over MCP, and your agent starts from real work instead of a vague \"make it look good\". Save designs you like and it can use those too. Free to browse without an account.",
+      "slug": "skope-4",
+      "votesCount": 161,
+      "commentsCount": 12,
+      "reviewsRating": 0.0,
+      "reviewsCount": 0,
+      "dailyRank": 1,
+      "weeklyRank": 18,
+      "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "website": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+      "featuredAt": "2027-01-01T08:01:00Z",
+      "createdAt": "2027-01-01T08:01:00Z",
+      "thumbnail": {
+        "type": "image",
+        "url": "https://ph-files.imgix.net/launch-image-uploads/a3126891-b52a-4571-b1d6-a68cc9fa7ed5/01397cc23f2bb00a7bf3180e7de036a9fd1cb438d758827cbd2f3ab030741306.png?auto=format"
+      },
+      "media": [
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/bca9c015-cf76-498d-b390-74d56523d8cf/e96b5c57ee31943473ba2aa7ca0a3fac7813d7cd65490852dd1e4cab35669e5e.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/b170cc0d-6580-4ae4-b8b8-f1a86024c480/1c3549407a71b39af59c5e42a699fa6dbac4d95a5f7bd8e01edd07028b55680d.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/launch-image-uploads/1ca407fe-fec6-4ec1-947b-d0a052228016/5377941632d17879a7a330af71b4f06b74522166bbcf16059d925db89e208e46.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "image",
+          "url": "https://ph-files.imgix.net/34690c38-09f0-464b-9935-73179f402c90.png?auto=format",
+          "videoUrl": null
+        },
+        {
+          "type": "video",
+          "url": "https://ph-files.imgix.net/mcp-draft-media/d5374b9b-69a6-45f5-9db0-ad8eeb9547cb.jpeg?auto=format",
+          "videoUrl": "https://youtu.be/jVJa8tTtGio"
+        }
+      ],
+      "productLinks": [
+        {
+          "type": "MCP server",
+          "url": "https://www.producthunt.com/r/4Q5T54WPHB46IX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Website",
+          "url": "https://www.producthunt.com/r/O7KZVQNDHMDRW2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://www.producthunt.com/r/TIHZVGQRRUBN74?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+        }
+      ],
+      "topics": {
+        "nodes": [
+          {
+            "name": "Design Tools",
+            "slug": "design-tools"
+          },
+          {
+            "name": "Developer Tools",
+            "slug": "developer-tools"
+          },
+          {
+            "name": "Artificial Intelligence",
+            "slug": "artificial-intelligence"
+          }
+        ]
+      },
+      "makers": [
+        {
+          "name": "Varun",
+          "username": "apvarun",
+          "headline": "Building micro-products and small tools",
+          "url": "https://www.producthunt.com/@apvarun?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29",
+          "twitterUsername": "apvarun"
+        }
+      ],
+      "user": {
+        "name": "Varun",
+        "username": "apvarun",
+        "headline": "Building micro-products and small tools",
+        "url": "https://www.producthunt.com/@apvarun?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Bytes+%28ID%3A+225737%29"
+      }
+    }
+  ]
+}

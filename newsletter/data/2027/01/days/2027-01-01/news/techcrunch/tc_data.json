@@ -1,0 +1,41 @@
+{
+  "source": "techcrunch",
+  "section": "ai-news",
+  "fetched_at": "2027-01-01",
+  "window": {
+    "after": "2026-12-31",
+    "before": "2027-01-02"
+  },
+  "query_params": {
+    "category": "artificial-intelligence",
+    "count": 10,
+    "ranking": "hackernews_points,recency"
+  },
+  "totalCount": 2,
+  "articles": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_at": "2026-12-31T19:27:58Z",
+      "author": "Connie Loizos",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "reading_time": "2 minutes",
+      "hackernews": {
+        "points": 1,
+        "num_comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51144323"
+      }
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published_at": "2026-12-31T18:30:00Z",
+      "author": "Lauren Forristal, TechCrunch Staff",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+      "reading_time": "12 minutes",
+      "hackernews": null
+    }
+  ]
+}

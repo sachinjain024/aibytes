@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "slug": "hn-grok-5",
+  "kind": "hn",
+  "title": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
+  "source_url": "https://news.ycombinator.com/item?id=51138528",
+  "source": "hackernews",
+  "category": "hn",
+  "tags": [
+    "Model Release",
+    "LLM",
+    "xAI"
+  ],
+  "image": {
+    "type": "none"
+  },
+  "depth": "full",
+  "lede": "Grok 5 is in beta as a model for coding, engineering and knowledge work, and its announcement is unusually specific about size, training hardware and the in-house software behind it.",
+  "sections": [
+    {
+      "key": "key_points",
+      "points": [
+        "The model is a looped transformer with 1.8 trillion parameters, trained on 100 trillion tokens.",
+        "Training took 11 days on 220,000 NVIDIA GPUs, using a new C++ stack built in-house.",
+        "A rewritten reinforcement learning stack lets the team change data, settings and code while a run is in progress.",
+        "The company claims top scores on its own SpaceX guidance and Tesla firmware tests, and lower cost than rivals on some benchmarks.",
+        "API prices are halved during the beta, with higher usage limits."
+      ]
+    },
+    {
+      "key": "discussion",
+      "points": [
+        {
+          "stance": "theme",
+          "text": "The reported training speedup draws attention: one commenter reads it as a sign that any well-funded lab can return to the frontier quickly.",
+          "url": "https://news.ycombinator.com/item?id=51139126"
+        },
+        {
+          "stance": "theme",
+          "text": "Commenters share their own tests. One image-to-HTML evaluation finds it fast and cost-effective, far ahead of Grok 4.7, but a little heavy on animation.",
+          "url": "https://news.ycombinator.com/item?id=51140532"
+        },
+        {
+          "stance": "disputed",
+          "text": "Looser refusals split the thread: some welcome fewer blocked requests, while a reply warns of dire consequences if powerful models help anyone with hacking.",
+          "url": "https://news.ycombinator.com/item?id=51138717"
+        },
+        {
+          "stance": "counterpoint",
+          "text": "Praise for the engineering team meets pushback from a reply noting that other labs are currently ahead of xAI.",
+          "url": "https://news.ycombinator.com/item?id=51138973"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "role": "destination",
+      "title": "Introducing Grok 5",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "role": "discussion",
+      "title": "Grok 5",
+      "url": "https://news.ycombinator.com/item?id=51138528"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "hn-grok-5-2027-01-01",
+      "edition_date": "2027-01-01"
+    }
+  ],
+  "created_at": "2027-01-01T16:35:24Z",
+  "updated_at": "2027-01-01T16:35:24Z",
+  "stats": {
+    "points": 1154,
+    "comments": 800,
+    "submitted_by": "jdoliner",
+    "posted_at": "2026-12-31T20:43:39Z"
+  },
+  "stats_as_of": "2027-01-01T16:34:42Z",
+  "front_page": true
+}

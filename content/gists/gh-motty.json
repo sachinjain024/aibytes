@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "slug": "gh-motty",
+  "kind": "repo",
+  "title": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "source_url": "https://github.com/t8y2/motty",
+  "source": "github",
+  "category": "repos",
+  "tags": [
+    "Dev Tool",
+    "MCP"
+  ],
+  "image": {
+    "type": "avatar",
+    "url": "https://github.com/t8y2.png?size=80"
+  },
+  "depth": "brief",
+  "lede": "motty is a native desktop client written in Go that combines SSH, SFTP, port forwarding and VNC/RDP with an AI assistant and MCP. It can also run in a browser through Docker.",
+  "sections": [],
+  "links": [
+    {
+      "role": "destination",
+      "title": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty"
+    }
+  ],
+  "appearances": [
+    {
+      "item_id": "gh-motty-2027-01-01",
+      "edition_date": "2027-01-01"
+    }
+  ],
+  "created_at": "2027-01-01T16:35:24Z",
+  "updated_at": "2027-01-01T16:35:24Z",
+  "stats": {
+    "stars": 6744,
+    "forks": 613,
+    "stars_gained": 160,
+    "language": "Go"
+  },
+  "stats_as_of": "2027-01-01T16:34:42Z"
+}

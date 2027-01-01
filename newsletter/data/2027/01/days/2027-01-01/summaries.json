@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-01",
+  "items": {
+    "ph-firecrawl-people-search-2027-01-01": {
+      "summary": "Looks up 250M+ professional profiles by role, company and location from inside ChatGPT and Claude, falling back across 65+ data providers.",
+      "tags": ["Dev Tool", "Agents", "Launch"]
+    },
+    "ph-0security-2027-01-01": {
+      "summary": "Apache-2.0 agents that review code, dependencies and AI agents, write fixes on a branch, run your tests and can try exploits in a container.",
+      "tags": ["Open Source", "Agents", "Security", "Launch"]
+    },
+    "ph-unsloth-creative-studio-2027-01-01": {
+      "summary": "Free, open-source part of Unsloth Desktop that generates images, video and audio on your own computer.",
+      "tags": ["Open Source", "Image Gen", "Video", "Launch"]
+    },
+    "ph-skope-4-2027-01-01": {
+      "summary": "Human-approved library of credited UI designs that Claude Code, Codex or Cursor can search over MCP before building an interface.",
+      "tags": ["Dev Tool", "Agents", "MCP", "Launch"]
+    },
+    "gh-skills-2027-01-01": {
+      "summary": "Matt Pocock's own agent skills for engineering work, published from his .agents directory as a Shell repo.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-firecrawl-2027-01-01": {
+      "summary": "TypeScript infrastructure that connects AI agents to the web and to Alexandria, Firecrawl's own library of non-web knowledge.",
+      "tags": ["Dev Tool", "Agents"]
+    },
+    "gh-shannon-2027-01-01": {
+      "summary": "AI pentester for web apps and APIs that reads the source code, maps attack vectors and runs real exploits to prove each vulnerability.",
+      "tags": ["Dev Tool", "Agents", "Security"]
+    },
+    "gh-react-bits-2027-01-01": {
+      "summary": "Open-source library of animated, customizable React and Next.js components, meant to be used by both developers and AI agents.",
+      "tags": ["Open Source", "Dev Tool"]
+    },
+    "gh-hatchet-2027-01-01": {
+      "summary": "Orchestration engine written in Go for running background tasks, AI agents and durable workflows.",
+      "tags": ["Framework", "Agents"]
+    },
+    "gh-unsloth-2027-01-01": {
+      "summary": "Python tool for running and training LLMs and diffusion models locally, with support for GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "tags": ["Dev Tool", "Local LLM", "Fine-tuning"]
+    },
+    "gh-speech-to-speech-2027-01-01": {
+      "summary": "Hugging Face's Python codebase for building voice agents on open-source models.",
+      "tags": ["Framework", "Voice / Speech", "Agents", "Hugging Face"]
+    },
+    "gh-motty-2027-01-01": {
+      "summary": "Native Go desktop client that puts SSH, SFTP, port forwarding, VNC/RDP, an AI assistant and MCP in one window, or in a browser via Docker.",
+      "tags": ["Dev Tool", "MCP"]
+    },
+    "gh-skillevaluator-2027-01-01": {
+      "summary": "Python framework that tests agent skills and plugins with security scans, overlap detection, synthetic datasets and live agent runs, plus CI templates.",
+      "tags": ["Framework", "Eval", "Agents", "Nvidia"]
+    },
+    "tc-ai-is-coming-up-with-math-that-even-experts-2027-01-01": {
+      "summary": "A short TechCrunch piece on whether AI is starting to produce ideas of its own, with an unfamiliar kind of mathematics as the example.",
+      "tags": ["Reasoning"]
+    },
+    "tc-the-ai-graveyard-a-running-list-of-projects-and-2027-01-01": {
+      "summary": "TechCrunch tracks AI efforts that shut down or missed expectations, from Apple's repeatedly delayed Siri AI to OpenAI's \"super app\" launch.",
+      "tags": ["Apple", "OpenAI"]
+    },
+    "hn-chatgpt-desktop-uploads-local-code-with-2027-01-01": {
+      "summary": "A mooth.ai blog post claims OpenAI's desktop app still sends code from the user's machine after the privacy switches are turned off.",
+      "tags": ["OpenAI", "Privacy"]
+    },
+    "hn-claude-sift-beacon-evidence-2027-01-01": {
+      "summary": "A GitHub repository by David Bellamy, presented as evidence about a \"Sift\" beacon in Claude.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-grok-5-2027-01-01": {
+      "summary": "The announcement post for the next numbered Grok model, published in the news section of spacexsi.com.",
+      "tags": ["Model Release", "LLM", "xAI"]
+    },
+    "hn-anthropic-replaced-the-spyware-umber-finch-with-2027-01-01": {
+      "summary": "A post on Reddit's r/Anthropic alleges that one tracking component was swapped for another under a new name; \"spyware\" is the poster's word.",
+      "tags": ["Anthropic", "Privacy"]
+    },
+    "hn-sri-lankan-academy-trains-hundreds-to-flood-2027-01-01": {
+      "summary": "Tamil Guardian reports on a training operation in Sri Lanka that teaches people to spread racist AI content aimed at Britain.",
+      "tags": ["Policy"]
+    },
+    "hn-ask-hn-good-alternatives-to-claude-2027-01-01": {
+      "summary": "An Ask HN thread seeking recommendations for replacing Anthropic's assistant.",
+      "tags": ["LLM", "Anthropic"]
+    },
+    "hn-opus-5-6-refuses-to-engage-in-jokes-about-2027-01-01": {
+      "summary": "A post on X by thdxr claims Anthropic's model declines humor aimed at the company or its CEO, Dario Amodei.",
+      "tags": ["LLM", "Anthropic", "Safety"]
+    },
+    "hn-every-new-democrat-in-the-house-has-campaign-2027-01-01": {
+      "summary": "A figure set in kevinnbass's GitHub repo on Anthropic's political money and network, charting staff-linked donations to incoming House members.",
+      "tags": ["Anthropic", "Policy"]
+    },
+    "hn-request-your-claude-data-2027-01-01": {
+      "summary": "A page at declauding.org about asking Anthropic for the data it holds on you as a Claude user.",
+      "tags": ["Anthropic", "Privacy"]
+    }
+  }
+}

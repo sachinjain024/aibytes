@@ -1,0 +1,622 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:34:12Z",
+  "instructions": "Write one line per item in the aiBytes_ voice - dense, calm, honest, technical. Say what the thing does, not why it matters. At most 200 characters, one sentence, no em dashes. Then pick 1 to 4 tags per item from `tags` below, by their exact display name. Answer with the summaries file described in the curate-edition skill.",
+  "tags": [
+    {
+      "name": "What it is",
+      "tags": [
+        {
+          "name": "Model Release",
+          "slug": "model-release"
+        },
+        {
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "name": "Paper",
+          "slug": "paper"
+        },
+        {
+          "name": "Benchmark",
+          "slug": "benchmark"
+        },
+        {
+          "name": "Dataset",
+          "slug": "dataset"
+        },
+        {
+          "name": "Framework",
+          "slug": "framework"
+        },
+        {
+          "name": "Dev Tool",
+          "slug": "dev-tool"
+        },
+        {
+          "name": "API",
+          "slug": "api"
+        }
+      ]
+    },
+    {
+      "name": "Domain",
+      "tags": [
+        {
+          "name": "LLM",
+          "slug": "llm"
+        },
+        {
+          "name": "Agents",
+          "slug": "agents"
+        },
+        {
+          "name": "RAG",
+          "slug": "rag"
+        },
+        {
+          "name": "Fine-tuning",
+          "slug": "fine-tuning"
+        },
+        {
+          "name": "Inference",
+          "slug": "inference"
+        },
+        {
+          "name": "Local LLM",
+          "slug": "local-llm"
+        },
+        {
+          "name": "Vision",
+          "slug": "vision"
+        },
+        {
+          "name": "Voice / Speech",
+          "slug": "voice-speech"
+        },
+        {
+          "name": "Video",
+          "slug": "video"
+        },
+        {
+          "name": "Image Gen",
+          "slug": "image-gen"
+        },
+        {
+          "name": "Code Gen",
+          "slug": "code-gen"
+        },
+        {
+          "name": "Embeddings",
+          "slug": "embeddings"
+        },
+        {
+          "name": "Eval",
+          "slug": "eval"
+        },
+        {
+          "name": "Reasoning",
+          "slug": "reasoning"
+        },
+        {
+          "name": "Multimodal",
+          "slug": "multimodal"
+        },
+        {
+          "name": "Robotics",
+          "slug": "robotics"
+        }
+      ]
+    },
+    {
+      "name": "Ecosystem",
+      "tags": [
+        {
+          "name": "OpenAI",
+          "slug": "openai"
+        },
+        {
+          "name": "Anthropic",
+          "slug": "anthropic"
+        },
+        {
+          "name": "Google",
+          "slug": "google"
+        },
+        {
+          "name": "Meta",
+          "slug": "meta"
+        },
+        {
+          "name": "Nvidia",
+          "slug": "nvidia"
+        },
+        {
+          "name": "Hugging Face",
+          "slug": "hugging-face"
+        },
+        {
+          "name": "Mistral",
+          "slug": "mistral"
+        },
+        {
+          "name": "xAI",
+          "slug": "xai"
+        },
+        {
+          "name": "Apple",
+          "slug": "apple"
+        },
+        {
+          "name": "Microsoft",
+          "slug": "microsoft"
+        },
+        {
+          "name": "Claude Code",
+          "slug": "claude-code"
+        },
+        {
+          "name": "Cursor",
+          "slug": "cursor"
+        },
+        {
+          "name": "MCP",
+          "slug": "mcp"
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "tags": [
+        {
+          "name": "Funding",
+          "slug": "funding"
+        },
+        {
+          "name": "Acquisition",
+          "slug": "acquisition"
+        },
+        {
+          "name": "Launch",
+          "slug": "launch"
+        },
+        {
+          "name": "Pricing",
+          "slug": "pricing"
+        },
+        {
+          "name": "Policy",
+          "slug": "policy"
+        },
+        {
+          "name": "Legal",
+          "slug": "legal"
+        },
+        {
+          "name": "Security",
+          "slug": "security"
+        },
+        {
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "name": "Safety",
+          "slug": "safety"
+        }
+      ]
+    },
+    {
+      "name": "Format",
+      "tags": [
+        {
+          "name": "Show HN",
+          "slug": "show-hn"
+        },
+        {
+          "name": "Tutorial",
+          "slug": "tutorial"
+        },
+        {
+          "name": "Deep Dive",
+          "slug": "deep-dive"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ph-firecrawl-people-search-2027-01-01",
+      "title": "Firecrawl People Search",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source_url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source_text": "Firecrawl People Search Search 250M+ people directly in ChatGPT and Claude Firecrawl People Search lets you search 250M+ professional profiles directly inside ChatGPT and Claude. Find founders, buyers and candidates by role, company and location. Get current job titles, work history and skills in a single prompt, with automatic fallback across 65+ data providers through one Firecrawl connection. Productivity Sales Artificial Intelligence",
+      "signals": {
+        "upvotes": 253,
+        "comments": 29
+      },
+      "published_at": "2026-12-31T08:01:00Z"
+    },
+    {
+      "id": "ph-0security-2027-01-01",
+      "title": "0security",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/0security",
+      "source_url": "https://www.producthunt.com/products/0security",
+      "source_text": "0security Open source AI agents that find and fix security holes 0security reviews your code, your dependencies and your AI agents for security holes. It shows you the evidence, writes the fix on a branch and runs your tests. If Docker or Podman is there, it can also try the exploit in an isolated container. Use it in the terminal, the browser or on every pull request, with your own model key, a Codex login or a local model. It can also red-team your AI app and compare prompts. Free and open source under Apache-2.0, with paid plans for companies. Open Source Developer Tools Artificial Intelligence GitHub",
+      "signals": {
+        "upvotes": 184,
+        "comments": 22
+      },
+      "published_at": "2026-12-31T08:01:00Z"
+    },
+    {
+      "id": "ph-unsloth-creative-studio-2027-01-01",
+      "title": "Unsloth Creative Studio",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "source_url": "https://www.producthunt.com/products/unsloth",
+      "source_text": "Unsloth Creative Studio Create images, video and audio with local AI Generate images, video and audio on your own computer. Unsloth Creative Studio is free, open-source and part of Unsloth Desktop. Design Tools Open Source Artificial Intelligence",
+      "signals": {
+        "upvotes": 172,
+        "comments": 14
+      },
+      "published_at": "2026-12-31T08:01:00Z"
+    },
+    {
+      "id": "ph-skope-4-2027-01-01",
+      "title": "Skope",
+      "category": "launches",
+      "source": "producthunt",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "source_url": "https://www.producthunt.com/products/skope-4",
+      "source_text": "Skope Give your AI agent taste in design Skope is a library of design your AI agent can search before it builds. It covers most kinds of UI: websites, app screens, interactions, launch videos and more. A person approves every piece, and each one names its maker and links to the original. Connect Claude Code, Codex or Cursor over MCP, and your agent starts from real work instead of a vague \"make it look good\". Save designs you like and it can use those too. Free to browse without an account. Design Tools Developer Tools Artificial Intelligence",
+      "signals": {
+        "upvotes": 161,
+        "comments": 12
+      },
+      "published_at": "2027-01-01T08:01:00Z"
+    },
+    {
+      "id": "gh-skills-2027-01-01",
+      "title": "mattpocock/skills",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_text": "mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. Shell",
+      "signals": {
+        "stars": 364361,
+        "stars_gained": 1052,
+        "forks": 30820
+      },
+      "meta": {
+        "language": "Shell"
+      }
+    },
+    {
+      "id": "gh-firecrawl-2027-01-01",
+      "title": "firecrawl/firecrawl",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "source_text": "firecrawl/firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. TypeScript",
+      "signals": {
+        "stars": 228003,
+        "stars_gained": 912,
+        "forks": 11902
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-shannon-2027-01-01",
+      "title": "KeygraphHQ/shannon",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source_url": "https://github.com/KeygraphHQ/shannon",
+      "source_text": "KeygraphHQ/shannon Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. TypeScript",
+      "signals": {
+        "stars": 56275,
+        "stars_gained": 450,
+        "forks": 6640
+      },
+      "meta": {
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "gh-react-bits-2027-01-01",
+      "title": "DavidHDev/react-bits",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "source_url": "https://github.com/DavidHDev/react-bits",
+      "source_text": "DavidHDev/react-bits The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. JavaScript",
+      "signals": {
+        "stars": 56338,
+        "stars_gained": 374,
+        "forks": 2942
+      },
+      "meta": {
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "gh-hatchet-2027-01-01",
+      "title": "hatchet-dev/hatchet",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source_url": "https://github.com/hatchet-dev/hatchet",
+      "source_text": "hatchet-dev/hatchet 🪓 An orchestration engine for background tasks, AI agents, and durable workflows Go",
+      "signals": {
+        "stars": 9001,
+        "stars_gained": 313,
+        "forks": 614
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "gh-unsloth-2027-01-01",
+      "title": "unslothai/unsloth",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/unslothai/unsloth",
+      "source_url": "https://github.com/unslothai/unsloth",
+      "source_text": "unslothai/unsloth Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. Python",
+      "signals": {
+        "stars": 86440,
+        "stars_gained": 244,
+        "forks": 8117
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-speech-to-speech-2027-01-01",
+      "title": "huggingface/speech-to-speech",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source_url": "https://github.com/huggingface/speech-to-speech",
+      "source_text": "huggingface/speech-to-speech Build voice agents with open-source models Python",
+      "signals": {
+        "stars": 14557,
+        "stars_gained": 225,
+        "forks": 1799
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "gh-motty-2027-01-01",
+      "title": "t8y2/motty",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/t8y2/motty",
+      "source_url": "https://github.com/t8y2/motty",
+      "source_text": "t8y2/motty SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. Go",
+      "signals": {
+        "stars": 6744,
+        "stars_gained": 160,
+        "forks": 613
+      },
+      "meta": {
+        "language": "Go"
+      }
+    },
+    {
+      "id": "gh-skillevaluator-2027-01-01",
+      "title": "NVIDIA/SkillEvaluator",
+      "category": "repos",
+      "source": "github",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source_url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source_text": "NVIDIA/SkillEvaluator Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository. Python",
+      "signals": {
+        "stars": 5573,
+        "stars_gained": 153,
+        "forks": 494
+      },
+      "meta": {
+        "language": "Python"
+      }
+    },
+    {
+      "id": "tc-ai-is-coming-up-with-math-that-even-experts-2027-01-01",
+      "title": "AI is coming up with math that even experts find strange",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_text": "AI is coming up with math that even experts find strange AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "meta": {
+        "author": "Connie Loizos",
+        "reading_time": "2 minutes"
+      },
+      "published_at": "2026-12-31T19:27:58Z"
+    },
+    {
+      "id": "tc-the-ai-graveyard-a-running-list-of-projects-and-2027-01-01",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "news",
+      "source": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source_text": "The AI graveyard: a running list of projects and startups that didn’t make it From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "meta": {
+        "author": "Lauren Forristal, TechCrunch Staff",
+        "reading_time": "12 minutes"
+      },
+      "published_at": "2026-12-31T18:30:00Z"
+    },
+    {
+      "id": "hn-chatgpt-desktop-uploads-local-code-with-2027-01-01",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source_url": "https://news.ycombinator.com/item?id=51133672",
+      "source_text": "ChatGPT Desktop uploads local code with training and analytics off",
+      "signals": {
+        "points": 1443,
+        "comments": 492
+      },
+      "meta": {
+        "author": "ff00rr"
+      },
+      "published_at": "2026-12-31T15:01:25Z"
+    },
+    {
+      "id": "hn-claude-sift-beacon-evidence-2027-01-01",
+      "title": "Claude Sift Beacon Evidence",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source_url": "https://news.ycombinator.com/item?id=51130170",
+      "source_text": "Claude Sift Beacon Evidence",
+      "signals": {
+        "points": 1358,
+        "comments": 2
+      },
+      "meta": {
+        "author": "jacquesm"
+      },
+      "published_at": "2026-12-31T08:50:46Z"
+    },
+    {
+      "id": "hn-grok-5-2027-01-01",
+      "title": "Grok 5",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source_url": "https://news.ycombinator.com/item?id=51138528",
+      "source_text": "Grok 5",
+      "signals": {
+        "points": 1154,
+        "comments": 800
+      },
+      "meta": {
+        "author": "jdoliner"
+      },
+      "published_at": "2026-12-31T20:43:39Z"
+    },
+    {
+      "id": "hn-anthropic-replaced-the-spyware-umber-finch-with-2027-01-01",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source_url": "https://news.ycombinator.com/item?id=51127182",
+      "source_text": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "signals": {
+        "points": 617,
+        "comments": 160
+      },
+      "meta": {
+        "author": "devy"
+      },
+      "published_at": "2026-12-31T01:14:32Z"
+    },
+    {
+      "id": "hn-sri-lankan-academy-trains-hundreds-to-flood-2027-01-01",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source_url": "https://news.ycombinator.com/item?id=51130327",
+      "source_text": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "signals": {
+        "points": 524,
+        "comments": 541
+      },
+      "meta": {
+        "author": "vrganj"
+      },
+      "published_at": "2026-12-31T09:16:33Z"
+    },
+    {
+      "id": "hn-ask-hn-good-alternatives-to-claude-2027-01-01",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source_url": "https://news.ycombinator.com/item?id=51139409",
+      "source_text": "Ask HN: Good alternatives to Claude?",
+      "signals": {
+        "points": 496,
+        "comments": 307
+      },
+      "meta": {
+        "author": "Michelangelo11"
+      },
+      "published_at": "2026-12-31T22:05:00Z"
+    },
+    {
+      "id": "hn-opus-5-6-refuses-to-engage-in-jokes-about-2027-01-01",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source_url": "https://news.ycombinator.com/item?id=51138850",
+      "source_text": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "signals": {
+        "points": 404,
+        "comments": 161
+      },
+      "meta": {
+        "author": "babelfish"
+      },
+      "published_at": "2026-12-31T21:12:35Z"
+    },
+    {
+      "id": "hn-every-new-democrat-in-the-house-has-campaign-2027-01-01",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "source_url": "https://news.ycombinator.com/item?id=51137223",
+      "source_text": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "signals": {
+        "points": 330,
+        "comments": 176
+      },
+      "meta": {
+        "author": "miohtama"
+      },
+      "published_at": "2026-12-31T19:00:34Z"
+    },
+    {
+      "id": "hn-request-your-claude-data-2027-01-01",
+      "title": "Request Your Claude Data",
+      "category": "hn",
+      "source": "hackernews",
+      "url": "https://declauding.org/",
+      "source_url": "https://news.ycombinator.com/item?id=51128612",
+      "source_text": "Request Your Claude Data",
+      "signals": {
+        "points": 286,
+        "comments": 45
+      },
+      "meta": {
+        "author": "leventhorizon"
+      },
+      "published_at": "2026-12-31T04:22:03Z"
+    }
+  ],
+  "published": 0,
+  "repairs": []
+}
